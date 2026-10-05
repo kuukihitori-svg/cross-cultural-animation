@@ -20,6 +20,26 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\sync-github.ps1
 
 日志位于 `.github-sync\日期.log`。`Upload completed` 表示上传成功；`ERROR` 后面说明失败原因。
 
+## 大批素材分两次传送
+
+GitHub 对单次推送设置 [2 GiB 上限](https://docs.github.com/en/get-started/using-git/troubleshooting-the-2-gb-push-limit)。全部 PNG 可以保留，通过分批提交并依次推送来控制每次传送量；不要先创建两个提交，再一次性推送两个提交。
+
+脚本新增可选 `-Paths`，只暂存指定的项目内文件或目录。路径按字面名称处理，不使用通配符；不接受项目外路径、`.git`、符号链接或目录联接。`.gitignore` 对缓存、凭据和日志的排除仍生效，所有分支、远端、冲突、锁和单文件大小检查仍执行。如果暂存区已有范围外的修改，脚本停止并保留暂存内容。
+
+这次丽兹素材待全部生成和复核完成后，先传人物透明序列 `LZ001`–`LZ022`。在项目目录的 PowerShell 中执行以下第一条命令；`-Command` 让路径数组在子 PowerShell 内绑定：
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command '$batchPaths = @(1..22 | ForEach-Object { "丽兹素材库\人物透明序列\LZ{0:D3}" -f $_ }); & ".\tools\sync-github.ps1" -Paths $batchPaths; exit $LASTEXITCODE'
+```
+
+确认第一批日志出现 `Upload completed`，再运行第二条命令，补上传其余文件和完整索引：
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\sync-github.ps1
+```
+
+第一批失败时，继续使用第一条命令重试，不要先运行第二条。`-Paths` 限制本次暂存范围，已有未上传的本地提交仍会推送。两条命令组成这轮素材上传，不会创建定时任务、监控或后台轮询。后续普通修改仍使用默认的单次上传命令。
+
 ## 上传失败时
 
 - **断网或连接失败**：本地提交保留，下次按需运行会重试上传；没有新文件变化时也会重试。

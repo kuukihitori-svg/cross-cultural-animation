@@ -3,7 +3,8 @@ param(
     [string]$Root = '',
     [string]$ExpectedOrigin = 'https://github.com/kuukihitori-svg/cross-cultural-animation.git',
     [string]$Branch = 'main',
-    [string]$GitPath = 'C:\Users\24985\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd\git.exe'
+    [string]$GitPath = 'C:\Users\24985\.cache\codex-runtimes\codex-primary-runtime\dependencies\native\git\cmd\git.exe',
+    [string[]]$Paths = @()
 )
 
 Set-StrictMode -Version Latest
@@ -77,6 +78,62 @@ function Assert-GitSuccess {
     }
 }
 
+function Get-SyncLiteralPaths {
+    param([string[]]$TargetPaths, [string]$ProjectRoot)
+    if (@($TargetPaths).Count -eq 0) { throw 'Paths must contain at least one project-relative file or directory.' }
+    $projectPrefix = $ProjectRoot + [System.IO.Path]::DirectorySeparatorChar
+    $seen = [System.Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
+    $result = [System.Collections.Generic.List[string]]::new()
+    foreach ($value in $TargetPaths) {
+        if ([string]::IsNullOrWhiteSpace($value) -or [System.IO.Path]::IsPathRooted($value)) {
+            throw 'Paths must be nonempty project-relative paths, not absolute or drive-relative paths.'
+        }
+        $full = [System.IO.Path]::GetFullPath((Join-Path $ProjectRoot $value)).TrimEnd('\', '/')
+        if (-not $full.StartsWith($projectPrefix, [StringComparison]::OrdinalIgnoreCase)) {
+            throw "Paths must stay inside the project; omit Paths for the entire project: $value"
+        }
+        $relative = $full.Substring($projectPrefix.Length).Replace('\', '/')
+        if ($relative.Split('/') -contains '.git') { throw 'Paths cannot select Git repository internals.' }
+
+        # Reject junction/symlink traversal before Git sees the path. Deleted paths
+        # are allowed, provided all existing ancestors remain ordinary directories.
+        $ancestor = $full
+        while (-not [string]::Equals($ancestor, $ProjectRoot, [StringComparison]::OrdinalIgnoreCase)) {
+            if (Test-Path -LiteralPath $ancestor) {
+                $item = Get-Item -LiteralPath $ancestor -Force
+                if ($item.Attributes -band [System.IO.FileAttributes]::ReparsePoint) {
+                    throw "Paths cannot traverse a junction or symbolic link: $relative"
+                }
+            }
+            $ancestor = [System.IO.Path]::GetDirectoryName($ancestor)
+        }
+        if (Test-Path -LiteralPath $full -PathType Container) {
+            $pending = [System.Collections.Generic.Stack[string]]::new()
+            $pending.Push($full)
+            while ($pending.Count -gt 0) {
+                foreach ($child in @(Get-ChildItem -LiteralPath $pending.Pop() -Force)) {
+                    if ($child.Attributes -band [System.IO.FileAttributes]::ReparsePoint) {
+                        throw "Selected directory contains a junction or symbolic link: $relative"
+                    }
+                    if ($child.PSIsContainer) { $pending.Push($child.FullName) }
+                }
+            }
+        }
+        if ($seen.Add($relative)) { $result.Add($relative) }
+    }
+    return $result
+}
+
+function Test-SyncPathScope {
+    param([string]$Candidate, [string[]]$Scopes)
+    $candidatePath = $Candidate.Replace('\', '/')
+    foreach ($scope in $Scopes) {
+        if ([string]::Equals($candidatePath, $scope, [StringComparison]::OrdinalIgnoreCase) -or
+            $candidatePath.StartsWith($scope + '/', [StringComparison]::OrdinalIgnoreCase)) { return $true }
+    }
+    return $false
+}
+
 try {
     if (-not $Root) { $Root = Split-Path -Parent $PSScriptRoot }
     $Root = (Resolve-Path -LiteralPath $Root).ProviderPath
@@ -140,7 +197,27 @@ try {
     Assert-GitSuccess $trackedLog 'Log exclusion validation'
     if ($trackedLog.Output) { throw '.github-sync/ contains tracked files. Untrack them manually before enabling sync.' }
 
-    $add = Invoke-Git @('add', '-A')
+    $addArguments = @('add', '-A')
+    if ($PSBoundParameters.ContainsKey('Paths')) {
+        $selectedPaths = @(Get-SyncLiteralPaths -TargetPaths $Paths -ProjectRoot $Root)
+        foreach ($selectedPath in $selectedPaths) {
+            $pathIgnore = Invoke-Git @('check-ignore', '--quiet', '--no-index', '--', $selectedPath)
+            if ($pathIgnore.ExitCode -eq 0) { throw "Selected path is ignored; ignore protections were preserved: $selectedPath" }
+            if ($pathIgnore.ExitCode -ne 1) { Assert-GitSuccess $pathIgnore 'Selected-path ignore validation' }
+        }
+        $previouslyStaged = Invoke-Git @('diff', '--cached', '--name-only', '-z')
+        Assert-GitSuccess $previouslyStaged 'Existing staged-change inspection'
+        foreach ($stagedPath in @($previouslyStaged.Output -split "`0" | Where-Object { $_ })) {
+            if (-not (Test-SyncPathScope -Candidate $stagedPath -Scopes $selectedPaths)) {
+                throw "Existing staged changes outside Paths were preserved; include them or use full sync: $stagedPath"
+            }
+        }
+        # Literal pathspecs prevent wildcard, colon-magic and option interpretation.
+        # No -f is used: all existing .gitignore exclusions still apply.
+        $addArguments += @('--') + @($selectedPaths | ForEach-Object { ':(literal)' + $_ })
+        Write-SyncLog ('Uploading selected paths: ' + ($selectedPaths -join ', '))
+    }
+    $add = Invoke-Git $addArguments
     Assert-GitSuccess $add 'Staging changes'
     $staged = Invoke-Git @('ls-files', '--stage')
     Assert-GitSuccess $staged 'Staged-file inspection'
@@ -166,9 +243,11 @@ try {
     $diff = Invoke-Git @('diff', '--cached', '--quiet', '--exit-code')
     if ($diff.ExitCode -eq 1) {
         $message = 'Sync project: ' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz')
-        $commit = Invoke-Git @('commit', '-m', $message)
+        $commit = Invoke-Git @('commit', '--quiet', '-m', $message)
         Assert-GitSuccess $commit 'Committing changes'
-        Write-SyncLog $commit.Output
+        $commitSummary = Invoke-Git @('log', '-1', '--format=%h %s')
+        Assert-GitSuccess $commitSummary 'Commit confirmation'
+        Write-SyncLog ('Committed. ' + $commitSummary.Output)
     } elseif ($diff.ExitCode -eq 0) {
         Write-SyncLog 'No file changes. Checking for commits still awaiting upload.'
     } else {

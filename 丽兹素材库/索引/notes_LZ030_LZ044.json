@@ -1,0 +1,863 @@
+[
+  {
+    "id": "LZ030",
+    "short_name": "收手右移",
+    "summary": "从抬手示意姿态缓缓收手，再向画面右侧迈小步并站定。",
+    "start_pose": "人物在画面中部，近正面；画面左侧手屈肘抬至肩旁，指尖捏合状；另一手低位外展，双脚略交叠。",
+    "end_pose": "人物移至画面右侧，近正面略偏侧；双手低垂，一脚略在前，裙摆与长发已收稳。",
+    "facing_start": "近正面",
+    "facing_end": "近正面略偏侧",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 32,
+        "description": "抬手示意，嘴形及头部轻微变化",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 33,
+        "end_frame": 61,
+        "description": "逐渐放下抬起的手，恢复低手站姿",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 62,
+        "end_frame": 104,
+        "description": "向画面右侧小步移动",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 105,
+        "end_frame": 121,
+        "description": "右侧站定，身体和裙发轻微摆动",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "讲解收势",
+      "走位",
+      "站定",
+      "转场"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "不适合",
+    "loop_reason": "首尾手势不同且人物发生明显横向位移；整片直接重播会跳位。",
+    "quality_notes": [
+      "抬手指尖形态不够清晰，不用于精确单指示范",
+      "轻微步态与靴形漂移"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ030/page_001.jpg",
+      "审阅/全帧/LZ030/page_002.jpg",
+      "审阅/全帧/LZ030/page_003.jpg",
+      "审阅/全帧/LZ030/page_004.jpg",
+      "审阅/全帧/LZ030/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙"
+  },
+  {
+    "id": "LZ031",
+    "short_name": "托掌讲解",
+    "summary": "从低手站姿抬起画面左侧手掌，维持掌心向上的介绍姿态并轻微说话点头。",
+    "start_pose": "画面右侧站位，近正面略偏侧，双手低垂、双脚错开。",
+    "end_pose": "同一站位，身体微向画面左侧；画面左侧手在腰胸间向外托掌，另一手低垂，裙摆与长发静稳。",
+    "facing_start": "近正面略偏侧",
+    "facing_end": "微向画面左侧",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 24,
+        "description": "由低位缓缓抬手转为托掌",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 25,
+        "end_frame": 69,
+        "description": "托掌介绍、轻微嘴形和头部变化",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 70,
+        "end_frame": 121,
+        "description": "维持托掌姿势，侧向聆听或解说",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "介绍",
+      "解说",
+      "托掌",
+      "待机"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首帧手在低位而末帧托掌；可截取后半段作待机，但回接时需核对头部朝向。",
+    "quality_notes": [
+      "嘴形不构成可对音素的口型序列",
+      "后段有轻微衣纹及发型漂移"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ031/page_001.jpg",
+      "审阅/全帧/LZ031/page_002.jpg",
+      "审阅/全帧/LZ031/page_003.jpg",
+      "审阅/全帧/LZ031/page_004.jpg",
+      "审阅/全帧/LZ031/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙"
+  },
+  {
+    "id": "LZ032",
+    "short_name": "托帽右移",
+    "appearance_group": "灰紫发白裙",
+    "summary": "双手靠胸站立，伸掌生成蓝色线圈网帽，托帽向画面右侧走步，转正双手持帽。",
+    "start_pose": "画面中左，近正面略偏右，双手靠近胸前，双脚错位。",
+    "end_pose": "画面右侧正面，双手在胸腹前托住蓝色线圈网帽，双脚站定。",
+    "facing_start": "近正面略偏右",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 26,
+        "description": "双手胸前待机",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 27,
+        "end_frame": 41,
+        "description": "向画面右侧伸掌",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 42,
+        "end_frame": 75,
+        "description": "掌上蓝色网帽逐渐成形并展示",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 76,
+        "end_frame": 103,
+        "description": "托帽转侧向右走步",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 104,
+        "end_frame": 121,
+        "description": "转正双手持帽站定",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "脑电帽",
+      "道具生成",
+      "展示",
+      "拿物走位",
+      "站定"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "不适合",
+    "loop_reason": "开头无道具、双手胸前，末尾持帽且横向位置改变，整段回接跳变。",
+    "quality_notes": [
+      "悬浮网帽与掌心有间隙，抠图须保留独立道具和蓝色线条。",
+      "手指和线圈细节有轻微形变，持帽用途需保留原动作语义。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ032/page_001.jpg",
+      "审阅/全帧/LZ032/page_002.jpg",
+      "审阅/全帧/LZ032/page_003.jpg",
+      "审阅/全帧/LZ032/page_004.jpg",
+      "审阅/全帧/LZ032/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121
+  },
+  {
+    "id": "LZ033",
+    "short_name": "回旋探身",
+    "appearance_group": "紫发白裙",
+    "summary": "正面站姿向两侧展手，完整回旋后把双手放到身后，微微前倾探身。",
+    "start_pose": "画面中央正面站立，双臂低垂略向两侧展开，双脚靠拢。",
+    "end_pose": "人物偏左，身体侧向画面左边并前倾，双手背后，头转向观众。",
+    "facing_start": "正面",
+    "facing_end": "侧身朝左、面向观众",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 29,
+        "description": "正面低手待机",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 30,
+        "end_frame": 66,
+        "description": "展臂回旋一周",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 67,
+        "end_frame": 83,
+        "description": "收手到背后",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 84,
+        "end_frame": 121,
+        "description": "背手前倾探身",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "回旋",
+      "背手",
+      "探身",
+      "好奇",
+      "礼仪"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "不适合",
+    "loop_reason": "正面低手起始，末尾侧身背手前倾且位置左移，回接跳姿势。",
+    "quality_notes": [
+      "旋转时裙摆和发丝形状变化较大，保留动态边界。",
+      "前倾段可用于好奇或聆听，不宜称为完整鞠躬。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ033/page_001.jpg",
+      "审阅/全帧/LZ033/page_002.jpg",
+      "审阅/全帧/LZ033/page_003.jpg",
+      "审阅/全帧/LZ033/page_004.jpg",
+      "审阅/全帧/LZ033/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121
+  },
+  {
+    "id": "LZ034",
+    "short_name": "跃起收势",
+    "summary": "从背手前倾起身蓄力，展臂跃起，落地后抬起一手停在肩旁。",
+    "start_pose": "画面偏左，侧身朝左前倾，双手背后。",
+    "end_pose": "中央近正面，一手弯肘举在肩旁，另一手向侧下方展开，双腿靠拢。",
+    "facing_start": "侧身朝左、面向观众",
+    "facing_end": "近正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 19,
+        "description": "背手前倾待机",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 20,
+        "end_frame": 31,
+        "description": "下蹲蓄力起跳",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 32,
+        "end_frame": 43,
+        "description": "展臂腾跃（上缘裁切）",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 44,
+        "end_frame": 78,
+        "description": "落地缓冲并站正",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 79,
+        "end_frame": 121,
+        "description": "抬手收势与嘴形变化",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "跳跃",
+      "落地",
+      "抬手",
+      "强调",
+      "反应"
+    ],
+    "reusable_rating": "有限",
+    "loop_rating": "不适合",
+    "loop_reason": "起始前倾背手，末尾正面抬手，位置与姿势改变。",
+    "quality_notes": [
+      "约第32–41帧头顶和举高手超出原图上缘；缺失部分不能通过抠图恢复。",
+      "落地脚旁有白色效果，源有白框与把手标记；裁切跳跃段不推荐做完整人物兼用卡。",
+      "末尾手指弯曲，不标为明确食指指示。"
+    ],
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ034/page_001.jpg",
+      "审阅/全帧/LZ034/page_002.jpg",
+      "审阅/全帧/LZ034/page_003.jpg",
+      "审阅/全帧/LZ034/page_004.jpg",
+      "审阅/全帧/LZ034/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121
+  },
+  {
+    "id": "LZ035",
+    "short_name": "左行抬手",
+    "summary": "从画面右侧侧身向左行走，转向观众后举起一手在肩旁停住。",
+    "start_pose": "画面右侧，身体朝左，双脚走步错开、双臂低垂。",
+    "end_pose": "画面中央正面站姿，一手肩旁弯指，另一手在身后，双脚靠拢。",
+    "facing_start": "左侧面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 16,
+        "description": "起步（鞋部原有水印遮挡）",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 17,
+        "end_frame": 62,
+        "description": "侧身向画面左侧行走",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 63,
+        "end_frame": 81,
+        "description": "走步转正站定",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 82,
+        "end_frame": 121,
+        "description": "抬手强调并保持",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "行走",
+      "走位",
+      "转正",
+      "抬手",
+      "解说"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "不适合",
+    "loop_reason": "起始侧面走步与末尾正面抬手不匹配，且横向位移明显。",
+    "quality_notes": [
+      "抬起手的指形近似弯曲捏指，不宜标为精确指向。",
+      "源片顶部与周边有淡白编辑标记。",
+      "第1–16帧鞋部原有水印覆盖；已清理可分离的标记，真实鞋子被遮住的部分未补画。脚部重要的兼用卡请从第17帧起选取。"
+    ],
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ035/page_001.jpg",
+      "审阅/全帧/LZ035/page_002.jpg",
+      "审阅/全帧/LZ035/page_003.jpg",
+      "审阅/全帧/LZ035/page_004.jpg",
+      "审阅/全帧/LZ035/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121
+  },
+  {
+    "id": "LZ036",
+    "short_name": "站定抬手",
+    "summary": "略侧站姿移步转正，抬起一手在肩旁作小幅强调动作并保持。",
+    "start_pose": "画面中左近正面略偏侧，双手较低或背后，双脚错开。",
+    "end_pose": "画面中央正面，一手在肩旁弯肘举起，另一手低垂，双脚稍分开。",
+    "facing_start": "近正面略偏侧",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 25,
+        "description": "移步转正站定",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 26,
+        "end_frame": 40,
+        "description": "一手向肩旁抬起",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 41,
+        "end_frame": 121,
+        "description": "抬手保持，嘴形与手腕小幅变化",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "站定",
+      "抬手",
+      "强调",
+      "解说",
+      "待机"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "开头低手末尾高举手，整段不能回接；后段可截作抬手待机，需匹配手腕和嘴形。",
+    "quality_notes": [
+      "手指表现接近弯指与捏指，非稳定食指指向。",
+      "生成动画的裙褶、发丝与嘴形有轻微漂移。"
+    ],
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ036/page_001.jpg",
+      "审阅/全帧/LZ036/page_002.jpg",
+      "审阅/全帧/LZ036/page_003.jpg",
+      "审阅/全帧/LZ036/page_004.jpg",
+      "审阅/全帧/LZ036/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121
+  },
+  {
+    "id": "LZ037",
+    "short_name": "摆掌收手",
+    "summary": "一手肩旁举起，张掌轻摆数次后缓慢放下，回到正面低手站姿。",
+    "start_pose": "中央正面站立，一手弯肘在肩旁，另一手在背后或低侧。",
+    "end_pose": "中央正面站立，双手低垂略向两侧展开，双脚靠拢。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 9,
+        "description": "抬手起势",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 10,
+        "end_frame": 77,
+        "description": "张掌与弯指交替轻摆",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 78,
+        "end_frame": 99,
+        "description": "放下举起手",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 100,
+        "end_frame": 121,
+        "description": "低手站姿待机",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "挥手",
+      "摆掌",
+      "收势",
+      "招呼",
+      "站姿"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首帧抬手、末帧低手，整段须补抬手；中段摆掌可以挑选同姿帧形成短循环。",
+    "quality_notes": [
+      "手指在张掌、弯曲之间变化，精细指形需逐帧选用。",
+      "人物比例与相邻宽屏片略有差异，衔接须对齐大小。"
+    ],
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ037/page_001.jpg",
+      "审阅/全帧/LZ037/page_002.jpg",
+      "审阅/全帧/LZ037/page_003.jpg",
+      "审阅/全帧/LZ037/page_004.jpg",
+      "审阅/全帧/LZ037/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121
+  },
+  {
+    "id": "LZ038",
+    "short_name": "背手待机",
+    "summary": "全程正面背手站立，头、嘴形、发梢和裙褶有细微变化。",
+    "start_pose": "画面中央正面，双手置于身后，双脚靠拢，裙摆静垂。",
+    "end_pose": "同位置正面背手站姿，双脚靠拢，头与裙摆接近起始状态。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 97,
+        "description": "背手站姿待机与嘴形变化",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "待机",
+      "背手",
+      "聆听",
+      "站姿",
+      "解说"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "可直接循环",
+    "loop_reason": "首尾人物位置、朝向、手与脚基本一致；有轻微发丝和裙褶差，循环接点宜核对嘴形。",
+    "quality_notes": [
+      "兼用待机优先候选；嘴形无语音音素对应保证。",
+      "背景纹理噪声较明显，使用人物透明导出可移除。"
+    ],
+    "reviewed_frame_count": 97,
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ038/page_001.jpg",
+      "审阅/全帧/LZ038/page_002.jpg",
+      "审阅/全帧/LZ038/page_003.jpg",
+      "审阅/全帧/LZ038/page_004.jpg"
+    ]
+  },
+  {
+    "id": "LZ039",
+    "short_name": "抬手迎风",
+    "summary": "背手站姿抬起一手，保持手势时头发和裙摆受风持续摇摆。",
+    "start_pose": "画面中央正面背手站立，双脚靠拢。",
+    "end_pose": "同位置正面，一手举在肩旁弯指，另一手背后，发丝和裙摆逐渐收拢。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 11,
+        "description": "背手起势",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 12,
+        "end_frame": 30,
+        "description": "抬起一手",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 31,
+        "end_frame": 104,
+        "description": "持手势迎风，头发与裙摆摆动",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 105,
+        "end_frame": 121,
+        "description": "风势收弱后保持手势",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "抬手",
+      "迎风",
+      "解说",
+      "强调"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "开头背手末尾抬手，整段回接跳手位；中段风吹动作可选接近裙摆姿态形成局部循环。",
+    "quality_notes": [
+      "背景有白色风带效果，人物透明版本主要保留受风动作。",
+      "弯指手势不宜标为精确指向。"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ039/page_001.jpg",
+      "审阅/全帧/LZ039/page_002.jpg",
+      "审阅/全帧/LZ039/page_003.jpg",
+      "审阅/全帧/LZ039/page_004.jpg",
+      "审阅/全帧/LZ039/page_005.jpg"
+    ]
+  },
+  {
+    "id": "LZ040",
+    "short_name": "侧步转正",
+    "summary": "画面右侧略侧站姿小步横移，慢慢转向正面并抬起一手。",
+    "start_pose": "画面右侧，身体侧向左、脸偏向观众，双手低侧，双脚错开。",
+    "end_pose": "中央正面，一手举在肩旁，另一手背后，双脚靠拢。",
+    "facing_start": "左侧面偏向观众",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 60,
+        "description": "略侧姿态小步横移",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 61,
+        "end_frame": 94,
+        "description": "逐渐移到中央并转正",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 95,
+        "end_frame": 121,
+        "description": "抬手后站定",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "侧步",
+      "走位",
+      "转正",
+      "抬手",
+      "转场"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "不适合",
+    "loop_reason": "首尾位置、朝向与手位改变，不能整段直接回接。",
+    "quality_notes": [
+      "脚步存在轻微滑步与腿形漂移，行走用途要预览。",
+      "与LZ035类似，但这一段走位幅度较小。"
+    ],
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ040/page_001.jpg",
+      "审阅/全帧/LZ040/page_002.jpg",
+      "审阅/全帧/LZ040/page_003.jpg",
+      "审阅/全帧/LZ040/page_004.jpg",
+      "审阅/全帧/LZ040/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121
+  },
+  {
+    "id": "LZ041",
+    "short_name": "风起裙扬",
+    "summary": "背手站姿抬起一手，随后风从下方扬起裙摆和发梢，风势减弱后站稳。",
+    "start_pose": "中央正面背手站立，双脚靠拢。",
+    "end_pose": "同位置正面，一手肩旁弯肘，另一手背后，裙摆基本垂下。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 10,
+        "description": "背手起势",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 11,
+        "end_frame": 35,
+        "description": "抬手示意",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 36,
+        "end_frame": 90,
+        "description": "上升风势扬起裙摆与头发",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 91,
+        "end_frame": 121,
+        "description": "裙摆回落并保持手势",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "风吹",
+      "裙摆",
+      "反应",
+      "抬手"
+    ],
+    "reusable_rating": "有限",
+    "loop_rating": "需过渡",
+    "loop_reason": "开头背手、末尾抬手，整段回接需补收手或抬手；风势峰值与结束差别明显。",
+    "quality_notes": [
+      "中段裙摆大幅张开，场景适用性有限。",
+      "背景白色风效可在原片查看，人物透明版本主要保留发丝和衣裙运动。"
+    ],
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ041/page_001.jpg",
+      "审阅/全帧/LZ041/page_002.jpg",
+      "审阅/全帧/LZ041/page_003.jpg",
+      "审阅/全帧/LZ041/page_004.jpg",
+      "审阅/全帧/LZ041/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121
+  },
+  {
+    "id": "LZ042",
+    "short_name": "托掌收势",
+    "summary": "肩旁弯指手势转成掌心向上介绍，轻转手腕后缓慢放下，恢复低手站姿。",
+    "start_pose": "中央正面，一手弯肘举在肩旁，另一手背后，双脚靠拢。",
+    "end_pose": "中央正面，双手低垂向两侧微开，双脚靠拢。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 15,
+        "description": "肩旁抬手",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 16,
+        "end_frame": 50,
+        "description": "翻掌向上展示",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 51,
+        "end_frame": 83,
+        "description": "手腕与指形小幅变化",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 84,
+        "end_frame": 104,
+        "description": "缓慢放下手",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 105,
+        "end_frame": 121,
+        "description": "低手站姿待机",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "托掌",
+      "介绍",
+      "解说",
+      "收势",
+      "站姿"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾手位不一致；放手后可接低手站姿片，整段循环要补抬手。",
+    "quality_notes": [
+      "近似解说手势，无稳定指向或音素对应。",
+      "与LZ037同起势但中段掌心方向不同，不能视为重复片。"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ042/page_001.jpg",
+      "审阅/全帧/LZ042/page_002.jpg",
+      "审阅/全帧/LZ042/page_003.jpg",
+      "审阅/全帧/LZ042/page_004.jpg",
+      "审阅/全帧/LZ042/page_005.jpg"
+    ]
+  },
+  {
+    "id": "LZ043",
+    "short_name": "横臂转身",
+    "summary": "正面低手站姿抬一臂横置胸前，保持后转身经过背面，停在朝画面左侧的斜侧站姿。",
+    "start_pose": "中央正面，双手低垂向两侧微开，双脚靠拢。",
+    "end_pose": "同位置朝左斜侧站姿，双手低垂，双脚错开。",
+    "facing_start": "正面",
+    "facing_end": "左斜侧面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 16,
+        "description": "抬臂横置胸前",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 17,
+        "end_frame": 74,
+        "description": "胸前横臂待机",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 75,
+        "end_frame": 120,
+        "description": "转身经过右侧和背面，再朝左侧站定",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 121,
+        "end_frame": 145,
+        "description": "左斜侧站姿待机",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "横臂",
+      "强调",
+      "转身",
+      "侧面",
+      "待机"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "不适合",
+    "loop_reason": "正面起始与左斜侧面结束差别明显，没有回到原朝向。",
+    "quality_notes": [
+      "胸前横臂是单臂，不能标为双手抱臂。",
+      "转身时靴色随视角交换、裙褶变化，跨片衔接需检查外观连续。"
+    ],
+    "reviewed_frame_count": 145,
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ043/page_001.jpg",
+      "审阅/全帧/LZ043/page_002.jpg",
+      "审阅/全帧/LZ043/page_003.jpg",
+      "审阅/全帧/LZ043/page_004.jpg",
+      "审阅/全帧/LZ043/page_005.jpg"
+    ]
+  },
+  {
+    "id": "LZ044",
+    "short_name": "左右展掌",
+    "summary": "由一手抬起的小手势转胸前收拢，依次向画面左、右展掌介绍，最后放手站正。",
+    "start_pose": "中央正面，一手在肩旁举起，另一手靠胸或身侧，双脚靠拢。",
+    "end_pose": "中央正面，双手低垂略向两侧，双脚靠拢。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 26,
+        "description": "单手抬起示意",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 27,
+        "end_frame": 40,
+        "description": "手收至胸前并开步",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 41,
+        "end_frame": 65,
+        "description": "向画面左侧展掌介绍",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 66,
+        "end_frame": 85,
+        "description": "回收手臂站正",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 86,
+        "end_frame": 107,
+        "description": "向画面右侧展掌介绍",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 108,
+        "end_frame": 121,
+        "description": "放手并拢双脚站定",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "介绍",
+      "展掌",
+      "左右对照",
+      "解说",
+      "收势"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "起始抬手末尾低手，要接抬手起势或低手待机；左右伸掌段可单独取用。",
+    "quality_notes": [
+      "两侧展掌时手指分叉形状不稳定，不宜用于精确指向。",
+      "人物高度和裙形有轻微变化，选择兼用区间时检查动作接点。"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reviewed_pages": [
+      "审阅/全帧/LZ044/page_001.jpg",
+      "审阅/全帧/LZ044/page_002.jpg",
+      "审阅/全帧/LZ044/page_003.jpg",
+      "审阅/全帧/LZ044/page_004.jpg",
+      "审阅/全帧/LZ044/page_005.jpg"
+    ]
+  }
+]

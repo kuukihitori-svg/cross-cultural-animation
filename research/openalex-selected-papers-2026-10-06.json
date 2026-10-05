@@ -1,0 +1,1056 @@
+{
+  "queried_on": "2026-10-06",
+  "timezone": "Australia/Perth",
+  "database": "OpenAlex",
+  "purpose": "Selected DOI metadata snapshot, not a national exhaustive ranking",
+  "citation_definition_url": "https://help.openalex.org/data/works/attributes/",
+  "requested_dois": [
+    "10.1038/s41591-024-03150-z",
+    "10.1038/s41467-024-44805-2",
+    "10.1056/NEJMoa2310168",
+    "10.1038/s43587-025-00904-3",
+    "10.1038/s41593-026-02272-6",
+    "10.1038/s41586-024-07314-2",
+    "10.3389/fnagi.2024.1347987",
+    "10.1038/s41467-024-46787-7",
+    "10.1038/s41593-024-01829-7",
+    "10.1038/s41586-025-08700-0",
+    "10.1038/s41586-025-09619-2",
+    "10.1016/j.neuron.2026.04.045",
+    "10.2463/mrms.rev.2023-0175",
+    "10.1126/science.ado4166"
+  ],
+  "matched_count": 14,
+  "source_url": "https://api.openalex.org/works?filter=doi%3Ahttps%3A%2F%2Fdoi.org%2F10.1038%2Fs41591-024-03150-z%7Chttps%3A%2F%2Fdoi.org%2F10.1038%2Fs41467-024-44805-2%7Chttps%3A%2F%2Fdoi.org%2F10.1056%2FNEJMoa2310168%7Chttps%3A%2F%2Fdoi.org%2F10.1038%2Fs43587-025-00904-3%7Chttps%3A%2F%2Fdoi.org%2F10.1038%2Fs41593-026-02272-6%7Chttps%3A%2F%2Fdoi.org%2F10.1038%2Fs41586-024-07314-2%7Chttps%3A%2F%2Fdoi.org%2F10.3389%2Ffnagi.2024.1347987%7Chttps%3A%2F%2Fdoi.org%2F10.1038%2Fs41467-024-46787-7%7Chttps%3A%2F%2Fdoi.org%2F10.1038%2Fs41593-024-01829-7%7Chttps%3A%2F%2Fdoi.org%2F10.1038%2Fs41586-025-08700-0%7Chttps%3A%2F%2Fdoi.org%2F10.1038%2Fs41586-025-09619-2%7Chttps%3A%2F%2Fdoi.org%2F10.1016%2Fj.neuron.2026.04.045%7Chttps%3A%2F%2Fdoi.org%2F10.2463%2Fmrms.rev.2023-0175%7Chttps%3A%2F%2Fdoi.org%2F10.1126%2Fscience.ado4166&per-page=50&select=id,doi,display_name,publication_date,cited_by_count,citation_normalized_percentile,primary_topic,type,authorships",
+  "caveats": [
+    "OpenAlex and publisher counts use different coverage and update schedules.",
+    "OpenAlex dates and type/topic classification require publisher verification.",
+    "Top 1% in OpenAlex is not Clarivate ESI certification.",
+    "Institution country records indicate participation, not nationality or research leadership."
+  ],
+  "works": [
+    {
+      "openalex_id": "https://openalex.org/W4394757778",
+      "title": "The role of neuroinflammation in neurodegenerative diseases: current understanding and future therapeutic targets",
+      "doi": "https://doi.org/10.3389/fnagi.2024.1347987",
+      "openalex_publication_date": "2024-04-12",
+      "openalex_type": "article",
+      "cited_by_count": 518,
+      "citation_normalized_percentile": {
+        "value": 0.99994348,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T11266",
+        "display_name": "Neuroinflammation and Neurodegeneration Mechanisms",
+        "score": 0.9998000264167786,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2808",
+          "display_name": "Neurology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Second Hospital of Shanxi Medical University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210133678"
+        },
+        {
+          "name": "Shanxi Medical University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I17721919"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4391990232",
+      "title": "Biomarker Changes during 20 Years Preceding Alzheimer’s Disease",
+      "doi": "https://doi.org/10.1056/nejmoa2310168",
+      "openalex_publication_date": "2024-02-21",
+      "openalex_type": "article",
+      "cited_by_count": 455,
+      "citation_normalized_percentile": {
+        "value": 0.99992112,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10009",
+        "display_name": "Dementia and Cognitive Impairment Research",
+        "score": 0.9965999722480774,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2738",
+          "display_name": "Psychiatry and Mental health"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Beijing Anding Hospital",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210112448"
+        },
+        {
+          "name": "Beijing Institute for Brain Disorders",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4405270397"
+        },
+        {
+          "name": "Capital Medical University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I183519381"
+        },
+        {
+          "name": "Second Hospital of Hebei Medical University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210099373"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4393376837",
+      "title": "Diffusion Tensor Image Analysis ALong the Perivascular Space (DTI-ALPS): Revisiting the Meaning and Significance of the Method",
+      "doi": "https://doi.org/10.2463/mrms.rev.2023-0175",
+      "openalex_publication_date": "2024-01-01",
+      "openalex_type": "article",
+      "cited_by_count": 387,
+      "citation_normalized_percentile": {
+        "value": 0.99988126,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T11406",
+        "display_name": "Cerebrospinal fluid and hydrocephalus",
+        "score": 1.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2804",
+          "display_name": "Cellular and Molecular Neuroscience"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Aichi Medical University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I16528096"
+        },
+        {
+          "name": "Aichi Medical University Hospital",
+          "country_code": "JP",
+          "id": "https://openalex.org/I4210099598"
+        },
+        {
+          "name": "Nagoya University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I60134161"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4394892430",
+      "title": "Brain endothelial GSDMD activation mediates inflammatory BBB breakdown",
+      "doi": "https://doi.org/10.1038/s41586-024-07314-2",
+      "openalex_publication_date": "2024-04-17",
+      "openalex_type": "article",
+      "cited_by_count": 268,
+      "citation_normalized_percentile": {
+        "value": 0.99969786,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T11872",
+        "display_name": "Barrier Structure and Function Studies",
+        "score": 0.9442999958992004,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2808",
+          "display_name": "Neurology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Center for Excellence in Molecular Cell Science",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210121447"
+        },
+        {
+          "name": "Changping Laboratory",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4405272711"
+        },
+        {
+          "name": "Chinese Academy of Medical Sciences & Peking Union Medical College",
+          "country_code": "CN",
+          "id": "https://openalex.org/I200296433"
+        },
+        {
+          "name": "Chinese Academy of Sciences",
+          "country_code": "CN",
+          "id": "https://openalex.org/I19820366"
+        },
+        {
+          "name": "Chinese Institute for Brain Research",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210115644"
+        },
+        {
+          "name": "National Institute of Biological Sciences, Beijing",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210086405"
+        },
+        {
+          "name": "Tsinghua University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I99065089"
+        },
+        {
+          "name": "University Hospital Augsburg",
+          "country_code": "DE",
+          "id": "https://openalex.org/I2802007660"
+        },
+        {
+          "name": "University of Augsburg",
+          "country_code": "DE",
+          "id": "https://openalex.org/I179225836"
+        },
+        {
+          "name": "University of Bonn",
+          "country_code": "DE",
+          "id": "https://openalex.org/I135140700"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4409501791",
+      "title": "Phase I/II trial of iPS-cell-derived dopaminergic cells for Parkinson’s disease",
+      "doi": "https://doi.org/10.1038/s41586-025-08700-0",
+      "openalex_publication_date": "2025-04-16",
+      "openalex_type": "article",
+      "cited_by_count": 198,
+      "citation_normalized_percentile": {
+        "value": 0.99994966,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10919",
+        "display_name": "Neurological disorders and treatments",
+        "score": 0.9993000030517578,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2728",
+          "display_name": "Neurology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Center for iPS Cell Research and Application, Kyoto University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I4405264757"
+        },
+        {
+          "name": "Kyoto University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I22299242"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4401242470",
+      "title": "A brain cell atlas integrating single-cell transcriptomes across human brain regions",
+      "doi": "https://doi.org/10.1038/s41591-024-03150-z",
+      "openalex_publication_date": "2024-08-02",
+      "openalex_type": "article",
+      "cited_by_count": 109,
+      "citation_normalized_percentile": {
+        "value": 0.99620084,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T11289",
+        "display_name": "Single-cell and spatial transcriptomics",
+        "score": 1.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1312",
+          "display_name": "Molecular Biology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/13",
+          "display_name": "Biochemistry, Genetics and Molecular Biology"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Guangzhou Institutes of Biomedicine and Health",
+          "country_code": "CN",
+          "id": "https://openalex.org/I2802148028"
+        },
+        {
+          "name": "Guangzhou Laboratory",
+          "country_code": null,
+          "id": "https://openalex.org/I4405252760"
+        },
+        {
+          "name": "Guangzhou Medical University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I92039509"
+        },
+        {
+          "name": "Guangzhou Regenerative Medicine and Health Guangdong Laboratory",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210107668"
+        },
+        {
+          "name": "Key Laboratory of Guangdong Province",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210098034"
+        },
+        {
+          "name": "State Key Laboratory of Oncology in South China",
+          "country_code": null,
+          "id": "https://openalex.org/I4391768007"
+        },
+        {
+          "name": "State Key Laboratory of Ophthalmology",
+          "country_code": null,
+          "id": "https://openalex.org/I4391768270"
+        },
+        {
+          "name": "Sun Yat-sen University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I157773358"
+        },
+        {
+          "name": "Sun Yat-sen University Cancer Center",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210146711"
+        },
+        {
+          "name": "Tongji University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I116953780"
+        },
+        {
+          "name": "Tsinghua University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I99065089"
+        },
+        {
+          "name": "Zhongshan Ophthalmic Center, Sun Yat-sen University",
+          "country_code": null,
+          "id": "https://openalex.org/I4401726874"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4394679500",
+      "title": "Complex activity and short-term plasticity of human cerebral organoids reciprocally connected with axons",
+      "doi": "https://doi.org/10.1038/s41467-024-46787-7",
+      "openalex_publication_date": "2024-04-10",
+      "openalex_type": "article",
+      "cited_by_count": 104,
+      "citation_normalized_percentile": {
+        "value": 0.99756604,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T11601",
+        "display_name": "Neuroscience and Neural Engineering",
+        "score": 0.9984999895095825,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2804",
+          "display_name": "Cellular and Molecular Neuroscience"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Centre National de la Recherche Scientifique",
+          "country_code": "FR",
+          "id": "https://openalex.org/I1294671590"
+        },
+        {
+          "name": "Kagoshima University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I107139324"
+        },
+        {
+          "name": "Kyushu University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I135598925"
+        },
+        {
+          "name": "Laboratoire de l'Intégration du Matériau au Système",
+          "country_code": "FR",
+          "id": "https://openalex.org/I4210157089"
+        },
+        {
+          "name": "Laboratory for Integrated Micro-Mechatronic Systems",
+          "country_code": "JP",
+          "id": "https://openalex.org/I4210088231"
+        },
+        {
+          "name": "The University of Tokyo",
+          "country_code": "JP",
+          "id": "https://openalex.org/I74801974"
+        },
+        {
+          "name": "Université de Bordeaux",
+          "country_code": "FR",
+          "id": "https://openalex.org/I15057530"
+        },
+        {
+          "name": "University of Miyazaki",
+          "country_code": "JP",
+          "id": "https://openalex.org/I118574687"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4391160617",
+      "title": "Shape-changing electrode array for minimally invasive large-scale intracranial brain activity mapping",
+      "doi": "https://doi.org/10.1038/s41467-024-44805-2",
+      "openalex_publication_date": "2024-01-24",
+      "openalex_type": "article",
+      "cited_by_count": 58,
+      "citation_normalized_percentile": {
+        "value": 0.990561,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T11601",
+        "display_name": "Neuroscience and Neural Engineering",
+        "score": 0.9994999766349792,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2804",
+          "display_name": "Cellular and Molecular Neuroscience"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Chinese Academy of Sciences",
+          "country_code": "CN",
+          "id": "https://openalex.org/I19820366"
+        },
+        {
+          "name": "Institute of Automation",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210112150"
+        },
+        {
+          "name": "Peking University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I20231570"
+        },
+        {
+          "name": "Zhengzhou University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I38877650"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4405732145",
+      "title": "In vivo hyperphosphorylation of tau is associated with synaptic loss and behavioral abnormalities in the absence of tau seeds",
+      "doi": "https://doi.org/10.1038/s41593-024-01829-7",
+      "openalex_publication_date": "2024-12-24",
+      "openalex_type": "article",
+      "cited_by_count": 58,
+      "citation_normalized_percentile": {
+        "value": 0.99407754,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10086",
+        "display_name": "Alzheimer's disease research and treatments",
+        "score": 1.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2737",
+          "display_name": "Physiology"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Centre for Human Genetics",
+          "country_code": "GB",
+          "id": "https://openalex.org/I1336263701"
+        },
+        {
+          "name": "Kanazawa University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I10091056"
+        },
+        {
+          "name": "Kudanzaka Hospital",
+          "country_code": "JP",
+          "id": "https://openalex.org/I4210108103"
+        },
+        {
+          "name": "Nagoya City University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I33858575"
+        },
+        {
+          "name": "Nagoya University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I60134161"
+        },
+        {
+          "name": "National Hospital Organization",
+          "country_code": "JP",
+          "id": "https://openalex.org/I4210137409"
+        },
+        {
+          "name": "National Institute for Environmental Studies",
+          "country_code": "JP",
+          "id": "https://openalex.org/I200202764"
+        },
+        {
+          "name": "RIKEN Center for Brain Science",
+          "country_code": "JP",
+          "id": "https://openalex.org/I2800939219"
+        },
+        {
+          "name": "Sainsbury Wellcome Centre",
+          "country_code": "GB",
+          "id": "https://openalex.org/I4396570676"
+        },
+        {
+          "name": "Shiga University of Medical Science",
+          "country_code": "JP",
+          "id": "https://openalex.org/I160046202"
+        },
+        {
+          "name": "Tokyo Medical and Dental University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I125602781"
+        },
+        {
+          "name": "UCL Queen Square Institute of Neurology",
+          "country_code": "GB",
+          "id": "https://openalex.org/I4405260083"
+        },
+        {
+          "name": "UK Dementia Research Institute",
+          "country_code": "GB",
+          "id": "https://openalex.org/I4210126463"
+        },
+        {
+          "name": "University College London",
+          "country_code": "GB",
+          "id": "https://openalex.org/I45129253"
+        },
+        {
+          "name": "University of Cambridge",
+          "country_code": "GB",
+          "id": "https://openalex.org/I241749"
+        },
+        {
+          "name": "University of Gothenburg",
+          "country_code": "SE",
+          "id": "https://openalex.org/I881427289"
+        },
+        {
+          "name": "University of Oxford",
+          "country_code": "GB",
+          "id": "https://openalex.org/I40120149"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4415196205",
+      "title": "The astrocytic ensemble acts as a multiday trace to stabilize memory",
+      "doi": "https://doi.org/10.1038/s41586-025-09619-2",
+      "openalex_publication_date": "2025-10-15",
+      "openalex_type": "article",
+      "cited_by_count": 47,
+      "citation_normalized_percentile": {
+        "value": 0.99697489,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10077",
+        "display_name": "Neuroscience and Neuropharmacology Research",
+        "score": 0.9994000196456909,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2804",
+          "display_name": "Cellular and Molecular Neuroscience"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Institute of Science Tokyo",
+          "country_code": "JP",
+          "id": "https://openalex.org/I4400009020"
+        },
+        {
+          "name": "Japan Science and Technology Agency",
+          "country_code": "JP",
+          "id": "https://openalex.org/I4210086780"
+        },
+        {
+          "name": "Johns Hopkins Medicine",
+          "country_code": "US",
+          "id": "https://openalex.org/I2799853436"
+        },
+        {
+          "name": "Johns Hopkins University",
+          "country_code": "US",
+          "id": "https://openalex.org/I145311948"
+        },
+        {
+          "name": "Keio University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I203951103"
+        },
+        {
+          "name": "Kyoto University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I22299242"
+        },
+        {
+          "name": "Kyushu University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I135598925"
+        },
+        {
+          "name": "Matsuyama University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I36646682"
+        },
+        {
+          "name": "Medical Institute of Bioregulation, Kyushu University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I4405264796"
+        },
+        {
+          "name": "Nagoya University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I60134161"
+        },
+        {
+          "name": "RIKEN Center for Brain Science",
+          "country_code": "JP",
+          "id": "https://openalex.org/I2800939219"
+        },
+        {
+          "name": "The University of Osaka",
+          "country_code": "JP",
+          "id": "https://openalex.org/I98285908"
+        },
+        {
+          "name": "The University of Tokyo",
+          "country_code": "JP",
+          "id": "https://openalex.org/I74801974"
+        },
+        {
+          "name": "University of Tokyo Hospital",
+          "country_code": "JP",
+          "id": "https://openalex.org/I4210109338"
+        },
+        {
+          "name": "Waseda University",
+          "country_code": "JP",
+          "id": "https://openalex.org/I150744194"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4401606978",
+      "title": "Predictive grid coding in the medial entorhinal cortex",
+      "doi": "https://doi.org/10.1126/science.ado4166",
+      "openalex_publication_date": "2024-08-15",
+      "openalex_type": "article",
+      "cited_by_count": 29,
+      "citation_normalized_percentile": {
+        "value": 0.97627684,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10448",
+        "display_name": "Memory and Neural Mechanisms",
+        "score": 0.9998999834060669,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2805",
+          "display_name": "Cognitive Neuroscience"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "RIKEN Center for Brain Science",
+          "country_code": "JP",
+          "id": "https://openalex.org/I2800939219"
+        },
+        {
+          "name": "The University of Tokyo",
+          "country_code": "JP",
+          "id": "https://openalex.org/I74801974"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W4411568633",
+      "title": "Comprehensive evaluation of plasma tau biomarkers for detecting and monitoring Alzheimer’s disease in a multicenter and multiethnic aging population",
+      "doi": "https://doi.org/10.1038/s43587-025-00904-3",
+      "openalex_publication_date": "2025-06-23",
+      "openalex_type": "article",
+      "cited_by_count": 24,
+      "citation_normalized_percentile": {
+        "value": 0.99473818,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10009",
+        "display_name": "Dementia and Cognitive Impairment Research",
+        "score": 0.9991000294685364,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2738",
+          "display_name": "Psychiatry and Mental health"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/27",
+          "display_name": "Medicine"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/4",
+          "display_name": "Health Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Beijing Institute for Brain Disorders",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4405270397"
+        },
+        {
+          "name": "Capital Medical University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I183519381"
+        },
+        {
+          "name": "First Affiliated Hospital of Guangzhou Medical University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210098361"
+        },
+        {
+          "name": "First Affiliated Hospital of Jinan University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210162753"
+        },
+        {
+          "name": "Fudan University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I24943067"
+        },
+        {
+          "name": "Guangdong Provincial Hospital of Chinese Medicine",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210105984"
+        },
+        {
+          "name": "Guangzhou Medical University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I92039509"
+        },
+        {
+          "name": "Guangzhou University of Chinese Medicine",
+          "country_code": "CN",
+          "id": "https://openalex.org/I117532281"
+        },
+        {
+          "name": "Hainan University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I20942203"
+        },
+        {
+          "name": "Harbin Institute of Technology",
+          "country_code": "CN",
+          "id": "https://openalex.org/I204983213"
+        },
+        {
+          "name": "Hong Kong University of Science and Technology",
+          "country_code": "HK",
+          "id": "https://openalex.org/I200769079"
+        },
+        {
+          "name": "Huashan Hospital",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210159575"
+        },
+        {
+          "name": "Institut du Cerveau",
+          "country_code": "FR",
+          "id": "https://openalex.org/I4210152724"
+        },
+        {
+          "name": "Karamay Central Hospital",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210143857"
+        },
+        {
+          "name": "Peking University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I20231570"
+        },
+        {
+          "name": "Peking University Shenzhen Hospital",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210128628"
+        },
+        {
+          "name": "Pitié-Salpêtrière Hospital",
+          "country_code": "FR",
+          "id": "https://openalex.org/I4210121705"
+        },
+        {
+          "name": "Ruijin Hospital",
+          "country_code": "CN",
+          "id": "https://openalex.org/I2801556517"
+        },
+        {
+          "name": "Sahlgrenska University Hospital",
+          "country_code": "SE",
+          "id": "https://openalex.org/I2801112325"
+        },
+        {
+          "name": "Shanghai Jiao Tong University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I183067930"
+        },
+        {
+          "name": "Shenzhen Bay Laboratory",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210102541"
+        },
+        {
+          "name": "Shenzhen Medical Academy of Research and Translation",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4405253348"
+        },
+        {
+          "name": "ShenZhen People’s Hospital",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210105608"
+        },
+        {
+          "name": "Sorbonne Université",
+          "country_code": "FR",
+          "id": "https://openalex.org/I39804081"
+        },
+        {
+          "name": "South China University of Technology",
+          "country_code": "CN",
+          "id": "https://openalex.org/I90610280"
+        },
+        {
+          "name": "Sun Yat-sen University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I157773358"
+        },
+        {
+          "name": "The Seventh Affiliated Hospital of Sun Yat-sen University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210096354"
+        },
+        {
+          "name": "University of Gothenburg",
+          "country_code": "SE",
+          "id": "https://openalex.org/I881427289"
+        },
+        {
+          "name": "University of Science and Technology of China",
+          "country_code": "CN",
+          "id": "https://openalex.org/I126520041"
+        },
+        {
+          "name": "Westlake University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I3133055985"
+        },
+        {
+          "name": "Xuan Wu Hospital of the Capital Medical University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I4210094218"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7155074026",
+      "title": "Constituent-constrained word prediction during language comprehension",
+      "doi": "https://doi.org/10.1038/s41593-026-02272-6",
+      "openalex_publication_date": "2026-04-21",
+      "openalex_type": "article",
+      "cited_by_count": 3,
+      "citation_normalized_percentile": {
+        "value": 0.99009677,
+        "is_in_top_1_percent": true,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10465",
+        "display_name": "Neurobiology of Language and Bilingualism",
+        "score": 0.9542999863624573,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2805",
+          "display_name": "Cognitive Neuroscience"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "Ernst Strüngmann Institute for Neuroscience",
+          "country_code": "DE",
+          "id": "https://openalex.org/I4210097113"
+        },
+        {
+          "name": "New York University",
+          "country_code": "US",
+          "id": "https://openalex.org/I57206974"
+        },
+        {
+          "name": "Zhejiang University",
+          "country_code": "CN",
+          "id": "https://openalex.org/I76130692"
+        }
+      ]
+    },
+    {
+      "openalex_id": "https://openalex.org/W7162797226",
+      "title": "Control of representation updating by higher-order thalamus enables history-based decision-making",
+      "doi": "https://doi.org/10.1016/j.neuron.2026.04.045",
+      "openalex_publication_date": "2026-05-01",
+      "openalex_type": "article",
+      "cited_by_count": 1,
+      "citation_normalized_percentile": {
+        "value": 0.95285612,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": true
+      },
+      "primary_topic": {
+        "id": "https://openalex.org/T10581",
+        "display_name": "Neural dynamics and brain function",
+        "score": 0.8194000124931335,
+        "subfield": {
+          "id": "https://openalex.org/subfields/2805",
+          "display_name": "Cognitive Neuroscience"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/28",
+          "display_name": "Neuroscience"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/1",
+          "display_name": "Life Sciences"
+        }
+      },
+      "institutions": [
+        {
+          "name": "RIKEN Center for Brain Science",
+          "country_code": "JP",
+          "id": "https://openalex.org/I2800939219"
+        },
+        {
+          "name": "The University of Tokyo",
+          "country_code": "JP",
+          "id": "https://openalex.org/I74801974"
+        }
+      ]
+    }
+  ]
+}

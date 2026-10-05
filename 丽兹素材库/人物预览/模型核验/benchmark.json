@@ -1,0 +1,25 @@
+[
+  {
+    "device": "0",
+    "providers": [
+      "DmlExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "load_seconds": 4.18344849999994,
+    "inference_seconds": [
+      0.19645990000572056,
+      0.1750006999936886,
+      0.16621180000947788
+    ],
+    "bbox": [
+      415,
+      159,
+      685,
+      775
+    ]
+  },
+  {
+    "device": "1",
+    "error": "RuntimeError: DirectML requested but provider unavailable; refusing unnoticed CPU fallback"
+  }
+]
