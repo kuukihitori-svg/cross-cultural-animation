@@ -1,0 +1,46 @@
+# Automatic-sync state and logs
+.github-sync/
+
+# Secrets and local credentials (add other sensitive filenames here)
+.env
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+credentials
+credentials.json
+credentials.yaml
+credentials.yml
+credentials.toml
+.aws/
+.ssh/
+.codex/
+
+# Office/editor lock files; finished PPTX, DOCX and PDF files are included
+~$*
+.~lock.*#
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Common local caches and dependencies
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+.DS_Store
+Thumbs.db
+desktop.ini
