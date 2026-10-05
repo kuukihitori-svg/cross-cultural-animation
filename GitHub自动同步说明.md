@@ -28,21 +28,21 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\register-github-
 
 日志位于 `.github-sync\日期.log`。`Upload completed` 表示上传成功；`ERROR` 后面说明失败原因。
 
-只匹配本项目任务的命令如下。首次查询后确认任务的 `Actions.WorkingDirectory` 就是本项目路径；若有多个同名前缀的项目任务，可按注册时打印的完整任务名指定。
+本项目已启用的任务名是 `GitHubSync-cross-cultural-animation-da9a49cc`。以下命令可直接用于当前文件夹：
 
 ```powershell
-Get-ScheduledTask -TaskName 'GitHubSync-cross-cultural-animation-*' |
+Get-ScheduledTask -TaskName 'GitHubSync-cross-cultural-animation-da9a49cc' |
     Select-Object TaskName, State, Actions
 ```
 
-将下列 `任务全名` 替换为上面查到的完整名称：
+暂停、恢复和查看运行结果：
 
 ```powershell
-Disable-ScheduledTask -TaskName '任务全名'                 # 暂停后续运行
-Enable-ScheduledTask -TaskName '任务全名'                  # 恢复
-Start-ScheduledTask -TaskName '任务全名'                   # 立即运行一次
-Get-ScheduledTaskInfo -TaskName '任务全名'                 # 上次运行时间与结果
-Unregister-ScheduledTask -TaskName '任务全名' -Confirm:$false # 取消自动同步
+Disable-ScheduledTask -TaskName 'GitHubSync-cross-cultural-animation-da9a49cc' # 暂停后续运行
+Enable-ScheduledTask -TaskName 'GitHubSync-cross-cultural-animation-da9a49cc'  # 恢复
+Start-ScheduledTask -TaskName 'GitHubSync-cross-cultural-animation-da9a49cc'   # 立即运行一次
+Get-ScheduledTaskInfo -TaskName 'GitHubSync-cross-cultural-animation-da9a49cc' # 上次运行时间与结果
+Unregister-ScheduledTask -TaskName 'GitHubSync-cross-cultural-animation-da9a49cc' -Confirm:$false # 取消自动同步
 ```
 
 ## 上传失败时
