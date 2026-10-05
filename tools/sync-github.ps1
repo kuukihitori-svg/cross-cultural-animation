@@ -165,7 +165,7 @@ try {
 
     $diff = Invoke-Git @('diff', '--cached', '--quiet', '--exit-code')
     if ($diff.ExitCode -eq 1) {
-        $message = 'Auto sync: ' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz')
+        $message = 'Sync project: ' + (Get-Date -Format 'yyyy-MM-dd HH:mm:ss zzz')
         $commit = Invoke-Git @('commit', '-m', $message)
         Assert-GitSuccess $commit 'Committing changes'
         Write-SyncLog $commit.Output
