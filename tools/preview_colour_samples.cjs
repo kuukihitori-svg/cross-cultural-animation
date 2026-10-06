@@ -143,7 +143,23 @@ async function main() {
       check(alphaState.decoded && alphaState.width === 1792 && alphaState.height === 1216 && Math.abs(alphaState.time - 0.5) < 0.02, clip.id + ' alpha WebM decode/seek failed: ' + JSON.stringify(alphaState));
       await page.locator('video[data-alpha-test]').evaluate(v => { v.pause(); v.removeAttribute('src'); v.load(); v.remove(); });
       check(await card.locator('.sheets a').count() === 11, clip.id + ' contact-sheet links incomplete');
-      report.clips.push({ id: clip.id, frame_controls: true, paired_local_zoom: true, large_view: true, contact_sheet_pages: 11, comparison_video: comparison, alpha_video: alphaState });
+      let waistPages = 0;
+      if (data.version === 2) {
+        await card.locator('.waist-sheets summary').click();
+        check(await card.locator('.waist-sheets').evaluate(el => el.open), clip.id + ' waist review did not expand');
+        waistPages = await card.locator('.waist-sheets a').count();
+        check(waistPages === 11, clip.id + ' waist contact-sheet links incomplete');
+        await card.locator('.waist-sheets a').evaluateAll(async links => {
+          for (const link of links) {
+            const im = new Image();
+            im.src = link.href;
+            await im.decode();
+            if (im.naturalWidth !== 1400 || im.naturalHeight !== 942) throw new Error('Incorrect waist review image: ' + link.href);
+          }
+        });
+        await card.locator('.waist-sheets summary').click();
+      }
+      report.clips.push({ id: clip.id, frame_controls: true, paired_local_zoom: true, large_view: true, contact_sheet_pages: 11, waist_contact_sheet_pages: waistPages, comparison_video: comparison, alpha_video: alphaState });
     }
     await page.locator('#LZ001 .controls').scrollIntoViewIfNeeded();
     await page.screenshot({ path: path.join(target, 'desktop_inspector.png') });
