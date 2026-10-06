@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "clip_id": "LZ014",
+  "status": "manual_full_frame_colour_review_passed_pending_user_confirmation",
+  "reviewed_at": "2026-10-06T15:16:10.896638+00:00",
+  "reviewed_frame_count": 121,
+  "reviewed_frame_range": [
+    1,
+    121
+  ],
+  "sample_index_sha256": "e1ebccbceb6eaec641b6317041023ec6806cf59ccbd862f2f9fcb339edaceeea",
+  "metadata_sha256": "6fad31030dbefc814829bbc55d5a1a4423370ddac45525b1bf8f4568502ab89c",
+  "reviewed_pages": [
+    {
+      "page": 1,
+      "start_frame": 1,
+      "end_frame": 12,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ014/page_001.jpg",
+      "sha256": "3ca170975201d8824f1a71810375d284e3cb9c76cc30254a061ded8d105542e9"
+    },
+    {
+      "page": 2,
+      "start_frame": 13,
+      "end_frame": 24,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ014/page_002.jpg",
+      "sha256": "84bc65d8644a0ae7957d910d8bff915e27f0ae82e85ce564540133f1db5b074a"
+    },
+    {
+      "page": 3,
+      "start_frame": 25,
+      "end_frame": 36,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ014/page_003.jpg",
+      "sha256": "61642368357375334eb942572565331e0f9c209008f4eb4559e5f0d6850bc9a9"
+    },
+    {
+      "page": 4,
+      "start_frame": 37,
+      "end_frame": 48,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ014/page_004.jpg",
+      "sha256": "3501ef283dfe560a8b79b265ca04d1cdece1d2fba9a7e1512813715abf060a2e"
+    },
+    {
+      "page": 5,
+      "start_frame": 49,
+      "end_frame": 60,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ014/page_005.jpg",
+      "sha256": "d10bc8e9ceb3c8dd26c58a6390a44a54905d853d435a86768109e3f077cf038e"
+    },
+    {
+      "page": 6,
+      "start_frame": 61,
+      "end_frame": 72,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ014/page_006.jpg",
+      "sha256": "99ace7772dabb793410cb3e6d56e84309ddcde69269843eb44337fd369696cdd"
+    },
+    {
+      "page": 7,
+      "start_frame": 73,
+      "end_frame": 84,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ014/page_007.jpg",
+      "sha256": "8411a14d55952dea6722086b64ec8030755198b7da4f114a0a37041ca518ecda"
+    },
+    {
+      "page": 8,
+      "start_frame": 85,
+      "end_frame": 96,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ014/page_008.jpg",
+      "sha256": "be448886ba673ddde99da16f4babf33061f3e50afb899e3aff0b905bfe7ffe54"
+    },
+    {
+      "page": 9,
+      "start_frame": 97,
+      "end_frame": 108,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ014/page_009.jpg",
+      "sha256": "ee3449c2d97fc144f698e2a0e64ef8a0203db63fc59efb97e80477e3207eb349"
+    },
+    {
+      "page": 10,
+      "start_frame": 109,
+      "end_frame": 120,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ014/page_010.jpg",
+      "sha256": "31882495868257397d70cbc77ddf168dcf45b84575309b20579c2e7090300755"
+    },
+    {
+      "page": 11,
+      "start_frame": 121,
+      "end_frame": 121,
+      "frame_count": 1,
+      "path": "审阅/全帧对照/LZ014/page_011.jpg",
+      "sha256": "fcaba8524caa717a5ede1c89f096cee19ec49129e5a81992428324b81c454a83"
+    }
+  ],
+  "user_confirmation": "pending",
+  "review_method": "root实际查看最终mask5的11页同帧联系页，覆盖1–121全部帧；另检查1/33/61/121头部和61整人对照。",
+  "findings": [
+    "刘海与贴脸发束原灰蓝色块已消除，发冠与贴脸头发在整段保持紫色基调。",
+    "未见新增明显跨部位串色、断层或形状变化，眼睛、肤色、裸露指尖与金色装饰保持。",
+    "棕色右靴、海军蓝左靴身份保持；动作、原有衣褶、原有高光阴影保留。"
+  ],
+  "remaining_source_differences": [
+    "原片金色裙纹、蓝紫裙衬和较硬的裙褶仍保留；不能视为与四视图完全同款服装。"
+  ],
+  "resolved_revision_issue": {
+    "issue": "v4面部保护区覆盖刘海与贴脸发束，导致灰蓝残留",
+    "resolution": "v5增加7锚帧头发分区与独立眼部保护；最终121帧再次实际复查通过"
+  }
+}

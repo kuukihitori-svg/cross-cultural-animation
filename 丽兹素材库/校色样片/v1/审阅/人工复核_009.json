@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "clip_id": "LZ009",
+  "status": "manual_full_frame_colour_review_passed_pending_user_confirmation",
+  "reviewed_at": "2026-10-06T15:16:10.896110+00:00",
+  "reviewed_frame_count": 121,
+  "reviewed_frame_range": [
+    1,
+    121
+  ],
+  "sample_index_sha256": "e1ebccbceb6eaec641b6317041023ec6806cf59ccbd862f2f9fcb339edaceeea",
+  "metadata_sha256": "2eeb3a7ece81def0946a4bd29160fc294d92869fbd77bb166d958f858504bcc2",
+  "reviewed_pages": [
+    {
+      "page": 1,
+      "start_frame": 1,
+      "end_frame": 12,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ009/page_001.jpg",
+      "sha256": "e34c59448c55ec0a8e4c35aa15f734e2d074af7e7a204abecb8a2d42cd1d7aa9"
+    },
+    {
+      "page": 2,
+      "start_frame": 13,
+      "end_frame": 24,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ009/page_002.jpg",
+      "sha256": "746e0cc4580cd4ed4d56bc573ecf75a6724574871209d3e8d7ef290cc3492578"
+    },
+    {
+      "page": 3,
+      "start_frame": 25,
+      "end_frame": 36,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ009/page_003.jpg",
+      "sha256": "b848ecdba56803709ca1d9c38bedc4695a5560841d19229bb50ef41fda4fa9cd"
+    },
+    {
+      "page": 4,
+      "start_frame": 37,
+      "end_frame": 48,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ009/page_004.jpg",
+      "sha256": "352367e3da1cfa1eb1a230a9cc1c9ce26c4221cd4029d2eef1c516f5efcaf704"
+    },
+    {
+      "page": 5,
+      "start_frame": 49,
+      "end_frame": 60,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ009/page_005.jpg",
+      "sha256": "54d583b9945c7541f2fc855ad38c84b5e20b5c3825030a716781ff1366380fcc"
+    },
+    {
+      "page": 6,
+      "start_frame": 61,
+      "end_frame": 72,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ009/page_006.jpg",
+      "sha256": "6e57e3674d86adafe8926020691c7fd75560db6c4ac07a1ed1551f2f95c68db0"
+    },
+    {
+      "page": 7,
+      "start_frame": 73,
+      "end_frame": 84,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ009/page_007.jpg",
+      "sha256": "abe4a2bb3b5eb7065fe46049c060eb00df4962ea6006b9d878b48cc06deacb39"
+    },
+    {
+      "page": 8,
+      "start_frame": 85,
+      "end_frame": 96,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ009/page_008.jpg",
+      "sha256": "8bfcd1173db9c67340b13c5bcf422d9eaec1f118d8104cc4140432028ff1a465"
+    },
+    {
+      "page": 9,
+      "start_frame": 97,
+      "end_frame": 108,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ009/page_009.jpg",
+      "sha256": "8c8e9adb69226f1f4b33ff88c98e84d1efd336d5c2ad8f28ca38c4a2c7418bd1"
+    },
+    {
+      "page": 10,
+      "start_frame": 109,
+      "end_frame": 120,
+      "frame_count": 12,
+      "path": "审阅/全帧对照/LZ009/page_010.jpg",
+      "sha256": "a2e5e703f81d6801933ade31ef6d529f9c30ec8e8a5e77d5e8a82f65f6724d74"
+    },
+    {
+      "page": 11,
+      "start_frame": 121,
+      "end_frame": 121,
+      "frame_count": 1,
+      "path": "审阅/全帧对照/LZ009/page_011.jpg",
+      "sha256": "e1b34c807c9dcd64d5d8422279fe136a370dc0aecbc3061206d8ebfcf75a48bf"
+    }
+  ],
+  "user_confirmation": "pending",
+  "review_method": "color_audit_b已实际查看全部1–121帧及37/61原尺寸补查；root仅重绑未修改的RGB到最终索引与元数据。",
+  "findings": [
+    "实际逐帧核对1–121帧。原片约33帧起出现的棕靴酒紫与蓝靴泛紫漂色已明显收敛为棕、深蓝；两腿身份保持。",
+    "发顶、中段与浅色发梢保留明暗及渐变，未见明显跨边界染到背景、脸、裸指或裙摆。",
+    "头发、上衣、袖口、裙摆、手套和双靴局部调色后仍保留原动作与衣褶；靴口、鞋底、指尖轮廓未改变。",
+    "逐帧联系页未见校色引入的突发蒙版闪烁。37与61帧原/新RGBA放大复核通过，61帧托掌处裸指与深色手套边界保留。"
+  ],
+  "remaining_source_differences": [
+    "白裙原有衣褶、裙长与手套开口/裸指的生成结构变化仍存在，RGB校色没有重绘。",
+    "原片部分帧的彩色边缘噪声和纹理软化保留；颜色强度仍由用户确认。"
+  ]
+}

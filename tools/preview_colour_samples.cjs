@@ -1,0 +1,175 @@
+// Exercise the local sample artifact in isolated headless Chrome; no user profile.
+const { chromium } = require('C:/Users/24985/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const fs = require('fs');
+const path = require('path');
+const { pathToFileURL } = require('url');
+
+function check(condition, message) {
+  if (!condition) throw new Error(message);
+}
+
+async function waitFrame(page, id, frame) {
+  await page.waitForFunction(({ id, frame }) => {
+    const card = document.getElementById(id);
+    return card?.dataset.loaded === 'true' && Number(card.dataset.currentFrame) === frame;
+  }, { id, frame }, { timeout: 15000 });
+}
+
+async function decodeVideo(locator, time = 0.5) {
+  return locator.evaluate((video, requestedTime) => new Promise(resolve => {
+    let finished = false;
+    const finish = result => {
+      if (finished) return;
+      finished = true;
+      clearTimeout(timer);
+      resolve(result);
+    };
+    const result = () => ({
+      width: video.videoWidth,
+      height: video.videoHeight,
+      duration: video.duration,
+      time: video.currentTime,
+      decoded: video.readyState >= 2,
+    });
+    const timer = setTimeout(() => finish({ timeout: true, error: video.error?.message }), 20000);
+    const seek = () => {
+      const target = Math.min(requestedTime, Math.max(0.01, video.duration - 0.1));
+      if (Math.abs(video.currentTime - target) < 0.001 && video.readyState >= 2) return finish(result());
+      video.currentTime = target;
+    };
+    video.addEventListener('seeked', () => finish(result()), { once: true });
+    video.addEventListener('error', () => finish({ error: video.error?.message || 'video error' }), { once: true });
+    if (video.readyState >= 1) seek();
+    else {
+      video.addEventListener('loadedmetadata', seek, { once: true });
+      video.load();
+    }
+  }), time);
+}
+
+async function main() {
+  const sample = path.resolve(process.argv[2] || '丽兹素材库/校色样片/v1');
+  const target = path.join(sample, '.cache', 'page_QA');
+  fs.mkdirSync(target, { recursive: true });
+  const browser = await chromium.launch({
+    executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe',
+    headless: true,
+  });
+  const report = { status: 'running', sample, started_at: new Date().toISOString(), js_errors: [], console_errors: [], clips: [] };
+  try {
+    const context = await browser.newContext({ viewport: { width: 1440, height: 1100 } });
+    const page = await context.newPage();
+    page.on('pageerror', error => report.js_errors.push(error.message));
+    page.on('console', message => { if (message.type() === 'error') report.console_errors.push(message.text()); });
+    await page.goto(pathToFileURL(path.join(sample, 'index.html')).href, { waitUntil: 'load' });
+    const data = JSON.parse(await page.locator('#sample-data').textContent());
+    check(data.status === 'sample_pending_user_confirmation', 'Expected pending-confirmation samples');
+    report.card_count = await page.locator('.clip').count();
+    check(report.card_count === 3, `Expected 3 cards, found ${report.card_count}`);
+    check(data.clips.map(c => c.id).join(',') === 'LZ001,LZ009,LZ014', 'Unexpected sample IDs');
+    report.reference = await page.locator('#reference-image').evaluate(async im => {
+      await im.decode();
+      return { width: im.naturalWidth, height: im.naturalHeight, complete: im.complete };
+    });
+    check(report.reference.width > 0 && report.reference.height > 0, 'Reference image did not decode');
+
+    // All 726 linked original/corrected PNGs are decoded by this browser.
+    // Concurrency is bounded to four pairs to avoid holding the whole sequence in RAM.
+    report.all_frame_images = await page.evaluate(async clips => {
+      const encode = value => value.split('/').map(encodeURIComponent).join('/');
+      const results = [];
+      for (const clip of clips) {
+        let decoded = 0;
+        for (let start = 0; start < clip.frames.length; start += 4) {
+          await Promise.all(clip.frames.slice(start, start + 4).map(async frame => {
+            const filename = 'frame_' + String(frame.frame).padStart(6, '0') + '.png';
+            for (const directory of [clip.original_rgba_directory, clip.rgba_directory]) {
+              const im = new Image();
+              im.src = encode(directory + '/' + filename);
+              await im.decode();
+              if (im.naturalWidth !== 1792 || im.naturalHeight !== 1216) {
+                throw new Error(clip.id + ' #' + frame.frame + ' incorrect canvas: ' + im.naturalWidth + 'x' + im.naturalHeight);
+              }
+              decoded++;
+            }
+          }));
+        }
+        results.push({ id: clip.id, frame_pairs: clip.frames.length, decoded_images: decoded, canvas: [1792, 1216] });
+      }
+      return results;
+    }, data.clips);
+
+    for (const clip of data.clips) {
+      const card = page.locator('#' + clip.id);
+      await waitFrame(page, clip.id, 1);
+      const slider = card.locator('.slider');
+      await slider.evaluate(el => { el.value = 57; el.dispatchEvent(new Event('input', { bubbles: true })); });
+      await waitFrame(page, clip.id, 57);
+      check((await card.locator('.frame-readout').textContent()).includes('#057'), clip.id + ' frame readout did not follow slider');
+      await card.locator('.prev').click();
+      await waitFrame(page, clip.id, 56);
+      check(await slider.inputValue() === '56', clip.id + ' previous frame failed');
+      await card.locator('.next').click();
+      await waitFrame(page, clip.id, 57);
+      for (const region of ['canvas', 'hair', 'upper', 'skirt', 'boots']) {
+        await card.locator('.region').selectOption(region);
+        await waitFrame(page, clip.id, 57);
+        check((await card.locator('.original-link').getAttribute('href')).endsWith('frame_000057.png'), clip.id + ' original frame changed during local zoom');
+        check((await card.locator('.corrected-link').getAttribute('href')).endsWith('frame_000057.png'), clip.id + ' corrected frame changed during local zoom');
+        const canvasSizes = await card.locator('.pair canvas').evaluateAll(canvases => canvases.map(c => [c.width, c.height]));
+        check(JSON.stringify(canvasSizes) === '[[900,600],[900,600]]', clip.id + ' paired review viewport dimensions differ');
+      }
+      await card.locator('.pair').screenshot({ path: path.join(target, clip.id + '_boots.png') });
+      await card.locator('canvas.corrected').click();
+      check(await page.locator('#zoom-dialog').evaluate(el => el.open), clip.id + ' large view did not open');
+      check((await page.locator('#zoom-title').textContent()).includes('第 57 帧'), clip.id + ' large view frame differs');
+      await page.locator('#zoom-close').click();
+      await card.locator('.region').selectOption('person');
+      await waitFrame(page, clip.id, 57);
+      const comparison = await decodeVideo(card.locator('video'));
+      check(comparison.decoded && comparison.width > 0 && comparison.height > 0 && Math.abs(comparison.time - 0.5) < 0.02, clip.id + ' comparison video decode/seek failed: ' + JSON.stringify(comparison));
+      const alpha = await page.evaluate(async value => {
+        const video = document.createElement('video');
+        video.preload = 'auto';
+        video.muted = true;
+        video.src = value.split('/').map(encodeURIComponent).join('/');
+        video.setAttribute('data-alpha-test', 'true');
+        video.style.display = 'none';
+        document.body.append(video);
+        return true;
+      }, clip.alpha_video);
+      check(alpha, 'Could not create alpha-video review element');
+      const alphaState = await decodeVideo(page.locator('video[data-alpha-test]'));
+      check(alphaState.decoded && alphaState.width === 1792 && alphaState.height === 1216 && Math.abs(alphaState.time - 0.5) < 0.02, clip.id + ' alpha WebM decode/seek failed: ' + JSON.stringify(alphaState));
+      await page.locator('video[data-alpha-test]').evaluate(v => { v.pause(); v.removeAttribute('src'); v.load(); v.remove(); });
+      check(await card.locator('.sheets a').count() === 11, clip.id + ' contact-sheet links incomplete');
+      report.clips.push({ id: clip.id, frame_controls: true, paired_local_zoom: true, large_view: true, contact_sheet_pages: 11, comparison_video: comparison, alpha_video: alphaState });
+    }
+    await page.locator('#LZ001 .controls').scrollIntoViewIfNeeded();
+    await page.screenshot({ path: path.join(target, 'desktop_inspector.png') });
+    await page.evaluate(() => window.scrollTo(0, 0));
+    await page.screenshot({ path: path.join(target, 'desktop.png') });
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.screenshot({ path: path.join(target, 'mobile.png') });
+    report.mobile_overflow_px = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+    check(report.mobile_overflow_px <= 1, 'Mobile horizontal overflow: ' + report.mobile_overflow_px);
+    await page.locator('#LZ001 .controls').scrollIntoViewIfNeeded();
+    await page.screenshot({ path: path.join(target, 'mobile_inspector.png') });
+    check(report.js_errors.length === 0, 'Page JavaScript errors: ' + report.js_errors.join('; '));
+    check(report.console_errors.length === 0, 'Browser console errors: ' + report.console_errors.join('; '));
+    report.status = 'pass';
+    report.completed_at = new Date().toISOString();
+    fs.writeFileSync(path.join(target, 'report.json'), JSON.stringify(report, null, 2) + '\n');
+    console.log(JSON.stringify(report));
+  } catch (error) {
+    report.status = 'fail';
+    report.failure = error.message;
+    report.completed_at = new Date().toISOString();
+    fs.writeFileSync(path.join(target, 'report.json'), JSON.stringify(report, null, 2) + '\n');
+    throw error;
+  } finally {
+    await browser.close();
+  }
+}
+
+main().catch(error => { console.error(error.stack); process.exitCode = 1; });
