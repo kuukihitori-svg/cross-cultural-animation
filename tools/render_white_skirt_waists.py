@@ -7,19 +7,24 @@ from render_colour_samples import render_pair,checker
 def read(p):return json.loads(p.read_text(encoding='utf-8'))
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument('--library',default='丽兹素材库');args=ap.parse_args()
-    library=Path(args.library).resolve();sample=library/'校色样片/v2';prev=library/'校色样片/v1'
+    ap=argparse.ArgumentParser();ap.add_argument('--library',default='丽兹素材库');ap.add_argument('--sample-dir',default='校色样片/v2',help='Directory relative to --library');args=ap.parse_args()
+    library=Path(args.library).resolve();sample=(library/args.sample_dir).resolve();prev=library/'校色样片/v1'
+    if not sample.is_relative_to(library):raise ValueError('Sample directory must stay under --library')
     cfg=read(sample/'裙子蒙版配置.json');index=read(sample/'样片索引.json')
-    manifest={'version':2,'pair_order':'left v1, right v2','frame_pair_count':363,'clips':[]}
+    revision=index.get('version')
+    if revision not in (2,3) or index.get('status')!='sample_pending_user_confirmation':raise ValueError('Expected version 2 or 3 pending-confirmation sample index')
+    if [c['id'] for c in index['clips']]!=['LZ001','LZ009','LZ014']:raise ValueError('Expected LZ001, LZ009, LZ014 in order')
+    manifest={'version':revision,'pair_order':f'left v1, right v{revision}','frame_pair_count':363,'clips':[]}
     font=ImageFont.truetype('C:/Windows/Fonts/msyh.ttc',18)
     for c in index['clips']:
         cid=c['id'];meta=read(sample/c['rgba_directory']/'metadata.json');t=meta['transform']
+        if c['frame_count']!=121 or [f['frame'] for f in c['frames']]!=list(range(1,122)):raise ValueError(f'{cid}: expected complete ordered 121-frame sample')
         config=cfg['clips'][cid];keys=sorted(map(int,config['keyframes']))
         dest=sample/'审阅/腰部全帧对照'/cid;dest.mkdir(parents=True,exist_ok=True)
         record={'id':cid,'frame_count':121,'pages':[],'frames':[]}
         for page in range(11):
             sheet=Image.new('RGB',(1400,942),(250,248,252));d=ImageDraw.Draw(sheet)
-            d.text((18,12),f'{cid} 腰尖/衣摆逐帧近景 · 左v1 右v2 · {page+1}/11',font=font,fill=(45,32,70))
+            d.text((18,12),f'{cid} 腰尖/衣摆逐帧近景 · 左v1 右v{revision} · {page+1}/11',font=font,fill=(45,32,70))
             for slot,n in enumerate(range(page*12+1,min(122,page*12+13))):
                 before=max(k for k in keys if k<=n);after=min(k for k in keys if k>=n)
                 q=0 if before==after else (n-before)/(after-before)
@@ -34,6 +39,7 @@ def main():
                     im=Image.open(p).convert('RGBA').crop(box);thumb=ImageOps.contain(im,(218,183),Image.Resampling.LANCZOS)
                     bg=checker(220,185);bg.paste(thumb,((220-thumb.width)//2,(185-thumb.height)//2),thumb.getchannel('A'))
                     sheet.paste(bg,(x+i*224,y+27))
+                # Keep the historical right-side field name for the common review schema.
                 record['frames'].append({'frame':n,'bbox':list(box),'v1_sha256':sha(paths[0]),'v2_sha256':sha(paths[1]),'page':page+1})
             path=dest/f'page_{page+1:03d}.jpg';sheet.save(path,quality=95,subsampling=0)
             record['pages'].append({'page':page+1,'path':path.relative_to(sample).as_posix(),'sha256':sha(path),'start_frame':page*12+1,'end_frame':min(121,page*12+12)})

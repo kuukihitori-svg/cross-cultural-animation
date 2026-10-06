@@ -144,7 +144,7 @@ async function main() {
       await page.locator('video[data-alpha-test]').evaluate(v => { v.pause(); v.removeAttribute('src'); v.load(); v.remove(); });
       check(await card.locator('.sheets a').count() === 11, clip.id + ' contact-sheet links incomplete');
       let waistPages = 0;
-      if (data.version === 2) {
+      if (data.version >= 2) {
         await card.locator('.waist-sheets summary').click();
         check(await card.locator('.waist-sheets').evaluate(el => el.open), clip.id + ' waist review did not expand');
         waistPages = await card.locator('.waist-sheets a').count();

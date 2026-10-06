@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One-shot v2 white-skirt delivery audit; writes only 审阅/交付核验.json.
+"""One-shot v2/v3 white-skirt delivery audit; writes only 审阅/交付核验.json.
 
 Independently checks all 363 PNGs against preserved main and v1 frames. Skirt
 RGB may brighten or lose gold; no old lightness limit or gold-protection claim
@@ -85,7 +85,8 @@ def waist_page_check(audit: Audit, sample: Path, cid: str, reviewed: dict) -> tu
 
 
 def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
-               clip: dict, reviewed: dict, source: dict, reference_sha: str, waist: dict) -> dict:
+               clip: dict, reviewed: dict, source: dict, reference_sha: str, waist: dict,
+               revision: int = 2) -> dict:
     cid = clip["id"]
     dirs = {"main": library / "人物透明序列" / cid,
             "previous": library / "校色样片" / "v1" / "人物透明序列" / cid,
@@ -93,17 +94,28 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
             "applied": sample / "应用蒙版" / cid,
             "skirt": sample / "裙子蒙版" / cid,
             "jacket": sample / "上衣保护蒙版" / cid}
+    if revision == 3:
+        dirs["comparison"] = library / "校色样片" / "v2" / "人物透明序列" / cid
     metas = {key: read_json(dirs[key] / "metadata.json") for key in ("main", "previous", "new")}
+    if revision == 3:
+        metas["comparison"] = read_json(dirs["comparison"] / "metadata.json")
     meta, base, previous = metas["new"], metas["main"], metas["previous"]
     meta_sha = audit.hash_matches(dirs["new"] / "metadata.json", reviewed.get("metadata_sha256"), f"{cid} metadata")
-    base_sha = audit.hash_matches(dirs["main"] / "metadata.json", reviewed.get("original_metadata_sha256"), f"{cid} main metadata")
+    base_sha = audit.hash_matches(dirs["main"] / "metadata.json", meta.get("base_metadata_sha256"), f"{cid} main metadata")
+    comparison_dir = dirs["comparison"] if revision == 3 else dirs["main"]
+    comparison_sha = audit.hash_matches(comparison_dir / "metadata.json", reviewed.get("original_metadata_sha256"), f"{cid} comparison metadata")
     previous_sha = audit.hash_matches(dirs["previous"] / "metadata.json", meta.get("previous_sample_metadata_sha256"), f"{cid} v1 metadata")
     for label, record in (("index", clip), ("review", reviewed), ("source", source), ("waist review", waist), *metas.items()):
         audit.check(record.get("frame_count") == FRAMES_PER_CLIP, f"{cid}: {label} must declare 121 frames")
     for label, record in metas.items():
         audit.check(record.get("clip_id") == cid, f"{cid}: {label} metadata ID mismatch")
+    audit.check(meta.get("version") == revision, f"{cid}: sample metadata revision mismatch")
     audit.check(meta.get("status") == PENDING and previous.get("status") == PENDING,
-                f"{cid}: v1/v2 must remain pending user confirmation")
+                f"{cid}: v1/v{revision} must remain pending user confirmation")
+    if revision == 3:
+        audit.check(metas["comparison"].get("version") == 2 and metas["comparison"].get("status") == PENDING,
+                    f"{cid}: comparison must be the pending v2 sample")
+        audit.check(metas["comparison"].get("transform") == base.get("transform"), f"{cid}: v2 comparison transform differs")
     audit.check(base.get("status") == "complete", f"{cid}: main export incomplete")
     audit.check(meta.get("base_metadata_sha256") == base_sha, f"{cid}: base metadata hash mismatch")
     audit.check(meta.get("base_export_completed_at") == base.get("completed_at"), f"{cid}: base timestamp mismatch")
@@ -113,10 +125,17 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
     source_video_sha = audit.hash_matches(rooted_path(library, source["original_path"]), source.get("sha256"), f"{cid} preserved source video")
     audit.check(meta.get("reference_sha256") == reference_sha, f"{cid}: reference hash mismatch")
     palette_sha = audit.hash_matches(sample / "参考" / "色彩锚点.json", meta.get("palette_sha256"), f"{cid} palette")
-    audit.check(meta.get("mask_code_source_project_relative") == "tools/skirt_region_masks.py", f"{cid}: unexpected mask-code source")
+    expected_mask_code = "tools/skirt_temporal_v3.py" if revision == 3 else "tools/skirt_region_masks.py"
+    audit.check(meta.get("mask_code_source_project_relative") == expected_mask_code, f"{cid}: unexpected mask-code source")
     audit.check(meta.get("mask_config_source") == "裙子蒙版配置.json", f"{cid}: unexpected mask configuration")
     code_sha = audit.hash_matches(rooted_path(project, meta["mask_code_source_project_relative"]), meta.get("mask_code_sha256"), f"{cid} mask code")
     config_sha = audit.hash_matches(rooted_path(sample, meta["mask_config_source"]), meta.get("mask_config_sha256"), f"{cid} mask configuration")
+    fold_colour_sha = None
+    if revision == 3:
+        audit.check(meta.get("fold_colour_code_source_project_relative") == "tools/skirt_fold_colour_v3.py",
+                    f"{cid}: missing or unexpected fold-colour code source")
+        fold_colour_sha = audit.hash_matches(rooted_path(project, meta["fold_colour_code_source_project_relative"]),
+                                            meta.get("fold_colour_code_sha256"), f"{cid} fold-colour code")
     audit.check(set(meta.get("applied_mask_labels", {})) == {str(i) for i in range(10)}, f"{cid}: labels must describe 0–9")
     audit.check(meta.get("alpha_pixel_identical_all_frames") is True, f"{cid}: alpha all-frame flag missing")
     audit.check(abs(numeric(clip.get("duration_sec"), cid) - numeric(source.get("duration_sec"), cid)) <= 1e-9,
@@ -129,6 +148,8 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
         audit.check({p.name for p in directory.glob("*.png")} == names, f"{cid}: missing/extra {key} PNGs")
     rows = {"new": meta["frames"], "main": base["frames"], "previous": previous["frames"],
             "index": clip["frames"], "review": reviewed["frames"], "source": source["frames"]}
+    if revision == 3:
+        rows["comparison"] = metas["comparison"]["frames"]
     for label, values in rows.items():
         ordered_rows(values, "frame", NUMBERS, f"{cid} {label} frames")
     pages, bindings = page_check(audit, sample, cid, reviewed)
@@ -153,18 +174,20 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
                         f"{context}: inconsistent raw source PTS")
         hashes = {"main": audit.hash_matches(dirs["main"] / name, row.get("source_rgba_sha256"), context + " main"),
                   "previous": audit.hash_matches(dirs["previous"] / name, row.get("previous_sample_rgba_sha256"), context + " v1"),
-                  "new": audit.hash_matches(dirs["new"] / name, row.get("sample_rgba_sha256"), context + " v2"),
+                  "new": audit.hash_matches(dirs["new"] / name, row.get("sample_rgba_sha256"), context + f" v{revision}"),
                   "applied": audit.digest(dirs["applied"] / name), "skirt": audit.digest(dirs["skirt"] / name),
                   "jacket": audit.hash_matches(dirs["jacket"] / name, row.get("jacket_protection_sha256"), context + " jacket protection")}
+        hashes["comparison"] = (audit.hash_matches(dirs["comparison"] / name, rows["comparison"][i].get("sample_rgba_sha256"), context + " comparison v2")
+                                if revision == 3 else hashes["main"])
         prev_row, review_row = rows["previous"][i], rows["review"][i]
         audit.check(prev_row.get("sample_rgba_sha256") == hashes["previous"] and prev_row.get("source_rgba_sha256") == hashes["main"],
                     f"{context}: v1 provenance mismatch")
-        audit.check(review_row.get("original_sha256") == hashes["main"] and review_row.get("corrected_sha256") == hashes["new"],
+        audit.check(review_row.get("original_sha256") == hashes["comparison"] and review_row.get("corrected_sha256") == hashes["new"],
                     f"{context}: review frame hashes mismatch")
         audit.check(review_row.get("page") == bindings.get(n), f"{context}: review-page binding mismatch")
         waist_row = waist_rows[i]
         audit.check(waist_row.get("v1_sha256") == hashes["previous"] and waist_row.get("v2_sha256") == hashes["new"],
-                    f"{context}: waist v1/v2 frame hashes mismatch")
+                    f"{context}: waist v1/v{revision} frame hashes mismatch")
         audit.check(waist_row.get("page") == waist_bindings.get(n), f"{context}: waist review-page binding mismatch")
         for field, key in (("applied_mask_sha256", "applied"), ("skirt_mask_sha256", "skirt")):
             if field in row:
@@ -196,7 +219,7 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
         audit.check(counts["changed_rgb_pixels_at_alpha_zero"] == 0 and row.get("transparent_rgb_unchanged") is True,
                     f"{context}: transparent RGB changed")
         audit.check(int(applied.max()) <= 9, f"{context}: applied label outside 0–9")
-        audit.check(counts["applied_mask_vs_rgb_change_mismatch_pixels"] == 0, f"{context}: applied labels differ from main-to-v2 RGB changes")
+        audit.check(counts["applied_mask_vs_rgb_change_mismatch_pixels"] == 0, f"{context}: applied labels differ from main-to-v{revision} RGB changes")
         for field in ("skirt_edit_pixels", "gold_stripe_source_pixels", "remaining_gold_pixels_in_skirt"):
             audit.check(row.get(field) == counts[field], f"{context}: recorded {field} differs from recomputation")
         if "changed_rgb_pixels" in row:
@@ -213,14 +236,17 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
                         "non_skirt_rgb_pixel_identical": counts["non_skirt_changed_pixels"] == 0,
                         "jacket_rgb_pixel_identical": counts["coat_changed_pixels"] == 0, **counts})
         if n % 30 == 0 or n == FRAMES_PER_CLIP:
-            print(f"{cid}: {n}/121 main/v1/v2 PNGs and masks checked", flush=True)
+            print(f"{cid}: {n}/121 main/v1/v{revision} PNGs and masks checked", flush=True)
     audit.check(all(b > a for a, b in zip(pts, pts[1:])), f"{cid}: source PTS must increase")
     videos = {key: video_check(audit, rooted_path(sample, clip[key]), meta.get(key + "_validation"), pts, key == "alpha_video")
               for key in ("alpha_video", "comparison_video")}
     return {"id": cid, "frame_count": len(details), "status": meta["status"], "metadata_sha256": meta_sha,
             "base_metadata_sha256": base_sha, "previous_sample_metadata_sha256": previous_sha,
+            "original_metadata_sha256": comparison_sha,
             "source_video_sha256": source_video_sha, "reference_sha256": reference_sha,
             "palette_sha256": palette_sha, "mask_code_sha256": code_sha, "mask_config_sha256": config_sha,
+            **({"fold_colour_code_source_project_relative": meta["fold_colour_code_source_project_relative"],
+                "fold_colour_code_sha256": fold_colour_sha} if revision == 3 else {}),
             "canvas_size": list(CANVAS), "alpha_pixel_identical_all_frames": alpha_ok,
             "skirt_mask_mode": "L", "jacket_protection_mask_mode": "L", "jacket_protection_mask_values": [0, 255],
             "jacket_rgb_pixel_identical_all_frames": totals["coat_changed_pixels"] == 0,
@@ -292,11 +318,18 @@ def main() -> int:
         index, review, source = (read_json(p) for p in (index_path, review_path, source_path))
         waist_path = sample / "审阅" / "腰部manifest.json"
         waist_sha, waist = audit.digest(waist_path), read_json(waist_path)
-        audit.check(index.get("version") == 2 and index.get("status") == PENDING, "Expected version 2 pending-confirmation index")
+        revision = index.get("version")
+        audit.check(revision in (2, 3) and index.get("status") == PENDING, "Expected version 2 or 3 pending-confirmation index")
+        if revision not in (2, 3):
+            raise ValueError("Unsupported white-skirt sample revision")
+        report["version"] = revision
         audit.check(review.get("sample_index_sha256") == index_sha and review.get("frame_pair_count") == 363, "Review manifest stale or incomplete")
+        if revision == 3:
+            audit.check(review.get("version") == 3 and review.get("pair_order") == "left v2, right v3",
+                        "Expected version 3 whole-frame review: left v2, right v3")
         clips = ordered_rows(index.get("clips"), "id", list(EXPECTED_IDS), "sample clips")
         reviews = ordered_rows(review.get("clips"), "id", list(EXPECTED_IDS), "review clips")
-        audit.check(waist.get("version") == 2 and waist.get("pair_order") == "left v1, right v2"
+        audit.check(waist.get("version") == revision and waist.get("pair_order") == f"left v1, right v{revision}"
                     and waist.get("frame_pair_count") == EXPECTED_FRAME_COUNT, "Waist review manifest stale or incomplete")
         waist_reviews = ordered_rows(waist.get("clips"), "id", list(EXPECTED_IDS), "waist review clips")
         source_by_id = {cid: [c for c in source.get("clips", []) if c.get("id") == cid] for cid in EXPECTED_IDS}
@@ -310,7 +343,7 @@ def main() -> int:
         for clip, reviewed, waist_review in zip(clips, reviews, waist_reviews):
             before = len(audit.errors)
             try:
-                result = audit_clip(audit, library, sample, project, clip, reviewed, source_by_id[clip["id"]][0], reference_sha, waist_review)
+                result = audit_clip(audit, library, sample, project, clip, reviewed, source_by_id[clip["id"]][0], reference_sha, waist_review, revision)
                 result["audit_status"] = "pass" if len(audit.errors) == before else "failed"
                 report["clips"].append(result)
             except Exception as exc:

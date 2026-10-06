@@ -109,6 +109,10 @@ HTML_TEMPLATE = r'''<!doctype html>
 <script>
 'use strict';
 const data=JSON.parse(document.getElementById('sample-data').textContent);
+const originalLabel=data.version===3?'白裙样片 v2':'原透明帧';
+const correctedLabel=data.version===3?'连续边界与褶皱样片 v3':data.version===2?'白裙修正版 v2':'局部校色帧';
+const comparisonLabel=data.version===3?'视频左侧 v2 / 右侧 v3':'视频左侧原版 / 右侧校色';
+const waistLabel=data.version===3?'左：v1 / 右：v3':'左：v1 / 右：v2';
 const escapeHTML=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const frameName=n=>'frame_'+String(n).padStart(6,'0')+'.png';
 const urlPath=s=>String(s).split('/').map(encodeURIComponent).join('/');
@@ -121,14 +125,14 @@ function cropFor(images,mode,box){if(mode==='canvas')return [0,0,images[0].width
 function drawViewport(canvas,im,crop){const ct=canvas.getContext('2d');ct.clearRect(0,0,canvas.width,canvas.height);ct.imageSmoothingEnabled=true;ct.imageSmoothingQuality='high';const scale=Math.min(canvas.width/crop[2],canvas.height/crop[3]),w=crop[2]*scale,h=crop[3]*scale;ct.drawImage(im,...crop,(canvas.width-w)/2,(canvas.height-h)/2,w,h)}
 for(const clip of data.clips){
  const card=document.createElement('section');card.className='clip';card.id=clip.id;
- card.innerHTML=`<div class="clip-head"><h2>${escapeHTML(clip.id)} · ${escapeHTML(clip.short_name)}</h2><span class="chip">待确认样片 · ${clip.frame_count} 帧</span></div><p class="muted">${Number(clip.duration_sec).toFixed(2)} 秒 · 视频左侧原版 / 右侧校色</p><div class="video-wrap"><video controls preload="metadata" playsinline src="${urlPath(clip.comparison_video)}" aria-label="${escapeHTML(clip.id)} 同帧视频对照"></video></div><div class="controls"><button class="prev" aria-label="上一帧">← 前一帧</button><input class="slider" type="range" min="1" max="${clip.frame_count}" value="1" aria-label="${escapeHTML(clip.id)} 帧号"><button class="next" aria-label="下一帧">后一帧 →</button><span class="frame-readout"></span><label>查看 <select class="region"><option value="canvas">共同画布</option><option value="person" selected>完整人物</option><option value="hair">头发 / 脸</option><option value="upper">上衣 / 手套</option><option value="skirt">裙摆</option><option value="boots">靴</option></select></label></div><div class="pair"><div class="pane"><div class="pane-title"><strong>原透明帧</strong><a class="original-link" target="_blank">打开 PNG ↗</a></div><div class="checker"><canvas class="original" width="900" height="600" aria-label="原透明帧，点击放大"></canvas></div></div><div class="pane"><div class="pane-title"><strong>局部校色帧</strong><a class="corrected-link" target="_blank">打开 PNG ↗</a></div><div class="checker"><canvas class="corrected" width="900" height="600" aria-label="局部校色帧，点击放大"></canvas></div></div></div><div class="loading" role="status"></div><ul class="notes">${(clip.notes??[]).map(n=>'<li>'+escapeHTML(typeof n==='string'?n:JSON.stringify(n))+'</li>').join('')}</ul><div class="files"><a href="${urlPath(clip.alpha_video)}" target="_blank">透明 WebM</a><a href="${urlPath(clip.rgba_directory+'/metadata.json')}" target="_blank">校色记录</a></div><details class="sheets"><summary>全部逐帧对照 · ${clip.review_pages.length} 页</summary>${clip.review_pages.map((p,i)=>`<a target="_blank" href="${urlPath(p.path)}">第 ${i+1} 页（${p.start_frame}–${p.end_frame}）</a>`).join('')}</details>`;
+ card.innerHTML=`<div class="clip-head"><h2>${escapeHTML(clip.id)} · ${escapeHTML(clip.short_name)}</h2><span class="chip">待确认样片 · ${clip.frame_count} 帧</span></div><p class="muted">${Number(clip.duration_sec).toFixed(2)} 秒 · ${comparisonLabel}</p><div class="video-wrap"><video controls preload="metadata" playsinline src="${urlPath(clip.comparison_video)}" aria-label="${escapeHTML(clip.id)} 同帧视频对照"></video></div><div class="controls"><button class="prev" aria-label="上一帧">← 前一帧</button><input class="slider" type="range" min="1" max="${clip.frame_count}" value="1" aria-label="${escapeHTML(clip.id)} 帧号"><button class="next" aria-label="下一帧">后一帧 →</button><span class="frame-readout"></span><label>查看 <select class="region"><option value="canvas">共同画布</option><option value="person" selected>完整人物</option><option value="hair">头发 / 脸</option><option value="upper">上衣 / 手套</option><option value="skirt">裙摆</option><option value="boots">靴</option></select></label></div><div class="pair"><div class="pane"><div class="pane-title"><strong>${originalLabel}</strong><a class="original-link" target="_blank">打开 PNG ↗</a></div><div class="checker"><canvas class="original" width="900" height="600" aria-label="${escapeHTML(originalLabel)}，点击放大"></canvas></div></div><div class="pane"><div class="pane-title"><strong>${correctedLabel}</strong><a class="corrected-link" target="_blank">打开 PNG ↗</a></div><div class="checker"><canvas class="corrected" width="900" height="600" aria-label="${escapeHTML(correctedLabel)}，点击放大"></canvas></div></div></div><div class="loading" role="status"></div><ul class="notes">${(clip.notes??[]).map(n=>'<li>'+escapeHTML(typeof n==='string'?n:JSON.stringify(n))+'</li>').join('')}</ul><div class="files"><a href="${urlPath(clip.alpha_video)}" target="_blank">透明 WebM</a><a href="${urlPath(clip.rgba_directory+'/metadata.json')}" target="_blank">校色记录</a></div><details class="sheets"><summary>全部逐帧对照 · ${clip.review_pages.length} 页</summary>${clip.review_pages.map((p,i)=>`<a target="_blank" href="${urlPath(p.path)}">第 ${i+1} 页（${p.start_frame}–${p.end_frame}）</a>`).join('')}</details>`;
  const waistPages=clip.waist_review_pages??[];
- if(waistPages.length){const waist=document.createElement('details');waist.className='waist-sheets';waist.innerHTML=`<summary>腰部全帧对照 · ${waistPages.length} 页（左：上一版 / 右：白裙修正版）</summary>${waistPages.map((p,i)=>`<a target="_blank" href="${urlPath(p.path)}">第 ${i+1} 页（${p.start_frame}–${p.end_frame}）</a>`).join('')}`;card.append(waist);}
+ if(waistPages.length){const waist=document.createElement('details');waist.className='waist-sheets';waist.innerHTML=`<summary>腰部全帧对照 · ${waistPages.length} 页（${waistLabel}）</summary>${waistPages.map((p,i)=>`<a target="_blank" href="${urlPath(p.path)}">第 ${i+1} 页（${p.start_frame}–${p.end_frame}）</a>`).join('')}`;card.append(waist);}
  document.getElementById('clips').append(card);const a=document.createElement('a');a.href='#'+clip.id;a.textContent=clip.id+' '+clip.short_name;document.getElementById('nav').append(a);
  const slider=card.querySelector('.slider'),region=card.querySelector('.region'),canvases=[card.querySelector('.original'),card.querySelector('.corrected')],status=card.querySelector('.loading');let revision=0,currentImages=null;
  async function update(){active=card;currentImages=null;card.dataset.loaded='false';canvases.forEach(c=>c.getContext('2d').clearRect(0,0,c.width,c.height));const rev=++revision,n=Number(slider.value),frame=clip.frames[n-1];card.querySelector('.frame-readout').textContent=`#${String(n).padStart(3,'0')} / ${clip.frame_count} · ${Number(frame.time_sec).toFixed(3)}s`;card.querySelector('.prev').disabled=n===1;card.querySelector('.next').disabled=n===clip.frame_count;const urls=[clip.original_rgba_directory+'/'+frameName(n),clip.rgba_directory+'/'+frameName(n)].map(urlPath);card.querySelector('.original-link').href=urls[0];card.querySelector('.corrected-link').href=urls[1];status.textContent='载入同号帧…';status.className='loading';try{const images=await Promise.all(urls.map(loadImage));if(rev!==revision)return;if(images[0].width!==images[1].width||images[0].height!==images[1].height)throw new Error('两版画布尺寸不一致');currentImages=images;const crop=cropFor(images,region.value,frame.review_crop_bbox);canvases.forEach((c,i)=>drawViewport(c,images[i],crop));card.dataset.currentFrame=n;card.dataset.loaded='true';status.textContent='同号帧已载入 · 点击图像放大';}catch(e){if(rev!==revision)return;card.dataset.loaded='false';status.textContent=e.message;status.className='loading error';}}
  slider.addEventListener('input',update);region.addEventListener('change',update);card.querySelector('.prev').onclick=()=>{slider.value=Math.max(1,Number(slider.value)-1);update()};card.querySelector('.next').onclick=()=>{slider.value=Math.min(clip.frame_count,Number(slider.value)+1);update()};card.addEventListener('pointerdown',()=>active=card);
- canvases.forEach((c,i)=>c.onclick=()=>{if(!currentImages)return;document.getElementById('zoom-title').textContent=`${clip.id} 第 ${slider.value} 帧 · ${i?'局部校色':'原透明'} · ${region.options[region.selectedIndex].text}`;drawViewport(document.getElementById('zoom-image'),currentImages[i],cropFor(currentImages,region.value,clip.frames[Number(slider.value)-1].review_crop_bbox));dialog.showModal()});
+ canvases.forEach((c,i)=>c.onclick=()=>{if(!currentImages)return;document.getElementById('zoom-title').textContent=`${clip.id} 第 ${slider.value} 帧 · ${i?correctedLabel:originalLabel} · ${region.options[region.selectedIndex].text}`;drawViewport(document.getElementById('zoom-image'),currentImages[i],cropFor(currentImages,region.value,clip.frames[Number(slider.value)-1].review_crop_bbox));dialog.showModal()});
  update();
 }
 document.addEventListener('keydown',e=>{if(!active||dialog.open||!['ArrowLeft','ArrowRight'].includes(e.key)||['SELECT','INPUT','VIDEO'].includes(document.activeElement.tagName))return;e.preventDefault();active.querySelector(e.key==='ArrowLeft'?'.prev':'.next').click()});
@@ -145,26 +149,31 @@ def main():
     sample = local_path(library, args.sample_dir, "dir")
     index_path = sample / "样片索引.json"
     source = read_json(index_path)
-    if source.get("version") not in (1, 2) or source.get("status") != "sample_pending_user_confirmation":
-        raise ValueError("Expected version 1 or 2 pending-confirmation sample index")
+    if source.get("version") not in (1, 2, 3) or source.get("status") != "sample_pending_user_confirmation":
+        raise ValueError("Expected version 1, 2 or 3 pending-confirmation sample index")
+    revision = source["version"]
     clips = source["clips"]
     if tuple(c["id"] for c in clips) != EXPECTED_IDS:
         raise ValueError(f"Expected samples in order {EXPECTED_IDS}")
     waist_clips = {}
-    if source.get("version") == 2:
+    if revision >= 2:
         waist_manifest = read_json(sample / "审阅" / "腰部manifest.json")
+        if waist_manifest.get("version") != revision or waist_manifest.get("pair_order") != f"left v1, right v{revision}":
+            raise ValueError(f"Expected version {revision} waist-review pairs: left v1, right v{revision}")
         if tuple(c["id"] for c in waist_manifest["clips"]) != EXPECTED_IDS:
             raise ValueError(f"Expected waist-review samples in order {EXPECTED_IDS}")
         waist_clips = {c["id"]: c for c in waist_manifest["clips"]}
     reference = local_path(sample, source["reference"])
     report = {"version": 1, "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "status": "complete_contact_sheets_manual_review_pending", "sample_index_sha256": digest(index_path), "reference_sha256": digest(reference), "pairs_per_page": PAIRS_PER_PAGE, "pair_order": "left original, right colour-corrected", "crop_method": "same union alpha bbox with 8px margin; review-only contain scaling", "clips": []}
+    if revision == 3:
+        report.update(version=3, pair_order="left v2, right v3")
     fonts = (font(26), font(16), font(17))
     for clip in clips:
         clip_id = clip["id"]
         count = int(clip["frame_count"])
         if count != 121 or len(clip["frames"]) != count or [f["frame"] for f in clip["frames"]] != list(range(1, count + 1)):
             raise ValueError(f"Incomplete or unordered frame records: {clip_id}")
-        original_dir = library / "人物透明序列" / clip_id
+        original_dir = ((library / "校色样片" / "v2") if revision == 3 else library) / "人物透明序列" / clip_id
         new_dir = local_path(sample, clip["rgba_directory"], "dir")
         meta_path = new_dir / "metadata.json"
         if not meta_path.is_file():
@@ -197,7 +206,8 @@ def main():
                 sheet = Image.new("RGB", (1400, 1742), (250, 248, 252))
                 draw = ImageDraw.Draw(sheet)
                 draw.text((18, 12), f"{clip_id}  {clip['short_name']}  ·  同帧校色对照  {page_index + 1}/{page_count}", font=fonts[0], fill=(54, 42, 66))
-                draw.text((18, 52), "每对左侧：原透明帧   /   右侧：校色帧。统一裁切与审阅缩放；PNG 内容、动作和画布不受审阅图缩放影响。", font=fonts[1], fill=(100, 85, 114))
+                pair_label = "每对左侧：v2 白裙样片   /   右侧：v3 连续边界与褶皱样片。" if revision == 3 else "每对左侧：原透明帧   /   右侧：校色帧。"
+                draw.text((18, 52), pair_label + "统一裁切与审阅缩放；PNG 内容、动作和画布不受审阅图缩放影响。", font=fonts[1], fill=(100, 85, 114))
                 for slot, n in enumerate(range(start, end + 1)):
                     name = f"frame_{n:06d}.png"
                     old_path, new_path = original_dir / name, new_dir / name
@@ -235,10 +245,13 @@ def main():
     payload = json.dumps(source, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace("\u2028", "\\u2028").replace("\u2029", "\\u2029")
     output = sample / "index.html"
     template = HTML_TEMPLATE
-    if source.get('version') == 2:
-        template = template.replace('v1', 'v2').replace('V1', 'V2')
-        template = template.replace('局部校色样片', '白裙修正版样片')
+    if revision >= 2:
+        title = '白裙修正版样片 v2' if revision == 2 else '连续边界与褶皱样片 v3'
+        template = template.replace('局部校色样片 v1', title).replace('COLOUR STUDY · V1', f'COLOUR STUDY · V{revision}')
+        template = template.replace('<h1>局部校色样片</h1>', f'<h1>{title}</h1>')
         template = template.replace('原有动作、明暗、轮廓与透明度', '原有动作、轮廓与透明度；裙面明度按四视图调整')
+    if revision == 3:
+        template = template.replace('以原始四视图为配色依据，先检查三段动画的头发、上衣、白裙、手套与异色靴。下方可以播放同帧对照，也可以逐帧查看并放大局部。', '本轮修正白裙的逐帧边界与褶皱明暗。整身和视频对照为左 v2、右 v3；腰部近景为左 v1、右 v3，便于核对上衣与裙子的分界。下方可以播放同帧对照，也可以逐帧查看并放大局部。')
     output.write_text(template.replace("__DATA__", payload), encoding="utf-8")
     print(f"Offline sample review page: {output}", flush=True)
 
