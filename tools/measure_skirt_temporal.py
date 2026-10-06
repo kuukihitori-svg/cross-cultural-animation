@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Compare v2/v3 saved skirt masks with the same motion-compensated v1 flow.
+"""Compare saved masks of revision 3/4 with the preceding sample using v1 flow.
 
-Writes only the selected v3 sample's 审阅/时序稳定性.json and six diagnostic
+Writes only the selected new sample's 审阅/时序稳定性.json and six diagnostic
 images. The RGB colour-strip diagnostic is reported separately from mask
 stability: restored folds and changed material coverage can increase it.
 """
@@ -159,13 +159,13 @@ def improvement(old: float, new: float) -> float | None:
     return float(100 * (old - new) / old) if old > 0 else None
 
 
-def summarize(rows: list[dict]) -> dict:
+def summarize(rows: list[dict], baseline_label: str, sample_label: str) -> dict:
     result = {"pair_count": len(rows), "mask_metrics": {}}
     if not rows:
         return result
     for role in MASK_DIRS:
         versions = {}
-        for version in ("v2", "v3"):
+        for version in (baseline_label, sample_label):
             values = [r["mask_metrics"][version][role] for r in rows]
             versions[version] = {
                 "mean_xor_union_rate": float(np.mean([v["xor_union_rate"] for v in values])),
@@ -176,7 +176,7 @@ def summarize(rows: list[dict]) -> dict:
                 "mean_pair_boundary_p95_px": float(np.mean([v["boundary_distance_p95_px"] for v in values])),
                 "maximum_pair_boundary_p95_px": float(max(v["boundary_distance_p95_px"] for v in values)),
             }
-        old, new = versions["v2"], versions["v3"]
+        old, new = versions[baseline_label], versions[sample_label]
         result["mask_metrics"][role] = {**versions, "improvement_percent": {
             "mean_xor_union_rate": improvement(old["mean_xor_union_rate"], new["mean_xor_union_rate"]),
             "raw_xor_px": improvement(old["total_xor_px"], new["total_xor_px"]),
@@ -187,7 +187,7 @@ def summarize(rows: list[dict]) -> dict:
                   for field in ("deltaE76_mean", "deltaE76_p95", "absolute_delta_L_mean")
                   for values in [[r["colour_strip"][version][field] for r in rows
                                   if r["colour_strip"][version][field] is not None]]}
-        for version in ("v1_source", "v2", "v3")}
+        for version in ("v1_source", baseline_label, sample_label)}
     return result
 
 
@@ -205,15 +205,16 @@ def composite(rgba: np.ndarray) -> np.ndarray:
     return np.rint(rgba[..., :3].astype(np.float32) * a + checker * (1 - a)).astype(np.uint8)
 
 
-def render_worst(row: dict, sample: Path, v2: Path, source: Path,
-                 roi: tuple, canvas: tuple, destination: Path) -> Path:
+def render_worst(row: dict, sample: Path, baseline: Path, source: Path,
+                 roi: tuple, canvas: tuple, destination: Path,
+                 baseline_label: str, sample_label: str) -> Path:
     cid, n = row["clip_id"], row["to_frame"]
     name, prev_name = f"frame_{n:06d}.png", f"frame_{n-1:06d}.png"
     before = read_crop(source / cid / prev_name, roi, canvas)
     now = read_crop(source / cid / name, roi, canvas)
     flow, valid = flow_pair(gray(before), gray(now))
     rendered = {}
-    for version, directory in (("v2", v2), ("v3", sample)):
+    for version, directory in ((baseline_label, baseline), (sample_label, sample)):
         rgb = read_crop(directory / "人物透明序列" / cid / name, roi, canvas)
         panels = [composite(rgb)]
         for role, mask_dir in MASK_DIRS.items():
@@ -232,7 +233,7 @@ def render_worst(row: dict, sample: Path, v2: Path, source: Path,
     draw = ImageDraw.Draw(sheet)
     draw.text((12, 8), f"{cid} 第 {n-1} → {n} 帧 · 同一 v1 原动作光流", font=font(24), fill=(40, 30, 55))
     draw.text((12, 44), "红：上一帧经光流对齐的边界；绿：当前帧边界。图示保留全部边界，数值仅计可靠光流区。", font=font(18), fill=(80, 60, 90))
-    for col, version in enumerate(("v2", "v3")):
+    for col, version in enumerate((baseline_label, sample_label)):
         for slot, panel in enumerate(rendered[version]):
             x, y = 12 + col * (panel_w + 12), 82 + slot * (panel_h + 50)
             label = (f"{version} 当前同号 RGB 帧" if slot == 0 else
@@ -248,17 +249,22 @@ def render_worst(row: dict, sample: Path, v2: Path, source: Path,
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--library", type=Path, default=Path("丽兹素材库"))
-    ap.add_argument("--sample-dir", default="校色样片/v3", help="Version 3 directory relative to --library")
+    ap.add_argument("--sample-dir", default="校色样片/v3", help="Version 3 or 4 directory relative to --library")
     args = ap.parse_args()
     cv2.setNumThreads(2)
     library = args.library.resolve()
-    sample, v2 = under(library, args.sample_dir), library / "校色样片" / "v2"
-    if sample == v2 or sample == library / "校色样片" / "v1":
-        raise ValueError("Temporal measurement output must use a separate v3 sample directory")
+    sample = under(library, args.sample_dir)
+    revision = read_json(sample / "样片索引.json").get("version")
+    if revision not in (3, 4):
+        raise ValueError("Temporal measurement requires a revision 3 or 4 sample")
+    baseline_label, sample_label = f"v{revision-1}", f"v{revision}"
+    baseline = library / "校色样片" / baseline_label
+    if sample == baseline or sample == library / "校色样片" / "v1":
+        raise ValueError("Temporal measurement output must use a separate new sample directory")
     source = library / "校色样片" / "v1" / "人物透明序列"
     errors, snapshots = [], {}
     indices, index_shas = {}, {}
-    for version, directory in (("v2", v2), ("v3", sample)):
+    for version, directory in ((baseline_label, baseline), (sample_label, sample)):
         path = directory / "样片索引.json"
         index_shas[version] = bind(path, None, version + " index", errors, snapshots)
         indices[version] = read_json(path)
@@ -267,34 +273,36 @@ def main() -> int:
         for clip in indices[version]["clips"]:
             if clip["frame_count"] != 121 or [r["frame"] for r in clip["frames"]] != NUMBERS:
                 raise ValueError(f"Incomplete {version} index: {clip['id']}")
-    config_path = v2 / "裙子蒙版配置.json"
-    config_sha = bind(config_path, None, "v2 ROI/keyframe configuration", errors, snapshots)
+    config_path = baseline / "裙子蒙版配置.json"
+    config_sha = bind(config_path, None, baseline_label + " ROI/keyframe configuration", errors, snapshots)
     config = read_json(config_path)
     report = {
-        "version": 3, "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "status": "measurement_complete", "sample_index_sha256": index_shas["v3"],
-        "comparison_sample_index_sha256": index_shas["v2"], "v2_roi_config_sha256": config_sha,
+        "version": revision, "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "sample_label": sample_label, "comparison_label": baseline_label,
+        "status": "measurement_complete", "sample_index_sha256": index_shas[sample_label],
+        "comparison_sample_index_sha256": index_shas[baseline_label], "baseline_roi_config_sha256": config_sha,
         "metric_definition": {
-            "flow_source": "preserved v1 RGB multiplied by unchanged alpha, grayscale, full fixed v2 skirt ROI",
-            "flow": "DIS medium, finest scale 0, current-to-previous; same flow for v2 and v3",
+            "flow_source": f"preserved v1 RGB multiplied by unchanged alpha, grayscale, full fixed {baseline_label} skirt ROI",
+            "flow": f"DIS medium, finest scale 0, current-to-previous; same flow for {baseline_label} and {sample_label}",
             "confidence": "forward/backward residual < 1.5 canvas pixels; remap inside ROI; current alpha > 32",
             "mask_threshold": "saved skirt L/255 > 0.5; saved coat L0/255; warped previous mask > 0.5",
             "boundary_distance": "current 3x3 morphological boundary to warped previous boundary; OpenCV DIST_L2 mask5; p95 in canvas pixels",
             "means": "arithmetic means over frame pairs; p95 summary is the mean of per-pair p95 values, not pooled p95",
-            "improvement": "100*(v2-v3)/v2; null when v2 is zero; negative values are retained",
+            "keyframe_groups": "shared baseline annotation keyframe numbers; legacy is_keyframe_reset field denotes this group, not a claimed reset in newer masks",
+            "improvement": f"100*({baseline_label}-{sample_label})/{baseline_label}; null when baseline is zero; negative values are retained",
             "colour_strip": "Separate shared 6px band around both current versions' skirt/coat boundaries; foreground eroded 6px; source flow confidence; RGB Gaussian sigma3 then Lab deltaE76",
         },
         "limitations": [
-            "v3 实际材质区域与 v2 不同，XOR/union 的分母会改变；必须同时查看原始变化像素、区域面积和边界 P95。",
+            "新版与对照版实际材质区域不同，XOR/union 的分母会改变；必须同时查看原始变化像素、区域面积和边界 P95。",
             "光流补偿排除了多数自然动作，但遮挡、线稿变化和不可靠光流仍会影响结果；它不是人工复核的替代。",
-            "统计区域固定为 v2 裙子 ROI，以复现旧基线；ROI 外的上衣部分不纳入该裙边诊断。",
+            f"统计区域固定为 {baseline_label} 裙子 ROI；ROI 外的上衣部分不纳入该裙边诊断。",
             "颜色边界带单独报告；恢复褶皱及更宽的阴影层次、材质范围改变可能增加颜色差，不能据此单独判定时序更差。",
             "图中红绿边界包含全部区域；统计仅使用当前 alpha 可见且双向光流可靠的区域。",
         ], "bindings": {}, "clips": [], "rows": [], "worst_boundary_images": [],
     }
     for cid in IDS:
         metas, meta_shas = {}, {}
-        for version, directory in (("v1_source", source.parent), ("v2", v2), ("v3", sample)):
+        for version, directory in (("v1_source", source.parent), (baseline_label, baseline), (sample_label, sample)):
             path = directory / "人物透明序列" / cid / "metadata.json"
             meta_shas[version] = bind(path, None, f"{cid} {version} metadata", errors, snapshots)
             metas[version] = read_json(path)
@@ -313,7 +321,7 @@ def main() -> int:
             rgba = read_crop(source_path, roi, canvas)
             current = {"source": rgba, "gray": gray(rgba), "masks": {}, "rgb": {}}
             binding = {"frame": n, "source_v1_frame_sha256": source_sha, "mask_sha256": {}}
-            for version, directory in (("v2", v2), ("v3", sample)):
+            for version, directory in ((baseline_label, baseline), (sample_label, sample)):
                 current["masks"][version], binding["mask_sha256"][version] = {}, {}
                 meta_row = metas[version]["frames"][n-1]
                 rgb_path = directory / "人物透明序列" / cid / name
@@ -341,7 +349,7 @@ def main() -> int:
                        "source_mean_motion_px": float(np.linalg.norm(flow, axis=-1)[visible].mean()) if visible.any() else 0.,
                        "mask_metrics": {}, "colour_strip": {}}
                 boundaries = np.zeros(rgba.shape[:2], bool)
-                for version in ("v2", "v3"):
+                for version in (baseline_label, sample_label):
                     row["mask_metrics"][version] = {}
                     for role in MASK_DIRS:
                         metric, _ = mask_metrics(previous["masks"][version][role], current["masks"][version][role], flow, valid, rgba[..., 3])
@@ -351,31 +359,31 @@ def main() -> int:
                 band = cv2.dilate(boundaries.astype(np.uint8), kernel).astype(bool)
                 band &= cv2.erode((rgba[..., 3] > 128).astype(np.uint8), kernel).astype(bool) & valid
                 row["colour_strip"]["v1_source"] = colour_metrics(previous["source"], rgba, flow, band)
-                for version in ("v2", "v3"):
+                for version in (baseline_label, sample_label):
                     row["colour_strip"][version] = colour_metrics(previous["rgb"][version], current["rgb"][version], flow, band)
                 clip_rows.append(row)
             previous = current
             if n % 30 == 0 or n == 121:
-                print(f"{cid}: {n}/121 frames; v2/v3 share source flow and confidence", flush=True)
+                print(f"{cid}: {n}/121 frames; {baseline_label}/{sample_label} share source flow and confidence", flush=True)
         report["bindings"][cid] = {"metadata_sha256": meta_shas, "frames": bindings}
         report["clips"].append({"id": cid, "frame_count": 121, "pair_count": len(clip_rows),
                                 "roi_xyxy": list(roi), "keyframes": sorted(keyframes),
-                                "overall": summarize(clip_rows),
-                                "keyframe_pairs": summarize([r for r in clip_rows if r["is_keyframe_reset"]]),
-                                "ordinary_pairs": summarize([r for r in clip_rows if not r["is_keyframe_reset"]])})
+                                "overall": summarize(clip_rows, baseline_label, sample_label),
+                                "keyframe_pairs": summarize([r for r in clip_rows if r["is_keyframe_reset"]], baseline_label, sample_label),
+                                "ordinary_pairs": summarize([r for r in clip_rows if not r["is_keyframe_reset"]], baseline_label, sample_label)})
         report["rows"].extend(clip_rows)
     rows = report["rows"]
     if len(rows) != 360:
         raise ValueError(f"Expected 360 frame pairs, got {len(rows)}")
-    report["overall"] = summarize(rows)
-    report["keyframe_pairs"] = summarize([r for r in rows if r["is_keyframe_reset"]])
-    report["ordinary_pairs"] = summarize([r for r in rows if not r["is_keyframe_reset"]])
-    report["worst_image_selection"] = "Six largest max(v2,v3) skirt XOR/union rates across all 360 pairs; unchanged metric confidence rules"
-    worst = sorted(rows, key=lambda r: max(r["mask_metrics"][v]["skirt"]["xor_union_rate"] for v in ("v2", "v3")), reverse=True)[:6]
+    report["overall"] = summarize(rows, baseline_label, sample_label)
+    report["keyframe_pairs"] = summarize([r for r in rows if r["is_keyframe_reset"]], baseline_label, sample_label)
+    report["ordinary_pairs"] = summarize([r for r in rows if not r["is_keyframe_reset"]], baseline_label, sample_label)
+    report["worst_image_selection"] = f"Six largest max({baseline_label},{sample_label}) skirt XOR/union rates across all 360 pairs; unchanged metric confidence rules"
+    worst = sorted(rows, key=lambda r: max(r["mask_metrics"][v]["skirt"]["xor_union_rate"] for v in (baseline_label, sample_label)), reverse=True)[:6]
     for row in worst:
         clip = next(c for c in report["clips"] if c["id"] == row["clip_id"])
         meta = read_json(source / row["clip_id"] / "metadata.json")
-        path = render_worst(row, sample, v2, source, tuple(clip["roi_xyxy"]), tuple(meta["transform"]["canvas_size"]), sample / "审阅" / "时序对照")
+        path = render_worst(row, sample, baseline, source, tuple(clip["roi_xyxy"]), tuple(meta["transform"]["canvas_size"]), sample / "审阅" / "时序对照", baseline_label, sample_label)
         report["worst_boundary_images"].append({"clip_id": row["clip_id"], "from_frame": row["from_frame"], "to_frame": row["to_frame"],
                                                 "path": path.relative_to(sample).as_posix(), "sha256": sha256(path)})
     for path, signature in snapshots.items():

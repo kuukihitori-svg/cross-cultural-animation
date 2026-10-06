@@ -511,7 +511,9 @@ def main() -> int:
     catalog = merge_assets(root, args.partial)
     write_json(root / "索引" / "assets.json", catalog)
     encoded = json.dumps(catalog, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c").replace("&", "\\u0026")
-    if (root / '校色样片/v3/index.html').is_file():
+    if (root / '校色样片/v4/index.html').is_file():
+        sample_link = ' · <a href="校色样片/v4/index.html">局部边界矫正样片（待确认）</a>'
+    elif (root / '校色样片/v3/index.html').is_file():
         sample_link = ' · <a href="校色样片/v3/index.html">连续边界与褶皱样片（待确认）</a>'
     elif (root / '校色样片/v2/index.html').is_file():
         sample_link = ' · <a href="校色样片/v2/index.html">四视图白裙修正版（待确认）</a>'

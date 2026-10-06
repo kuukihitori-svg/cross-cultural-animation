@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""One-shot v2/v3 white-skirt delivery audit; writes only 审阅/交付核验.json.
+"""One-shot v2/v3/v4 white-skirt delivery audit; writes only 审阅/交付核验.json.
 
 Independently checks all 363 PNGs against preserved main and v1 frames. Skirt
 RGB may brighten or lose gold; no old lightness limit or gold-protection claim
@@ -25,6 +25,7 @@ from audit_colour_samples import (
     NEGATIVE_REVIEW_STATUS, PENDING, browser_check, load_labels, load_rgba,
     numeric, ordered_rows, read_json, rooted_path, video_check,
 )
+from render_colour_samples import load_boundary_review
 
 NUMBERS = list(range(1, FRAMES_PER_CLIP + 1))
 WAIST_PAGE_NUMBERS = list(range(1, 12))
@@ -94,15 +95,17 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
             "applied": sample / "应用蒙版" / cid,
             "skirt": sample / "裙子蒙版" / cid,
             "jacket": sample / "上衣保护蒙版" / cid}
-    if revision == 3:
-        dirs["comparison"] = library / "校色样片" / "v2" / "人物透明序列" / cid
+    if revision >= 3:
+        dirs["comparison"] = library / "校色样片" / f"v{revision-1}" / "人物透明序列" / cid
+    if revision == 4:
+        dirs["nonskirt"] = sample / "非裙保护蒙版" / cid
     metas = {key: read_json(dirs[key] / "metadata.json") for key in ("main", "previous", "new")}
-    if revision == 3:
+    if revision >= 3:
         metas["comparison"] = read_json(dirs["comparison"] / "metadata.json")
     meta, base, previous = metas["new"], metas["main"], metas["previous"]
     meta_sha = audit.hash_matches(dirs["new"] / "metadata.json", reviewed.get("metadata_sha256"), f"{cid} metadata")
     base_sha = audit.hash_matches(dirs["main"] / "metadata.json", meta.get("base_metadata_sha256"), f"{cid} main metadata")
-    comparison_dir = dirs["comparison"] if revision == 3 else dirs["main"]
+    comparison_dir = dirs["comparison"] if revision >= 3 else dirs["main"]
     comparison_sha = audit.hash_matches(comparison_dir / "metadata.json", reviewed.get("original_metadata_sha256"), f"{cid} comparison metadata")
     previous_sha = audit.hash_matches(dirs["previous"] / "metadata.json", meta.get("previous_sample_metadata_sha256"), f"{cid} v1 metadata")
     for label, record in (("index", clip), ("review", reviewed), ("source", source), ("waist review", waist), *metas.items()):
@@ -112,10 +115,12 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
     audit.check(meta.get("version") == revision, f"{cid}: sample metadata revision mismatch")
     audit.check(meta.get("status") == PENDING and previous.get("status") == PENDING,
                 f"{cid}: v1/v{revision} must remain pending user confirmation")
-    if revision == 3:
-        audit.check(metas["comparison"].get("version") == 2 and metas["comparison"].get("status") == PENDING,
-                    f"{cid}: comparison must be the pending v2 sample")
-        audit.check(metas["comparison"].get("transform") == base.get("transform"), f"{cid}: v2 comparison transform differs")
+    if revision >= 3:
+        audit.check(metas["comparison"].get("version") == revision-1 and metas["comparison"].get("status") == PENDING,
+                    f"{cid}: comparison must be the pending v{revision-1} sample")
+        audit.check(metas["comparison"].get("transform") == base.get("transform"), f"{cid}: comparison transform differs")
+        audit.check(meta.get("comparison_baseline_metadata_sha256") == comparison_sha,
+                    f"{cid}: comparison baseline metadata hash mismatch")
     audit.check(base.get("status") == "complete", f"{cid}: main export incomplete")
     audit.check(meta.get("base_metadata_sha256") == base_sha, f"{cid}: base metadata hash mismatch")
     audit.check(meta.get("base_export_completed_at") == base.get("completed_at"), f"{cid}: base timestamp mismatch")
@@ -125,17 +130,28 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
     source_video_sha = audit.hash_matches(rooted_path(library, source["original_path"]), source.get("sha256"), f"{cid} preserved source video")
     audit.check(meta.get("reference_sha256") == reference_sha, f"{cid}: reference hash mismatch")
     palette_sha = audit.hash_matches(sample / "参考" / "色彩锚点.json", meta.get("palette_sha256"), f"{cid} palette")
-    expected_mask_code = "tools/skirt_temporal_v3.py" if revision == 3 else "tools/skirt_region_masks.py"
+    expected_mask_code = {2: "tools/skirt_region_masks.py", 3: "tools/skirt_temporal_v3.py", 4: "tools/skirt_boundary_v4.py"}[revision]
     audit.check(meta.get("mask_code_source_project_relative") == expected_mask_code, f"{cid}: unexpected mask-code source")
-    audit.check(meta.get("mask_config_source") == "裙子蒙版配置.json", f"{cid}: unexpected mask configuration")
+    audit.check(meta.get("mask_config_source") == ("局部边界矫正.json" if revision == 4 else "裙子蒙版配置.json"), f"{cid}: unexpected mask configuration")
     code_sha = audit.hash_matches(rooted_path(project, meta["mask_code_source_project_relative"]), meta.get("mask_code_sha256"), f"{cid} mask code")
     config_sha = audit.hash_matches(rooted_path(sample, meta["mask_config_source"]), meta.get("mask_config_sha256"), f"{cid} mask configuration")
     fold_colour_sha = None
-    if revision == 3:
+    if revision >= 3:
         audit.check(meta.get("fold_colour_code_source_project_relative") == "tools/skirt_fold_colour_v3.py",
                     f"{cid}: missing or unexpected fold-colour code source")
         fold_colour_sha = audit.hash_matches(rooted_path(project, meta["fold_colour_code_source_project_relative"]),
                                             meta.get("fold_colour_code_sha256"), f"{cid} fold-colour code")
+    inherited_code_sha = None
+    if revision == 4:
+        audit.check(meta.get("inherited_mask_code_source_project_relative") == "tools/skirt_temporal_v3.py",
+                    f"{cid}: missing or unexpected inherited mask-code source")
+        inherited_code_sha = audit.hash_matches(rooted_path(project, meta["inherited_mask_code_source_project_relative"]),
+                                               meta.get("inherited_mask_code_sha256"), f"{cid} inherited mask code")
+        audit.check(meta.get("nonskirt_protected_rgb_pixel_identical_all_frames") is True,
+                    f"{cid}: non-skirt protection all-frame RGB flag missing")
+        audit.check(meta.get("nonskirt_protection_mask_mode") == "L"
+                    and meta.get("nonskirt_protection_mask_values") == [0, 255],
+                    f"{cid}: non-skirt protection must declare binary L0/255")
     audit.check(set(meta.get("applied_mask_labels", {})) == {str(i) for i in range(10)}, f"{cid}: labels must describe 0–9")
     audit.check(meta.get("alpha_pixel_identical_all_frames") is True, f"{cid}: alpha all-frame flag missing")
     audit.check(abs(numeric(clip.get("duration_sec"), cid) - numeric(source.get("duration_sec"), cid)) <= 1e-9,
@@ -148,18 +164,25 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
         audit.check({p.name for p in directory.glob("*.png")} == names, f"{cid}: missing/extra {key} PNGs")
     rows = {"new": meta["frames"], "main": base["frames"], "previous": previous["frames"],
             "index": clip["frames"], "review": reviewed["frames"], "source": source["frames"]}
-    if revision == 3:
+    if revision >= 3:
         rows["comparison"] = metas["comparison"]["frames"]
     for label, values in rows.items():
         ordered_rows(values, "frame", NUMBERS, f"{cid} {label} frames")
     pages, bindings = page_check(audit, sample, cid, reviewed)
     waist_pages, waist_bindings = waist_page_check(audit, sample, cid, waist)
+    boundary_review = None
+    if revision == 4:
+        boundary_review = load_boundary_review(library, sample, cid,
+                                               audit.digest(sample / "样片索引.json"), revision, audit.digest)
+        if boundary_review is None:
+            raise ValueError(f"{cid}: missing 22-page high-resolution boundary review proof")
     waist_rows = ordered_rows(waist.get("frames"), "frame", NUMBERS, f"{cid} waist frames")
     if "review_pages" in clip:
         audit.check(clip["review_pages"] == pages, f"{cid}: index page bindings differ")
     totals = {key: 0 for key in ("skirt_edit_pixels", "changed_rgb_pixels", "changed_rgb_pixels_at_alpha_zero",
                "non_skirt_changed_pixels", "coat_changed_pixels", "applied_mask_vs_rgb_change_mismatch_pixels",
-               "gold_stripe_source_pixels", "main_gold_pixels_in_skirt", "remaining_gold_pixels_in_skirt")}
+               "gold_stripe_source_pixels", "main_gold_pixels_in_skirt", "remaining_gold_pixels_in_skirt",
+               "nonskirt_protected_changed_pixels", "nonskirt_skirt_eligibility_overlap_pixels")}
     details, pts, label_counts = [], [], np.zeros(10, dtype=np.int64)
     alpha_ok = True
     for i, n in enumerate(NUMBERS):
@@ -177,8 +200,16 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
                   "new": audit.hash_matches(dirs["new"] / name, row.get("sample_rgba_sha256"), context + f" v{revision}"),
                   "applied": audit.digest(dirs["applied"] / name), "skirt": audit.digest(dirs["skirt"] / name),
                   "jacket": audit.hash_matches(dirs["jacket"] / name, row.get("jacket_protection_sha256"), context + " jacket protection")}
-        hashes["comparison"] = (audit.hash_matches(dirs["comparison"] / name, rows["comparison"][i].get("sample_rgba_sha256"), context + " comparison v2")
-                                if revision == 3 else hashes["main"])
+        hashes["comparison"] = (audit.hash_matches(dirs["comparison"] / name, rows["comparison"][i].get("sample_rgba_sha256"), context + f" comparison v{revision-1}")
+                                if revision >= 3 else hashes["main"])
+        if revision == 4:
+            hashes["nonskirt"] = audit.hash_matches(dirs["nonskirt"] / name, row.get("nonskirt_protection_sha256"),
+                                                     context + " non-skirt protection")
+            for role, directory, field in (("skirt", "裙子蒙版", "skirt_mask_sha256"),
+                                            ("jacket", "上衣保护蒙版", "jacket_protection_sha256")):
+                hashes["inherited_" + role] = audit.hash_matches(library / "校色样片" / "v3" / directory / cid / name,
+                                                                 rows["comparison"][i].get(field),
+                                                                 context + " preserved v3 " + role + " baseline mask")
         prev_row, review_row = rows["previous"][i], rows["review"][i]
         audit.check(prev_row.get("sample_rgba_sha256") == hashes["previous"] and prev_row.get("source_rgba_sha256") == hashes["main"],
                     f"{context}: v1 provenance mismatch")
@@ -195,7 +226,12 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
         old, prev, new = (load_rgba(dirs[key] / name) for key in ("main", "previous", "new"))
         skirt, applied = load_skirt(dirs["skirt"] / name), load_labels(dirs["applied"] / name)
         jacket = load_skirt(dirs["jacket"] / name)
+        nonskirt = load_skirt(dirs["nonskirt"] / name) if revision == 4 else np.zeros_like(jacket)
         audit.check(np.all((jacket == 0) | (jacket == 255)), f"{context}: jacket protection must use only L0/255")
+        if revision == 4:
+            audit.check(np.all((nonskirt == 0) | (nonskirt == 255)), f"{context}: non-skirt protection must use only L0/255")
+            audit.check(not np.any((jacket > 0) & (nonskirt == 0) & (prev[..., 3] > 0)),
+                        f"{context}: non-skirt protection omits visible coat protection")
         region = skirt > 0
         identical = np.array_equal(old[..., 3], new[..., 3]) and np.array_equal(prev[..., 3], new[..., 3])
         alpha_ok &= identical
@@ -211,7 +247,16 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
                   "applied_mask_vs_rgb_change_mismatch_pixels": int(np.count_nonzero((applied != 0) != changed)),
                   "gold_stripe_source_pixels": gold_count(prev, region),
                   "main_gold_pixels_in_skirt": gold_count(old, region),
-                  "remaining_gold_pixels_in_skirt": gold_count(new, region)}
+                  "remaining_gold_pixels_in_skirt": gold_count(new, region),
+                  "nonskirt_protected_changed_pixels": int(np.count_nonzero(revised & (nonskirt > 0))),
+                  "nonskirt_skirt_eligibility_overlap_pixels": int(np.count_nonzero(region & (nonskirt > 0)))}
+        if revision == 4:
+            audit.check(counts["nonskirt_protected_changed_pixels"] == 0
+                        and row.get("nonskirt_protected_rgb_pixel_identical") is True
+                        and row.get("nonskirt_protected_changed_pixels") == 0,
+                        f"{context}: protected non-skirt RGB differs from v1 or its recorded count")
+            audit.check(counts["nonskirt_skirt_eligibility_overlap_pixels"] == 0,
+                        f"{context}: non-skirt protection overlaps nonzero skirt eligibility")
         audit.check(counts["non_skirt_changed_pixels"] == 0 and row.get("non_skirt_rgb_pixel_identical") is True,
                     f"{context}: v1 exterior RGB changed")
         audit.check(counts["coat_changed_pixels"] == 0 and row.get("jacket_rgb_pixel_identical") is True,
@@ -232,6 +277,10 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
                         "previous_sample_rgba_sha256": hashes["previous"], "sample_rgba_sha256": hashes["new"],
                         "skirt_mask_sha256": hashes["skirt"], "applied_mask_sha256": hashes["applied"],
                         "jacket_protection_sha256": hashes["jacket"],
+                        **({"nonskirt_protection_sha256": hashes["nonskirt"],
+                            "nonskirt_protected_rgb_pixel_identical": counts["nonskirt_protected_changed_pixels"] == 0,
+                            "inherited_v3_skirt_mask_sha256": hashes["inherited_skirt"],
+                            "inherited_v3_jacket_protection_sha256": hashes["inherited_jacket"]} if revision == 4 else {}),
                         "alpha_sha256": alpha_sha, "alpha_pixel_identical": identical,
                         "non_skirt_rgb_pixel_identical": counts["non_skirt_changed_pixels"] == 0,
                         "jacket_rgb_pixel_identical": counts["coat_changed_pixels"] == 0, **counts})
@@ -246,19 +295,26 @@ def audit_clip(audit: Audit, library: Path, sample: Path, project: Path,
             "source_video_sha256": source_video_sha, "reference_sha256": reference_sha,
             "palette_sha256": palette_sha, "mask_code_sha256": code_sha, "mask_config_sha256": config_sha,
             **({"fold_colour_code_source_project_relative": meta["fold_colour_code_source_project_relative"],
-                "fold_colour_code_sha256": fold_colour_sha} if revision == 3 else {}),
+                "fold_colour_code_sha256": fold_colour_sha} if revision >= 3 else {}),
+            **({"inherited_mask_code_source_project_relative": meta["inherited_mask_code_source_project_relative"],
+                "inherited_mask_code_sha256": inherited_code_sha} if revision == 4 else {}),
             "canvas_size": list(CANVAS), "alpha_pixel_identical_all_frames": alpha_ok,
             "skirt_mask_mode": "L", "jacket_protection_mask_mode": "L", "jacket_protection_mask_values": [0, 255],
             "jacket_rgb_pixel_identical_all_frames": totals["coat_changed_pixels"] == 0,
+            **({"nonskirt_protection_mask_mode": "L", "nonskirt_protection_mask_values": [0, 255],
+                "nonskirt_protected_rgb_pixel_identical_all_frames": totals["nonskirt_protected_changed_pixels"] == 0} if revision == 4 else {}),
             "applied_mask_mode": "P", "applied_mask_label_pixel_counts": label_counts.tolist(),
             "gold_count_rule": GOLD_RULE, "gold_source": "v1 sample RGB inside current saved skirt support",
             "gold_removal_status": "no_detectable_warm_gold" if totals["remaining_gold_pixels_in_skirt"] == 0 else "residual_pixels_recorded",
             **totals, "video_validation": videos, "review_page_count": len(pages), "review_pages": pages,
             "waist_review_frame_count": len(waist_rows), "waist_review_page_count": len(waist_pages),
-            "waist_review_pages": waist_pages, "frames": details}
+            "waist_review_pages": waist_pages,
+            **({"boundary_review": boundary_review, "boundary_review_frame_count": 121,
+                "boundary_review_page_count": 22} if revision == 4 else {}), "frames": details}
 
 
-def manual_check(audit: Audit, sample: Path, paths: list[str], index_sha: str, clips: list[dict]) -> list[dict]:
+def manual_check(audit: Audit, sample: Path, paths: list[str], index_sha: str, clips: list[dict],
+                 revision: int = 2) -> list[dict]:
     found = [rooted_path(sample, p) for p in paths] if paths else sorted((sample / "审阅").glob("人工复核_*.json"))
     by_id, results, ids = {c["id"]: c for c in clips}, [], []
     for path in found:
@@ -289,10 +345,34 @@ def manual_check(audit: Audit, sample: Path, paths: list[str], index_sha: str, c
         for page, expected in zip(waist_pages, expected_waist_pages):
             for field in ("page", "start_frame", "end_frame", "path", "sha256"):
                 audit.check(page.get(field) == expected.get(field), f"{cid}: manual waist page {field} differs")
+        boundary_pages = []
+        if revision == 4:
+            audit.check(data.get("reviewed_boundary_frame_count") == FRAMES_PER_CLIP,
+                        f"{cid}: manual boundary review must cover all 121 unique frames")
+            supplied = data.get("boundary_reviewed_pages")
+            if not isinstance(supplied, list):
+                raise ValueError(f"{cid}: manual boundary_reviewed_pages must be a list of 22 bound pages")
+            expected_boundary = []
+            regions = current.get("boundary_review", {}).get("regions", {})
+            for region in ("upper", "lower"):
+                for expected in regions.get(region, {}).get("pages", []):
+                    expected_boundary.append(dict(expected, region=region))
+            audit.check(len(expected_boundary) == 22 and len(supplied) == 22,
+                        f"{cid}: manual boundary review needs 11 upper and 11 lower pages")
+            for page, expected in zip(supplied, expected_boundary):
+                if not isinstance(page, dict):
+                    raise ValueError(f"{cid}: manual boundary page must be an object")
+                for field in ("region", "page", "start_frame", "end_frame", "path", "sha256"):
+                    audit.check(page.get(field) == expected.get(field),
+                                f"{cid}: manual boundary page {field} differs from current high-resolution proof")
+            boundary_pages = supplied
         results.append({"clip_id": cid, "path": path.relative_to(sample).as_posix(), "sha256": sha,
                         "status": data.get("status"), "reviewed_frame_count": data.get("reviewed_frame_count"),
                         "reviewed_waist_frame_count": data.get("reviewed_waist_frame_count"),
-                        "waist_reviewed_page_count": len(waist_pages), "binding_validation": "checked"})
+                        "waist_reviewed_page_count": len(waist_pages),
+                        **({"reviewed_boundary_frame_count": data.get("reviewed_boundary_frame_count"),
+                            "boundary_reviewed_page_count": len(boundary_pages)} if revision == 4 else {}),
+                        "binding_validation": "checked"})
     audit.check(sorted(ids) == sorted(EXPECTED_IDS), "Require exactly one strict 121-frame manual-review record for each selected clip")
     return results
 
@@ -319,14 +399,14 @@ def main() -> int:
         waist_path = sample / "审阅" / "腰部manifest.json"
         waist_sha, waist = audit.digest(waist_path), read_json(waist_path)
         revision = index.get("version")
-        audit.check(revision in (2, 3) and index.get("status") == PENDING, "Expected version 2 or 3 pending-confirmation index")
-        if revision not in (2, 3):
+        audit.check(revision in (2, 3, 4) and index.get("status") == PENDING, "Expected version 2, 3 or 4 pending-confirmation index")
+        if revision not in (2, 3, 4):
             raise ValueError("Unsupported white-skirt sample revision")
         report["version"] = revision
         audit.check(review.get("sample_index_sha256") == index_sha and review.get("frame_pair_count") == 363, "Review manifest stale or incomplete")
-        if revision == 3:
-            audit.check(review.get("version") == 3 and review.get("pair_order") == "left v2, right v3",
-                        "Expected version 3 whole-frame review: left v2, right v3")
+        if revision >= 3:
+            audit.check(review.get("version") == revision and review.get("pair_order") == f"left v{revision-1}, right v{revision}",
+                        f"Expected version {revision} whole-frame review: left v{revision-1}, right v{revision}")
         clips = ordered_rows(index.get("clips"), "id", list(EXPECTED_IDS), "sample clips")
         reviews = ordered_rows(review.get("clips"), "id", list(EXPECTED_IDS), "review clips")
         audit.check(waist.get("version") == revision and waist.get("pair_order") == f"left v1, right v{revision}"
@@ -355,7 +435,27 @@ def main() -> int:
         for field, expected in (("sample_index_sha256", index_sha), ("review_manifest_sha256", review_sha)):
             audit.check(browser.get(field) == expected, f"Browser verification missing/current {field}")
         audit.check(browser.get("html_sha256", browser.get("index_html_sha256")) == html_sha, "Browser HTML hash stale or missing")
-        report["manual_reviews"] = manual_check(audit, sample, args.manual_review, index_sha, report["clips"])
+        if revision >= 4:
+            browser_clips = ordered_rows(browser.get("clips"), "id", list(EXPECTED_IDS), "browser clips")
+            for item in browser_clips:
+                label = item["id"]
+                audit.check(item.get("high_resolution_boundary_pages") == 22,
+                            f"{label}: browser must decode all 22 high-resolution boundary pages")
+                readout = item.get("video_frame_readout", {})
+                audit.check(isinstance(readout, dict) and readout.get("clip_id") == label,
+                            f"{label}: video frame readout missing clip identity")
+                if not isinstance(readout, dict):
+                    continue
+                audit.check(readout.get("seek_frame") == 13 and readout.get("paused") is True
+                            and abs(numeric(readout.get("seek_time"), label) - .5) <= .0006,
+                            f"{label}: paused 0.5-second video must show frame 13")
+                audit.check(readout.get("playback_updates") is True and readout.get("png_slider_independent") is True
+                            and numeric(readout.get("play_frame"), label) > 13,
+                            f"{label}: video frame display must update without moving the PNG slider")
+                if readout.get("frame_callback_supported") is True:
+                    audit.check(readout.get("update_method") == "requestVideoFrameCallback",
+                                f"{label}: video display did not use supported frame callbacks")
+        report["manual_reviews"] = manual_check(audit, sample, args.manual_review, index_sha, report["clips"], revision)
     except Exception as exc:
         audit.errors.append(f"{type(exc).__name__}: {exc}")
     audit.check_stable()
@@ -365,10 +465,13 @@ def main() -> int:
                          "alpha_pixel_identical_all_frames": total == 363 and all(c.get("alpha_pixel_identical_all_frames") for c in report["clips"]),
                          "non_skirt_changed_pixels": sum(c.get("non_skirt_changed_pixels", 0) for c in report["clips"]),
                          "coat_changed_pixels": sum(c.get("coat_changed_pixels", 0) for c in report["clips"]),
+                         "nonskirt_protected_changed_pixels": sum(c.get("nonskirt_protected_changed_pixels", 0) for c in report["clips"]),
+                         "nonskirt_skirt_eligibility_overlap_pixels": sum(c.get("nonskirt_skirt_eligibility_overlap_pixels", 0) for c in report["clips"]),
                          "remaining_gold_pixels_in_skirt": sum(c.get("remaining_gold_pixels_in_skirt", 0) for c in report["clips"]),
                          "review_page_count": sum(c.get("review_page_count", 0) for c in report["clips"]),
                          "waist_review_frame_count": sum(c.get("waist_review_frame_count", 0) for c in report["clips"]),
                          "waist_review_page_count": sum(c.get("waist_review_page_count", 0) for c in report["clips"]),
+                         "boundary_review_page_count": sum(c.get("boundary_review_page_count", 0) for c in report["clips"]),
                          "checked_file_count": len(audit.files), "error_count": len(audit.errors)}
     report["errors"], report["status"] = audit.errors, "pass" if not audit.errors else "failed"
     output = sample / "审阅" / "交付核验.json"

@@ -10,11 +10,14 @@ def main():
     ap=argparse.ArgumentParser();ap.add_argument('--library',default='丽兹素材库');ap.add_argument('--sample-dir',default='校色样片/v2',help='Directory relative to --library');args=ap.parse_args()
     library=Path(args.library).resolve();sample=(library/args.sample_dir).resolve();prev=library/'校色样片/v1'
     if not sample.is_relative_to(library):raise ValueError('Sample directory must stay under --library')
-    cfg=read(sample/'裙子蒙版配置.json');index=read(sample/'样片索引.json')
+    index=read(sample/'样片索引.json')
     revision=index.get('version')
-    if revision not in (2,3) or index.get('status')!='sample_pending_user_confirmation':raise ValueError('Expected version 2 or 3 pending-confirmation sample index')
+    if revision not in (2,3,4) or index.get('status')!='sample_pending_user_confirmation':raise ValueError('Expected version 2, 3 or 4 pending-confirmation sample index')
+    cfg_path=sample/'裙子蒙版配置.json'
+    if revision==4 and not cfg_path.is_file():cfg_path=library/'校色样片/v3/裙子蒙版配置.json'
+    cfg=read(cfg_path)
     if [c['id'] for c in index['clips']]!=['LZ001','LZ009','LZ014']:raise ValueError('Expected LZ001, LZ009, LZ014 in order')
-    manifest={'version':revision,'pair_order':f'left v1, right v{revision}','frame_pair_count':363,'clips':[]}
+    manifest={'version':revision,'pair_order':f'left v1, right v{revision}','frame_pair_count':363,'view_config_sha256':sha(cfg_path),'clips':[]}
     font=ImageFont.truetype('C:/Windows/Fonts/msyh.ttc',18)
     for c in index['clips']:
         cid=c['id'];meta=read(sample/c['rgba_directory']/'metadata.json');t=meta['transform']

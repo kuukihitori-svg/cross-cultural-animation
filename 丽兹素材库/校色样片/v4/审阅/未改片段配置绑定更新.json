@@ -1,0 +1,36 @@
+{
+  "version": 4,
+  "status": "pass",
+  "updated_at": "2026-10-06T20:04:39+00:00",
+  "reason": "Only LZ009 rear_left_fold geometry was added to the shared configuration container. LZ001/LZ014 clip configuration, common parameters, engine and rendered outputs are unchanged; their metadata is updated only to bind the current container hash.",
+  "previous_config_sha256": "13752a826c32db208e97a0229a621949e0e7332a3da83fbdab56f9ddd3ef2206",
+  "current_config_sha256": "42bf22857958bf377f604e182a2042573f7eb7165fb3421834cf8555b9312840",
+  "clips": [
+    {
+      "id": "LZ001",
+      "clip_config_sha256": "d25066b18fbd472ed97fbc1a71ff4ecb18f532b91e21f0f257328883c39abbdc",
+      "clip_config_identical": true,
+      "unchanged_file_count": 685,
+      "unchanged_inventory_sha256": "3e5cf781e4959f50ac7931bf6626fae67598e1900fe9c1c4b68a65339f519aae",
+      "all_bound_rendered_bytes_identical": true,
+      "previous_metadata_sha256": "c50b4b6538199baa4841e98445c3f0c17d667bfe46043662b7444a3fa48873c7",
+      "current_metadata_sha256": "5169faf593f42e363433d81bc4eef25993cdcf26cceb6e9156e05c7054c9a993",
+      "metadata_changed_fields": [
+        "mask_config_sha256"
+      ]
+    },
+    {
+      "id": "LZ014",
+      "clip_config_sha256": "eb15837168a9e96e1d4277560e944173e80041ec5c6e3bc2ae37a452eee02c5c",
+      "clip_config_identical": true,
+      "unchanged_file_count": 685,
+      "unchanged_inventory_sha256": "3ea9633797dd3715889427977ed36622b49ddb61817abd1629ba5f272dff73ec",
+      "all_bound_rendered_bytes_identical": true,
+      "previous_metadata_sha256": "5010025cacc6e4a0e84a2b31f106aa3be1a0193d08d72ab3252d99158f7f6662",
+      "current_metadata_sha256": "7dc093bae7c531f7889913ed1b49ea115445ed5d1d4f08a414453154b802283d",
+      "metadata_changed_fields": [
+        "mask_config_sha256"
+      ]
+    }
+  ]
+}

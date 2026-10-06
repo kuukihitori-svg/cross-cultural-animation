@@ -1,0 +1,875 @@
+{
+  "clip_id": "LZ014",
+  "reviewed_frame_count": 121,
+  "reviewed_frame_range": [
+    1,
+    121
+  ],
+  "actual_viewed_native_upper_pages": [
+    "upper_001.png",
+    "upper_002.png",
+    "upper_003.png",
+    "upper_004.png",
+    "upper_005.png",
+    "upper_006.png",
+    "upper_007.png",
+    "upper_008.png",
+    "upper_009.png",
+    "upper_010.png",
+    "upper_011.png"
+  ],
+  "actual_viewed_native_lower_pages": [
+    "lower_001.png",
+    "lower_002.png",
+    "lower_003.png",
+    "lower_004.png",
+    "lower_005.png",
+    "lower_006.png",
+    "lower_007.png",
+    "lower_008.png",
+    "lower_009.png",
+    "lower_010.png",
+    "lower_011.png"
+  ],
+  "worst_3_findings": [
+    {
+      "role": "cuff_left",
+      "example_frame": 1,
+      "canvas_bbox": [
+        843,
+        643,
+        874,
+        680
+      ],
+      "source_bbox": [
+        468.644,
+        336.2774,
+        494.5881,
+        367.2429
+      ],
+      "finding": "True purple cuff side and its glove-adjacent dark boundary were whitened."
+    },
+    {
+      "role": "skin_upper_thigh_shadows",
+      "example_frame": 61,
+      "regions": [
+        {
+          "canvas_bbox": [
+            879,
+            864,
+            918,
+            882
+          ],
+          "source_bbox": [
+            498.7726,
+            521.2333,
+            531.4119,
+            536.2976
+          ]
+        },
+        {
+          "canvas_bbox": [
+            957,
+            864,
+            995,
+            884
+          ],
+          "source_bbox": [
+            564.0512,
+            521.2333,
+            595.8536,
+            537.9714
+          ]
+        }
+      ],
+      "finding": "v3 incorrectly whitened true original warm rectangular thigh shadows under front hem; observed by direct v1/v3/v4 closeups. v4 current draft restores them."
+    },
+    {
+      "role": "rear_cloth",
+      "example_frame": 61,
+      "regions": [
+        {
+          "role": "rear_left_inner",
+          "example_frame": 61,
+          "canvas_bbox": [
+            918,
+            916,
+            934,
+            950
+          ],
+          "source_bbox": [
+            531.4119,
+            564.7524,
+            544.8024,
+            593.2071
+          ],
+          "finding": "Brown-purple rear cloth beside inner edge of the brown boot remains ungraded; actual knee and boot stay v1."
+        },
+        {
+          "role": "rear_left_outer",
+          "example_frame": 61,
+          "canvas_bbox": [
+            854,
+            914,
+            872,
+            943
+          ],
+          "source_bbox": [
+            477.85,
+            563.0786,
+            492.9143,
+            587.3488
+          ],
+          "finding": "Rear flip cloth beside outer brown-boot top has a fragmented v3 grade boundary and retained original cool/warm patches."
+        }
+      ],
+      "finding": "Rear inner/outer cloth beside brown boot has original brown/blue holes in v3; v4 current draft grades them."
+    }
+  ],
+  "cuff_islands_current_v3": [
+    {
+      "frame": 1,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 362,
+          "canvas_bbox": [
+            843,
+            643,
+            874,
+            680
+          ],
+          "source_bbox": [
+            468.644,
+            336.2774,
+            494.5881,
+            367.2429
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 2,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 392,
+          "canvas_bbox": [
+            843,
+            643,
+            874,
+            680
+          ],
+          "source_bbox": [
+            468.644,
+            336.2774,
+            494.5881,
+            367.2429
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 3,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 418,
+          "canvas_bbox": [
+            843,
+            643,
+            874,
+            679
+          ],
+          "source_bbox": [
+            468.644,
+            336.2774,
+            494.5881,
+            366.406
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 4,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 414,
+          "canvas_bbox": [
+            844,
+            643,
+            873,
+            675
+          ],
+          "source_bbox": [
+            469.481,
+            336.2774,
+            493.7512,
+            363.0583
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 5,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 387,
+          "canvas_bbox": [
+            845,
+            643,
+            871,
+            672
+          ],
+          "source_bbox": [
+            470.3179,
+            336.2774,
+            492.0774,
+            360.5476
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 6,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 345,
+          "canvas_bbox": [
+            846,
+            643,
+            871,
+            671
+          ],
+          "source_bbox": [
+            471.1548,
+            336.2774,
+            492.0774,
+            359.7107
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 7,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 281,
+          "canvas_bbox": [
+            846,
+            643,
+            868,
+            670
+          ],
+          "source_bbox": [
+            471.1548,
+            336.2774,
+            489.5667,
+            358.8738
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 8,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 208,
+          "canvas_bbox": [
+            846,
+            643,
+            866,
+            669
+          ],
+          "source_bbox": [
+            471.1548,
+            336.2774,
+            487.8929,
+            358.0369
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 9,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 102,
+          "canvas_bbox": [
+            848,
+            643,
+            862,
+            661
+          ],
+          "source_bbox": [
+            472.8286,
+            336.2774,
+            484.5452,
+            351.3417
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 10,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 46,
+          "canvas_bbox": [
+            850,
+            644,
+            859,
+            655
+          ],
+          "source_bbox": [
+            474.5024,
+            337.1143,
+            482.0345,
+            346.3202
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 11,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 11,
+          "canvas_bbox": [
+            851,
+            644,
+            855,
+            652
+          ],
+          "source_bbox": [
+            475.3393,
+            337.1143,
+            478.6869,
+            343.8095
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 90,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 14,
+          "canvas_bbox": [
+            860,
+            645,
+            863,
+            653
+          ],
+          "source_bbox": [
+            482.8714,
+            337.9512,
+            485.3821,
+            344.6464
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 91,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 66,
+          "canvas_bbox": [
+            849,
+            645,
+            866,
+            669
+          ],
+          "source_bbox": [
+            473.6655,
+            337.9512,
+            487.8929,
+            358.0369
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 92,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 154,
+          "canvas_bbox": [
+            845,
+            644,
+            867,
+            674
+          ],
+          "source_bbox": [
+            470.3179,
+            337.1143,
+            488.7298,
+            362.2214
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 93,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 301,
+          "canvas_bbox": [
+            844,
+            644,
+            871,
+            676
+          ],
+          "source_bbox": [
+            469.481,
+            337.1143,
+            492.0774,
+            363.8952
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 105,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 431,
+          "canvas_bbox": [
+            841,
+            643,
+            875,
+            686
+          ],
+          "source_bbox": [
+            466.9702,
+            336.2774,
+            495.425,
+            372.2643
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 106,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 397,
+          "canvas_bbox": [
+            842,
+            643,
+            875,
+            683
+          ],
+          "source_bbox": [
+            467.8071,
+            336.2774,
+            495.425,
+            369.7536
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 107,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 374,
+          "canvas_bbox": [
+            843,
+            643,
+            874,
+            680
+          ],
+          "source_bbox": [
+            468.644,
+            336.2774,
+            494.5881,
+            367.2429
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 108,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 343,
+          "canvas_bbox": [
+            843,
+            643,
+            874,
+            679
+          ],
+          "source_bbox": [
+            468.644,
+            336.2774,
+            494.5881,
+            366.406
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 109,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 319,
+          "canvas_bbox": [
+            844,
+            644,
+            873,
+            676
+          ],
+          "source_bbox": [
+            469.481,
+            337.1143,
+            493.7512,
+            363.8952
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 110,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 301,
+          "canvas_bbox": [
+            844,
+            644,
+            873,
+            676
+          ],
+          "source_bbox": [
+            469.481,
+            337.1143,
+            493.7512,
+            363.8952
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 111,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 303,
+          "canvas_bbox": [
+            844,
+            644,
+            873,
+            676
+          ],
+          "source_bbox": [
+            469.481,
+            337.1143,
+            493.7512,
+            363.8952
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 112,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 287,
+          "canvas_bbox": [
+            844,
+            644,
+            873,
+            676
+          ],
+          "source_bbox": [
+            469.481,
+            337.1143,
+            493.7512,
+            363.8952
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 113,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 292,
+          "canvas_bbox": [
+            844,
+            644,
+            873,
+            676
+          ],
+          "source_bbox": [
+            469.481,
+            337.1143,
+            493.7512,
+            363.8952
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 114,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 287,
+          "canvas_bbox": [
+            844,
+            645,
+            873,
+            676
+          ],
+          "source_bbox": [
+            469.481,
+            337.9512,
+            493.7512,
+            363.8952
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 115,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 302,
+          "canvas_bbox": [
+            844,
+            644,
+            873,
+            676
+          ],
+          "source_bbox": [
+            469.481,
+            337.1143,
+            493.7512,
+            363.8952
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 116,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 297,
+          "canvas_bbox": [
+            844,
+            644,
+            873,
+            676
+          ],
+          "source_bbox": [
+            469.481,
+            337.1143,
+            493.7512,
+            363.8952
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 117,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 312,
+          "canvas_bbox": [
+            844,
+            644,
+            873,
+            676
+          ],
+          "source_bbox": [
+            469.481,
+            337.1143,
+            493.7512,
+            363.8952
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 118,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 313,
+          "canvas_bbox": [
+            843,
+            644,
+            873,
+            678
+          ],
+          "source_bbox": [
+            468.644,
+            337.1143,
+            493.7512,
+            365.569
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 119,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 324,
+          "canvas_bbox": [
+            843,
+            644,
+            874,
+            678
+          ],
+          "source_bbox": [
+            468.644,
+            337.1143,
+            494.5881,
+            365.569
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 120,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 333,
+          "canvas_bbox": [
+            843,
+            644,
+            874,
+            679
+          ],
+          "source_bbox": [
+            468.644,
+            337.1143,
+            494.5881,
+            366.406
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 121,
+      "cuff_false_skirt_islands": [
+        {
+          "pixels": 338,
+          "canvas_bbox": [
+            843,
+            644,
+            874,
+            679
+          ],
+          "source_bbox": [
+            468.644,
+            337.1143,
+            494.5881,
+            366.406
+          ]
+        }
+      ]
+    }
+  ],
+  "correction_roles_draft": "boundary_roles_LZ014_draft.json",
+  "scope": "Read-only diagnosis; only ignored cache images/JSON were added. No delivered PNG, mask, metadata, manifest, old engine or Git modifications.",
+  "current_v4_engine_draft_review": {
+    "frame_count": 11,
+    "rows": [
+      {
+        "frame": 1,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "601882f33142d02d3a06ebc3f8d8f1761c85c2ab743baabadabaa223b18058ca"
+      },
+      {
+        "frame": 30,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "11a263208a9f06ed1d83ab05ba47f3768a884fb815a464b5ac3421093b145f94"
+      },
+      {
+        "frame": 31,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "7941a210a5fa5f6c1346d5430689b6e5cd500b3d91b52d8b6a0ea51adac6bc1b"
+      },
+      {
+        "frame": 45,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "7d05178f784e6f1ac492646547cb8e7b730a3f65bf01cb91a7a207ca2e7e511b"
+      },
+      {
+        "frame": 60,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "41d893463419f871d3a795837fc69a3c8fdabc392be9c2e7e43aaf20a875aeb5"
+      },
+      {
+        "frame": 61,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "da77d572f2a503d24cba37dd19016d6349f6c83e1c5f516000cfd11e4018c827"
+      },
+      {
+        "frame": 90,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "c9059a7834f08eec0e91e4cdef16b8d16b351de018b9ad7f43eec1e24fb65000"
+      },
+      {
+        "frame": 91,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "fccb83ef32e84ba3fd04082ddca62393f7d639f522eaade22f86ae54842852c8"
+      },
+      {
+        "frame": 105,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "f85823100f9dcf63aac2c9e9cfb133e518f374e72b13af58f03d0d68fd4f3eab"
+      },
+      {
+        "frame": 106,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "5fa3cfed260b5e2e99399d3cecccc08c56e049b37a04eca9bf9697307ed698d1"
+      },
+      {
+        "frame": 121,
+        "actual_cuff_closeup_viewed": true,
+        "actual_thigh_boot_rear_cloth_closeup_viewed": true,
+        "alpha_equal_v1": true,
+        "transparent_RGB_equal_v1": true,
+        "draft_rgba_sha256": "1988a6206038f40a577a5e2f4ff55742d13e640dde60185abb1f8c20748ef204"
+      }
+    ],
+    "config_sha256_at_review": "5385406bd472ce30487d8e99734d5b6aaa4ae73888205846c13428e1bdd59b17",
+    "findings": [
+      "Left cuff purple side and glove-adjacent edge restored in the actual tested v4 draft.",
+      "Both true upper-thigh warm shadows restored instead of whitened.",
+      "Rear skirt cloth inner/outer strips beside brown boot now graded; original actual boot shafts and visible knees visually unchanged from v1.",
+      "90/91 actual draft local boundaries appear similar, without the old fragmented hole.",
+      "No further polygon expansion proposed at the shared rear-cloth/boot stroke; a tiny original dark edge remains and needs full-frame review after final interpolation."
+    ],
+    "full_121_v4_visual_review_pending": true
+  }
+}

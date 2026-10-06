@@ -1,5 +1,6 @@
 # Preserve media audit hashes, including the bytes of JSON provenance records.
 丽兹素材库/校色样片/** -text
+丽兹素材库/索引/manifest.json -text
 丽兹素材库/人物透明序列/LZ001/metadata.json -text
 丽兹素材库/人物透明序列/LZ009/metadata.json -text
 丽兹素材库/人物透明序列/LZ014/metadata.json -text
@@ -7,3 +8,6 @@ tools/colour_material_masks*.py -text
 tools/skirt_region_masks.py -text
 tools/skirt_temporal_v3.py -text
 tools/skirt_fold_colour_v3.py -text
+tools/skirt_boundary_v4.py -text
+tools/build_boundary_review.py -text
+tools/preview_colour_samples.cjs -text

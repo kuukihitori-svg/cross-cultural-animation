@@ -1,0 +1,101 @@
+{
+  "version": 4,
+  "scope": "Four already identified local material boundaries; full 363-frame review is separate.",
+  "sample_index_sha256": "6ff389b9a3b79e8b708d664ca3c0a2ffd3f47f313530ad8430ff177d351b77e0",
+  "image": "审阅/修正示例.png",
+  "image_sha256": "8dbc80c853791390146561e55a57af8c104032234e881b79262a7d3c4b579125",
+  "cases": [
+    {
+      "clip_id": "LZ001",
+      "frame": 1,
+      "canvas_crop_xyxy": [
+        995,
+        628,
+        1065,
+        695
+      ],
+      "label": "袖口侧面：恢复原有紫色",
+      "inputs": [
+        {
+          "version": "v3",
+          "path": "校色样片/v3/人物透明序列/LZ001/frame_000001.png",
+          "sha256": "69b65d9056ace1c325df4f0901260b11d01fbdcc7bda0babf5b714e3ae3627e0"
+        },
+        {
+          "version": "v4",
+          "path": "校色样片/v4/人物透明序列/LZ001/frame_000001.png",
+          "sha256": "d5fd88a3919037daf4bf729fa908bffb701402996caf52ebe06383a61636987f"
+        }
+      ]
+    },
+    {
+      "clip_id": "LZ009",
+      "frame": 35,
+      "canvas_crop_xyxy": [
+        842,
+        870,
+        895,
+        991
+      ],
+      "label": "膝与靴筒：保留肤色和深蓝色",
+      "inputs": [
+        {
+          "version": "v3",
+          "path": "校色样片/v3/人物透明序列/LZ009/frame_000035.png",
+          "sha256": "780d2d586b5ec67f1ac7b5fcdd129aebd2b7238ace4de769b98bbe838b81f479"
+        },
+        {
+          "version": "v4",
+          "path": "校色样片/v4/人物透明序列/LZ009/frame_000035.png",
+          "sha256": "f42551c58b88b5907e9621d5224b525fdd0e40815262dda6e4ca549b75cbc6d5"
+        }
+      ]
+    },
+    {
+      "clip_id": "LZ014",
+      "frame": 1,
+      "canvas_crop_xyxy": [
+        842,
+        608,
+        922,
+        702
+      ],
+      "label": "抬手袖口：白裙处理避开衣料",
+      "inputs": [
+        {
+          "version": "v3",
+          "path": "校色样片/v3/人物透明序列/LZ014/frame_000001.png",
+          "sha256": "95ff779546b26515d9febda513d3d331dd85be1216ac1d3cd10c91891200b9e7"
+        },
+        {
+          "version": "v4",
+          "path": "校色样片/v4/人物透明序列/LZ014/frame_000001.png",
+          "sha256": "601882f33142d02d3a06ebc3f8d8f1761c85c2ab743baabadabaa223b18058ca"
+        }
+      ]
+    },
+    {
+      "clip_id": "LZ009",
+      "frame": 92,
+      "canvas_crop_xyxy": [
+        757,
+        868,
+        850,
+        942
+      ],
+      "label": "后裙折边：补盖残留，同时保留褶皱",
+      "inputs": [
+        {
+          "version": "v3",
+          "path": "校色样片/v3/人物透明序列/LZ009/frame_000092.png",
+          "sha256": "29678d973f60c16f935b3a2e443378b40f3af812930c21fb1b32e530040f9948"
+        },
+        {
+          "version": "v4",
+          "path": "校色样片/v4/人物透明序列/LZ009/frame_000092.png",
+          "sha256": "80fb7e14c026de4d087ca5aa4ca17387bf4ace1bf996f34aeaf40691072e7690"
+        }
+      ]
+    }
+  ]
+}

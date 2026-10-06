@@ -30,6 +30,7 @@ async function decodeVideo(locator, time = 0.5) {
       duration: video.duration,
       time: video.currentTime,
       decoded: video.readyState >= 2,
+      paused: video.paused,
     });
     const timer = setTimeout(() => finish({ timeout: true, error: video.error?.message }), 20000);
     const seek = () => {
@@ -128,6 +129,42 @@ async function main() {
       await waitFrame(page, clip.id, 57);
       const comparison = await decodeVideo(card.locator('video'));
       check(comparison.decoded && comparison.width > 0 && comparison.height > 0 && Math.abs(comparison.time - 0.5) < 0.02, clip.id + ' comparison video decode/seek failed: ' + JSON.stringify(comparison));
+      let videoFrameReadout = null;
+      if (data.version >= 4) {
+        const readout = card.locator('.video-frame-readout');
+        check(await readout.count() === 1, clip.id + ' missing video frame readout');
+        check(await readout.getAttribute('aria-live') === 'off', clip.id + ' video frame readout must not announce every playback frame');
+        await page.waitForFunction(id => {
+          const el = document.querySelector('#' + id + ' .video-frame-readout');
+          return el?.dataset.clipId === id && Number(el.dataset.videoFrame) === 13
+            && Math.abs(Number(el.dataset.mediaTime) - 0.5) <= 0.0006;
+        }, clip.id, { timeout: 10000 });
+        check((await readout.textContent()).includes(clip.id) && (await readout.textContent()).includes('#013'), clip.id + ' seek 0.5 readout must show clip ID and frame 13');
+        check(comparison.paused, clip.id + ' comparison seek should remain paused');
+        const initial = await readout.evaluate(el => ({ ...el.dataset }));
+        await card.locator('video').scrollIntoViewIfNeeded();
+        await card.locator('video').evaluate(video => { video.muted = true; return video.play(); });
+        await page.waitForFunction(({ id, callbacks }) => {
+          const el = document.querySelector('#' + id + ' .video-frame-readout');
+          if (!el || Number(el.dataset.videoFrame) <= 13) return false;
+          return el.dataset.frameCallbackSupported !== 'true'
+            || (Number(el.dataset.callbackCount) > callbacks && el.dataset.updateMethod === 'requestVideoFrameCallback');
+        }, { id: clip.id, callbacks: Number(initial.callbackCount) }, { timeout: 10000 });
+        const playing = await readout.evaluate(el => ({ ...el.dataset }));
+        check(await slider.inputValue() === '57', clip.id + ' video playback unexpectedly moved the independent PNG slider');
+        await waitFrame(page, clip.id, 57);
+        await card.locator('video').evaluate(video => video.pause());
+        const restored = await decodeVideo(card.locator('video'), 0.5);
+        await page.waitForFunction(id => {
+          const el = document.querySelector('#' + id + ' .video-frame-readout');
+          return Number(el?.dataset.videoFrame) === 13 && Math.abs(Number(el.dataset.mediaTime) - 0.5) <= 0.0006;
+        }, clip.id, { timeout: 10000 });
+        check(restored.paused && Math.abs(restored.time - 0.5) <= 0.0006, clip.id + ' readout test did not restore paused video at 0.5');
+        videoFrameReadout = { clip_id: clip.id, seek_frame: 13, seek_time: restored.time, paused: restored.paused,
+          play_frame: Number(playing.videoFrame), play_media_time: Number(playing.mediaTime),
+          update_method: playing.updateMethod, frame_callback_supported: playing.frameCallbackSupported === 'true',
+          playback_updates: true, png_slider_independent: true };
+      }
       const alpha = await page.evaluate(async value => {
         const video = document.createElement('video');
         video.preload = 'auto';
@@ -143,6 +180,14 @@ async function main() {
       check(alphaState.decoded && alphaState.width === 1792 && alphaState.height === 1216 && Math.abs(alphaState.time - 0.5) < 0.02, clip.id + ' alpha WebM decode/seek failed: ' + JSON.stringify(alphaState));
       await page.locator('video[data-alpha-test]').evaluate(v => { v.pause(); v.removeAttribute('src'); v.load(); v.remove(); });
       check(await card.locator('.sheets a').count() === 11, clip.id + ' contact-sheet links incomplete');
+      await card.locator('.sheets a').evaluateAll(async links => {
+        for (const link of links) {
+          const im = new Image();
+          im.src = link.href;
+          await im.decode();
+          if (im.naturalWidth !== 1400 || im.naturalHeight !== 1742) throw new Error('Incorrect full contact sheet: ' + link.href);
+        }
+      });
       let waistPages = 0;
       if (data.version >= 2) {
         await card.locator('.waist-sheets summary').click();
@@ -159,7 +204,28 @@ async function main() {
         });
         await card.locator('.waist-sheets summary').click();
       }
-      report.clips.push({ id: clip.id, frame_controls: true, paired_local_zoom: true, large_view: true, contact_sheet_pages: 11, waist_contact_sheet_pages: waistPages, comparison_video: comparison, alpha_video: alphaState });
+      let boundaryPages = 0;
+      if (data.version >= 4) {
+        for (const region of ['upper', 'lower']) {
+          const sheets = card.locator('.boundary-sheets[data-boundary-region="' + region + '"]');
+          check(await sheets.count() === 1, clip.id + ' missing high-resolution ' + region + ' boundary review');
+          await sheets.locator('summary').click();
+          check(await sheets.evaluate(el => el.open), clip.id + ' high-resolution boundary review did not expand');
+          const count = await sheets.locator('a').count();
+          check(count === 11, clip.id + ' incomplete high-resolution ' + region + ' review links');
+          await sheets.locator('a').evaluateAll(async links => {
+            for (const link of links) {
+              const im = new Image();
+              im.src = link.href;
+              await im.decode();
+              if (im.naturalWidth < 1440 || im.naturalHeight < 600) throw new Error('High-resolution boundary image too small: ' + link.href);
+            }
+          });
+          boundaryPages += count;
+          await sheets.locator('summary').click();
+        }
+      }
+      report.clips.push({ id: clip.id, frame_controls: true, paired_local_zoom: true, large_view: true, contact_sheet_pages: 11, waist_contact_sheet_pages: waistPages, high_resolution_boundary_pages: boundaryPages, comparison_video: comparison, video_frame_readout: videoFrameReadout, alpha_video: alphaState });
     }
     await page.locator('#LZ001 .controls').scrollIntoViewIfNeeded();
     await page.screenshot({ path: path.join(target, 'desktop_inspector.png') });
