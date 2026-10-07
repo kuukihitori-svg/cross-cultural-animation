@@ -1,0 +1,173 @@
+{
+  "videos": {
+    "v1": {
+      "file": "v1/earth-to-tokyo-v1.mp4",
+      "sha256": "e766aaf56f9d3d706c0df31a294c46d93db1f01f796ccc83d722df7a4513a54f"
+    },
+    "v2": {
+      "file": "v2/earth-to-tokyo-v2.mp4",
+      "sha256": "6128330f44f006eb9500f129c2093430ae593750e92fce9b47d6db6a945e471d"
+    }
+  },
+  "sampling_method": "Decoded video grayscale, first 2.0 seconds inclusive; resize to 960x540 by INTER_AREA. Match at 30fps using every second v2 frame, also evaluate v2 at native60fps. MAD uses 8-bit gray; near-hold threshold is MAD<0.05. Estimate similarity transform from up to250 tracked Shi-Tomasi corners with pyramidalLK and RANSAC; transform four image corners and center, report displacement scaled to1920x1080.",
+  "metrics": {
+    "v1_30fps": {
+      "fps_sampling": 30,
+      "sample_frames": 61,
+      "pair_count": 60,
+      "near_held_pairs_mad_lt_0_05": 3,
+      "near_held_pair_end_frames": [
+        2,
+        3,
+        4
+      ],
+      "mad_first_15_pairs": [
+        1.20992,
+        0.00246,
+        0.00314,
+        0.00735,
+        2.17552,
+        1.25113,
+        2.29862,
+        1.67665,
+        1.70202,
+        1.31522,
+        3.13619,
+        3.52904,
+        4.9197,
+        3.19234,
+        5.7018
+      ],
+      "mad_min": 0.00246,
+      "mad_max": 19.36832,
+      "largest_successive_mad_ratio": 296.007,
+      "affine_fit_valid_pairs": 60,
+      "estimated_mean_5point_motion_first_15_pairs_output_px": [
+        0.4983,
+        0.0014,
+        0.0012,
+        0.0011,
+        0.7914,
+        0.5008,
+        0.8564,
+        0.6989,
+        0.702,
+        0.7846,
+        1.2801,
+        1.4554,
+        2.0775,
+        1.5116,
+        2.5817
+      ],
+      "estimated_motion_vector_change_median_output_px": 0.79144,
+      "estimated_motion_vector_change_p95_output_px": 2.43829,
+      "estimated_motion_vector_change_max_output_px": 6.99382
+    },
+    "v2_matched_30fps": {
+      "fps_sampling": 30,
+      "sample_frames": 61,
+      "pair_count": 60,
+      "near_held_pairs_mad_lt_0_05": 0,
+      "near_held_pair_end_frames": [],
+      "mad_first_15_pairs": [
+        4.62592,
+        4.79389,
+        5.08363,
+        5.26329,
+        5.54764,
+        5.72339,
+        6.00595,
+        6.17721,
+        6.44873,
+        6.63128,
+        6.89129,
+        7.06313,
+        7.32171,
+        7.4906,
+        7.73866
+      ],
+      "mad_min": 4.62592,
+      "mad_max": 18.72126,
+      "largest_successive_mad_ratio": 1.06,
+      "affine_fit_valid_pairs": 60,
+      "estimated_mean_5point_motion_first_15_pairs_output_px": [
+        2.7124,
+        2.8525,
+        3.0364,
+        3.185,
+        3.3128,
+        3.4855,
+        3.6156,
+        3.8059,
+        3.9644,
+        4.1458,
+        4.3654,
+        4.5058,
+        4.7185,
+        4.8383,
+        5.0506
+      ],
+      "estimated_motion_vector_change_median_output_px": 0.17243,
+      "estimated_motion_vector_change_p95_output_px": 0.22177,
+      "estimated_motion_vector_change_max_output_px": 0.24721
+    },
+    "v2_native_60fps": {
+      "fps_sampling": 60,
+      "sample_frames": 121,
+      "pair_count": 120,
+      "near_held_pairs_mad_lt_0_05": 0,
+      "near_held_pair_end_frames": [],
+      "mad_first_15_pairs": [
+        2.50955,
+        2.53405,
+        2.58731,
+        2.66795,
+        2.77698,
+        2.83056,
+        2.86767,
+        2.97277,
+        3.06428,
+        3.13197,
+        3.16614,
+        3.26388,
+        3.35938,
+        3.43668,
+        3.48683
+      ],
+      "mad_min": 2.50955,
+      "mad_max": 13.36853,
+      "largest_successive_mad_ratio": 1.041,
+      "affine_fit_valid_pairs": 120,
+      "estimated_mean_5point_motion_first_15_pairs_output_px": [
+        1.3538,
+        1.4108,
+        1.4154,
+        1.4605,
+        1.5045,
+        1.5497,
+        1.5835,
+        1.6197,
+        1.662,
+        1.7183,
+        1.738,
+        1.7911,
+        1.8421,
+        1.8771,
+        1.9253
+      ],
+      "estimated_motion_vector_change_median_output_px": 0.04557,
+      "estimated_motion_vector_change_p95_output_px": 0.07439,
+      "estimated_motion_vector_change_max_output_px": 0.08763
+    }
+  },
+  "visual_review": {
+    "contact_sheet": "Reviewed all 10 montage frames: Earth -> Japan -> clouds -> Tokyo progression visible, no unexpected blank border observed.",
+    "poster": "Reviewed enlarged opening Earth: intentional top/bottom limb crop, starfield remains visible at sides."
+  },
+  "limitations": [
+    "Frame-difference metrics depend on deliberate camera speed and enlargement; they are diagnostics, not a universal perceptual smoothness score.",
+    "Affine motion is estimated from compressed images and may include tracking/encoding error.",
+    "Visual inspection used contact sheet and poster; not continuous real-time playback.",
+    "Source remains an AI-generated still-image composite; larger working resolution does not add original geographic detail."
+  ]
+}
