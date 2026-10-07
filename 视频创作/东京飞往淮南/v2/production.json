@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "created_date": "2026-10-08",
+  "user_revision": "日本上空 → 短促模糊转场 → 淮南上空 → 穿云下降到淮南南站 → 再模糊一下到爱琴海",
+  "method": "Unmodified previously generated image plates, original cloud alpha, FFmpeg camera movement and brief whip transitions",
+  "active_source_prompt_set": "../v1/prompts.json",
+  "active_source_references": "../v1/sources.json",
+  "source_plates": [
+    "../v1/assets/01-east-asia.png",
+    "../v1/assets/02-huainan-south.png",
+    "../v1/assets/03-olympic-aegean.png",
+    "../../地球降落东京/v1/assets/04-clouds.png"
+  ],
+  "prior_video": "../../地球降落东京/v2/earth-to-tokyo-v2.mp4",
+  "unused_exploration": "A continuous city panorama was generated before the user's latest clarification, then excluded from the final edit because the user wanted a brief blur transition. No new generated raster is used in this version.",
+  "geography": "Reference-based AI scene composition; street layout and travel geography are artistic approximations."
+}

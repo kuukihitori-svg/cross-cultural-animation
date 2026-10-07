@@ -1,0 +1,61 @@
+{
+  "created_date": "2026-10-08",
+  "method": "AI plate composite with camera motion and brief whip transitions",
+  "standalone": {
+    "file": "tokyo-to-huainan-v2.mp4",
+    "frames": 960,
+    "fps": 60.0,
+    "duration_seconds": 16.0,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "decode_all_frames": "passed",
+    "uniform_timestamps": "passed",
+    "sha256": "71db8495ec8a54ee23a5cd9111031b137bc7144ccd89e7fb46f7a8053ed7b3ff",
+    "bytes": 26001899
+  },
+  "joined": {
+    "file": "full-route-v2.mp4",
+    "frames": 1560,
+    "fps": 60.0,
+    "duration_seconds": 26.0,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "decode_all_frames": "passed",
+    "uniform_timestamps": "passed",
+    "sha256": "c310da6000e8b61bd711dc55c928b97ddaa8da869176f672844434d868eefb11",
+    "bytes": 43505873
+  },
+  "audio": false,
+  "tokyo_join_mean_absolute_rgb_error": 1.953690200617284,
+  "camera_source_bounds": "passed for every source frame without clamping",
+  "japan_lift": "Reverse original Tokyo frames 258 through 599, reaching the Japan overhead shot",
+  "horizontal_camera_motion_seconds": [
+    5.25,
+    6.0
+  ],
+  "high_altitude_clear_pause_seconds": [
+    6.18,
+    7.0
+  ],
+  "cloud_descent_seconds": [
+    7.0,
+    10.25
+  ],
+  "station_clear_seconds": [
+    10.55,
+    12.1
+  ],
+  "station_to_aegean_whip_seconds": [
+    12.2,
+    12.8
+  ],
+  "aegean_clear_after_seconds": 12.94,
+  "direction": "Leftward camera movement: old station shifts right, Aegean enters from left",
+  "cloud_asset": "Unmodified original Earth-to-Tokyo v1 alpha plate; expanding cloud aperture",
+  "no_long_horizontal_travel": true,
+  "geography": "Reference-based artistic approximation, not continuous measured aerial footage"
+}

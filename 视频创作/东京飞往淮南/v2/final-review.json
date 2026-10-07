@@ -1,0 +1,66 @@
+{
+  "created_date": "2026-10-08",
+  "decision": "可交付",
+  "video": "tokyo-to-huainan-v2.mp4",
+  "video_sha256": "71db8495ec8a54ee23a5cd9111031b137bc7144ccd89e7fb46f7a8053ed7b3ff",
+  "scope": {
+    "script_timeline_review": true,
+    "decoded_sample_frame_visual_review": true,
+    "continuous_realtime_playback": false,
+    "independent_full_decode": false,
+    "renderer_full_decode_evidence": "quality-check.json"
+  },
+  "viewed_stills": [
+    "japan-overhead.jpg",
+    "cloud-descent.jpg",
+    "station-arrival.jpg",
+    "poster.jpg",
+    "contact-sheet.jpg"
+  ],
+  "additional_sample_times_seconds": {
+    "japan_to_huainan": [
+      5.0,
+      5.15,
+      5.4,
+      5.62,
+      5.9,
+      6.18,
+      6.3
+    ],
+    "cloud_descent": [
+      7.0,
+      7.5,
+      8.0,
+      8.6,
+      9.0,
+      9.6,
+      10.0,
+      10.25
+    ],
+    "station_to_aegean": [
+      12.2,
+      12.35,
+      12.5,
+      12.7,
+      12.85,
+      13.0
+    ]
+  },
+  "findings": [
+    "日本上空在第一段模糊前清楚可辨，随后短暂横向模糊，6.18 秒已为清晰中国东部上空。",
+    "淮南方向上空先稳定，再于 7–10 秒出现明显扩张云孔；云边向四周离开，站房随下降露出，符合穿云下降的镜头顺序。",
+    "11.5 秒淮南南站主楼、红色站名和站前道路完整清晰。",
+    "12.35 秒新场景已从画面左侧进入，站房向右离开；12.5 秒模糊最强，12.7 秒商场占据主要区域，13 秒恢复清晰。",
+    "爱琴海终景以商场与其后塔楼为主，体育场只在画面右下局部出现；商场主体未裁切。",
+    "所查看成片帧无黑边、空帧或明显边界夹持；没有持续数秒的横向旅行段。"
+  ],
+  "limitations": [
+    "该复核为抽帧与脚本时间线检查，未进行实时播放听感或运动观感审片。",
+    "素材为参考实景的 AI 合成，云中可见短暂叠化，地形与建筑布局不是实测连续航拍。"
+  ],
+  "temporary_evidence": [
+    ".cache/review-whip1.jpg",
+    ".cache/review-cloud.jpg",
+    ".cache/review-whip2.jpg"
+  ]
+}
