@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>地球降落东京 · 视频样片</title>
+  <style>
+    :root{color-scheme:dark;font-family:"Segoe UI","Microsoft YaHei",sans-serif;background:#080d15;color:#ecf1f7}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 50% 0%,#182940 0%,#080d15 62%)}
+    main{width:min(1240px,calc(100% - 56px));margin:0 auto;padding:64px 0 44px}
+    .eyebrow{margin:0 0 14px;color:#9cacbe;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+    header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:26px}
+    h1{margin:0;font-weight:500;letter-spacing:.08em;font-size:clamp(25px,3.2vw,42px)}
+    .route{margin:15px 0 0;color:#a8b6c7;font-size:14px;letter-spacing:.05em;line-height:1.8}
+    .version{color:#8192a7;font-size:12px;letter-spacing:.15em;white-space:nowrap;padding-bottom:6px}
+    .screen{overflow:hidden;border:1px solid #273243;border-radius:12px;background:#000;box-shadow:0 24px 80px #0006}
+    video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#000}
+    .details{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:22px 2px}
+    .specs{margin:0 0 9px;color:#c1cddd;font-size:13px;letter-spacing:.04em;line-height:1.6}
+    .note{margin:0;color:#7f90a5;font-size:12px}
+    .download{display:inline-flex;align-items:center;gap:12px;flex-shrink:0;padding:12px 18px;color:#e4edf8;font-size:13px;text-decoration:none;border:1px solid #3b4d65;border-radius:7px;background:#152235;transition:background .18s,border-color .18s}
+    .download:hover{background:#20344d;border-color:#748eac}
+    .download:focus-visible{outline:2px solid #b1d2fc;outline-offset:4px}
+    .download span{color:#a6c9f3}
+    @media(max-width:600px){main{width:calc(100% - 28px);padding-top:34px}header{margin-bottom:20px}.version{display:none}.details{align-items:flex-start;flex-direction:column;gap:18px}.route{font-size:12px}.screen{border-radius:8px}.specs{font-size:12px}}
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <p class="eyebrow">Earth to Tokyo</p>
+        <h1>地球降落东京</h1>
+        <p class="route">宇宙 → 日本上空 → 穿过云层 → 东京</p>
+      </div>
+      <div class="version">PREVIEW 01</div>
+    </header>
+    <div class="screen">
+      <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="地球降落东京视频样片">
+        <source src="earth-to-tokyo-v1.mp4" type="video/mp4">
+        您的浏览器暂不支持视频播放，请使用下方链接下载视频。
+      </video>
+    </div>
+    <div class="details">
+      <div>
+        <p class="specs">10秒 / 1920×1080 / 30fps / 无字幕</p>
+        <p class="note">AI 关键画面合成样片</p>
+      </div>
+      <a class="download" href="earth-to-tokyo-v1.mp4" download>下载 MP4 <span aria-hidden="true">↓</span></a>
+    </div>
+  </main>
+</body>
+</html>
