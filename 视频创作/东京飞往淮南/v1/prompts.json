@@ -1,0 +1,29 @@
+{
+  "method": "Built-in image_gen referenced generation; FFmpeg animated video composite",
+  "target": "东京末帧起飞 → 移动模糊跨海 → 淮南南站 → 奥体中心和爱琴海附近",
+  "prompts": [
+    {
+      "key": "eastasia",
+      "filename": "01-east-asia.png",
+      "prompt": "Create one cinematic photorealistic high-altitude Earth aerial plate, horizontal 16:9. A very wide natural view of East Asia from the lower stratosphere looking almost straight down, north approximately up. Show eastern China across the LEFT half, the east coast around the Yangtze delta, the Yellow Sea and East China Sea across the middle, Korean peninsula upper middle, and coherent Japanese islands including Honshu on the RIGHT. Tokyo around x=80%, y=43%; Anhui province inland eastern China around x=23%, y=50%. The whole plate must comfortably contain both, with generous overscan margins for a camera sweep from right to left. Almost no outer space and no horizon. Photographic terrain, blue sea, subtle atmospheric blue haze, sparse white cloud streaks, morning sun from upper right, natural warm land and cool blue shadows. It is a beautiful film VFX aerial plate for fast travel Tokyo to Huainan Anhui, not an annotated map. No borders, labels, text, route lines, glowing pins, logos or watermark. Not a diagram. Detailed landscape to every image edge. Single image, no collage."
+    },
+    {
+      "key": "station",
+      "filename": "02-huainan-south.png",
+      "refs": [
+        "C:\\Users\\24985\\.codex\\worktrees\\753b\\跨文化动画\\视频创作\\东京飞往淮南\\v1\\.cache\\references\\huainan-south-station.jpg"
+      ],
+      "prompt": "Create ONE photorealistic cinematic drone frame based on the supplied architectural reference photo of 淮南南站 (HUAINAN SOUTH railway station, Anhui). Reference is the actual building appearance, NOT a generic station. Preserve its recognizable broad silver-white low pyramidal rectangular main roof, four substantial bronze-gold square-corner side masses decorated with repeating ding patterns, central glazed facade, side metal louver wings, elevated drop-off roadway, tracks and platform roofs behind. Preserve the red actual building name 淮南南站 (four characters) as physical roof signage, no caption overlay. Wider horizontal 16:9 composition and slightly higher, wider aerial camera than the reference, with the station in the lower middle at x=50%, y=57%, occupying about 45% of image width, visible surrounding broad road approaches, tracks, green fields and low to mid-rise Chinese city outskirts in background. This is a brief flyover keyframe, so station plus environment should be fully readable. Warm clear morning sun from upper right, refined natural cinematic color, blue atmospheric distance, very high photographic realism, no illustration. Do not add skyscraper forests, extra stations, floating roads, Tokyo landmarks, airports, or a stadium right next to the station. Generous image edges suitable for motion cropping, no border, no graphic text overlay, no watermark. Use the reference as architectural evidence, newly render the scene with a clean natural daytime film look."
+    },
+    {
+      "key": "olympic_mall",
+      "filename": "03-olympic-aegean.png",
+      "refs": [
+        "C:\\Users\\24985\\.codex\\worktrees\\753b\\跨文化动画\\视频创作\\东京飞往淮南\\v1\\.cache\\references\\olympic-aerial.jpg",
+        "C:\\Users\\24985\\.codex\\worktrees\\753b\\跨文化动画\\视频创作\\东京飞往淮南\\v1\\.cache\\references\\aegean-2026.jpg",
+        "C:\\Users\\24985\\.codex\\worktrees\\753b\\跨文化动画\\视频创作\\东京飞往淮南\\v1\\.cache\\references\\peoples-park.jpg"
+      ],
+      "prompt": "Create ONE cinematic photorealistic drone aerial keyframe of the district around Huainan Olympic Sports Center and Huainan Aegean shopping center, Anhui, China. Horizontal 16:9, widescreen, camera from the southeast looking northwest toward the modern Shannan urban district, steeply downward but with a thin distant land skyline at the top. Use the supplied references for real architectural cues: reference1 is the stadium architectural form (a red elongated oval / American-football-like outer shell, broad white ring near base, CENTRAL OPEN TOP with football pitch and stands, subtle ribs), reference2 is the ACTUAL shopping mall facade (low broad rounded-corner beige-silver diamond-pattern wall, curved roofline, glazed ground level, two dark glass rectangular towers BEHIND the shopping podium), reference3 is local landscape / urban scale (green park lake, curving paths, ordered midrise and residential towers, distant LOW green hills). Do not copy reference1's diagram labels; translate the stadium into fully natural realistic aerial photography. Composition: red stadium in lower-right-middle x=63%,y=63%, entire oval visible, width about 27% of frame; mall in upper-left-middle x=33%,y=33%, width about 22%, clearly separate across a broad east-west road. Mall sits north of stadium, with Huaihe Avenue on the western side of the district. Include broad boulevards, training pitches/courts, green park paths and limited lake surface toward the east, sensible urban gaps between buildings. Do NOT combine the train station with this block: it is several kilometers southeast and must not appear in this frame. Do not add invented huge round indoor sports halls, no Shanghai skyline, no mountains taller than low local hills, no coastal sea. Natural warm morning sunlight from upper right, coherent with Tokyo film shot, crisp refined blue shadows, photorealistic architecture. Preserve mall recognizable beige-silver frontage; only small natural building signage if needed, no overlay text, map pins, arrows, labels, borders or watermarks. Generous surroundings for a slow forward aerial camera crop."
+    }
+  ]
+}

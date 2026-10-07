@@ -1,0 +1,44 @@
+{
+  "created_date": "2026-10-08",
+  "method": "AI reference-based keyframe video composite",
+  "standalone": {
+    "file": "tokyo-to-huainan-v1.mp4",
+    "frames": 720,
+    "fps": 60.0,
+    "duration_seconds": 12.0,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "decode_all_frames": "passed",
+    "uniform_timestamps": "passed",
+    "sha256": "49419d7101112e9f5adea00c25c16f5028107a8b355c96069700ff2e7a67294d",
+    "bytes": 16410815
+  },
+  "joined": {
+    "file": "full-route-v1.mp4",
+    "frames": 1320,
+    "fps": 60.0,
+    "duration_seconds": 22.0,
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "decode_all_frames": "passed",
+    "uniform_timestamps": "passed",
+    "sha256": "d18e233f1bd8d73dc057c8598bb47896e72f453794f63c83573a5a72bb0b1f9d",
+    "bytes": 33914701
+  },
+  "audio": false,
+  "tokyo_join_mean_absolute_rgb_error": 1.9524340920781893,
+  "tokyo_join_source_sha256": "6128330f44f006eb9500f129c2093430ae593750e92fce9b47d6db6a945e471d",
+  "departure": "Actual final 216 frames of the previous Tokyo clip in reverse order",
+  "motion_blur": {
+    "method": "Time-varying horizontal Gaussian directional blur during actual camera movement",
+    "max_horizontal_sigma_px": 55,
+    "max_vertical_sigma_px": 3.575,
+    "clear_before_seconds": 2.05,
+    "clear_after_seconds": 9.6
+  },
+  "geography": "Destination buildings reference supplied public photographs; aerial layout and transit terrain are artistic approximations"
+}
