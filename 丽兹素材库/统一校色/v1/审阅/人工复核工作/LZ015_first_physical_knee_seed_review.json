@@ -1,0 +1,46 @@
+{
+  "clip_id": "LZ015",
+  "status": "first_source_two_physical_knee_seeds_actually_inspected_tracking_test_only",
+  "output_approved": false,
+  "source_frame": 1,
+  "original_source_sha256": "1b9e14af926b5b82d81d3cc87d2b390c609563986c483c4f2d9178ad45e0800b",
+  "prompts_sha256": "056d20497e6c1614817dea4f022d74d095c29b9714cddcba9a734ca941ce7960",
+  "seeds": [
+    {
+      "frame": 1,
+      "object_id": 1,
+      "material": "protected_skin",
+      "region": "visible_bare_knee_1",
+      "mask_path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ015\\true_first_knees\\knee_1_frame_000001.png",
+      "original_source_sha256": "1b9e14af926b5b82d81d3cc87d2b390c609563986c483c4f2d9178ad45e0800b",
+      "mask_sha256": "dff6726cf76b40358b893c4473dfdf85edab36ec69081d861e28893b420e97e8"
+    },
+    {
+      "frame": 1,
+      "object_id": 2,
+      "material": "protected_skin",
+      "region": "visible_bare_knee_2",
+      "mask_path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ015\\true_first_knees\\knee_2_frame_000001.png",
+      "original_source_sha256": "1b9e14af926b5b82d81d3cc87d2b390c609563986c483c4f2d9178ad45e0800b",
+      "mask_sha256": "720d2fa8aec6c6afa92351e190003094a13154f9dca2d13a8f0e13c7abcc5842"
+    }
+  ],
+  "actually_viewed_native_source_mask_pairs": [
+    {
+      "path": ".cache\\sam2-local\\prompts\\LZ015\\true_first_knees\\knee_1_inspect.png",
+      "sha256": "862812964ce8c3a38947584cd54e688753de778481e212918515de67948f5033"
+    },
+    {
+      "path": ".cache\\sam2-local\\prompts\\LZ015\\true_first_knees\\knee_2_inspect.png",
+      "sha256": "c1b4bafba135ac69671af204acb55164179df1d56ec4e67509822c79f2477160"
+    }
+  ],
+  "corrections": [
+    "Removed old knee guard dark boot stem continuation below actual knee/boot rim: source left below551, right below550; actual source pair re-viewed afterward."
+  ],
+  "remaining": [
+    "Track original video; inspect every source knee boundary including 49/50/53/85 flipped fabric occlusion.",
+    "Any proposed replacement still needs all final original/new RGBA four-view review."
+  ],
+  "schema_correction": "Prompt object grouping corrected to actual video API; source seed PNG bytes unchanged."
+}

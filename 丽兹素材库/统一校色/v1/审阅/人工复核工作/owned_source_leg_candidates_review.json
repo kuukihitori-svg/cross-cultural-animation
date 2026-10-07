@@ -1,0 +1,420 @@
+{
+  "LZ021": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      31,
+      61,
+      91,
+      121
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ021/001.png",
+        "sha256": "8a83ab74e4c7902485dd797bb648c71e41b7a5e848de57dc406175094caf64eb"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ021/031.png",
+        "sha256": "cf4b2c943d8aa3ddc2488d279c92739f1bbe559f028bbcca32738b092eb5e862"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ021/061.png",
+        "sha256": "7b92197fc04f88a42e17445e9d071605164343f4005054c9e84a81b94bc1d72c"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ021/091.png",
+        "sha256": "529590f5a53900949dfba57b863244b67e1146e1223a5f92eb97e486d3a84004"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ021/121.png",
+        "sha256": "a87cd629eb2514c16848a1031b27b85b9ed3e48df156d0486b94413466ba2d88"
+      }
+    ],
+    "candidate_file_sha256": "ef38646be3672cf7a5cf0b1ee991ed4b18c5f233e8c5b3bd8eb327d907803bb0",
+    "issues": [
+      "转侧、交叉时两腿 ROI 重复选择同一连通体，不能按旧 0/1 对应；61 帧只显示局部，需要可见皮肤 union 与真实靴口。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  },
+  "LZ023": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      31,
+      61,
+      91,
+      121
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ023/001.png",
+        "sha256": "803feb56bc9892b8a48728fe587e935aa5f0d6b226559b699844d8ede670a175"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ023/031.png",
+        "sha256": "afeef1a1d466a14e76b78840af1a6b521c1027d50937cc22c8c186d8448f77a5"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ023/061.png",
+        "sha256": "89bb4bf04fcff6c8967647babcb604bb96a1dd6dc81e9e735120b1eb0e51b213"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ023/091.png",
+        "sha256": "2cb86ba27a268113e5cd8ebe1dffee31d3e62126c5a5093ed1e06a8632f55681"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ023/121.png",
+        "sha256": "4ad09c1de6c793c8db5ccb39b0da1b7c585c390e0194a8a68392b6c85fa1fccd"
+      }
+    ],
+    "candidate_file_sha256": "9fd66f18fdbbf59547eb8847e96c41009dc0d8214141b1a833ff15485019d248",
+    "issues": [
+      "1/31/61 帧两个腿 ROI 选出的暖色连通体重叠；61 帧下界被旧 ROI 截断，需要真实靴口延至约 y495。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  },
+  "LZ027": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      37,
+      73,
+      109,
+      145
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ027/001.png",
+        "sha256": "df382d7adcd16daf6320f383fb7bd4879a88537acf315b26e2f0e81f8b0b1b3b"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ027/037.png",
+        "sha256": "a4b9ac01cc3c297fe9305061f8a3584103b61ff86449d0776b4a37519a629f54"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ027/073.png",
+        "sha256": "42f8086e4c0fb9a97b70c22be609a339123b9a683a0f72036aeed2598561ab02"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ027/109.png",
+        "sha256": "be2fcabedd202aa594351ad65dfdbbcba562b8b26806e2e32d08f900a6dee546"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ027/145.png",
+        "sha256": "7e3d5baf17dad7466cabb860dde92864c94dffc542240ca4d2dcbebf74f80de6"
+      }
+    ],
+    "candidate_file_sha256": "ff0be587e19f46dbd0ba5b565371908216712aaf9c3d229dba4c6e9f22024b01",
+    "issues": [
+      "多数帧膝部上方薄裙布暖色竖褶误接；73/145 帧皮肤候选向 y428 或 y426 上凸，而真实前裙边位于约 y438。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  },
+  "LZ028": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      31,
+      61,
+      91,
+      121
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ028/001.png",
+        "sha256": "347719af48c03a0bc110705324e2ff067583f56bffd2b792d50345953d532ec3"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ028/031.png",
+        "sha256": "1c540fdb5241747c3bd431566a4265ddf8c3ef9c3b49fe4cedb2bb3e9b7c2078"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ028/061.png",
+        "sha256": "656420a9f35e841ee2d83cc6b67a38a8d63b7474b6f4312c8aafa1de30d11f9d"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ028/091.png",
+        "sha256": "1d7e94e4390af556a129be3b25bbe64ed4936de3eb9376fead94a39a8d8c2aa0"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ028/121.png",
+        "sha256": "e6201a6395634ed9beb898873950f5b22d94783d5e2763d469094b9614abdc64"
+      }
+    ],
+    "candidate_file_sha256": "3048c5705e719867a65add0723650d938a919c8a9ef52eeb9652625a92bbc0a8",
+    "issues": [
+      "全部关键帧暖色裙褶会在膝上凸成小岛；侧面肤色边缘与裙阴影需按实际前裙边断开。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  },
+  "LZ029": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      31,
+      61,
+      91,
+      121
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ029/001.png",
+        "sha256": "1d915e8d5e8e5ef5979194c2dac45c6ba6f20dee165bc4e6e566998ca96d6bf8"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ029/031.png",
+        "sha256": "55d3a98a5752b7ca31f76e206286149b9fd56db3564b7ba5d18fa331796589aa"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ029/061.png",
+        "sha256": "577526837c9b53dd8b26ac30ff60004109c8530767466c7761831a79d2cb6728"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ029/091.png",
+        "sha256": "887d87b1821d11be8715341b053e6544a42214ec08f50b457c051fb9b5d3e070"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ029/121.png",
+        "sha256": "ebb7c58fa0893842f9d9df1fe65bbd6ef94a75ff0fdb196651b49dc55616656b"
+      }
+    ],
+    "candidate_file_sha256": "d32a20b761c9376bff4270f129fc1935c10b7dd46cae95c5ce398a0f5c7e0096",
+    "issues": [
+      "候选贴近可见双膝，但须保留深肤色暗线并独立核对抗锯齿和实际靴口，不能仅按色相推通过。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  },
+  "LZ032": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      31,
+      61,
+      91,
+      121
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ032/001.png",
+        "sha256": "5071ff2b0a1811a8660073372504aa623887c9b44895a8137cc4c79f0aad8517"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ032/031.png",
+        "sha256": "5e369cdfc8a67febd46e692a4647827d88205a3ce8c50080aa90e8d44b5cc3d9"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ032/061.png",
+        "sha256": "7452227e5627d9e28ae948dc9cd67356a570dd3c2c0e420296274c72d613838a"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ032/091.png",
+        "sha256": "9877caecdd544a498b6eb26d0d39ae9acf483cb49e6c83b97e9b05f8f8c50a59"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ032/121.png",
+        "sha256": "75bc57b07f08bc9f9a4078342c658e530d0f08a5d2ede56d4dc62eadad31488c"
+      }
+    ],
+    "candidate_file_sha256": "a77977b28c71fe77ac7c81959bfcde5b1fa8dd53de32a3d1f54ade22e773f6c7",
+    "issues": [
+      "91 帧仅一个可见候选，且棕靴高光误连到 y520；真实膝靴分界约 y506。新露出的腿不能由旧 ROI 创造。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  },
+  "LZ033": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      31,
+      61,
+      91,
+      121
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ033/001.png",
+        "sha256": "3de36b92a25b8b21d68b84c664fea45145d447c3b3b1e85f8c93ba44c98222ae"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ033/031.png",
+        "sha256": "148cd343851b56264ad024d9693c0a11f9014c8c12dfd08e8a94512e96840229"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ033/061.png",
+        "sha256": "ae74762db35391cac39d551f13a89a060c3c568565de53fd4d097d107d3dd313"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ033/091.png",
+        "sha256": "1b5cc61e6b13317637abd1b9f2cbe752f2f684bb49f7afc6e0a933f87be2ddc9"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ033/121.png",
+        "sha256": "b79e65809f02346e9202a6d3481f2b8afeaeed484da60cdb56ec15a52132df87"
+      }
+    ],
+    "candidate_file_sha256": "8015f03be7250a4e4a1fca473213413e317ac7cee9da872cc22e842b48e70387",
+    "issues": [
+      "61 帧两膝下部被旧 ROI 截断至 y490，真实皮肤延至约 y504；91/121 帧腿交叉，同一暖色体会重复选择，须以可见 union 为准。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  },
+  "LZ034": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      31,
+      61,
+      91,
+      121
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ034/001.png",
+        "sha256": "5b01664f11a0fe444e257bbcc5119e3445fca7dd7a9f538d00cac8ce0b3036e3"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ034/031.png",
+        "sha256": "2d926b2aecd43fd43074da90121367c681bde7f7a69c179137583606e2a87341"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ034/061.png",
+        "sha256": "cb358682576c0a45836f17d319e19d4c14fcce1164973b805f4d20a1905f650e"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ034/091.png",
+        "sha256": "a6ca7b1f9688a45c8f6e7218c532322f5ac4eeea3ec02bf543d0bd8aeeb2b420"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ034/121.png",
+        "sha256": "566a881cc41346b7209c7276dcf2ec9e3dc1c69298a199de579a987b155ce631"
+      }
+    ],
+    "candidate_file_sha256": "2d890a121a0d9dd352116b82fc48f0e51053f739d494ed9f24c9bfd146b1d138",
+    "issues": [
+      "61 帧两膝下部被 ROI 截断至 y492，而真实皮肤延至约 y504；1 帧转侧的两个候选重叠，31 帧分腿跨度大，必须真实源遮挡拓扑。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  },
+  "LZ037": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      31,
+      61,
+      91,
+      121
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ037/001.png",
+        "sha256": "386a0c84ed73cbba0c636c9642a78426d3d49511d566c6cc3c9aadf10182222b"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ037/031.png",
+        "sha256": "70402de8a3aceedaa922a1654fa13427f93229626c55c8e7a5027791cff2c933"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ037/061.png",
+        "sha256": "d88459d3fdd3a8e571d58c39e71c0205f4ffc3ce627a413269ebb948a64f4ed9"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ037/091.png",
+        "sha256": "8791f99d305bcb38f59ff59cd149179d344a744e04fa70aac50270e4cdce4865"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ037/121.png",
+        "sha256": "36e4884750c33cf89c18c19522edde015793a5e7ccc2b70b4969fcaed615e8b4"
+      }
+    ],
+    "candidate_file_sha256": "fab1bcc0ba41e2b49d0c87aecb38b2ab008bec8fcc48ad685aee95f83f63c704",
+    "issues": [
+      "五帧源可见膝候选大致贴边；真实肤色约 y535–604，旧模板约 y565–618 明显错位；仍须真实前裙线、靴口与抗锯齿检查。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  },
+  "LZ039": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      31,
+      61,
+      91,
+      121
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ039/001.png",
+        "sha256": "a71fd4a4416951715fa9f1ab828eff571f8b661eff65051a3f6eca8a45e935fa"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ039/031.png",
+        "sha256": "8c8149db2f6dde0e178671b41863ad0c01004fba1409f84b79a5fec847a70a62"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ039/061.png",
+        "sha256": "7662e0847ce333749f4add5574334438b901e00ee22a68d6d71620c063ae0fc6"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ039/091.png",
+        "sha256": "d5ec8932a233fd17e71b32b0bebd38393bb282a84207bd95fd8516f1c924781d"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ039/121.png",
+        "sha256": "00b09f200edb8d090fe3bdd71677ef5ff29a3b443ebcc023870dd96bf36e993e"
+      }
+    ],
+    "candidate_file_sha256": "3e4794db211fb5084c1a831433df4275c19ce8739dcbce192498a69f01666613",
+    "issues": [
+      "多个关键帧暖色布料顶部误连上凸；61 帧皮肤被旧下界截断约 y486，真实延至约 y492，31 帧裙褶高凸不能当皮肤。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  },
+  "LZ041": {
+    "status": "source_candidates_reviewed_corrections_required",
+    "fully_reviewed": false,
+    "candidate_frames_viewed": [
+      1,
+      31,
+      61,
+      91,
+      121
+    ],
+    "viewed_pages": [
+      {
+        "path": ".cache/source_leg_candidates/LZ041/001.png",
+        "sha256": "e58bc8653257d871b42bcd625209a33ffaaab7baa2217e32c45b5a4dae21c53f"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ041/031.png",
+        "sha256": "078c419004d548c8d9efd5494d9ec3f30f16d844d5e7459b153e015c59040aa8"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ041/061.png",
+        "sha256": "f265bc10a4a41f8ec63c55b09163551ccc10e93580e48f09d5a4d80eb2512201"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ041/091.png",
+        "sha256": "27764fbf9b4e186904f9724209826b2046aba7ecfd64e505d2c5195454eb056e"
+      },
+      {
+        "path": ".cache/source_leg_candidates/LZ041/121.png",
+        "sha256": "2ec42aa8c23ba4024804225e9012201e5d3b72d5c757495298f5702d88ba03a3"
+      }
+    ],
+    "candidate_file_sha256": "ac98df096fd7adc3aef2530781f6d3b32c684b38903e1ea06a8034e1838f425d",
+    "issues": [
+      "五帧均有暖色前裙上凸误连；61 帧蓝色翻裙属于裙布，红色皮肤候选上凸 y405–423 必须以实际前裙边裁掉；91 帧前裙遮挡为阶梯线，121 帧双腿上凸均需去除。"
+    ],
+    "notes": "仅审阅真实源局部候选，未修改配置，不是新 RGB 或全片通过证据。"
+  }
+}

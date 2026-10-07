@@ -1,0 +1,61 @@
+{
+  "clip_id": "LZ022",
+  "status": "needs_correction",
+  "metadata_sha256": "dbf0a29edcecc1a100771c8130bf77cdac1c9e64f503d2c37122f24a95f7d475",
+  "review_manifest_sha256": "da24550ae41687611410db1bd70bc528efb88196fdfcc17d789f87bee562e560",
+  "viewed_pages": [
+    {
+      "view": "whole",
+      "page": 4,
+      "start_frame": 37,
+      "end_frame": 48,
+      "path": "审阅/全帧/LZ022/whole/page_004.jpg",
+      "sha256": "199160b02eff8ac757096f32363fbba871bcf7416fd1badde81c98c811226d8f",
+      "size": [
+        1758,
+        3253
+      ]
+    },
+    {
+      "view": "whole",
+      "page": 5,
+      "start_frame": 49,
+      "end_frame": 60,
+      "path": "审阅/全帧/LZ022/whole/page_005.jpg",
+      "sha256": "a994df44a4e7f066e0cc51fe3a3c32582cc663c397eeb09b461c88d905f091fd",
+      "size": [
+        1758,
+        3253
+      ]
+    }
+  ],
+  "reviewed_frames": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "findings": [
+    "Actual newest whole pages4/5 viewed after semantic coat domain re-export. Coat silhouette white-hole failure removed, but body-right descending glove/forearm37–56 still whitened by sparse pose masks. Needs true motion anchors or video mask tracking before all-frame review. New review snapshot pending; older source CC vertex interpolation failures retained in source annotations notes."
+  ]
+}

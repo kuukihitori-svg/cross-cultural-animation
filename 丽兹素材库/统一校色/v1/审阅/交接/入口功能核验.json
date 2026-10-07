@@ -1,0 +1,211 @@
+{
+  "status": "passed",
+  "scope": "21 frozen clips first/middle/final PNG loads and review links; desktop/mobile and script errors. Exact video locator test remains pending.",
+  "clip_count": 21,
+  "frame_count": 2445,
+  "probes": [
+    {
+      "id": "LZ001",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ002",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ003",
+      "png_frames": [
+        1,
+        49,
+        97
+      ],
+      "review_links": 36
+    },
+    {
+      "id": "LZ004",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ005",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ006",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ007",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ008",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ009",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ010",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ011",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ012",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ013",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ014",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ015",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ018",
+      "png_frames": [
+        1,
+        49,
+        97
+      ],
+      "review_links": 36
+    },
+    {
+      "id": "LZ019",
+      "png_frames": [
+        1,
+        49,
+        97
+      ],
+      "review_links": 36
+    },
+    {
+      "id": "LZ031",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ035",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    },
+    {
+      "id": "LZ038",
+      "png_frames": [
+        1,
+        49,
+        97
+      ],
+      "review_links": 36
+    },
+    {
+      "id": "LZ042",
+      "png_frames": [
+        1,
+        61,
+        121
+      ],
+      "review_links": 44
+    }
+  ],
+  "browser_errors": [],
+  "mobile_overflow": false,
+  "video_seek_observation": {
+    "currentTime": 1.702,
+    "readout": "LZ001 · 当前视频帧 #041 / 121 · 1.702 秒"
+  },
+  "known_limitation": "Existing full UI test timed out waiting for precise video frame readout; does not change verified PNG/alpha/video PTS artifacts.",
+  "exact_video_locator_test": {
+    "status": "incomplete_timeout",
+    "observed_clip": "LZ003",
+    "failed_check": "expected source frame after paused video seek",
+    "metadata_ready_wait_added": true,
+    "note": "PNG first/middle/final loads passed for all21; 21段已有视频文件级PTS/Alpha strict audit通过。云端复核浏览器帧读数。"
+  }
+}

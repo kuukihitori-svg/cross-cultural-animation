@@ -1,0 +1,115 @@
+{
+  "clip_id": "LZ015",
+  "status": "single_source_skirt_seed_checked_pending_tracking",
+  "fully_reviewed": false,
+  "source_frames_checked": [
+    1
+  ],
+  "source_trace": {
+    "status": "manual_source_skirt_candidate_pending_actual_inspection",
+    "frame": 1,
+    "original_source_sha256": "1b9e14af926b5b82d81d3cc87d2b390c609563986c483c4f2d9178ad45e0800b",
+    "initial_binary_mask_sha256": "d9265eb7d7e6d131922c9f08fc7f043b10f360c4915d342c8be5f2cfa700b544",
+    "actual_rear_cloth_hem": [
+      [
+        125,
+        516
+      ],
+      [
+        138,
+        530
+      ],
+      [
+        151,
+        536
+      ],
+      [
+        160,
+        540
+      ],
+      [
+        171,
+        548
+      ],
+      [
+        185,
+        554
+      ],
+      [
+        195,
+        557
+      ],
+      [
+        205,
+        560
+      ],
+      [
+        230,
+        562
+      ],
+      [
+        237,
+        563
+      ],
+      [
+        246,
+        565
+      ],
+      [
+        254,
+        565
+      ],
+      [
+        263,
+        563
+      ],
+      [
+        274,
+        562
+      ],
+      [
+        294,
+        557
+      ],
+      [
+        307,
+        554
+      ],
+      [
+        316,
+        550
+      ],
+      [
+        326,
+        543
+      ],
+      [
+        335,
+        536
+      ],
+      [
+        341,
+        524
+      ]
+    ],
+    "mask_sha256": "6878e80a5baa584c272d50efcb67d5567f21552890d881ff1615595fe2cb8592",
+    "notes": "Actual observed garment hem and whole rear cloth outer line, visible knees and boot exclusions; only seed source geometry, no GPU or original/delivery RGB modifications."
+  },
+  "prompt_manifest_sha256": "9999d2696b256804fc7d75f8fdfd84b577299cc18707f46c70bf55fb67726319",
+  "viewed_pages": [
+    {
+      "path": ".cache/sam_source_seeds/LZ015/manual_whole_skirt_first/inspection.png",
+      "sha256": "0631ad194bf4f6cbfd82e4a53f728b908964f5902a5e318a38a032e2a3543e92"
+    }
+  ],
+  "issues": [
+    "Earlier dark boot guard ROIs removed actual blue rear cloth, and broad all-visible-cloth height admitted tiny boot shafts outside the true rear hem."
+  ],
+  "corrections": [
+    "Isolated sleeve/glove fragments discarded; physical cap/foot channel and local source boot material cores separate the rear blue skirt; an actual rear-hem polyline bounds the cloth before boot shafts."
+  ],
+  "pending": [
+    "No GPU/model output, final graded RGB or full-clip acceptance.",
+    "Other 24 skirt seed poses retain candidate status; 36 boot-shadow wedge still needs true hem correction."
+  ]
+}

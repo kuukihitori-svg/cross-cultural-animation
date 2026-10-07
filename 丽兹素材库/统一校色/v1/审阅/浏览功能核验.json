@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "generated_at": "2026-10-06T21:15:41.106Z",
+  "library_status": "processing",
+  "clip_count": 3,
+  "test_scope": "Every exported clip: first/middle/final PNG pair; source-timed video seek/readout and PNG locator; lower zoom; review-link counts; ID/empty filters; desktop/mobile screenshots. Pixel audit separately covers all PNG files.",
+  "probes": [
+    {
+      "id": "LZ001",
+      "frame_count": 121,
+      "png_frame_probes": [
+        1,
+        61,
+        121
+      ],
+      "video_readout_frame": 41,
+      "zoom": true,
+      "review_link_count": 44
+    },
+    {
+      "id": "LZ009",
+      "frame_count": 121,
+      "png_frame_probes": [
+        1,
+        61,
+        121
+      ],
+      "video_readout_frame": 41,
+      "zoom": true,
+      "review_link_count": 44
+    },
+    {
+      "id": "LZ014",
+      "frame_count": 121,
+      "png_frame_probes": [
+        1,
+        61,
+        121
+      ],
+      "video_readout_frame": 41,
+      "zoom": true,
+      "review_link_count": 44
+    }
+  ],
+  "browser_errors": [],
+  "mobile_overflow": false
+}
