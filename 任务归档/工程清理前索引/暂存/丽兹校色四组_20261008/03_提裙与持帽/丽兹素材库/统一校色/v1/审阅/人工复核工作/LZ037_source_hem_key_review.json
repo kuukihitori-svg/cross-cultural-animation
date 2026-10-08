@@ -1,0 +1,59 @@
+{
+  "clip_id": "LZ037",
+  "status": "keyframe_corrections_required",
+  "fully_reviewed": false,
+  "config_sha256": "84713d8816dfa8f60be6de2f4c2bd4416bcea57db20f4ef74cc26b69abc24e9f",
+  "viewed_key_frames": [
+    1,
+    31,
+    61,
+    91,
+    121
+  ],
+  "viewed_key_pages": [
+    {
+      "path": ".cache/revision_rgb_pairs/LZ037/84713d8816df/whole_001.jpg",
+      "sha256": "a3a0cbf33e612ed862fc17da18f3f4f250bc435e21119d34f6b355dc80a8baff"
+    },
+    {
+      "path": ".cache/revision_rgb_pairs/LZ037/84713d8816df/whole_031.jpg",
+      "sha256": "4f0213f5da867244cb4ee0b5789ff1f701d2c67804e12ce1ce3915f2d4599966"
+    },
+    {
+      "path": ".cache/revision_rgb_pairs/LZ037/84713d8816df/whole_061.jpg",
+      "sha256": "9c1e5f686168f66614c8f46c20e5801b435b81ba3139874118f5c795db7a6241"
+    },
+    {
+      "path": ".cache/revision_rgb_pairs/LZ037/84713d8816df/whole_091.jpg",
+      "sha256": "60ac292eae793a13dee58a570f8f1034e97f3e3ac307b93b5fc755e779f7daec"
+    },
+    {
+      "path": ".cache/revision_rgb_pairs/LZ037/84713d8816df/whole_121.jpg",
+      "sha256": "8a42171b60d234adc45d9141e3bf4df68e23b1ec7d0538dca1750aa830dc72ec"
+    }
+  ],
+  "issues": [
+    {
+      "frames": [
+        1,
+        31,
+        61,
+        91,
+        121
+      ],
+      "part": "knees_boots_rear_cloth",
+      "finding": "原始基础模板把腿靴/裙后片错位，原/新真实RGB可见裸腿白化及裙侧条带漏白。不能仅补衣摆便判整段通过。"
+    },
+    {
+      "frames": [
+        1,
+        31,
+        61,
+        91,
+        121
+      ],
+      "part": "sleeves_hair_materials",
+      "finding": "源发翼、袖手仍有未覆盖或材料重叠，须补真正源可见材质轮廓。"
+    }
+  ]
+}

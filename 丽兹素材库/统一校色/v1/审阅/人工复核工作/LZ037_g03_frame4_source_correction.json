@@ -1,0 +1,30 @@
+{
+  "clip_id": "LZ037",
+  "candidate_sha256": "cb7959de606a7e444a53408e98df62326706d58511d7a89ac94d6d462ad6d9bb",
+  "status": "actual_source_frame4_lining_review_passed_RGB_pending",
+  "reviewed_at": "2026-10-08T03:18:58.264492+00:00",
+  "viewed_pages": [
+    {
+      "path": "丽兹素材库/.cache/g03_hand/bootedge_source_review_frame4/001.png",
+      "sha256": "136f0bc94ee89f72abc2c539ff3345a47804fb551ca3a8c59e56679ed26aa9e9",
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "actual_viewed_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "source_observation_correction": "Frames 1–3 have a genuine Source background gap and partial alpha fringe. Frame 4 introduces visible opaque blue back lining (e.g. Source550,580 alpha255) missed by old SAM skirt track; it was incorrect to classify all of frame4 as an alpha limitation. Recovered only the real local blue cloth in x520–585/y545–625; alpha and leg/boot boundaries unchanged.",
+  "other_source_bootedge_pages": "Pages2–21 verified byte-identical to previously actually viewed bootedge_source_review_final pages."
+}

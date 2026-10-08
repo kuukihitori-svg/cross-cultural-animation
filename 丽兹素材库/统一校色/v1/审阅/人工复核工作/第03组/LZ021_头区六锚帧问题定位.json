@@ -1,0 +1,508 @@
+{
+  "clip_id": "LZ021",
+  "candidate": "full_native_v2",
+  "status": "actual_anchor_review_found_missing_hair_support",
+  "coordinate_system": "Original Source pixel coordinates, not normalized RGBA; rectangles and points are repair search hints, NOT polygons to fill blindly. Re-evaluate exact natural edges and independent protected material priority.",
+  "actual_anchor_evidence": [
+    {
+      "frame": 1,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\g03_hat_021\\anchor_001.png",
+      "sha256": "644398e7755dbd47068a5557d0336c34799fd584bf6dc499e3661455c9b624c0",
+      "source_sha256": "ba292674e585e419405c95d8f42a852b4c13ddac426a60eac41bd3814e8f3346",
+      "source_crop": [
+        415,
+        124,
+        857,
+        352
+      ],
+      "hair_mask_sha256": "448e19cebd8939449bc43a663823ee60a09f475b2b0eead0413008415a91a677"
+    },
+    {
+      "frame": 31,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\g03_hat_021\\anchor_031.png",
+      "sha256": "22956ee32eb42f8eb5c7b3614df4c78772c54a81ce20ca711599753e6b5319af",
+      "source_sha256": "358ad4e3c5a408aca87bf7be0fd0c58f9800bed624496ebd5a10bf12285441f8",
+      "source_crop": [
+        472,
+        32,
+        799,
+        295
+      ],
+      "hair_mask_sha256": "c3f8a55047da66140b9890a00bbc5d69baf0be28bb463927d5939efaf9ab1ce0"
+    },
+    {
+      "frame": 61,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\g03_hat_021\\anchor_061.png",
+      "sha256": "daae6db977f568fef6f4f7d9b84aa29069bb3bd091b7eb888aa66e1ed11fdf32",
+      "source_sha256": "dd41bb731fff46b2d7484dd952eedd85c1871f6eefa25c59617bddef54b7c792",
+      "source_crop": [
+        488,
+        28,
+        855,
+        291
+      ],
+      "hair_mask_sha256": "7e2fdcc8c4f855bdb4d3bf5fccf3af18672dbaa228d396a50a8f7f9b32df5a99"
+    },
+    {
+      "frame": 76,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\g03_hat_021\\anchor_076.png",
+      "sha256": "46d8b7e7f96183b3f8bcf0555d84d59ecce3041c1cfe292e081e0d195728a643",
+      "source_sha256": "34c408cf7f0fc01c78c51c4996cca08095593eb83232859eb4cfc6598b9d0cac",
+      "source_crop": [
+        484,
+        30,
+        840,
+        292
+      ],
+      "hair_mask_sha256": "bdafa2057c5b03c22ec907aca7f0ae9d70f8b26cd8aeaa656c852651dbc2492e"
+    },
+    {
+      "frame": 91,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\g03_hat_021\\anchor_091.png",
+      "sha256": "451442838d1fb0ed6a88593fd78250e2c678f11762a53cee62b304127ec7b402",
+      "source_sha256": "a3bab51b1d5038785f71d31c195e9d056be3e9ef7743309ea2a471320df1e4cc",
+      "source_crop": [
+        465,
+        41,
+        841,
+        305
+      ],
+      "hair_mask_sha256": "77226391e0f596e00357a13a4a75cbe4ee6b21c982728b3310969b920d55aaf8"
+    },
+    {
+      "frame": 121,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\g03_hat_021\\anchor_121.png",
+      "sha256": "6ec3561d6371fe1a8729ea1d8a095de6e4ea4d05f1d21b533b63154f46d3ac46",
+      "source_sha256": "e51aadfb1f837691351f7fafeb331827f3a96e0331e8a671bee90c287d1fa330",
+      "source_crop": [
+        482,
+        69,
+        764,
+        323
+      ],
+      "hair_mask_sha256": "b21a68133ad6e8a1636f030bc4d1e84d49facbf464f175d4a50051e7fb5fdb15"
+    }
+  ],
+  "findings": [
+    {
+      "frame": 1,
+      "issues": [
+        {
+          "region": "front locks beside bow",
+          "source_rois": [
+            [
+              561,
+              236,
+              587,
+              290
+            ],
+            [
+              620,
+              225,
+              641,
+              284
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              572,
+              260
+            ],
+            [
+              570,
+              273
+            ],
+            [
+              627,
+              249
+            ],
+            [
+              633,
+              272
+            ]
+          ]
+        },
+        {
+          "region": "outer left curl and under-sleeve tips",
+          "source_rois": [
+            [
+              528,
+              280,
+              550,
+              310
+            ],
+            [
+              572,
+              319,
+              595,
+              343
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              536,
+              297
+            ],
+            [
+              588,
+              334
+            ]
+          ]
+        },
+        {
+          "region": "right outside hooked curl and lower blue tips",
+          "source_rois": [
+            [
+              704,
+              259,
+              744,
+              303
+            ],
+            [
+              663,
+              314,
+              690,
+              338
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              732,
+              285
+            ],
+            [
+              733,
+              293
+            ],
+            [
+              676,
+              329
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 31,
+      "issues": [
+        {
+          "region": "left sleeve underside grey-blue hair",
+          "source_rois": [
+            [
+              510,
+              210,
+              569,
+              257
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              532,
+              246
+            ],
+            [
+              558,
+              233
+            ],
+            [
+              558,
+              242
+            ]
+          ]
+        },
+        {
+          "region": "right sleeve inner grey-blue hair and outside hook",
+          "source_rois": [
+            [
+              639,
+              221,
+              673,
+              268
+            ],
+            [
+              695,
+              203,
+              727,
+              254
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              652,
+              244
+            ],
+            [
+              660,
+              250
+            ],
+            [
+              706,
+              232
+            ],
+            [
+              717,
+              241
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "frame": 61,
+      "issues": [
+        {
+          "region": "front lock endpoint and fine detached edge of connected wisps",
+          "source_rois": [
+            [
+              614,
+              136,
+              629,
+              157
+            ],
+            [
+              704,
+              99,
+              744,
+              131
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              620,
+              147
+            ],
+            [
+              718,
+              115
+            ]
+          ],
+          "note": "Most broad lower rear tips are already pink in v2. Inspect thin connected wisps individually; exclude white collar/bow and true loop interiors."
+        }
+      ]
+    },
+    {
+      "frame": 76,
+      "issues": [
+        {
+          "region": "left outward hook, bottom tips and right shoulder forward lock",
+          "source_rois": [
+            [
+              516,
+              146,
+              557,
+              201
+            ],
+            [
+              555,
+              189,
+              584,
+              220
+            ],
+            [
+              702,
+              139,
+              735,
+              176
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              522,
+              166
+            ],
+            [
+              559,
+              209
+            ],
+            [
+              580,
+              210
+            ],
+            [
+              728,
+              160
+            ]
+          ],
+          "note": "Right shoulder lock visibly ends in broad unmarked hook. Distinguish white loop interior from actual hair edge."
+        }
+      ]
+    },
+    {
+      "frame": 91,
+      "issues": [
+        {
+          "region": "front lock along right of face and bow",
+          "source_rois": [
+            [
+              654,
+              140,
+              679,
+              198
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              661,
+              174
+            ],
+            [
+              667,
+              185
+            ]
+          ]
+        },
+        {
+          "region": "outer wisps left and upper-right",
+          "source_rois": [
+            [
+              531,
+              163,
+              551,
+              208
+            ],
+            [
+              557,
+              134,
+              584,
+              158
+            ],
+            [
+              688,
+              145,
+              715,
+              166
+            ],
+            [
+              740,
+              160,
+              782,
+              183
+            ],
+            [
+              764,
+              189,
+              790,
+              207
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              539,
+              179
+            ],
+            [
+              566,
+              146
+            ],
+            [
+              707,
+              156
+            ],
+            [
+              772,
+              167
+            ]
+          ],
+          "note": "Do not fill empty loop interior. Broad rear blue tips mostly covered; only contour wisps still grey."
+        }
+      ]
+    },
+    {
+      "frame": 121,
+      "issues": [
+        {
+          "region": "front lock beside left edge of bow",
+          "source_rois": [
+            [
+              644,
+              191,
+              662,
+              228
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              651,
+              211
+            ],
+            [
+              648,
+              221
+            ]
+          ]
+        },
+        {
+          "region": "left outboard hooked curl and wisps",
+          "source_rois": [
+            [
+              535,
+              226,
+              563,
+              268
+            ],
+            [
+              548,
+              199,
+              576,
+              225
+            ],
+            [
+              579,
+              174,
+              607,
+              199
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              541,
+              241
+            ],
+            [
+              551,
+              213
+            ],
+            [
+              584,
+              187
+            ]
+          ]
+        },
+        {
+          "region": "rear tips below right sleeve and thin outside curl",
+          "source_rois": [
+            [
+              677,
+              263,
+              724,
+              298
+            ],
+            [
+              737,
+              235,
+              750,
+              270
+            ]
+          ],
+          "source_positive_hint_points": [
+            [
+              686,
+              282
+            ],
+            [
+              704,
+              290
+            ],
+            [
+              744,
+              257
+            ]
+          ],
+          "note": "The flat grey left axillary matte around [603,248] is source background and must remain protected; do not expand hair into it. Keep white holes between trailing curls."
+        }
+      ]
+    }
+  ],
+  "reviewer": "group03_hat",
+  "limitations": "All six enlarged native-pixel anchor comparisons actually viewed. No canonical masks or source frames edited. Full121 Sourcehead review still in progress."
+}

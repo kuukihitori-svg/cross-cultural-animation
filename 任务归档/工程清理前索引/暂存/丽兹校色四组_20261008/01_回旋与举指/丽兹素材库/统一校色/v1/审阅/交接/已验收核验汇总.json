@@ -1,0 +1,912 @@
+{
+  "status": "passed",
+  "scope": "selected_reviewed_clips_only",
+  "clip_count": 21,
+  "frame_count": 2445,
+  "clips": [
+    {
+      "id": "LZ001",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ001/metadata.json",
+      "metadata_sha256": "a9c7a3b1dbc9d0b4a809183d85fd5d51bdfadbb506726ce736242e16761cb357",
+      "source_metadata_sha256": "44f14d5d2ab750d3d24d4cb35116a8269ff5dcb162e5d5d567d45ab93ee40ea0",
+      "config_sha256": null,
+      "generation": "reuse_user_confirmed_v4",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 14561988,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ001_校色.webm",
+          "sha256": "60f112fed23d9291d34ce5092dfc2d29f40335f537912fc2a99d12bf12b90a16",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ001_对照.mp4",
+          "sha256": "6150d6fea75fad0841e24f65262c6faebd2fa2db208a3cdd51ca3ba791793218",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ001.json",
+      "manual_review_sha256": "bba23a992dcfac5b96c1cae42cb2a416ca3150b89e254a82339f5ec341dc2031",
+      "review_manifest_path": "审阅/全帧/LZ001/manifest.json",
+      "review_manifest_sha256": "b0f21e6aaf53cf8a370c350bf8d80483fb03411f9189a4cc7e1ac19390b25012",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "approved_v4_review_reused",
+      "original_selected_audit_path": ".cache/核验/selected_LZ001_LZ009_LZ014.json",
+      "original_selected_audit_sha256": "32b6e87aa0912fb09d91943a4ef7c412d924547fa5cf8486b0fe45a5acf8d890"
+    },
+    {
+      "id": "LZ002",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ002/metadata.json",
+      "metadata_sha256": "f69bf83a1cd2d61bd8366982ed462c2e42f547661258bacc67890759306b367b",
+      "source_metadata_sha256": "ae70c181bc068fc8e465ce5e4c883a8bbbff7b53b60aefb55153fcd843dc6529",
+      "config_sha256": "32aef52538aebf6d2a46f456f4a1551f7d089b060642bbbc4c6bcc0c659c29eb",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 11826907,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ002_校色.webm",
+          "sha256": "8e16b012ff4c97a16cdf5a6a2f49e1a50c77c027c89f16a62e02848bb23c94c2",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ002_对照.mp4",
+          "sha256": "a809ebaa95dc22d52fbb4be544b4cb3a01c3ae13b2f5b82d88c3be73a49f8f42",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ002.json",
+      "manual_review_sha256": "f7a57a181b999c7a5ff37e6c5d75a7cbafd0aab9f7aa914c65cdf0fedc0e41f9",
+      "review_manifest_path": "审阅/全帧/LZ002/manifest.json",
+      "review_manifest_sha256": "375e4c67d9491b2359d479310001316f7c190aacc6b985dd8baecd6843ac2eeb",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ002.json",
+      "original_selected_audit_sha256": "673970354c9e60b75fee1a93c3787873b9322f5b9d7264cf31f4d95f46b0075b"
+    },
+    {
+      "id": "LZ003",
+      "status": "passed",
+      "frame_count": 97,
+      "metadata_path": "人物透明序列/LZ003/metadata.json",
+      "metadata_sha256": "4c1a1d8bed564072bd334b801456158c1e599064984f62abd555cb59ce2019a1",
+      "source_metadata_sha256": "357a5d572d1c076a82176d96e594494336fc52d9932cce94dbcd675ef44168e8",
+      "config_sha256": "05b424c705065a02174ba3f7d8c9b4b27a7e30c57a2aa516b0f88e6b0861651b",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 97,
+      "transparent_rgb_identical_frames": 97,
+      "changed_rgb_pixels": 8336741,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ003_校色.webm",
+          "sha256": "c3338c999098c9c3ab9e4326fce8298489fffa6bf2793596d350d7365909be1b",
+          "decoded_frame_count": 97,
+          "max_source_pts_error_sec": 0.00033333333333351867,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ003_对照.mp4",
+          "sha256": "62b642a659d991ed85245192b921327d810a2ba505c8260714de6a0a82b2a86b",
+          "decoded_frame_count": 97,
+          "max_source_pts_error_sec": 0.00033333333333351867
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ003.json",
+      "manual_review_sha256": "c3a7a33959d3f7c959946e59dec269b66405ccbf4a2dc74f674d72083d49d9cd",
+      "review_manifest_path": "审阅/全帧/LZ003/manifest.json",
+      "review_manifest_sha256": "a8da672a22b29b317b1bfd40ff450e9acc798303ef2d5c0130aace84ea33448d",
+      "reviewed_frame_count": 97,
+      "review_page_count": 36,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ003.json",
+      "original_selected_audit_sha256": "777a0f95c0699137305765c28fb86061b97892d7ab48de5fbe323d08593c9efa"
+    },
+    {
+      "id": "LZ004",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ004/metadata.json",
+      "metadata_sha256": "14a3333f4863b11a599bcf35335c68b5f9e83ec147626a90c3022fc8caad72dc",
+      "source_metadata_sha256": "05b2d3ae9eb50caac1413fd7da3a5999b7a47db328537f778aaee00b0e439747",
+      "config_sha256": "1f155d2a70cf250c744f343fba9b0bad1a6d5c90a7ed2c93de758f7dd677dbbb",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 12277791,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ004_校色.webm",
+          "sha256": "75aef8ecb3b3ce95acba650d891bef682d071b4f671acd52219cc765230437ce",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ004_对照.mp4",
+          "sha256": "ddb059dc4301e8fa9767e2d6d5444dcf0f6351fd5de6078124a2503e5a2bd5b7",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ004.json",
+      "manual_review_sha256": "b9063db3d035ba2bfd197326cb014eb549634d42b1afa7671e8ec861ebeb919d",
+      "review_manifest_path": "审阅/全帧/LZ004/manifest.json",
+      "review_manifest_sha256": "d514fe1e8ea1cbdce2810c32b4aef374b49b849a5a01cac6b4e6d59e700cc31a",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ004.json",
+      "original_selected_audit_sha256": "22723174274182f03056a04a30f06b68f11be88c0fc2349a5312ed82ac38eeaa"
+    },
+    {
+      "id": "LZ005",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ005/metadata.json",
+      "metadata_sha256": "db954884365555680b3516472abf87b93f33a458cc21fc180b64151571222953",
+      "source_metadata_sha256": "bcd48a8bceb00f112ba8b75031a5c1fd6caef12eaabcce03e5c3a5330c2c63f5",
+      "config_sha256": "b5c31b51e621cd934346ac010b633407bcf51f6945ab824305aa2993616b475f",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 10240202,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ005_校色.webm",
+          "sha256": "e104527a035e3b27fdb303c7bfd4d621ac057940b8491ec8987c4833c91c120d",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ005_对照.mp4",
+          "sha256": "45bde8f3471500d783400afa463166fb568f403c016762dff385d9e9bf0deb32",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ005.json",
+      "manual_review_sha256": "0a556afde07248e533aa579f0a441ba7814d5a55ca3be2e3ac3d69343c75daa9",
+      "review_manifest_path": "审阅/全帧/LZ005/manifest.json",
+      "review_manifest_sha256": "c97e85e88213a6f065734c9d39ff1f021d3630f8eff920ed420b1088f7420eb7",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ005.json",
+      "original_selected_audit_sha256": "5cf987946ae7dcc2b241cf1f48875a7980201e5f909950da2e9f287fc6d71756"
+    },
+    {
+      "id": "LZ006",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ006/metadata.json",
+      "metadata_sha256": "d3ddee06383cd085e881f397cd6ef671240b49be4fc2e08249edecb3c6c56556",
+      "source_metadata_sha256": "344b02b2f40f78d37e5aceba0b76f7aaed569a88bbe1632f884176903612e1a6",
+      "config_sha256": "edda9889c5cac0b33082b4e010283b894fd91b01fef37d0e2840fd22756d0699",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 11679707,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ006_校色.webm",
+          "sha256": "8c221fc8da57e9fb35facf5edea2ab6b40bb4980f3a5ef841126270b78e39790",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ006_对照.mp4",
+          "sha256": "525ad59af2cedeef4e572e40811e89cabb1cf70389617af985f2d91afcd4e3cc",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ006.json",
+      "manual_review_sha256": "475192e796398af89e0a7673376a0bb726ec17fe032717e6fded6fb0c05e178c",
+      "review_manifest_path": "审阅/全帧/LZ006/manifest.json",
+      "review_manifest_sha256": "56a7dca75bab2bd672ec2da85d5b8a137676f35b320a4436fea2f9b1278bc1f2",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ006.json",
+      "original_selected_audit_sha256": "9851d61969ebb99bc53fb9a7be406daa2700a9420ac3067d7f6b16dc395c881b"
+    },
+    {
+      "id": "LZ007",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ007/metadata.json",
+      "metadata_sha256": "ca83a8ef1d890cb9b7cf7813eb9e0d9899d54d2da9f7fad938b9ac5cc80719a3",
+      "source_metadata_sha256": "3a9987e32cfb38a50ded8e59bacf0b1bad6407acc7d913ffddc4243e2613acf9",
+      "config_sha256": "3e12014cd3dc306086c6e5a579876f90a439d8596da387dd549c28254d94c89e",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 11463688,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ007_校色.webm",
+          "sha256": "7e27da184e20a74d323c151669dd0767d7829d43cfc4a55823170c96c366ae11",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ007_对照.mp4",
+          "sha256": "93c424b89412021e033a55c9b26e3aafbaa2a733b7d0c6d8530e397092e4c864",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ007.json",
+      "manual_review_sha256": "135ec1ace0ec9c1239210a9684bb5acd9aa68a7ff2c778da0814517de9ab62f4",
+      "review_manifest_path": "审阅/全帧/LZ007/manifest.json",
+      "review_manifest_sha256": "465ab01f6373a99834ead9c226306adfda32a46d398ccce72d59a84fb32d265e",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ007.json",
+      "original_selected_audit_sha256": "c6d7a3ba6da8c73c35369833215e51a528c066ad7ffe82ebc6bc3e20f2b2c0eb"
+    },
+    {
+      "id": "LZ008",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ008/metadata.json",
+      "metadata_sha256": "23194ec0024c20750202b1f1aac72a4b1a195de5b0abcd41568a08435029d587",
+      "source_metadata_sha256": "3da05dd0a99ea7ac5399648029a193968e56f686cc5bd9cca61d83a2d383e4ab",
+      "config_sha256": "ed2348f146e6a5459264ed364a06927b1174b14533c54eb766be3772cfedef83",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 11833126,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ008_校色.webm",
+          "sha256": "6b27fe3528451d02b6ffc19bd4a75ec831dff979c286ade9992ef8243e874b79",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ008_对照.mp4",
+          "sha256": "85da473e306afe1a6c008f4e8a253097cb1926409e38d52113b62893d6863cd0",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ008.json",
+      "manual_review_sha256": "437d83c26af5e931571c805dd8f4531a79134d4226f31ac896db493bf26fe4a6",
+      "review_manifest_path": "审阅/全帧/LZ008/manifest.json",
+      "review_manifest_sha256": "770076f8495e1f9ad44a33f8ac54cf6094e8ed8cdec3409efda998063bbb445a",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ031_LZ008.json",
+      "original_selected_audit_sha256": "27f56c6e63ca58e109ab4bac5a359aecd146b801ad1c29297246759c7f1ef4dc"
+    },
+    {
+      "id": "LZ009",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ009/metadata.json",
+      "metadata_sha256": "fa6622fc0e375ef825b6f659cd8d96d1cdbf7726225befc043c1693dd01be17a",
+      "source_metadata_sha256": "6da232eb6cb3d341fc48ab910a841d6dbb7042b141734cc89fec04f1bea01d3e",
+      "config_sha256": null,
+      "generation": "reuse_user_confirmed_v4",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 12615464,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ009_校色.webm",
+          "sha256": "e34c05809ea24758f4c80e64f3dd268de7ab083d0508b0a93218609324992da3",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ009_对照.mp4",
+          "sha256": "cda53c7e0bacfa2e3622d7c1504597d9bd8312266da67da05ddb7573513eba10",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ009.json",
+      "manual_review_sha256": "88279fbcb3641cf967375315b1a9a8fd2d62ab787eb66594797ebbfc9da3bb6b",
+      "review_manifest_path": "审阅/全帧/LZ009/manifest.json",
+      "review_manifest_sha256": "10f4fa578ebb97a9c04280796995ac6a9d057e201bef7635ae29085cbb47eadd",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "approved_v4_review_reused",
+      "original_selected_audit_path": ".cache/核验/selected_LZ001_LZ009_LZ014.json",
+      "original_selected_audit_sha256": "32b6e87aa0912fb09d91943a4ef7c412d924547fa5cf8486b0fe45a5acf8d890"
+    },
+    {
+      "id": "LZ010",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ010/metadata.json",
+      "metadata_sha256": "7040e7f2adb2c72fdde9db04194372ac83209d2dd42493d1cf178fc61766e14b",
+      "source_metadata_sha256": "9eadfc08e591b928b8f1890d2e878b0804c731d961aa3f3d8500fd51415702b7",
+      "config_sha256": "56f9a4bfc98f886d78f979463f41baae809530f0ac4361ef1a26459317da3782",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 10988544,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ010_校色.webm",
+          "sha256": "ef53cd2f50b052a5209d920c0b8f10af59873a36e1cf3ce5b8c9a311fe754da4",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ010_对照.mp4",
+          "sha256": "be66579ce5fc1f652e5a1bbb3c6ab517d5376964cacdf290dae0690ddbef58f5",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ010.json",
+      "manual_review_sha256": "e06d7ebc9b082e0501db2d0712bb9e3ae9e97773afa72ee622221c656a9e5ab1",
+      "review_manifest_path": "审阅/全帧/LZ010/manifest.json",
+      "review_manifest_sha256": "1ac5e2fd96210bd69ba15d2124699beaffe9cff35600aad34190d55bd861e9a3",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ010.json",
+      "original_selected_audit_sha256": "9d8d3e2f8de719986a04f940a045080afd76c709ba13a150b39dd5869c4e5170"
+    },
+    {
+      "id": "LZ011",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ011/metadata.json",
+      "metadata_sha256": "11873d6cffd85eee3fbe0e80ea7b4264cac384350005ddb58a69f12ad2b4cd62",
+      "source_metadata_sha256": "7e19b20a75b770c8c30327ce78a7b269adfd361c000219cc734b6d28b096f72a",
+      "config_sha256": "8ff6fd913c5460f5990177d013f2f39dedb04dbcf711fde70b9868d4c70ab4fc",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 12543474,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ011_校色.webm",
+          "sha256": "8d82d05f3cd50667dc72452e72b30e23b44f28e6a8fb039be4b1bac21e0d9e63",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ011_对照.mp4",
+          "sha256": "55bb83d4a2a70cc4b016673c2032f4fd936221d21b796cbc1f0e2ce36542e817",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ011.json",
+      "manual_review_sha256": "9926e2c6bcd68b259d7ea68c3228fef5d497c12f16282eaa2bcb192bc722b275",
+      "review_manifest_path": "审阅/全帧/LZ011/manifest.json",
+      "review_manifest_sha256": "4484ee00d6d30fee131c58878573bb3f2b1c2f223e003b3888f2be5344a4f002",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ011.json",
+      "original_selected_audit_sha256": "979b6ee168f76ed8d0548347a47e9c8af2ff76477fc710d8a7f1994d0e4a8889"
+    },
+    {
+      "id": "LZ012",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ012/metadata.json",
+      "metadata_sha256": "fdd480788bc24ebf201a5571f5a8d53502e7657d41d90b90495b8961f12a5e91",
+      "source_metadata_sha256": "5509eb6573621bd1974f4f336380188dba868cee33f7e76a385286fa19bf0829",
+      "config_sha256": "ee809455d24c0fb9398f55d27e3771d99ac99b736bfa9300430c52073d312bed",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 12778943,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ012_校色.webm",
+          "sha256": "217d50a852307c0af04431f1706c9d85073b54eeae6725b8446de512c0f98eef",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ012_对照.mp4",
+          "sha256": "72e9ac124b61cc04f996983ad3453d7cd83e46ce8e1b1f00a3cd4b39cb5a1605",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ012.json",
+      "manual_review_sha256": "8620145ba5321dea7d43955c0af46c4438b79ca345ed3937d2c23e1425d84240",
+      "review_manifest_path": "审阅/全帧/LZ012/manifest.json",
+      "review_manifest_sha256": "de20eda130f38f97f2e590bd686c0c8859fe9ca101ca4079a9ef9096308e3467",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ012.json",
+      "original_selected_audit_sha256": "5f6d8b06c6f09a325b7fe4f7c9ea9334d16f133b528b8f6dedd039effacc4d4b"
+    },
+    {
+      "id": "LZ013",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ013/metadata.json",
+      "metadata_sha256": "eea90572efd9f6ae8c2836e0c5db9ae8811a8627becd69c56fa7af7d108981e3",
+      "source_metadata_sha256": "4655b8062c4f840444c8d617205fa874012df6c3b9aea7a04e32e4236b54cd6a",
+      "config_sha256": "4bf4e4afd6ba0e15b9d4f12d629b8f558e68fac9d762f0ad9a7b7668814c3c61",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 12503401,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ013_校色.webm",
+          "sha256": "38e54c830129264db69ba3d92cca0b53a8469cf8aaf15666806abc45c1a48b57",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ013_对照.mp4",
+          "sha256": "c38ecc8c050111ab1388960177f862eccec91751e6c454014af1b969e0d6232b",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ013.json",
+      "manual_review_sha256": "af49cad9a0567cdbc6f62927cbb2112005120ba42a261d765267c4c40186e371",
+      "review_manifest_path": "审阅/全帧/LZ013/manifest.json",
+      "review_manifest_sha256": "53e13cfdf918feb81477cbef2424ee8bfd1e95f058cd6e91b1c029d173d94de6",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ013.json",
+      "original_selected_audit_sha256": "956467901db561ccea05d0ffa418abd440d4727a9a4980f965082a5274c417ea"
+    },
+    {
+      "id": "LZ014",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ014/metadata.json",
+      "metadata_sha256": "b8c06a728abd2ad8c3d3f363a443bd893154ad90ed21f390ae8bb65aed14ab6d",
+      "source_metadata_sha256": "118034a173dc0e3019bb7409685273be07f4c827c266d7452cba5308e1a89b3e",
+      "config_sha256": null,
+      "generation": "reuse_user_confirmed_v4",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 13719544,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ014_校色.webm",
+          "sha256": "9651659740ea7b57ef055a09984442bae0aaec9749f813f90edd1fc48b20d2b8",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ014_对照.mp4",
+          "sha256": "d65440f10b8a2fe04db03807b13917e167f45d8bcbcfebc4136563119bf41169",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ014.json",
+      "manual_review_sha256": "299f467e058088824ac9e1e93e547a5793cd4a57b09ff4f9d5e810052ff3d3ee",
+      "review_manifest_path": "审阅/全帧/LZ014/manifest.json",
+      "review_manifest_sha256": "f136aa9b6951cceb305354e0efcf1da4703fbcfa80efdbcd867b8a0668ab7e81",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "approved_v4_review_reused",
+      "original_selected_audit_path": ".cache/核验/selected_LZ001_LZ009_LZ014.json",
+      "original_selected_audit_sha256": "32b6e87aa0912fb09d91943a4ef7c412d924547fa5cf8486b0fe45a5acf8d890"
+    },
+    {
+      "id": "LZ015",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ015/metadata.json",
+      "metadata_sha256": "808dd6f6a01290fb06d75b02c67bf66f443c2fc6d28f60756ac023f17557126c",
+      "source_metadata_sha256": "845c1c74b02e318240bbc85d713dcefb96e51acdd19a44b3b5a9633c968c5b20",
+      "config_sha256": "229e697c9350a020d780031832e39fe2a4567037e42eaade230fb1c427e75cf6",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 15685328,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ015_校色.webm",
+          "sha256": "2bff5e73b6ffa6e36e2312102185b591c3832a0dce52c2983953cf390709cfd8",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ015_对照.mp4",
+          "sha256": "228b8c0b39f10f7c3a0b9aaa43060012efaef67103cf37aa49b58d4b038f5622",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ015.json",
+      "manual_review_sha256": "978e25b021ba43a369f930f62975b239d7fd637f8e97fcb2c39e8b916dc36a96",
+      "review_manifest_path": "审阅/全帧/LZ015/manifest.json",
+      "review_manifest_sha256": "7c2c10f94bcf80e5037bd596c40e40879178b2f0e08d0e0d845fb11f2cb73880",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ015.json",
+      "original_selected_audit_sha256": "ae10df92a411219c6ec32445915f9000ce00d3db92486d05e5fde4866d8cb351"
+    },
+    {
+      "id": "LZ018",
+      "status": "passed",
+      "frame_count": 97,
+      "metadata_path": "人物透明序列/LZ018/metadata.json",
+      "metadata_sha256": "c931e87c301fb2d37cd88c5938a2cb6ab50e76e345e29cf072124e0b261471b8",
+      "source_metadata_sha256": "823d820ab877262b27ec81bbf43cbfd030552d8a77cdafb1373dbb52ee6a1d62",
+      "config_sha256": "b95e679cf31b8b64db8bdbc2dab6770e8bdd61eb8b64b620c09bfe4137def75f",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 97,
+      "transparent_rgb_identical_frames": 97,
+      "changed_rgb_pixels": 9708131,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ018_校色.webm",
+          "sha256": "545e5bdeec7ba4b701c30ee28edade2e0b6b482418108fcfb26932d60dbdbfc1",
+          "decoded_frame_count": 97,
+          "max_source_pts_error_sec": 0.00033333333333351867,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ018_对照.mp4",
+          "sha256": "74c3c0fba2ca9fecaf63f3b0d886ccac9f86af21408ece2805bf419d37299ac8",
+          "decoded_frame_count": 97,
+          "max_source_pts_error_sec": 0.00033333333333351867
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ018.json",
+      "manual_review_sha256": "749dcfee71e8d81b2a844b1ee647a97bc1923bf448814128d655f229be3cf50a",
+      "review_manifest_path": "审阅/全帧/LZ018/manifest.json",
+      "review_manifest_sha256": "5e7022bc3a7f2c164463d0a1c6066e1ea5b221b8878edc9e05959b5f6019f6a9",
+      "reviewed_frame_count": 97,
+      "review_page_count": 36,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ018.json",
+      "original_selected_audit_sha256": "efdd1bbcf66e17a20eb66788075d2e2d0ac6f05e56127f5161bcb13cd4505c7e"
+    },
+    {
+      "id": "LZ019",
+      "status": "passed",
+      "frame_count": 97,
+      "metadata_path": "人物透明序列/LZ019/metadata.json",
+      "metadata_sha256": "49c932d9ff6412fffca9dbb5ba51cfc8192a596e57204c62653dccf335dfafd7",
+      "source_metadata_sha256": "9c81ae8b54f2ae28e5a768636f8bdf0c91cfcaa503c6a39bb890e2d161620c65",
+      "config_sha256": "860793f256e29a94d53d03184360c2614fa6185e0628a1666670d0cc0f6e6502",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 97,
+      "transparent_rgb_identical_frames": 97,
+      "changed_rgb_pixels": 8871550,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ019_校色.webm",
+          "sha256": "68de6823c23a3ca1aa672846de8086944cbbf6b7b77f7589b0865bfc1d4b70d2",
+          "decoded_frame_count": 97,
+          "max_source_pts_error_sec": 0.00033333333333351867,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ019_对照.mp4",
+          "sha256": "39957733d0df976a2feef671cc69efca275652482948974ef3c45bf240c37a55",
+          "decoded_frame_count": 97,
+          "max_source_pts_error_sec": 0.00033333333333351867
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ019.json",
+      "manual_review_sha256": "f3668fe7ea49b04f726d3cd59b1ea304f652959904d73f0ba8a095c632761129",
+      "review_manifest_path": "审阅/全帧/LZ019/manifest.json",
+      "review_manifest_sha256": "d835d2e4bc942b1ac341164d995ffee00d64d6d3c7811dc250ce61c31eb2eea7",
+      "reviewed_frame_count": 97,
+      "review_page_count": 36,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ019.json",
+      "original_selected_audit_sha256": "3e71a0c1d6de9a87856d763b9d6354191590b06bdee69e8590b61d1d35978241"
+    },
+    {
+      "id": "LZ031",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ031/metadata.json",
+      "metadata_sha256": "5d6b5c9bfa23833ad2760669ce4177a0e2954e7331777acc12e4e16bb87765d7",
+      "source_metadata_sha256": "8973aec525da75251701650d998a8f8991766545e2cce235fef92dcd80a8c553",
+      "config_sha256": "1bdb390205af0d6b223c0b7d46f067443afa9b9413fb8524636b47046a4f118c",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 11973596,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ031_校色.webm",
+          "sha256": "c8725c656ee19c89538b3892447e2c896e9c683f6fa82fc01772172c2d5bddb5",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ031_对照.mp4",
+          "sha256": "8ed8fdeef2040c24acbbff68e2156aa76742e50e2237c74c53574b7f55d4fafe",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ031.json",
+      "manual_review_sha256": "7ca0e4785948bcea1e91b801562147ed13cb6c36c3eee8b9ec6ccf0e3d47977a",
+      "review_manifest_path": "审阅/全帧/LZ031/manifest.json",
+      "review_manifest_sha256": "2c8e8c097d53c9e9ecf835e959e50ef8452fb201bf9076981a08c10d258a7050",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ031_LZ008.json",
+      "original_selected_audit_sha256": "27f56c6e63ca58e109ab4bac5a359aecd146b801ad1c29297246759c7f1ef4dc"
+    },
+    {
+      "id": "LZ035",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ035/metadata.json",
+      "metadata_sha256": "c120db3e84a821c175f00d065b9d5022911e3ab869c247de529c44c485578972",
+      "source_metadata_sha256": "9303ee98efe387b43e7ed3899d0cd84d46b0db756f36726e9df40937f7bbe57f",
+      "config_sha256": "33a9315a55beadeaeba0c776a265a82ca550721cbd7c053905e48c7a6bd2fd8e",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 12251716,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ035_校色.webm",
+          "sha256": "465dea93cd13f6cf0347dff2ded289ca33c75f6cac663ee3e0d03551e52d5360",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ035_对照.mp4",
+          "sha256": "bd27c62e0fc5a5b1b677889edd626357285c35fbc908dbacacca07200a3eb3d6",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ035.json",
+      "manual_review_sha256": "e5656f681f995d7ca0db64545aeddf6f10c37a9208b0cb026ef32291b7075099",
+      "review_manifest_path": "审阅/全帧/LZ035/manifest.json",
+      "review_manifest_sha256": "543d2949f943878aa61e03a731258182690ee34cb67bbd1baa142b82a8f745a2",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ035.json",
+      "original_selected_audit_sha256": "45d8aa25c851ce17a589c0c02a1af764ba7b473b7da8fa29a0d63695f46ec2a4"
+    },
+    {
+      "id": "LZ038",
+      "status": "passed",
+      "frame_count": 97,
+      "metadata_path": "人物透明序列/LZ038/metadata.json",
+      "metadata_sha256": "0b73c9ee4f775060f221c71c23d7ec772572e556aef577e9f24f87103a4cd9ff",
+      "source_metadata_sha256": "95715dd4a9765d9074319d6de1b1cc2e910f6e625ae6d62300d956e15d389aea",
+      "config_sha256": "6716bf3dd33b7a5e421be8693d9f02b53a7eceac23fc29b8848c0448c01a196c",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 97,
+      "transparent_rgb_identical_frames": 97,
+      "changed_rgb_pixels": 8757947,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ038_校色.webm",
+          "sha256": "a3594d50bc83a9b5624c9bfc974e85f262c29b982c5f72dfb9f9e713c1e3fd86",
+          "decoded_frame_count": 97,
+          "max_source_pts_error_sec": 0.00033333333333351867,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ038_对照.mp4",
+          "sha256": "d5c9a1fa2f78ccc0ecad1b61666918eec5d77932e0f9a6f4ffe481be123f9e39",
+          "decoded_frame_count": 97,
+          "max_source_pts_error_sec": 0.00033333333333351867
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ038.json",
+      "manual_review_sha256": "9eae165b7ef68cebaa267a65c5f2077c1e11fdf95a7ed580dc0472c3c250179a",
+      "review_manifest_path": "审阅/全帧/LZ038/manifest.json",
+      "review_manifest_sha256": "180e79fda5e74fa4150c5c781b1e84893df742c42012477ddd840ceab4f1a4cf",
+      "reviewed_frame_count": 97,
+      "review_page_count": 36,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ038.json",
+      "original_selected_audit_sha256": "5300d5966b69a7a62021bb9d36e0d0982fb89f324227135d07c750ab7fd112dd"
+    },
+    {
+      "id": "LZ042",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ042/metadata.json",
+      "metadata_sha256": "e2dfd3b549a7b0ca66ed8f6d8bf64d0d03961050c84ae4b90c741940e2da62ce",
+      "source_metadata_sha256": "63a3fc3693635da43e27928f84608c489083007fefb6b11a1bfc9937426ec605",
+      "config_sha256": "8ab87f9f33d4ba0bdc0b6e21ead5b83c2795196e56e97e6d0d850866e474e07b",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 11018821,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ042_校色.webm",
+          "sha256": "74992bbcc0d0ce21bda718f9a655bb458393fd57dcba9e39b3174cbc852b3433",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ042_对照.mp4",
+          "sha256": "43d9bb687107c75768f3a42f08144e881fc0d0328578e111f392f947974f0267",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ042.json",
+      "manual_review_sha256": "2e8f78ec3b0dbcb77b7d81169400c02b433cb6b0415245778b658a1331a70e79",
+      "review_manifest_path": "审阅/全帧/LZ042/manifest.json",
+      "review_manifest_sha256": "3e8285c7197241d3498d73501c57afe4285200ade2686df8a5cddba914887fb8",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review",
+      "original_selected_audit_path": ".cache/核验/selected_LZ042.json",
+      "original_selected_audit_sha256": "9309d94aecc0baba11d48e5189fe505eeb0b272f2b8e5f3a6630a9777fe65948"
+    }
+  ],
+  "note": "收拢此前独立像素/透明层/视频时序/人工全帧复核已通过的结果，不是44段全库验收。"
+}

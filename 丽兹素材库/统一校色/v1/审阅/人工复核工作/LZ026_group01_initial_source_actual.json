@@ -1,0 +1,73 @@
+{
+  "clip_id": "LZ026",
+  "status": "source_prompt_geometry_only_not_grading_review",
+  "actually_viewed_original_frames": [
+    1,
+    12,
+    24,
+    36,
+    48,
+    60,
+    73,
+    84,
+    97
+  ],
+  "actually_viewed_native_lower_coordinate_crops": [
+    {
+      "frame": 1,
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_initial\\lower_coords_001.png",
+      "sha256": "dc658e7565c62d3a13a429fdca7b41caade08215b80ab2caf8a36fe15a13c591"
+    },
+    {
+      "frame": 12,
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_initial\\lower_coords_012.png",
+      "sha256": "1972765804a3d70222fadec38e4f6e991f7bf8c3bfaeedf05ed34266e3537fb2"
+    },
+    {
+      "frame": 24,
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_initial\\lower_coords_024.png",
+      "sha256": "b37dc8579e5ad217bf9c11fed5d74afeea4c7321ef3632592a19e4f0c686bc3f"
+    },
+    {
+      "frame": 36,
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_initial\\lower_coords_036.png",
+      "sha256": "a50c0327cb2b3f9c718de5007892fb3767511ab8888c993d6085486d5df87bef"
+    },
+    {
+      "frame": 48,
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_initial\\lower_coords_048.png",
+      "sha256": "ee44b1aaa94c99d7c764229999e16e7963aa41d42f93d76c2bc9a5fb64d6013d"
+    },
+    {
+      "frame": 60,
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_initial\\lower_coords_060.png",
+      "sha256": "2042a228cad72c24c5c7ef30f99dbf86a5c756306e7e37ed46cfea0a09d2bb87"
+    },
+    {
+      "frame": 73,
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_initial\\lower_coords_073.png",
+      "sha256": "add285c87a7b64e13e5ff74754416ce6a4f2733b116098a0498b6761345427db"
+    },
+    {
+      "frame": 84,
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_initial\\lower_coords_084.png",
+      "sha256": "7c38c063fd4aa5d745ce4e26ed976323647b0d9faa9d59d907b73429aee8320d"
+    },
+    {
+      "frame": 97,
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_initial\\lower_coords_097.png",
+      "sha256": "8d3406f65ed88d7622e6e57e30443b6278b6d52ae8bf2cd43d5d043082a3d5ac"
+    }
+  ],
+  "findings": [
+    "原片紫发白裙，白裙偏粉紫，后裙蓝紫。",
+    "粗插值提示有背景发点、衣料袖口点、后裙蓝靴点，已逐源图改实际点与boxes。",
+    "真棕靴/蓝靴跟随腿交叉换屏幕侧，不能按左右半幅分配。",
+    "手套/指于转身后藏后，后段不能保留粗插值手实例。"
+  ],
+  "current_specs_sha256": "00eb66d8a64b23201dc6a1f56d723512cb12777b784dbe5aea34192317e366ed",
+  "unresolved_issues": [
+    "SAM种子尚未生成/逐一核验",
+    "全部97源帧与最终RGB尚未完整复查"
+  ]
+}

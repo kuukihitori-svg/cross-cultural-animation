@@ -1,0 +1,46 @@
+{
+  "status": "rejected_front_fold_inner_intrusion",
+  "actually_viewed_native": [
+    {
+      "frame": 1,
+      "path": "丽兹素材库\\.cache\\group01_root039\\rejected_cold_inner_v5\\001_lower.png",
+      "sha256": "09adbf154cf52e716b66ef67525ae17bbff2bbbb70d5d0c758fe24d78b83f54f"
+    },
+    {
+      "frame": 33,
+      "path": "丽兹素材库\\.cache\\group01_root039\\rejected_cold_inner_v5\\033_lower.png",
+      "sha256": "bb72d54d473e66e2d83cd8eb163a514035433014ccc3bc703389089f7a0ee192"
+    },
+    {
+      "frame": 44,
+      "path": "丽兹素材库\\.cache\\group01_root039\\rejected_cold_inner_v5\\044_lower.png",
+      "sha256": "e37604447c17887e0e86cab990c4d17149250e55e754e6a3eb3cc6e5a4314715"
+    },
+    {
+      "frame": 49,
+      "path": "丽兹素材库\\.cache\\group01_root039\\rejected_cold_inner_v5\\049_lower.png",
+      "sha256": "aeed737a44aed11977d5d3fa013495bc282091aae54c079bfcc30636e66036de"
+    },
+    {
+      "frame": 60,
+      "path": "丽兹素材库\\.cache\\group01_root039\\rejected_cold_inner_v5\\060_lower.png",
+      "sha256": "6ba24e6df396ef1cff9311511779c85774711939b54208fb7e621c6f624d17c2"
+    },
+    {
+      "frame": 94,
+      "path": "丽兹素材库\\.cache\\group01_root039\\rejected_cold_inner_v5\\094_lower.png",
+      "sha256": "c964ee0625badec89fb41efd2fef8abb021009e728a5c40cef0ec4271b6944fe"
+    },
+    {
+      "frame": 107,
+      "path": "丽兹素材库\\.cache\\group01_root039\\rejected_cold_inner_v5\\107_lower.png",
+      "sha256": "55434c3d68dca8b4030e2de4da4252798092b6da177802006f3954de10866c65"
+    }
+  ],
+  "findings": [
+    "The raw inner union with connected cold pixels eliminated rear-cloth holes but put hard lavender patches on front-facing lower folds (33,44,94) and outer vertical front folds (107).",
+    "No formal acceptance; Source masks alone were insufficient. Continuous true front-facing hem must exclude these areas before final RGB review."
+  ],
+  "metadata_sha256": "df594543dcc270abe11dd8fb1d7e698311d6a564bf10392780246662a1896b79",
+  "recipe_sha256": "7f4b035d870a800cb24a3b88a78c86c8b2f6f901caabfc4ff0e8b05b8e3742de"
+}

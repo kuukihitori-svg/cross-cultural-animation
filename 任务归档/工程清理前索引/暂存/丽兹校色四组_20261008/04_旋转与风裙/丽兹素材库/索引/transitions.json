@@ -1,0 +1,5457 @@
+{
+  "schema_version": 1,
+  "coverage": {
+    "clips_reviewed": 44,
+    "loop_endpoint_pairs_reviewed": 44,
+    "cross_clip_endpoint_pairs_reviewed": 55,
+    "all_possible_ordered_pairs": 1936,
+    "exhaustive_pair_review": false,
+    "basis": "44片的首尾图像独立视觉核对，结合三份实际逐帧审阅记录；仅对这里列出的55组跨片候选实际查看配对图。",
+    "pair_sheet_paths": [
+      "审阅/衔接/pairs_01.jpg",
+      "审阅/衔接/pairs_02.jpg",
+      "审阅/衔接/pairs_03.jpg",
+      "审阅/衔接/pairs_04.jpg",
+      "审阅/衔接/pairs_05.jpg",
+      "审阅/衔接/pairs_06.jpg",
+      "审阅/衔接/pairs_07.jpg",
+      "审阅/衔接/pairs_08.jpg",
+      "审阅/衔接/pairs_09.jpg",
+      "审阅/衔接/pairs_10.jpg",
+      "审阅/衔接/pairs_11.jpg",
+      "审阅/衔接/pairs_12.jpg",
+      "审阅/衔接/pairs_13.jpg",
+      "审阅/衔接/pairs_14.jpg"
+    ],
+    "loop_sheet_paths": [
+      "审阅/衔接/loops_01.jpg",
+      "审阅/衔接/loops_02.jpg",
+      "审阅/衔接/loops_03.jpg",
+      "审阅/衔接/loops_04.jpg",
+      "审阅/衔接/loops_05.jpg",
+      "审阅/衔接/loops_06.jpg",
+      "审阅/衔接/loops_07.jpg",
+      "审阅/衔接/loops_08.jpg",
+      "审阅/衔接/loops_09.jpg",
+      "审阅/衔接/loops_10.jpg",
+      "审阅/衔接/loops_11.jpg"
+    ],
+    "pose_crop_sheet_paths": [
+      "审阅/衔接/pose_loops_01.jpg",
+      "审阅/衔接/pose_loops_02.jpg",
+      "审阅/衔接/pose_loops_03.jpg",
+      "审阅/衔接/pose_loops_04.jpg",
+      "审阅/衔接/pose_loops_05.jpg",
+      "审阅/衔接/pose_loops_06.jpg",
+      "审阅/衔接/pose_loops_07.jpg",
+      "审阅/衔接/pose_loops_08.jpg",
+      "审阅/衔接/pose_loops_09.jpg",
+      "审阅/衔接/pose_loops_10.jpg",
+      "审阅/衔接/pose_loops_11.jpg"
+    ],
+    "priority_pose_crop_paths": [
+      "审阅/衔接/priority_pose_01.jpg",
+      "审阅/衔接/priority_pose_02.jpg",
+      "审阅/衔接/priority_pose_03.jpg"
+    ],
+    "pose_crop_note": "姿势图只裁切原帧人物区域用于观察手、脸、裙装与道具；已重新居中和缩放，不能据此判断原片位置连续性。原位置以loops及pairs全帧比较图为准。",
+    "extra_original_frames_reviewed": [
+      "审阅/衔接/original_LZ030_frame_000118.png",
+      "审阅/衔接/original_LZ030_frame_000121.png",
+      "审阅/衔接/original_LZ031_frame_000001.png",
+      "审阅/衔接/original_LZ031_frame_000004.png",
+      "审阅/衔接/original_LZ038_frame_000097.png",
+      "审阅/衔接/original_LZ039_frame_000001.png"
+    ],
+    "limitations": [
+      "未将全部1936种有序组合逐一人工核查。",
+      "这是端点与动作语义的视觉判断，尚未导出每条候选的实际拼接播放成片。",
+      "统一抠像和人物尺度后仍应检查接点附近的嘴形、手腕、裙发与动作速度。"
+    ]
+  },
+  "rating_definitions": {
+    "可直接接": "人物外观、朝向、手位、脚位、位置与尺度非常接近，没有明显需要补做的动作；统一输出流程后可尝试硬切，允许细小生成差异。",
+    "对齐后可接": "主体外观与动作姿势相近，主要需平移、固定尺度、落脚线或背景统一；若指形或脚位仍明显跳变，应升级为需过渡。",
+    "需过渡": "手势、朝向、位置路径、道具状态或角色外观有实质差别，需要补动作、换装/调色或镜头切换，不能靠平移缩放解决。"
+  },
+  "coordinate_basis": "source_frame与target_frame是原片一基帧号；默认末帧→首帧，LZ023→LZ024特意从目标第24帧接入，需裁掉目标前23帧。",
+  "ratings_apply_to": "评级基于原片人物端点。各片透明导出使用独立的全片固定union-centre/bottom变换，可能改变彼此站位；串接透明版本时须按最终transform再次统一脚底、直立高度和横向位置，原片可直接接不等于已保证导出版本无缝。",
+  "appearance_policy": "按实际端点发色、裙装和靴色核对；appearance_group只是粗分组，同组不自动保证兼容，不同粗分组也不自动否决相近实物外观。",
+  "priority_chains": [
+    {
+      "ids": [
+        "LZ024",
+        "LZ021",
+        "LZ025",
+        "LZ022"
+      ],
+      "rating": "对齐后可接",
+      "reason": "礼姿起身→前倾举指→抱臂→抚胸，端点姿势链成立；必须统一人物比例与落脚线。"
+    },
+    {
+      "ids": [
+        "LZ029",
+        "LZ027"
+      ],
+      "rating": "对齐后可接",
+      "reason": "戴摘后继续捧蓝色网帽，可接多色网帽展示。"
+    },
+    {
+      "ids": [
+        "LZ029",
+        "LZ028"
+      ],
+      "rating": "对齐后可接",
+      "reason": "戴摘后继续捧蓝色网帽，可接抛帽解说。"
+    },
+    {
+      "ids": [
+        "LZ030",
+        "LZ031",
+        "LZ026",
+        "LZ038",
+        "LZ039"
+      ],
+      "rating": "部分可直接接，其余需对齐",
+      "reason": "收手右移→托掌→背手左移→背手待机→抬手，手位语义连贯。"
+    },
+    {
+      "ids": [
+        "LZ033",
+        "LZ034",
+        "LZ030"
+      ],
+      "rating": "对齐后可接",
+      "reason": "背手前倾探身→跃起收至肩旁弯指→收手右移；LZ034跃起中段有头手出画，须在使用整片前处理。"
+    }
+  ],
+  "loops": [
+    {
+      "id": "LZ001",
+      "source": "LZ001",
+      "target": "LZ001",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾均为正面落手站姿，适合接中性站姿片；发丝、裙褶、手腕略有差别，需短过渡后再自循环。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_01.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_01.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:51:35+00:00",
+        "target_export_completed_at": "2026-10-05T19:51:35+00:00",
+        "source_anchor": [
+          937.0,
+          1171.0
+        ],
+        "target_anchor": [
+          936.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          1.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          753,
+          333,
+          1118,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          752,
+          333,
+          1119,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ001_000121__LZ001_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ002",
+      "source": "LZ002",
+      "target": "LZ002",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾落手站姿接近，但手位置、发梢及画面外的图标细节略变；抠出人物后仍宜以中性站姿短过渡。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_01.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_01.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:52:27+00:00",
+        "target_export_completed_at": "2026-10-05T19:52:27+00:00",
+        "source_anchor": [
+          916.0,
+          1171.0
+        ],
+        "target_anchor": [
+          915.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          1.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          733,
+          332,
+          1093,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          733,
+          332,
+          1094,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ002_000121__LZ002_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ003",
+      "source": "LZ003",
+      "target": "LZ003",
+      "source_frame": 97,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾朝向与站位相近，但手臂外张程度、裙摆相位有差别；选择中间摆动相位或短叠化再循环。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_01.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_01.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:53:07+00:00",
+        "target_export_completed_at": "2026-10-05T19:53:07+00:00",
+        "source_anchor": [
+          896.0,
+          1171.0
+        ],
+        "target_anchor": [
+          972.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -76.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          644,
+          328,
+          1149,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          716,
+          332,
+          1069,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ003_000097__LZ003_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ004",
+      "source": "LZ004",
+      "target": "LZ004",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾均回正面落手，可接同外观中性站姿片；手腕、裙发和头部角度略有差别，宜短过渡。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_01.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_01.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:54:02+00:00",
+        "target_export_completed_at": "2026-10-05T19:54:02+00:00",
+        "source_anchor": [
+          904.0,
+          1169.0
+        ],
+        "target_anchor": [
+          903.0,
+          1169.0
+        ],
+        "target_translation_delta_px": [
+          1.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          723,
+          331,
+          1083,
+          1169
+        ],
+        "target_endpoint_bbox": [
+          723,
+          331,
+          1084,
+          1169
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ004_000121__LZ004_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ005",
+      "source": "LZ005",
+      "target": "LZ005",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "首尾人物从左侧移到右侧，站位差异很大；整段回接会瞬移。可以单独选取走路步态段重新配置位移。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_02.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_02.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:46:14+00:00",
+        "target_export_completed_at": "2026-10-05T19:46:14+00:00",
+        "source_anchor": [
+          1251.0,
+          1166.0
+        ],
+        "target_anchor": [
+          506.0,
+          1163.0
+        ],
+        "target_translation_delta_px": [
+          745.0,
+          3.0
+        ],
+        "source_endpoint_bbox": [
+          1104,
+          324,
+          1461,
+          1166
+        ],
+        "target_endpoint_bbox": [
+          331,
+          324,
+          690,
+          1163
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ005_000121__LZ005_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ006",
+      "source": "LZ006",
+      "target": "LZ006",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾中性站姿相近，衣摆、手腕位置略变；可经短中性过渡接同外观站姿镜头。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_02.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_02.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:54:57+00:00",
+        "target_export_completed_at": "2026-10-05T19:54:57+00:00",
+        "source_anchor": [
+          835.0,
+          1171.0
+        ],
+        "target_anchor": [
+          836.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -1.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          677,
+          333,
+          1040,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          676,
+          333,
+          1041,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ006_000121__LZ006_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ007",
+      "source": "LZ007",
+      "target": "LZ007",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾均靠左正面落手，但裙发相位与手腕有小差别；统一位置后宜短过渡，不直接重复整个五秒手势。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_02.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_02.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:55:54+00:00",
+        "target_export_completed_at": "2026-10-05T19:55:54+00:00",
+        "source_anchor": [
+          833.0,
+          1172.0
+        ],
+        "target_anchor": [
+          834.0,
+          1169.0
+        ],
+        "target_translation_delta_px": [
+          -1.0,
+          3.0
+        ],
+        "source_endpoint_bbox": [
+          675,
+          329,
+          1041,
+          1172
+        ],
+        "target_endpoint_bbox": [
+          673,
+          330,
+          1048,
+          1169
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ007_000121__LZ007_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ008",
+      "source": "LZ008",
+      "target": "LZ008",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾正面落手姿态接近，但头部高度、手腕和裙褶有小变化；待机区间宜选相位再循环。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_02.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_02.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:56:45+00:00",
+        "target_export_completed_at": "2026-10-05T19:56:45+00:00",
+        "source_anchor": [
+          850.0,
+          1171.0
+        ],
+        "target_anchor": [
+          858.0,
+          1167.0
+        ],
+        "target_translation_delta_px": [
+          -8.0,
+          4.0
+        ],
+        "source_endpoint_bbox": [
+          688,
+          327,
+          1022,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          679,
+          327,
+          1032,
+          1167
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ008_000121__LZ008_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ009",
+      "source": "LZ009",
+      "target": "LZ009",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾均靠左中性站姿，但人物占幅与裙发细节有小幅变化；宜统一尺度、位置，再以短过渡循环。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_03.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_03.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:57:31+00:00",
+        "target_export_completed_at": "2026-10-05T19:57:31+00:00",
+        "source_anchor": [
+          931.0,
+          1172.0
+        ],
+        "target_anchor": [
+          931.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          0.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          681,
+          332,
+          1026,
+          1172
+        ],
+        "target_endpoint_bbox": [
+          680,
+          333,
+          1026,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ009_000121__LZ009_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ010",
+      "source": "LZ010",
+      "target": "LZ010",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "起点在画面右、终点居中，起姿还处于侧身迈步而末帧已正面站定；整片回接会改变位置与姿态。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_03.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_03.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:58:31+00:00",
+        "target_export_completed_at": "2026-10-05T19:58:31+00:00",
+        "source_anchor": [
+          685.0,
+          1168.0
+        ],
+        "target_anchor": [
+          1178.0,
+          1110.0
+        ],
+        "target_translation_delta_px": [
+          -493.0,
+          58.0
+        ],
+        "source_endpoint_bbox": [
+          477,
+          330,
+          851,
+          1168
+        ],
+        "target_endpoint_bbox": [
+          1068,
+          344,
+          1323,
+          1110
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ010_000121__LZ010_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ011",
+      "source": "LZ011",
+      "target": "LZ011",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾正面落手接近，但肩部、手腕和发丝相位有变化；建议接短待机，不将整段直接重复。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_03.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_03.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:59:30+00:00",
+        "target_export_completed_at": "2026-10-05T19:59:30+00:00",
+        "source_anchor": [
+          918.0,
+          1171.0
+        ],
+        "target_anchor": [
+          918.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          0.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          739,
+          332,
+          1095,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          739,
+          332,
+          1096,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ011_000121__LZ011_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ012",
+      "source": "LZ012",
+      "target": "LZ012",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾均正面落手，适合接同外观中性片；裙摆、手位和头部角度略变，宜短过渡或选收尾待机相位。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_03.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_03.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:00:25+00:00",
+        "target_export_completed_at": "2026-10-05T20:00:25+00:00",
+        "source_anchor": [
+          902.0,
+          1170.0
+        ],
+        "target_anchor": [
+          902.0,
+          1170.0
+        ],
+        "target_translation_delta_px": [
+          0.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          724,
+          331,
+          1080,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          724,
+          331,
+          1080,
+          1170
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ012_000121__LZ012_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ013",
+      "source": "LZ013",
+      "target": "LZ013",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾均正面落手，具备接中性姿态的条件；手臂角度与衣摆相位不完全相同，需短过渡。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_04.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_04.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:01:22+00:00",
+        "target_export_completed_at": "2026-10-05T20:01:22+00:00",
+        "source_anchor": [
+          933.0,
+          1171.0
+        ],
+        "target_anchor": [
+          933.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          0.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          754,
+          333,
+          1110,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          753,
+          333,
+          1110,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ013_000121__LZ013_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ014",
+      "source": "LZ014",
+      "target": "LZ014",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "自身首尾正面落手接近，可短过渡循环；配色与前十三条紫发白裙片不同，不宜直接混接为同一外观连续动作。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_04.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_04.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:02:23+00:00",
+        "target_export_completed_at": "2026-10-05T20:02:23+00:00",
+        "source_anchor": [
+          914.0,
+          1171.0
+        ],
+        "target_anchor": [
+          915.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -1.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          778,
+          333,
+          1116,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          777,
+          332,
+          1116,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ014_000121__LZ014_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ015",
+      "source": "LZ015",
+      "target": "LZ015",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾姿势接近，但人物从画面左侧移动到右侧，直接回首帧会发生明显位置跳变；需要抠像重新定位或接位移过渡。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_04.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_04.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:46:52+00:00",
+        "target_export_completed_at": "2026-10-05T19:46:52+00:00",
+        "source_anchor": [
+          1367.0,
+          1170.0
+        ],
+        "target_anchor": [
+          472.0,
+          1169.0
+        ],
+        "target_translation_delta_px": [
+          895.0,
+          1.0
+        ],
+        "source_endpoint_bbox": [
+          1159,
+          330,
+          1523,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          324,
+          329,
+          685,
+          1169
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ015_000121__LZ015_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ016",
+      "source": "LZ016",
+      "target": "LZ016",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "可直接接",
+      "loop_rating": "可直接循环",
+      "reason": "放大首尾帧后，人物位置、尺寸、正面低手站姿均近似一致；末帧裙褶稍不同，可在正面停顿处循环。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_04.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_04.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:03:25+00:00",
+        "target_export_completed_at": "2026-10-05T20:03:25+00:00",
+        "source_anchor": [
+          727.0,
+          1165.0
+        ],
+        "target_anchor": [
+          727.0,
+          1165.0
+        ],
+        "target_translation_delta_px": [
+          0.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          582,
+          326,
+          937,
+          1165
+        ],
+        "target_endpoint_bbox": [
+          582,
+          326,
+          938,
+          1165
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ016_000121__LZ016_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ017",
+      "source": "LZ017",
+      "target": "LZ017",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾都是正面低手站姿，但人物横向位置不同；直接循环会从右侧跳回左侧，需重新定位或位移过渡。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_05.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_05.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:47:35+00:00",
+        "target_export_completed_at": "2026-10-05T19:47:35+00:00",
+        "source_anchor": [
+          1169.0,
+          1170.0
+        ],
+        "target_anchor": [
+          435.0,
+          1018.0
+        ],
+        "target_translation_delta_px": [
+          734.0,
+          152.0
+        ],
+        "source_endpoint_bbox": [
+          987,
+          147,
+          1425,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          290,
+          179,
+          649,
+          1018
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ017_000121__LZ017_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ018",
+      "source": "LZ018",
+      "target": "LZ018",
+      "source_frame": 97,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首帧右手已抬起且左手在腰后，末帧双手垂下；位置一致但手位不一致，需要抬手过渡或仅截中段解说。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_05.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_05.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:04:16+00:00",
+        "target_export_completed_at": "2026-10-05T20:04:16+00:00",
+        "source_anchor": [
+          934.0,
+          1172.0
+        ],
+        "target_anchor": [
+          872.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          62.0,
+          1.0
+        ],
+        "source_endpoint_bbox": [
+          719,
+          333,
+          1087,
+          1172
+        ],
+        "target_endpoint_bbox": [
+          716,
+          333,
+          1062,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ018_000097__LZ018_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ019",
+      "source": "LZ019",
+      "target": "LZ019",
+      "source_frame": 97,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾手位近似，但人物从最右侧移至左侧，直接循环会跳位；可截侧身步态并重新定位后尝试走路循环。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_05.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_05.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:09:07+00:00",
+        "target_export_completed_at": "2026-10-05T20:09:07+00:00",
+        "source_anchor": [
+          479.0,
+          1171.0
+        ],
+        "target_anchor": [
+          1247.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -768.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          328,
+          331,
+          695,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          1096,
+          331,
+          1465,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ019_000097__LZ019_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ020",
+      "source": "LZ020",
+      "target": "LZ020",
+      "source_frame": 97,
+      "target_frame": 1,
+      "rating": "可直接接",
+      "loop_rating": "可直接循环",
+      "reason": "放大首尾帧，位置、人物尺寸、低手正面站姿近似一致；末帧裙褶稍有变化，可在短站姿停顿处接回。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_05.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_05.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:05:54+00:00",
+        "target_export_completed_at": "2026-10-05T20:05:54+00:00",
+        "source_anchor": [
+          1295.0,
+          1171.0
+        ],
+        "target_anchor": [
+          1295.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          0.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          1085,
+          332,
+          1448,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          1085,
+          332,
+          1448,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ020_000097__LZ020_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ021",
+      "source": "LZ021",
+      "target": "LZ021",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "开头是提裙屈膝礼姿，结尾是前倾举指姿势，手位、重心和裙摆都不同；整片混合多种单次动作，建议分段使用。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_06.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_06.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:17:18+00:00",
+        "target_export_completed_at": "2026-10-05T20:17:18+00:00",
+        "source_anchor": [
+          912.0,
+          1171.0
+        ],
+        "target_anchor": [
+          880.0,
+          1156.0
+        ],
+        "target_translation_delta_px": [
+          32.0,
+          15.0
+        ],
+        "source_endpoint_bbox": [
+          726,
+          362,
+          1060,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          637,
+          433,
+          1183,
+          1156
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ021_000121__LZ021_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ022",
+      "source": "LZ022",
+      "target": "LZ022",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首帧抱臂、末帧单手抚胸，手位不同；截取末段稳定姿势可作为待机段，整片需动作过渡。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_06.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_06.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:07:43+00:00",
+        "target_export_completed_at": "2026-10-05T20:07:43+00:00",
+        "source_anchor": [
+          900.0,
+          1171.0
+        ],
+        "target_anchor": [
+          892.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          8.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          741,
+          332,
+          1053,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          731,
+          336,
+          1047,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ022_000121__LZ022_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ023",
+      "source": "LZ023",
+      "target": "LZ023",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "开始为朝右错步伸臂、末尾为正面低手，方向和手位不同；前34帧近乎停格，整片节奏更适合分段。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_06.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_06.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:08:31+00:00",
+        "target_export_completed_at": "2026-10-05T20:08:31+00:00",
+        "source_anchor": [
+          845.0,
+          1170.0
+        ],
+        "target_anchor": [
+          974.0,
+          1166.0
+        ],
+        "target_translation_delta_px": [
+          -129.0,
+          4.0
+        ],
+        "source_endpoint_bbox": [
+          760,
+          332,
+          1040,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          651,
+          344,
+          1164,
+          1166
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ023_000121__LZ023_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ024",
+      "source": "LZ024",
+      "target": "LZ024",
+      "source_frame": 97,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "从展臂站姿结束于提裙屈膝礼姿，没有起身回原位；可与同礼姿起身片衔接，如LZ021开头，但需匹配白边及人物轮廓。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_06.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_06.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:09:16+00:00",
+        "target_export_completed_at": "2026-10-05T20:09:16+00:00",
+        "source_anchor": [
+          884.0,
+          1171.0
+        ],
+        "target_anchor": [
+          808.0,
+          1155.0
+        ],
+        "target_translation_delta_px": [
+          76.0,
+          16.0
+        ],
+        "source_endpoint_bbox": [
+          646,
+          437,
+          1180,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          625,
+          352,
+          1094,
+          1155
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ024_000097__LZ024_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ025",
+      "source": "LZ025",
+      "target": "LZ025",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首帧前倾举指、末帧直立抱臂，手位和姿态不一致；末段抱臂待机可单独截取。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_07.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_07.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:10:02+00:00",
+        "target_export_completed_at": "2026-10-05T20:10:02+00:00",
+        "source_anchor": [
+          910.0,
+          1171.0
+        ],
+        "target_anchor": [
+          907.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          3.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          753,
+          332,
+          1066,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          721,
+          377,
+          1052,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ025_000121__LZ025_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ026",
+      "source": "LZ026",
+      "target": "LZ026",
+      "source_frame": 97,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "起点在右侧摊掌，终点居中背手，位置和手位均不同；末段背手站姿可单独截取。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_07.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_07.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:10:44+00:00",
+        "target_export_completed_at": "2026-10-05T20:10:44+00:00",
+        "source_anchor": [
+          694.0,
+          1170.0
+        ],
+        "target_anchor": [
+          1087.0,
+          1145.0
+        ],
+        "target_translation_delta_px": [
+          -393.0,
+          25.0
+        ],
+        "source_endpoint_bbox": [
+          564,
+          331,
+          888,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          862,
+          334,
+          1289,
+          1145
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ026_000097__LZ026_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ027",
+      "source": "LZ027",
+      "target": "LZ027",
+      "source_frame": 145,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "开头手持单个网帽，结尾空手且两侧有四个悬浮网帽，手位和道具数量不同；整片适用于道具介绍，不能直接回接。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_07.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_07.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:07:51+00:00",
+        "target_export_completed_at": "2026-10-05T20:07:51+00:00",
+        "source_anchor": [
+          927.0,
+          1171.0
+        ],
+        "target_anchor": [
+          926.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          1.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          177,
+          334,
+          1615,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          723,
+          333,
+          1066,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ027_000145__LZ027_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ028",
+      "source": "LZ028",
+      "target": "LZ028",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "首帧持网帽、末帧空手低垂，缺少取回道具的动作；建议拆出无道具的68至103帧作解说卡。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_07.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_07.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:11:48+00:00",
+        "target_export_completed_at": "2026-10-05T20:11:48+00:00",
+        "source_anchor": [
+          942.0,
+          1171.0
+        ],
+        "target_anchor": [
+          953.0,
+          1168.0
+        ],
+        "target_translation_delta_px": [
+          -11.0,
+          3.0
+        ],
+        "source_endpoint_bbox": [
+          756,
+          332,
+          1132,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          748,
+          331,
+          1093,
+          1168
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ028_000121__LZ028_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ029",
+      "source": "LZ029",
+      "target": "LZ029",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾持帽、脚位与位置接近，形成完整戴摘周期；但放大后末帧嘴微张而首帧闭合，需挑匹配嘴形的接点或短过渡后循环。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_08.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_08.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:13:00+00:00",
+        "target_export_completed_at": "2026-10-05T20:13:00+00:00",
+        "source_anchor": [
+          928.0,
+          1171.0
+        ],
+        "target_anchor": [
+          928.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          0.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          728,
+          332,
+          1070,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          726,
+          332,
+          1068,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ029_000121__LZ029_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ030",
+      "source": "LZ030",
+      "target": "LZ030",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "首尾手势不同且人物发生明显横向位移；整片直接重播会跳位。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_08.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_08.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:51:46+00:00",
+        "target_export_completed_at": "2026-10-05T19:51:46+00:00",
+        "source_anchor": [
+          1054.0,
+          1118.0
+        ],
+        "target_anchor": [
+          820.0,
+          1167.0
+        ],
+        "target_translation_delta_px": [
+          234.0,
+          -49.0
+        ],
+        "source_endpoint_bbox": [
+          944,
+          350,
+          1231,
+          1118
+        ],
+        "target_endpoint_bbox": [
+          633,
+          329,
+          1044,
+          1167
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ030_000121__LZ030_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ031",
+      "source": "LZ031",
+      "target": "LZ031",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首帧手在低位而末帧托掌；可截取后半段作待机，但回接时需核对头部朝向。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_08.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_08.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:52:43+00:00",
+        "target_export_completed_at": "2026-10-05T19:52:43+00:00",
+        "source_anchor": [
+          910.0,
+          1171.0
+        ],
+        "target_anchor": [
+          912.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -2.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          669,
+          332,
+          1107,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          794,
+          333,
+          1108,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ031_000121__LZ031_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ032",
+      "source": "LZ032",
+      "target": "LZ032",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "开头无道具、双手胸前，末尾持帽且横向位置改变，整段回接跳变。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_08.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_08.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:54:10+00:00",
+        "target_export_completed_at": "2026-10-05T19:54:10+00:00",
+        "source_anchor": [
+          1157.0,
+          1170.0
+        ],
+        "target_anchor": [
+          653.0,
+          1167.0
+        ],
+        "target_translation_delta_px": [
+          504.0,
+          3.0
+        ],
+        "source_endpoint_bbox": [
+          952,
+          327,
+          1301,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          496,
+          329,
+          806,
+          1167
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ032_000121__LZ032_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ033",
+      "source": "LZ033",
+      "target": "LZ033",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "正面低手起始，末尾侧身背手前倾且位置左移，回接跳姿势。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_09.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_09.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:55:07+00:00",
+        "target_export_completed_at": "2026-10-05T19:55:07+00:00",
+        "source_anchor": [
+          681.0,
+          1163.0
+        ],
+        "target_anchor": [
+          984.0,
+          1167.0
+        ],
+        "target_translation_delta_px": [
+          -303.0,
+          -4.0
+        ],
+        "source_endpoint_bbox": [
+          557,
+          364,
+          888,
+          1163
+        ],
+        "target_endpoint_bbox": [
+          797,
+          329,
+          1176,
+          1167
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ033_000121__LZ033_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ034",
+      "source": "LZ034",
+      "target": "LZ034",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "起始前倾背手，末尾正面抬手，位置与姿势改变。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_09.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_09.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:56:07+00:00",
+        "target_export_completed_at": "2026-10-05T19:56:07+00:00",
+        "source_anchor": [
+          1061.0,
+          1162.0
+        ],
+        "target_anchor": [
+          630.0,
+          1153.0
+        ],
+        "target_translation_delta_px": [
+          431.0,
+          9.0
+        ],
+        "source_endpoint_bbox": [
+          878,
+          323,
+          1282,
+          1162
+        ],
+        "target_endpoint_bbox": [
+          511,
+          366,
+          832,
+          1153
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ034_000121__LZ034_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ035",
+      "source": "LZ035",
+      "target": "LZ035",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "起始侧面走步与末尾正面抬手不匹配，且横向位移明显。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_09.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_09.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:04:42+00:00",
+        "target_export_completed_at": "2026-10-05T20:04:42+00:00",
+        "source_anchor": [
+          649.0,
+          1171.0
+        ],
+        "target_anchor": [
+          1130.0,
+          1144.0
+        ],
+        "target_translation_delta_px": [
+          -481.0,
+          27.0
+        ],
+        "source_endpoint_bbox": [
+          492,
+          332,
+          848,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          1051,
+          331,
+          1424,
+          1144
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ035_000121__LZ035_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ036",
+      "source": "LZ036",
+      "target": "LZ036",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "开头低手末尾高举手，整段不能回接；后段可截作抬手待机，需匹配手腕和嘴形。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_09.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_09.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:57:51+00:00",
+        "target_export_completed_at": "2026-10-05T19:57:51+00:00",
+        "source_anchor": [
+          864.0,
+          1163.0
+        ],
+        "target_anchor": [
+          812.0,
+          1152.0
+        ],
+        "target_translation_delta_px": [
+          52.0,
+          11.0
+        ],
+        "source_endpoint_bbox": [
+          705,
+          323,
+          1068,
+          1163
+        ],
+        "target_endpoint_bbox": [
+          619,
+          313,
+          930,
+          1152
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ036_000121__LZ036_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ037",
+      "source": "LZ037",
+      "target": "LZ037",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首帧抬手、末帧低手，整段须补抬手；中段摆掌可以挑选同姿帧形成短循环。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_10.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_10.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:58:46+00:00",
+        "target_export_completed_at": "2026-10-05T19:58:46+00:00",
+        "source_anchor": [
+          893.0,
+          1172.0
+        ],
+        "target_anchor": [
+          952.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          -59.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          744,
+          333,
+          1112,
+          1172
+        ],
+        "target_endpoint_bbox": [
+          727,
+          333,
+          1086,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ037_000121__LZ037_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ038",
+      "source": "LZ038",
+      "target": "LZ038",
+      "source_frame": 97,
+      "target_frame": 1,
+      "rating": "可直接接",
+      "loop_rating": "可直接循环",
+      "reason": "首尾人物位置、朝向、手与脚基本一致；有轻微发丝和裙褶差，循环接点宜核对嘴形。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_10.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_10.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:59:32+00:00",
+        "target_export_completed_at": "2026-10-05T19:59:32+00:00",
+        "source_anchor": [
+          865.0,
+          1171.0
+        ],
+        "target_anchor": [
+          865.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          0.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          737,
+          332,
+          1057,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          725,
+          332,
+          1068,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ038_000097__LZ038_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ039",
+      "source": "LZ039",
+      "target": "LZ039",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "开头背手末尾抬手，整段回接跳手位；中段风吹动作可选接近裙摆姿态形成局部循环。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_10.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_10.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:00:30+00:00",
+        "target_export_completed_at": "2026-10-05T20:00:30+00:00",
+        "source_anchor": [
+          867.0,
+          1171.0
+        ],
+        "target_anchor": [
+          867.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          0.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          704,
+          332,
+          1064,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          734,
+          332,
+          1064,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ039_000121__LZ039_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ040",
+      "source": "LZ040",
+      "target": "LZ040",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "首尾位置、朝向与手位改变，不能整段直接回接。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_10.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_10.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:01:30+00:00",
+        "target_export_completed_at": "2026-10-05T20:01:30+00:00",
+        "source_anchor": [
+          676.0,
+          1171.0
+        ],
+        "target_anchor": [
+          1168.0,
+          1145.0
+        ],
+        "target_translation_delta_px": [
+          -492.0,
+          26.0
+        ],
+        "source_endpoint_bbox": [
+          518,
+          332,
+          874,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          1054,
+          322,
+          1345,
+          1145
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ040_000121__LZ040_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ041",
+      "source": "LZ041",
+      "target": "LZ041",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "开头背手、末尾抬手，整段回接需补收手或抬手；风势峰值与结束差别明显。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_11.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_11.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:02:34+00:00",
+        "target_export_completed_at": "2026-10-05T20:02:34+00:00",
+        "source_anchor": [
+          873.0,
+          1171.0
+        ],
+        "target_anchor": [
+          873.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          0.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          682,
+          332,
+          1068,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          743,
+          332,
+          1067,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ041_000121__LZ041_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ042",
+      "source": "LZ042",
+      "target": "LZ042",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "首尾手位不一致；放手后可接低手站姿片，整段循环要补抬手。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_11.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_11.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:03:30+00:00",
+        "target_export_completed_at": "2026-10-05T20:03:30+00:00",
+        "source_anchor": [
+          930.5,
+          1172.0
+        ],
+        "target_anchor": [
+          960.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          -29.5,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          743,
+          332,
+          1118,
+          1172
+        ],
+        "target_endpoint_bbox": [
+          738,
+          332,
+          1092,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ042_000121__LZ042_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ043",
+      "source": "LZ043",
+      "target": "LZ043",
+      "source_frame": 145,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "不适合",
+      "reason": "正面起始与左斜侧面结束差别明显，没有回到原朝向。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_11.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_11.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:04:43+00:00",
+        "target_export_completed_at": "2026-10-05T20:04:43+00:00",
+        "source_anchor": [
+          863.0,
+          1158.0
+        ],
+        "target_anchor": [
+          951.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -88.0,
+          -13.0
+        ],
+        "source_endpoint_bbox": [
+          752,
+          336,
+          1045,
+          1158
+        ],
+        "target_endpoint_bbox": [
+          713,
+          331,
+          1078,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ043_000145__LZ043_000001.jpg"
+      }
+    },
+    {
+      "id": "LZ044",
+      "source": "LZ044",
+      "target": "LZ044",
+      "source_frame": 121,
+      "target_frame": 1,
+      "rating": "需过渡",
+      "loop_rating": "需过渡",
+      "reason": "起始抬手末尾低手，要接抬手起势或低手待机；左右伸掌段可单独取用。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "已实际并排核对原片首帧与末帧；此项为完整片段回接判断，局部截取循环须另选帧。",
+        "背景、水印、边框与生成纹理仍需统一；直接循环允许微小发丝、裙褶差，不代表逐像素无缝。"
+      ],
+      "comparison_path": "审阅/衔接/loops_11.jpg",
+      "pose_comparison_path": "审阅/衔接/pose_loops_11.jpg",
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:05:44+00:00",
+        "target_export_completed_at": "2026-10-05T20:05:44+00:00",
+        "source_anchor": [
+          880.0,
+          1168.0
+        ],
+        "target_anchor": [
+          946.0,
+          1167.0
+        ],
+        "target_translation_delta_px": [
+          -66.0,
+          1.0
+        ],
+        "source_endpoint_bbox": [
+          721,
+          325,
+          1105,
+          1168
+        ],
+        "target_endpoint_bbox": [
+          755,
+          327,
+          1089,
+          1167
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ044_000121__LZ044_000001.jpg"
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "source": "LZ024",
+      "target": "LZ021",
+      "source_frame": 97,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_01.jpg",
+      "rating": "对齐后可接",
+      "reason": "末尾与开头都是低头闭眼、双手提裙、交叉屈膝礼姿；手位和裙摆轮廓接近，人物横向位置与占幅略有差别。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一脚底、头顶与裙边的位置，并清除白色边框和控制点。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:09:16+00:00",
+        "target_export_completed_at": "2026-10-05T20:17:18+00:00",
+        "source_anchor": [
+          884.0,
+          1171.0
+        ],
+        "target_anchor": [
+          880.0,
+          1156.0
+        ],
+        "target_translation_delta_px": [
+          4.0,
+          15.0
+        ],
+        "source_endpoint_bbox": [
+          646,
+          437,
+          1180,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          637,
+          433,
+          1183,
+          1156
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ024_000097__LZ021_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ021",
+      "target": "LZ025",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_01.jpg",
+      "rating": "对齐后可接",
+      "reason": "末尾与开头均为身体前倾、左手食指举在脸旁、右手背后；头部朝向和交叉脚姿接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "按脸、举指手和脚底对齐，原图白边与占幅稍不同。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:17:18+00:00",
+        "target_export_completed_at": "2026-10-05T20:10:02+00:00",
+        "source_anchor": [
+          912.0,
+          1171.0
+        ],
+        "target_anchor": [
+          907.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          5.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          726,
+          362,
+          1060,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          721,
+          377,
+          1052,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ021_000121__LZ025_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ025",
+      "target": "LZ022",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_01.jpg",
+      "rating": "对齐后可接",
+      "reason": "末尾与开头均为正面略向右、双臂交叠胸前；抱臂位置与重心接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一人物高度和落脚线；目标发色稍偏灰，需核对最终调色，不能只按外观组标签判定。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:10:02+00:00",
+        "target_export_completed_at": "2026-10-05T20:07:43+00:00",
+        "source_anchor": [
+          910.0,
+          1171.0
+        ],
+        "target_anchor": [
+          892.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          18.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          753,
+          332,
+          1066,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          731,
+          336,
+          1047,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ025_000121__LZ022_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ029",
+      "target": "LZ027",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_01.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均正面站定、双手在胸前捧同款蓝色线圈网帽，手与道具的相对位置接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "按头顶、脚底及网帽中心对齐；嘴形、发梢和靴色有小幅生成差异，成片接点再核对。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:13:00+00:00",
+        "target_export_completed_at": "2026-10-05T20:07:51+00:00",
+        "source_anchor": [
+          928.0,
+          1171.0
+        ],
+        "target_anchor": [
+          926.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          2.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          728,
+          332,
+          1070,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          723,
+          333,
+          1066,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ029_000121__LZ027_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ029",
+      "target": "LZ028",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_02.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均正面站定、双手在胸前捧蓝色网帽；帽子大小与握持方式相近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "目标人物略高且位置不同，需统一身高、脚底和道具中心，并匹配嘴形。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:13:00+00:00",
+        "target_export_completed_at": "2026-10-05T20:11:48+00:00",
+        "source_anchor": [
+          928.0,
+          1171.0
+        ],
+        "target_anchor": [
+          953.0,
+          1168.0
+        ],
+        "target_translation_delta_px": [
+          -25.0,
+          3.0
+        ],
+        "source_endpoint_bbox": [
+          728,
+          332,
+          1070,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          748,
+          331,
+          1093,
+          1168
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ029_000121__LZ028_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ030",
+      "target": "LZ031",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_02.jpg",
+      "rating": "可直接接",
+      "reason": "同一右侧站位、正面略向左、双手低位和错开脚姿近似延续；原尺寸检查也未见需要补做的手势。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "原帧仍有约数像素的高度差、裙褶和微表情差；按统一素材尺度复核，原背景纹理不保证无缝。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:51:46+00:00",
+        "target_export_completed_at": "2026-10-05T19:52:43+00:00",
+        "source_anchor": [
+          1054.0,
+          1118.0
+        ],
+        "target_anchor": [
+          912.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          142.0,
+          -53.0
+        ],
+        "source_endpoint_bbox": [
+          944,
+          350,
+          1231,
+          1118
+        ],
+        "target_endpoint_bbox": [
+          794,
+          333,
+          1108,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ030_000121__LZ031_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ032",
+      "target": "LZ029",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_02.jpg",
+      "rating": "需过渡",
+      "reason": "持蓝色网帽的手势相近，但源片为灰紫发、棕蓝异色靴，目标为更紫的发色和紫色靴；人物还从右侧跳到中间。",
+      "appearance_compatible": false,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "需换装/调色或镜头切换，再匹配位置；不作为同一外观的连续直接接。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:54:10+00:00",
+        "target_export_completed_at": "2026-10-05T20:13:00+00:00",
+        "source_anchor": [
+          1157.0,
+          1170.0
+        ],
+        "target_anchor": [
+          928.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          229.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          952,
+          327,
+          1301,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          726,
+          332,
+          1068,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ032_000121__LZ029_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ033",
+      "target": "LZ034",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_02.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均为侧身背手、上身前倾探身、转头看观众；不是完整标准深鞠躬。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "对齐头部、背手和脚底，源末尾与目标开头的横向位置、人物高度不同。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:55:07+00:00",
+        "target_export_completed_at": "2026-10-05T19:56:07+00:00",
+        "source_anchor": [
+          681.0,
+          1163.0
+        ],
+        "target_anchor": [
+          630.0,
+          1153.0
+        ],
+        "target_translation_delta_px": [
+          51.0,
+          10.0
+        ],
+        "source_endpoint_bbox": [
+          557,
+          364,
+          888,
+          1163
+        ],
+        "target_endpoint_bbox": [
+          511,
+          366,
+          832,
+          1153
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ033_000121__LZ034_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ034",
+      "target": "LZ030",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_03.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均正面站定，右手在肩旁弯指或捏指、左臂低位外放，脚位接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "微调人物尺寸和位置并核对手指；源片中段头手出画的问题不因端点衔接而消失。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:56:07+00:00",
+        "target_export_completed_at": "2026-10-05T19:51:46+00:00",
+        "source_anchor": [
+          1061.0,
+          1162.0
+        ],
+        "target_anchor": [
+          820.0,
+          1167.0
+        ],
+        "target_translation_delta_px": [
+          241.0,
+          -5.0
+        ],
+        "source_endpoint_bbox": [
+          878,
+          323,
+          1282,
+          1162
+        ],
+        "target_endpoint_bbox": [
+          633,
+          329,
+          1044,
+          1167
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ034_000121__LZ030_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ031",
+      "target": "LZ026",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_03.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均在右侧略朝左，右手掌心朝上托在身前，左手低位，站姿与讲解方向接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "对齐头顶、脚底及托掌手腕；人物占幅和灰背景纹理不同。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:52:43+00:00",
+        "target_export_completed_at": "2026-10-05T20:10:44+00:00",
+        "source_anchor": [
+          910.0,
+          1171.0
+        ],
+        "target_anchor": [
+          1087.0,
+          1145.0
+        ],
+        "target_translation_delta_px": [
+          -177.0,
+          26.0
+        ],
+        "source_endpoint_bbox": [
+          669,
+          332,
+          1107,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          862,
+          334,
+          1289,
+          1145
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ031_000121__LZ026_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ026",
+      "target": "LZ038",
+      "source_frame": 97,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_03.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均居中、正面、双手背后，脚位和裙摆静止姿态相近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "按完整直立身高与脚底统一比例；源人物较大，发梢和裙褶仍需接点核对。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:10:44+00:00",
+        "target_export_completed_at": "2026-10-05T19:59:32+00:00",
+        "source_anchor": [
+          694.0,
+          1170.0
+        ],
+        "target_anchor": [
+          865.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -171.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          564,
+          331,
+          888,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          725,
+          332,
+          1068,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ026_000097__LZ038_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ038",
+      "target": "LZ039",
+      "source_frame": 97,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_03.jpg",
+      "rating": "可直接接",
+      "reason": "居中正面背手待机延续到同姿起势；头脚、肩部和双手背后的姿态非常接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "原尺寸检查有约数像素脚底差和细小裙褶、嘴形差；统一输出尺度后复核，背景纹理不保证无缝。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:59:32+00:00",
+        "target_export_completed_at": "2026-10-05T20:00:30+00:00",
+        "source_anchor": [
+          865.0,
+          1171.0
+        ],
+        "target_anchor": [
+          867.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -2.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          737,
+          332,
+          1057,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          734,
+          332,
+          1064,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ038_000097__LZ039_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ043",
+      "target": "LZ040",
+      "source_frame": 145,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_04.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均为左斜侧朝向、低手与错步脚姿，源片的转身可以接目标的侧步转正。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "按头脚和身体轴线重新定位、缩放；保持目标起步的运动方向，不能只对齐脸。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:04:43+00:00",
+        "target_export_completed_at": "2026-10-05T20:01:30+00:00",
+        "source_anchor": [
+          863.0,
+          1158.0
+        ],
+        "target_anchor": [
+          1168.0,
+          1145.0
+        ],
+        "target_translation_delta_px": [
+          -305.0,
+          13.0
+        ],
+        "source_endpoint_bbox": [
+          752,
+          336,
+          1045,
+          1158
+        ],
+        "target_endpoint_bbox": [
+          1054,
+          322,
+          1345,
+          1145
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ043_000145__LZ040_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ001",
+      "target": "LZ004",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_04.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均居中正面、双手低垂、并脚，发色与白裙、紫靴属于相近外观。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一高度和落脚线，再核对手腕、裙发相位；原背景不能自动无缝。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:51:35+00:00",
+        "target_export_completed_at": "2026-10-05T19:54:02+00:00",
+        "source_anchor": [
+          937.0,
+          1171.0
+        ],
+        "target_anchor": [
+          903.0,
+          1169.0
+        ],
+        "target_translation_delta_px": [
+          34.0,
+          2.0
+        ],
+        "source_endpoint_bbox": [
+          753,
+          333,
+          1118,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          723,
+          331,
+          1084,
+          1169
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ001_000121__LZ004_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ002",
+      "target": "LZ001",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_04.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均正面低手站姿，紫发白裙与紫靴接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "源片人物略大且有画面边缘图标；清除图标、统一尺度与脚底。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:52:27+00:00",
+        "target_export_completed_at": "2026-10-05T19:51:35+00:00",
+        "source_anchor": [
+          916.0,
+          1171.0
+        ],
+        "target_anchor": [
+          936.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -20.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          733,
+          332,
+          1093,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          752,
+          333,
+          1119,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ002_000121__LZ001_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ003",
+      "target": "LZ008",
+      "source_frame": 97,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_04.jpg",
+      "rating": "需过渡",
+      "reason": "都为居中正面站姿，但源末帧手臂更外张，源靴为棕蓝配色、目标为紫靴，头发与衣服细节也不同。",
+      "appearance_compatible": false,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "需动作过渡和外观统一，不能仅因站位接近就当直接接。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:53:07+00:00",
+        "target_export_completed_at": "2026-10-05T19:56:45+00:00",
+        "source_anchor": [
+          896.0,
+          1171.0
+        ],
+        "target_anchor": [
+          858.0,
+          1167.0
+        ],
+        "target_translation_delta_px": [
+          38.0,
+          4.0
+        ],
+        "source_endpoint_bbox": [
+          644,
+          328,
+          1149,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          679,
+          327,
+          1032,
+          1167
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ003_000097__LZ008_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ004",
+      "target": "LZ006",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_05.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均正面低手、并脚站定，同属紫发白裙和紫靴外观。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "目标人物更大，按直立高度和脚底对齐，核对裙发相位。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:54:02+00:00",
+        "target_export_completed_at": "2026-10-05T19:54:57+00:00",
+        "source_anchor": [
+          904.0,
+          1169.0
+        ],
+        "target_anchor": [
+          836.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          68.0,
+          -2.0
+        ],
+        "source_endpoint_bbox": [
+          723,
+          331,
+          1083,
+          1169
+        ],
+        "target_endpoint_bbox": [
+          676,
+          333,
+          1041,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ004_000121__LZ006_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ005",
+      "target": "LZ010",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_05.jpg",
+      "rating": "需过渡",
+      "reason": "源末尾在右侧正面站定，目标开头已朝左迈步；站位近但方向、脚位和动作速度不同。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "补转身与起步，或用合理镜头切换；平移缩放无法补足朝向变化。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:46:14+00:00",
+        "target_export_completed_at": "2026-10-05T19:58:31+00:00",
+        "source_anchor": [
+          1251.0,
+          1166.0
+        ],
+        "target_anchor": [
+          1178.0,
+          1110.0
+        ],
+        "target_translation_delta_px": [
+          73.0,
+          56.0
+        ],
+        "source_endpoint_bbox": [
+          1104,
+          324,
+          1461,
+          1166
+        ],
+        "target_endpoint_bbox": [
+          1068,
+          344,
+          1323,
+          1110
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ005_000121__LZ010_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ006",
+      "target": "LZ012",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_05.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均居中正面低手、并脚，手位与紫色靴外观接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一人物高度与落脚线；手腕和头部高度有小差别。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:54:57+00:00",
+        "target_export_completed_at": "2026-10-05T20:00:25+00:00",
+        "source_anchor": [
+          835.0,
+          1171.0
+        ],
+        "target_anchor": [
+          902.0,
+          1170.0
+        ],
+        "target_translation_delta_px": [
+          -67.0,
+          1.0
+        ],
+        "source_endpoint_bbox": [
+          677,
+          333,
+          1040,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          724,
+          331,
+          1080,
+          1170
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ006_000121__LZ012_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ007",
+      "target": "LZ009",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_05.jpg",
+      "rating": "需过渡",
+      "reason": "都靠左低手站定，但源紫靴与目标棕蓝靴不同，目标脚间距也较大。",
+      "appearance_compatible": false,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "需外观统一和脚位过渡；不能仅靠位置对齐。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:55:54+00:00",
+        "target_export_completed_at": "2026-10-05T19:57:31+00:00",
+        "source_anchor": [
+          833.0,
+          1172.0
+        ],
+        "target_anchor": [
+          931.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          -98.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          675,
+          329,
+          1041,
+          1172
+        ],
+        "target_endpoint_bbox": [
+          680,
+          333,
+          1026,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ007_000121__LZ009_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ008",
+      "target": "LZ011",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_06.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均居中正面低手、并脚，紫发白裙和紫靴近似一致。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "目标人物更大，先统一身高、脚底，再核对手腕与裙褶。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:56:45+00:00",
+        "target_export_completed_at": "2026-10-05T19:59:30+00:00",
+        "source_anchor": [
+          850.0,
+          1171.0
+        ],
+        "target_anchor": [
+          918.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          -68.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          688,
+          327,
+          1022,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          739,
+          332,
+          1096,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ008_000121__LZ011_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ009",
+      "target": "LZ005",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_06.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均靠左正面低手，棕蓝靴与白裙外观接近，可从讲解站姿接走路起势。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一身高与脚底，源脚间距稍宽；如仍跳脚需加短站姿过渡。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:57:31+00:00",
+        "target_export_completed_at": "2026-10-05T19:46:14+00:00",
+        "source_anchor": [
+          931.0,
+          1172.0
+        ],
+        "target_anchor": [
+          506.0,
+          1163.0
+        ],
+        "target_translation_delta_px": [
+          425.0,
+          9.0
+        ],
+        "source_endpoint_bbox": [
+          681,
+          332,
+          1026,
+          1172
+        ],
+        "target_endpoint_bbox": [
+          331,
+          324,
+          690,
+          1163
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ009_000121__LZ005_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ010",
+      "target": "LZ003",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_06.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均居中正面、双手低位，棕蓝靴外观接近，目标接入裙摆轻晃。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "匹配人物高度与脚底；源与目标脚间距、手外张程度仍要在成片接点复核。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:58:31+00:00",
+        "target_export_completed_at": "2026-10-05T19:53:07+00:00",
+        "source_anchor": [
+          685.0,
+          1168.0
+        ],
+        "target_anchor": [
+          972.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -287.0,
+          -3.0
+        ],
+        "source_endpoint_bbox": [
+          477,
+          330,
+          851,
+          1168
+        ],
+        "target_endpoint_bbox": [
+          716,
+          332,
+          1069,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ010_000121__LZ003_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ011",
+      "target": "LZ013",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_06.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均居中正面低手、并脚，同为紫靴外观，落手姿态相近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一身高与脚底，核对头部角度、手腕和发梢。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:59:30+00:00",
+        "target_export_completed_at": "2026-10-05T20:01:22+00:00",
+        "source_anchor": [
+          918.0,
+          1171.0
+        ],
+        "target_anchor": [
+          933.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -15.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          739,
+          332,
+          1095,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          753,
+          333,
+          1110,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ011_000121__LZ013_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ012",
+      "target": "LZ001",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_07.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端正面低手、并脚姿态很接近，发色、衣裙与紫靴近似一致。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "微调比例与落脚线；原灰背景纹理和裙褶相位不同。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:00:25+00:00",
+        "target_export_completed_at": "2026-10-05T19:51:35+00:00",
+        "source_anchor": [
+          902.0,
+          1170.0
+        ],
+        "target_anchor": [
+          936.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -34.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          724,
+          331,
+          1080,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          752,
+          333,
+          1119,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ012_000121__LZ001_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ013",
+      "target": "LZ002",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_07.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均为居中正面低手的紫发白裙、紫靴站姿。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "目标人物稍大且边缘有图标，需去除图标并匹配高度和脚底。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:01:22+00:00",
+        "target_export_completed_at": "2026-10-05T19:52:27+00:00",
+        "source_anchor": [
+          933.0,
+          1171.0
+        ],
+        "target_anchor": [
+          915.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          18.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          754,
+          333,
+          1110,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          733,
+          332,
+          1094,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ013_000121__LZ002_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ014",
+      "target": "LZ016",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_07.jpg",
+      "rating": "对齐后可接",
+      "reason": "蓝灰发蓝金裙、异色靴和正面低手姿态相近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "源人物居中较大、目标靠左较小，需平移和缩放至同一站位。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:02:23+00:00",
+        "target_export_completed_at": "2026-10-05T20:03:25+00:00",
+        "source_anchor": [
+          914.0,
+          1171.0
+        ],
+        "target_anchor": [
+          727.0,
+          1165.0
+        ],
+        "target_translation_delta_px": [
+          187.0,
+          6.0
+        ],
+        "source_endpoint_bbox": [
+          778,
+          333,
+          1116,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          582,
+          326,
+          938,
+          1165
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ014_000121__LZ016_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ015",
+      "target": "LZ014",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_07.jpg",
+      "rating": "对齐后可接",
+      "reason": "蓝灰发蓝金裙的正面低手站姿相近，源的旋转已经收住。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "源末尾靠右、目标开头居中较大；对齐完整直立高度与脚底。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:46:52+00:00",
+        "target_export_completed_at": "2026-10-05T20:02:23+00:00",
+        "source_anchor": [
+          1367.0,
+          1170.0
+        ],
+        "target_anchor": [
+          915.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          452.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          1159,
+          330,
+          1523,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          777,
+          332,
+          1116,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ015_000121__LZ014_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ016",
+      "target": "LZ017",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_08.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均靠左正面低手，蓝灰发蓝金裙外观一致，便于接另一段旋转。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "目标人物更小且高度稍有变化，需统一尺度与落脚线。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:03:25+00:00",
+        "target_export_completed_at": "2026-10-05T19:47:35+00:00",
+        "source_anchor": [
+          727.0,
+          1165.0
+        ],
+        "target_anchor": [
+          435.0,
+          1018.0
+        ],
+        "target_translation_delta_px": [
+          292.0,
+          147.0
+        ],
+        "source_endpoint_bbox": [
+          582,
+          326,
+          937,
+          1165
+        ],
+        "target_endpoint_bbox": [
+          290,
+          179,
+          649,
+          1018
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ016_000121__LZ017_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ017",
+      "target": "LZ020",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_08.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均为右侧正面低手的蓝金裙角色；目标发色与光线稍偏紫。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一位置、身高和色调，源灰背景与目标白背景须统一；核对发色和衣裙反光。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:47:35+00:00",
+        "target_export_completed_at": "2026-10-05T20:05:54+00:00",
+        "source_anchor": [
+          1169.0,
+          1170.0
+        ],
+        "target_anchor": [
+          1295.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -126.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          987,
+          147,
+          1425,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          1085,
+          332,
+          1448,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ017_000121__LZ020_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ018",
+      "target": "LZ014",
+      "source_frame": 97,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_08.jpg",
+      "rating": "对齐后可接",
+      "reason": "源已收至正面低手，目标也是同一蓝灰发蓝金裙的低手站姿。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "目标人物较小，匹配直立身高、落脚线、手腕与裙发相位。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:04:16+00:00",
+        "target_export_completed_at": "2026-10-05T20:02:23+00:00",
+        "source_anchor": [
+          934.0,
+          1172.0
+        ],
+        "target_anchor": [
+          915.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          19.0,
+          1.0
+        ],
+        "source_endpoint_bbox": [
+          719,
+          333,
+          1087,
+          1172
+        ],
+        "target_endpoint_bbox": [
+          777,
+          332,
+          1116,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ018_000097__LZ014_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ019",
+      "target": "LZ005",
+      "source_frame": 97,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_08.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均靠左正面低手，紫发白裙、棕蓝靴相近，可从左行收势接右行起势。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "源白背景、目标灰背景需统一；调整人物高度和落脚线并保留起步方向。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:09:07+00:00",
+        "target_export_completed_at": "2026-10-05T19:46:14+00:00",
+        "source_anchor": [
+          479.0,
+          1171.0
+        ],
+        "target_anchor": [
+          506.0,
+          1163.0
+        ],
+        "target_translation_delta_px": [
+          -27.0,
+          8.0
+        ],
+        "source_endpoint_bbox": [
+          328,
+          331,
+          695,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          331,
+          324,
+          690,
+          1163
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ019_000097__LZ005_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ020",
+      "target": "LZ014",
+      "source_frame": 97,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_09.jpg",
+      "rating": "对齐后可接",
+      "reason": "蓝金裙、异色靴与正面低手站姿相近，源已折返站定。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "源在右侧且背景白，目标居中灰背景；平移缩放并统一色调。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:05:54+00:00",
+        "target_export_completed_at": "2026-10-05T20:02:23+00:00",
+        "source_anchor": [
+          1295.0,
+          1171.0
+        ],
+        "target_anchor": [
+          915.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          380.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          1085,
+          332,
+          1448,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          777,
+          332,
+          1116,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ020_000097__LZ014_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ022",
+      "target": "LZ032",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_09.jpg",
+      "rating": "需过渡",
+      "reason": "灰紫发白裙外观接近，但源只有左手抚胸、右手低垂，目标开头是双手举至胸前准备托帽。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "先补右手抬起与双手靠拢；道具生成只能在目标实际出现的帧开始，不可称首帧已有帽。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:07:43+00:00",
+        "target_export_completed_at": "2026-10-05T19:54:10+00:00",
+        "source_anchor": [
+          900.0,
+          1171.0
+        ],
+        "target_anchor": [
+          653.0,
+          1167.0
+        ],
+        "target_translation_delta_px": [
+          247.0,
+          4.0
+        ],
+        "source_endpoint_bbox": [
+          741,
+          332,
+          1053,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          496,
+          329,
+          806,
+          1167
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ022_000121__LZ032_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ023",
+      "target": "LZ024",
+      "source_frame": 121,
+      "target_frame": 24,
+      "comparison_path": "审阅/衔接/pairs_09.jpg",
+      "rating": "需过渡",
+      "reason": "选目标第24帧可避开开头展臂，但源末帧脚距很宽、目标并脚较窄，腕位与发裙相位不同。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "需要收脚、收臂过渡；源聚光和地面影子、目标白边也需处理。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:08:31+00:00",
+        "target_export_completed_at": "2026-10-05T20:09:16+00:00",
+        "source_anchor": [
+          845.0,
+          1170.0
+        ],
+        "target_anchor": [
+          873.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -28.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          760,
+          332,
+          1040,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          669,
+          333,
+          992,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ023_000121__LZ024_000024.jpg"
+      }
+    },
+    {
+      "source": "LZ027",
+      "target": "LZ028",
+      "source_frame": 145,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_09.jpg",
+      "rating": "需过渡",
+      "reason": "源末尾空手低位并有四个悬浮网帽，目标开头双手持单个蓝帽，数量与手位都不一致。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "补取回蓝帽、抬手并消除其余道具的过程，或改用镜头切换。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:07:51+00:00",
+        "target_export_completed_at": "2026-10-05T20:11:48+00:00",
+        "source_anchor": [
+          927.0,
+          1171.0
+        ],
+        "target_anchor": [
+          953.0,
+          1168.0
+        ],
+        "target_translation_delta_px": [
+          -26.0,
+          3.0
+        ],
+        "source_endpoint_bbox": [
+          177,
+          334,
+          1615,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          748,
+          331,
+          1093,
+          1168
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ027_000145__LZ028_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ028",
+      "target": "LZ033",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_10.jpg",
+      "rating": "对齐后可接",
+      "reason": "源已放下双手且网帽消失，目标以居中正面低手站姿开始，紫发白裙与紫靴接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一人物高度、脚底和背景，核对脸部与裙发相位。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:11:48+00:00",
+        "target_export_completed_at": "2026-10-05T19:55:07+00:00",
+        "source_anchor": [
+          942.0,
+          1171.0
+        ],
+        "target_anchor": [
+          984.0,
+          1167.0
+        ],
+        "target_translation_delta_px": [
+          -42.0,
+          4.0
+        ],
+        "source_endpoint_bbox": [
+          756,
+          332,
+          1132,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          797,
+          329,
+          1176,
+          1167
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ028_000121__LZ033_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ035",
+      "target": "LZ037",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_10.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均为居中、右手肩旁弯指、左手背后或低位，棕蓝靴外观接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "源1280×720、目标1112×834且白背景；统一人物尺度、手腕和脚底。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:04:42+00:00",
+        "target_export_completed_at": "2026-10-05T19:58:46+00:00",
+        "source_anchor": [
+          649.0,
+          1171.0
+        ],
+        "target_anchor": [
+          952.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          -303.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          492,
+          332,
+          848,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          727,
+          333,
+          1086,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ035_000121__LZ037_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ036",
+      "target": "LZ037",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_10.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均右手在肩旁弯指、左手低位，正面略侧的讲解姿态相近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一身高、位置与背景，核对左手是否仍在背后及弯指形状。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:57:51+00:00",
+        "target_export_completed_at": "2026-10-05T19:58:46+00:00",
+        "source_anchor": [
+          864.0,
+          1163.0
+        ],
+        "target_anchor": [
+          952.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          -88.0,
+          -9.0
+        ],
+        "source_endpoint_bbox": [
+          705,
+          323,
+          1068,
+          1163
+        ],
+        "target_endpoint_bbox": [
+          727,
+          333,
+          1086,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ036_000121__LZ037_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ037",
+      "target": "LZ043",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_10.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均正面、双手低位、棕蓝靴和白裙，源收手接目标横臂起势。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "源白背景、目标灰背景，统一高度与落脚线；手外张与裙褶有小差别。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:58:46+00:00",
+        "target_export_completed_at": "2026-10-05T20:04:43+00:00",
+        "source_anchor": [
+          893.0,
+          1172.0
+        ],
+        "target_anchor": [
+          951.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -58.0,
+          1.0
+        ],
+        "source_endpoint_bbox": [
+          744,
+          333,
+          1112,
+          1172
+        ],
+        "target_endpoint_bbox": [
+          713,
+          331,
+          1078,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ037_000121__LZ043_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ039",
+      "target": "LZ037",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_11.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均为右手肩旁弯指、左手背后，正面讲解姿势接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一尺度和脚底，灰背景与白背景须统一；核对手指和风吹裙摆相位。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:00:30+00:00",
+        "target_export_completed_at": "2026-10-05T19:58:46+00:00",
+        "source_anchor": [
+          867.0,
+          1171.0
+        ],
+        "target_anchor": [
+          952.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          -85.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          704,
+          332,
+          1064,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          727,
+          333,
+          1086,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ039_000121__LZ037_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ040",
+      "target": "LZ037",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_11.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端均已转正，右手肩旁弯指、左手背后，棕蓝靴外观相近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "匹配人物高度、肩轴和落脚线，统一背景并核对指形。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:01:30+00:00",
+        "target_export_completed_at": "2026-10-05T19:58:46+00:00",
+        "source_anchor": [
+          676.0,
+          1171.0
+        ],
+        "target_anchor": [
+          952.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          -276.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          518,
+          332,
+          874,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          727,
+          333,
+          1086,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ040_000121__LZ037_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ041",
+      "target": "LZ037",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_11.jpg",
+      "rating": "需过渡",
+      "reason": "源右手虽抬至肩旁，但前臂更外伸、腕和掌形与目标起始弯指手势不同。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "需要手腕与前臂过渡；同时统一人物高度和背景，不能只缩放。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:02:34+00:00",
+        "target_export_completed_at": "2026-10-05T19:58:46+00:00",
+        "source_anchor": [
+          873.0,
+          1171.0
+        ],
+        "target_anchor": [
+          952.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          -79.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          682,
+          332,
+          1068,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          727,
+          333,
+          1086,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ041_000121__LZ037_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ042",
+      "target": "LZ043",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_11.jpg",
+      "rating": "对齐后可接",
+      "reason": "源托掌收势后已双手低位，目标起始也正面低手，棕蓝靴外观接近。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一白/灰背景、人物尺度和脚底，核对手外张及裙发相位。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:03:30+00:00",
+        "target_export_completed_at": "2026-10-05T20:04:43+00:00",
+        "source_anchor": [
+          930.5,
+          1172.0
+        ],
+        "target_anchor": [
+          951.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -20.5,
+          1.0
+        ],
+        "source_endpoint_bbox": [
+          743,
+          332,
+          1118,
+          1172
+        ],
+        "target_endpoint_bbox": [
+          713,
+          331,
+          1078,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ042_000121__LZ043_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ044",
+      "target": "LZ014",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_12.jpg",
+      "rating": "需过渡",
+      "reason": "源是紫发白裙的低手站姿，目标为明显蓝灰发蓝金裙；虽然手势相似，角色配色和裙装发生改变。",
+      "appearance_compatible": false,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "仅适合换装或镜头切换；不作为同一外观的连续直接接。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:05:44+00:00",
+        "target_export_completed_at": "2026-10-05T20:02:23+00:00",
+        "source_anchor": [
+          880.0,
+          1168.0
+        ],
+        "target_anchor": [
+          915.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          -35.0,
+          -3.0
+        ],
+        "source_endpoint_bbox": [
+          721,
+          325,
+          1105,
+          1168
+        ],
+        "target_endpoint_bbox": [
+          777,
+          332,
+          1116,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ044_000121__LZ014_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ001",
+      "target": "LZ006",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_12.jpg",
+      "rating": "对齐后可接",
+      "reason": "正面低手、并脚、紫发白裙紫靴姿态相近，具备接右侧托掌起势的条件。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "目标人物较大，按直立身高与脚底对齐，并核对手腕、裙发。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:51:35+00:00",
+        "target_export_completed_at": "2026-10-05T19:54:57+00:00",
+        "source_anchor": [
+          937.0,
+          1171.0
+        ],
+        "target_anchor": [
+          836.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          101.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          753,
+          333,
+          1118,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          676,
+          333,
+          1041,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ001_000121__LZ006_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ001",
+      "target": "LZ008",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_12.jpg",
+      "rating": "对齐后可接",
+      "reason": "正面低手、并脚、紫发白裙紫靴相近，可接居中抬掌起势。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "调整高度、位置和落脚线；微表情、手外张与裙褶仍有细小差别。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:51:35+00:00",
+        "target_export_completed_at": "2026-10-05T19:56:45+00:00",
+        "source_anchor": [
+          937.0,
+          1171.0
+        ],
+        "target_anchor": [
+          858.0,
+          1167.0
+        ],
+        "target_translation_delta_px": [
+          79.0,
+          4.0
+        ],
+        "source_endpoint_bbox": [
+          753,
+          333,
+          1118,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          679,
+          327,
+          1032,
+          1167
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ001_000121__LZ008_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ001",
+      "target": "LZ011",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_12.jpg",
+      "rating": "对齐后可接",
+      "reason": "正面低手、并脚、紫发白裙紫靴相近，可接抬掌讲解起势。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "统一身高、落脚线和背景，核对头部角度、腕位与发梢。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:51:35+00:00",
+        "target_export_completed_at": "2026-10-05T19:59:30+00:00",
+        "source_anchor": [
+          937.0,
+          1171.0
+        ],
+        "target_anchor": [
+          918.0,
+          1172.0
+        ],
+        "target_translation_delta_px": [
+          19.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          753,
+          333,
+          1118,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          739,
+          332,
+          1096,
+          1172
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ001_000121__LZ011_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ001",
+      "target": "LZ012",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_13.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端正面低手、并脚站姿和人物大小很接近，紫发白裙紫靴外观一致。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "仍需微调落脚线并核对手腕、嘴形与背景纹理。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:51:35+00:00",
+        "target_export_completed_at": "2026-10-05T20:00:25+00:00",
+        "source_anchor": [
+          937.0,
+          1171.0
+        ],
+        "target_anchor": [
+          902.0,
+          1170.0
+        ],
+        "target_translation_delta_px": [
+          35.0,
+          1.0
+        ],
+        "source_endpoint_bbox": [
+          753,
+          333,
+          1118,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          724,
+          331,
+          1080,
+          1170
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ001_000121__LZ012_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ001",
+      "target": "LZ013",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_13.jpg",
+      "rating": "对齐后可接",
+      "reason": "两端正面低手、并脚站姿和紫发白裙紫靴近似一致。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "目标头部高度和衣褶略变，统一比例、脚底并核对腕位。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:51:35+00:00",
+        "target_export_completed_at": "2026-10-05T20:01:22+00:00",
+        "source_anchor": [
+          937.0,
+          1171.0
+        ],
+        "target_anchor": [
+          933.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          4.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          753,
+          333,
+          1118,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          753,
+          333,
+          1110,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ001_000121__LZ013_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ014",
+      "target": "LZ015",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_13.jpg",
+      "rating": "对齐后可接",
+      "reason": "蓝灰发蓝金裙、异色靴与正面低手相近，可接展臂双旋起势。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "目标在左侧较小，平移并按直立高度缩放，核对裙摆。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:02:23+00:00",
+        "target_export_completed_at": "2026-10-05T19:46:52+00:00",
+        "source_anchor": [
+          914.0,
+          1171.0
+        ],
+        "target_anchor": [
+          472.0,
+          1169.0
+        ],
+        "target_translation_delta_px": [
+          442.0,
+          2.0
+        ],
+        "source_endpoint_bbox": [
+          778,
+          333,
+          1116,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          324,
+          329,
+          685,
+          1169
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ014_000121__LZ015_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ014",
+      "target": "LZ017",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_13.jpg",
+      "rating": "对齐后可接",
+      "reason": "蓝灰发蓝金裙、异色靴与正面低手相近，可接三圈旋转起势。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": true,
+      "notes": [
+        "目标在左侧明显较小，需匹配站位、人物高度和落脚线。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:02:23+00:00",
+        "target_export_completed_at": "2026-10-05T19:47:35+00:00",
+        "source_anchor": [
+          914.0,
+          1171.0
+        ],
+        "target_anchor": [
+          435.0,
+          1018.0
+        ],
+        "target_translation_delta_px": [
+          479.0,
+          153.0
+        ],
+        "source_endpoint_bbox": [
+          778,
+          333,
+          1116,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          290,
+          179,
+          649,
+          1018
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ014_000121__LZ017_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ014",
+      "target": "LZ018",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_14.jpg",
+      "rating": "需过渡",
+      "reason": "蓝灰发蓝金裙外观一致，但源双手低垂，目标右手已在肩旁弯指、左手在腰后。",
+      "appearance_compatible": true,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "补右手抬起、左手收至背后的动作，再统一尺度。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T20:02:23+00:00",
+        "target_export_completed_at": "2026-10-05T20:04:16+00:00",
+        "source_anchor": [
+          914.0,
+          1171.0
+        ],
+        "target_anchor": [
+          872.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          42.0,
+          0.0
+        ],
+        "source_endpoint_bbox": [
+          778,
+          333,
+          1116,
+          1171
+        ],
+        "target_endpoint_bbox": [
+          716,
+          333,
+          1062,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ014_000121__LZ018_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ032",
+      "target": "LZ027",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_14.jpg",
+      "rating": "需过渡",
+      "reason": "两端都是胸前捧蓝色网帽，但源灰紫发和棕蓝靴，目标紫发和紫靴；源站位靠右而目标居中。",
+      "appearance_compatible": false,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "需外观与站位转换；不能仅对齐帽子就当同一外观连续动作。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:54:10+00:00",
+        "target_export_completed_at": "2026-10-05T20:07:51+00:00",
+        "source_anchor": [
+          1157.0,
+          1170.0
+        ],
+        "target_anchor": [
+          926.0,
+          1171.0
+        ],
+        "target_translation_delta_px": [
+          231.0,
+          -1.0
+        ],
+        "source_endpoint_bbox": [
+          952,
+          327,
+          1301,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          723,
+          333,
+          1066,
+          1171
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": true,
+        "comparison_path": "审阅/衔接/透明端点/LZ032_000121__LZ027_000001.jpg"
+      }
+    },
+    {
+      "source": "LZ032",
+      "target": "LZ028",
+      "source_frame": 121,
+      "target_frame": 1,
+      "comparison_path": "审阅/衔接/pairs_14.jpg",
+      "rating": "需过渡",
+      "reason": "两端都是胸前捧蓝色网帽，但源发色更灰、棕蓝靴，目标紫发紫靴，比例与位置也不同。",
+      "appearance_compatible": false,
+      "verified_by": "visual_endpoint_review",
+      "recommended": false,
+      "notes": [
+        "需外观与站位转换，或用镜头切换；不建议作为直接持帽衔接。"
+      ],
+      "normalized_alignment": {
+        "canvas_size": [
+          1792,
+          1216
+        ],
+        "character_reference_height_px": 840,
+        "source_export_completed_at": "2026-10-05T19:54:10+00:00",
+        "target_export_completed_at": "2026-10-05T20:11:48+00:00",
+        "source_anchor": [
+          1157.0,
+          1170.0
+        ],
+        "target_anchor": [
+          953.0,
+          1168.0
+        ],
+        "target_translation_delta_px": [
+          204.0,
+          2.0
+        ],
+        "source_endpoint_bbox": [
+          952,
+          327,
+          1301,
+          1170
+        ],
+        "target_endpoint_bbox": [
+          748,
+          331,
+          1093,
+          1168
+        ],
+        "anchor_method": "median x in lowest 25 opaque foreground rows; bottom y",
+        "placement_note": "Translate the whole target clip by this delta; do not rescale individual frames. This aligns feet, not pose or velocity.",
+        "target_motion_union_outside_canvas_after_translation": false,
+        "comparison_path": "审阅/衔接/透明端点/LZ032_000121__LZ028_000001.jpg"
+      }
+    }
+  ],
+  "normalized_alignment_note": "Numbers refer to final RGBA exports. Source-pose ratings alone do not guarantee a seamless joined animation; check facing, hands, velocity and the full shifted motion extent."
+}

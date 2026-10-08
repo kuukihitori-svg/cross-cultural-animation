@@ -1,0 +1,56 @@
+{
+  "reviewer": "group01_lz026",
+  "clip_id": "LZ027",
+  "status": "reviewed_findings_require_owner_check",
+  "reviewed_at": "2026-10-08T05:42:20.784953+00:00",
+  "actual_viewed_pages": [
+    {
+      "frame": 80,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\group01_lz027\\direct_owner_gloves_80_89_v3\\view_080.png",
+      "sha256": "f77e52f2381881a123a39647cd8fc2974f1f97a24c0df1503dcf3f68bd8f5598",
+      "gloves_sha256": "a1f2a540c66c1fbe1d1a04a35ea2643c440d329562755b94b71436f58f0af72d"
+    },
+    {
+      "frame": 81,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\group01_lz027\\direct_owner_gloves_80_89_v3\\view_081.png",
+      "sha256": "5ffa6b366462322bd8905087b2abee4bfc0c9b553f7271aa82bfdbc9c3b2f9fd",
+      "gloves_sha256": "1bae6b6e28cf08b570fdd0e0be7ce16459037dae511cc9ff835d5afe90e12059"
+    },
+    {
+      "frame": 82,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\group01_lz027\\direct_owner_gloves_80_89_v3\\view_082.png",
+      "sha256": "9a1d3562d6cd5e491cfc073c44f111e96610554a8968c7907cb113f6d0dbc509",
+      "gloves_sha256": "53f5fa7f457bc9fdb341186d95ba84ed0a1f6ee46d1aa3a88dbe6c2eaa434cae"
+    },
+    {
+      "frame": 83,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\group01_lz027\\direct_owner_gloves_80_89_v3\\view_083.png",
+      "sha256": "070c24e2439115802cab9ad9097e6966e6bc687715cffaa676701553a319eab7",
+      "gloves_sha256": "dd4ea0ac73a3ce143bdca332c80939c8ca93c4190879b2d508e054d68192fba8"
+    },
+    {
+      "frame": 84,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\group01_lz027\\direct_owner_gloves_80_89_v3\\view_084.png",
+      "sha256": "91f19e60ae6d569581267489f206b62f2a5392a8bee094ec5d60e802e83a1514",
+      "gloves_sha256": "db7b3f8ae32fe94485d76fb39900109bdfa3588785e968c41e686a7e8f788b56"
+    }
+  ],
+  "candidate_manifest_sha256": "a4cec332fa11e1f73fbd1237f45ef87f1940f6dbf3a612909d4bc5c2ac7cd6f0",
+  "findings": [
+    {
+      "frames": [
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "type": "potential_undercoverage_or_cuff_overlap",
+      "detail": "Screen-right wrist body-facing side has a continuous uncovered dark wedge. Source looks like glove shadow rather than pale cuff. Approximate Source x690-708; y260-274 F80,267-282 F81,269-289 F82,272-295 F83/84. Check cuff subtraction against Source before claiming gloves full coverage."
+    }
+  ],
+  "notes": [
+    "No obvious glove mask spilling into bare fingers or skirt seen in these five pages.",
+    "Not corrected RGB review; not full-clip acceptance."
+  ]
+}

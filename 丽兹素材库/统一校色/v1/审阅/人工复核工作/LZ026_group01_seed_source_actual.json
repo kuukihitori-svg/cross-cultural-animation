@@ -1,0 +1,65 @@
+{
+  "clip_id": "LZ026",
+  "status": "source_seeds_actually_inspected_tracking_candidates_next",
+  "prompt_manifest_sha256": "80bb8a383213df6bd96d97bbfe82ccb2979018c8c6d6b08d84adcf46c4539b86",
+  "viewed_pages": [
+    {
+      "frame": 1,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_clean_seeds_v4\\combined_review\\pose_001.png",
+      "sha256": "57c7ef2c06b1245756c979c37dbf6a4f838213eb7793c3b325c139a5cc15e0fa"
+    },
+    {
+      "frame": 12,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_clean_seeds_v4\\combined_review\\pose_012.png",
+      "sha256": "005bb01eb7729e94df1d90e5271065954a54026ca5e17ee120d026df9db8be50"
+    },
+    {
+      "frame": 24,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_clean_seeds_v4\\combined_review\\pose_024.png",
+      "sha256": "1ff25e604b7c07c75e9cf0aa617821c3e9c689d672c7928e0ea92824f4bad377"
+    },
+    {
+      "frame": 36,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_clean_seeds_v4\\combined_review\\pose_036.png",
+      "sha256": "9f9d74696ecba67b6eae771feff29b98926ee4a3adf0006f4194bb2526833182"
+    },
+    {
+      "frame": 48,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_clean_seeds_v4\\combined_review\\pose_048.png",
+      "sha256": "fa206bf06956e7f78a7ce1cab9a079a6853e1c3105b5432e3e661e74b2e50632"
+    },
+    {
+      "frame": 60,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_clean_seeds_v4\\combined_review\\pose_060.png",
+      "sha256": "d0c43b08caad834d1adce65a8229fe5d8b045a9781c2f0c0190c3be40e7d4131"
+    },
+    {
+      "frame": 73,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_clean_seeds_v4\\combined_review\\pose_073.png",
+      "sha256": "73ce5f1292f575aec2c2b1e33413e1a027e029d681a64c4efe585d88cb6aa0e6"
+    },
+    {
+      "frame": 84,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_clean_seeds_v4\\combined_review\\pose_084.png",
+      "sha256": "3fc2faf620cec50d29b5c5fffd104e073147485b47079373ee38d18648349b7f"
+    },
+    {
+      "frame": 97,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ026\\group01_clean_seeds_v4\\combined_review\\pose_097.png",
+      "sha256": "28e0404a53b08ab5c176cb4950cf7594a13889cbb6f503a0c33ab9d6e6e68e92"
+    }
+  ],
+  "actual_reviewed_pose_count": 9,
+  "corrections": [
+    "发冠连通支持填高光孔洞，限制真实Source发部ROI，排除脸眼与耳朵",
+    "膝部从实际膝位连通块产生，并用独立真实前裙摆线限定；剔除暖裙假肤色",
+    "手套36/48取消背景误标，独立真皮革色支持；指尖按真实范围",
+    "独立原图前裙摆内裙线与双靴身份，不按屏幕左右分靴"
+  ],
+  "next_required_checks": [
+    "97帧SAM跟踪候选逐帧审阅",
+    "小面积衣料边缘、白领结外缘、袖口侧面、Source97左裙微漏",
+    "原色金属与裸指独立保护",
+    "正式RGBA及视频全帧复核，尚未输出通过"
+  ]
+}

@@ -10,6 +10,8 @@ from render_colour_library import HTML
 def render(library):
     target = library / '统一校色/v1'
     progress = read(target / '审阅/处理进度.json')
+    handoff_report = progress.get('latest_handoff_report', '审阅/交接/云端开发交接报告.md')
+    handoff_state = progress.get('latest_handoff_state', '审阅/交接/全部片段状态.json')
     catalog = read(library / '索引/assets.json')
     passed = {c['id'] for c in progress['passed_clips']}
     clips = []
@@ -41,16 +43,19 @@ def render(library):
         expected_clip_count=catalog['clip_count'], expected_frame_count=catalog['source_frame_count'],
         reference='参考/原始四视图.png', source_catalog_sha256=sha(library/'索引/assets.json'), clips=clips,
         pending_clips=progress['pending_clips'],
-        handoff_report='审阅/交接/云端开发交接报告.md',
+        handoff_report=handoff_report,
         note='This browser exposes reviewed, frozen exports only; pending exports are working candidates.')
     write(target / '校色索引.json', data)
     html = HTML
     start = "el('status').textContent="
     i = html.index(start)
     j = html.index(';\n', i)
-    html = html[:i] + "el('status').textContent=`已验收 ${data.clip_count}/${data.expected_clip_count} 段 · ${data.frame_count}/${data.expected_frame_count} 帧。其余素材已标注待继续；当前页面只展示已验收结果。`" + html[j:]
+    html = html[:i] + "el('status').textContent=`全帧复查已验收 ${data.clip_count}/${data.expected_clip_count} 段 · ${data.frame_count}/${data.expected_frame_count} 帧。当前页面只展示已完成全帧复查的结果；其他完成依据见处理进度记录。`" + html[j:]
     html = html.replace(' · <a href="校色索引.json">校色索引</a>',
-        ' · <a href="校色索引.json">校色索引</a> · <a href="审阅/交接/云端开发交接报告.md">云端交接报告</a> · <a href="审阅/交接/全部片段状态.json">全部片段状态</a>')
+        f' · <a href="校色索引.json">校色索引</a> · <a href="审阅/处理进度.json">当前处理进度</a> · <a href="{handoff_report}">历史交接报告</a> · <a href="{handoff_state}">交接时状态</a>')
+    if progress.get('group01_completion_report'):
+        html = html.replace(' · <a href="校色索引.json">校色索引</a>',
+            f' · <a href="校色索引.json">校色索引</a> · <a href="{progress["group01_completion_report"]}">第01组完成报告</a>')
     html = html.replace('__DATA__', json.dumps(data, ensure_ascii=False).replace('</', '<\\/'))
     (target / 'index.html').write_text(html, encoding='utf-8')
     print(data['status'], data['clip_count'], data['frame_count'], flush=True)

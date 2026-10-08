@@ -11,6 +11,7 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from colour_full_masks import iter_full_masks
 from colour_full_palette import grade_frame_palette, CONFIRMED_V4_IDS, PROTECTION_THRESHOLDS
+from colour_dark_leather import adapt_dark_leather
 from grade_colour_samples import comparison, union_crop, encode_comparison, LABEL_COLOURS
 from matte_characters import make_alpha_webm
 
@@ -36,8 +37,11 @@ def initialize(library):
         if not dest.exists(): shutil.copy2(library/'校色样片/v4/参考'/name, dest)
     return target
 
-def engine_snapshot(target):
-    sources = {name: Path(__file__).with_name(name) for name in ENGINE_NAMES}
+def engine_snapshot(target, *, dark_leather_enabled=False):
+    if not isinstance(dark_leather_enabled, bool):
+        raise ValueError('Deep-leather snapshot flag must be boolean')
+    names = ENGINE_NAMES + (('colour_dark_leather.py',) if dark_leather_enabled else ())
+    sources = {name: Path(__file__).with_name(name) for name in names}
     hashes = {name: sha(path) for name, path in sources.items()}
     version = hashlib.sha256(json.dumps(hashes, sort_keys=True).encode()).hexdigest()[:16]
     folder = target/'算法快照'/version
@@ -47,7 +51,7 @@ def engine_snapshot(target):
         if not dest.exists(): shutil.copy2(path, dest)
         if sha(dest) != hashes[name]: raise ValueError('Algorithm snapshot changed')
     return {'id': version, 'files': [{'name': name, 'path': (folder/name).relative_to(target).as_posix(),
-                                    'sha256': hashes[name]} for name in ENGINE_NAMES]}, hashes
+                                    'sha256': hashes[name]} for name in names]}, hashes
 
 def view_pair(original, revised, crop, cid, n, pts):
     im = comparison(original, revised, crop, cid, n, pts)
@@ -108,7 +112,10 @@ def process(library, cid, *, frames=None, force=False, images_only=False):
     crop = union_crop(base)
     recipe = target/'材质标注'/f'{cid}.json'
     approved = cid in CONFIRMED_V4_IDS
-    snapshot, hashes = engine_snapshot(target)
+    dark_leather_enabled = False if approved else read(recipe)['clips'][cid].get('dark_leather_reference', False)
+    if not isinstance(dark_leather_enabled, bool):
+        raise ValueError(f'{cid}: dark_leather_reference must be boolean')
+    snapshot, hashes = engine_snapshot(target, dark_leather_enabled=dark_leather_enabled)
     meta_path = out/'metadata.json'
     config_sha = None if approved else sha(recipe)
     if not draft and not force and meta_path.exists():
@@ -152,6 +159,14 @@ def process(library, cid, *, frames=None, force=False, images_only=False):
             rgb,labels,stats=grade_frame_palette(original[sl][...,:3],original[sl][...,3],materials,
                 skirt_eligible=eligible,skirt_inner=inner,skirt_tone_range=tone,
                 skirt_protection=row['protected_nonskirt'])
+            if dark_leather_enabled:
+                rgb, boot_labels, leather_stats = adapt_dark_leather(
+                    original[sl][...,:3], rgb, original[sl][...,3], materials)
+                labels[boot_labels > 0] = boot_labels[boot_labels > 0]
+                labels[~np.any(rgb != original[sl][...,:3], axis=-1)] = 0
+                stats['dark_leather_reference'] = leather_stats
+                stats['frozen_two_stage_changed_rgb_pixels'] = stats['changed_rgb_pixels']
+                stats['changed_rgb_pixels'] = int(np.any(rgb != original[sl][...,:3], axis=-1).sum())
             result[sl][...,:3]=rgb
             full_labels=np.zeros(shape,np.uint8);full_labels[sl]=labels
             full_skirt=np.zeros(shape,np.uint8);full_skirt[sl]=eligible
@@ -191,6 +206,7 @@ def process(library, cid, *, frames=None, force=False, images_only=False):
         'engine_snapshot':snapshot,'config_path':None if approved else recipe.relative_to(target).as_posix(),
         'config_sha256':config_sha,'reference_sha256':sha(target/'参考/原始四视图.png'),
         'palette_sha256':sha(target/'参考/色彩锚点.json'),'tone_source_L_range':tone,'tone_anchor_frames':tone_frames,
+        'dark_leather_reference':dark_leather_enabled,
         'generation':'reuse_user_confirmed_v4' if approved else 'explicit_material_palette_and_white_fold_grade',
         'approved_v4_metadata_path':approved_meta.relative_to(library).as_posix() if approved else None,
         'approved_v4_metadata_sha256':sha(approved_meta) if approved else None,

@@ -1,0 +1,2084 @@
+{
+  "clip_id": "LZ016",
+  "metadata_sha256": "738a1e604adde4e80fefcac7e0d5b8bd564f597acdc04170214be288448c6e95",
+  "generated_at": "2026-10-07T22:06:23.131927+00:00",
+  "method": "Decode both delivered videos in display order and compare every decoded frame against its corresponding current PNG or comparison JPEG. Explicit libvpx-vp9 decoder retains alpha. Videos are lossy previews; PNG is the exact alpha delivery.",
+  "videos": {
+    "alpha": {
+      "path": "视频/LZ016_校色.webm",
+      "sha256": "5ed8761a8b006288d113bdcd42b7c11006badc4296a439558ce96e8275133285",
+      "decoded_frame_count": 121,
+      "max_source_pts_error_sec": 0.0003333333333337407,
+      "decoder": "ffmpeg libvpx-vp9",
+      "frames": [
+        {
+          "frame": 1,
+          "reference_path": "人物透明序列/LZ016/frame_000001.png",
+          "reference_sha256": "2df0475c8fb561496d8d02162c6299608ed1049e6828a81047d4b2bebadc5864",
+          "decoded_pixels_sha256": "81aa126fada88e323a296d7d3a4841df2249d0700279e00109c5bcd8efa3c6d6",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999882602411053,
+          "opaque_rgb_mean_absolute_error": 1.8919613896596195
+        },
+        {
+          "frame": 2,
+          "reference_path": "人物透明序列/LZ016/frame_000002.png",
+          "reference_sha256": "f2b34996b18dfee19900ca9dba40c61924cc627847eed6b38ba5fe244d925f87",
+          "decoded_pixels_sha256": "f85663ad4727c7285411cb7c2c8ed9dcaaeb3665ec8749048e3e519e562c8e1a",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995379199061171,
+          "opaque_rgb_mean_absolute_error": 2.244810468138749
+        },
+        {
+          "frame": 3,
+          "reference_path": "人物透明序列/LZ016/frame_000003.png",
+          "reference_sha256": "1252e3bab33e0e4d41665f85bd1619ba66bdd4dba1bcc8754967d2aa8e7ceafe",
+          "decoded_pixels_sha256": "df579c6f02f79ee29c2e4cd7786573b481fb980f0815a774e0a64fa5bf62fcbf",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999537950406677,
+          "opaque_rgb_mean_absolute_error": 2.296724470134875
+        },
+        {
+          "frame": 4,
+          "reference_path": "人物透明序列/LZ016/frame_000004.png",
+          "reference_sha256": "6413b7721ae3a75914ea2215d7703170405f7a0c2e38abd66529ce51a71253ee",
+          "decoded_pixels_sha256": "d32107af7e7b31699c5b4e5073b2b7e4e340362ae5e29ed3977dae93f4ed89af",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994425168895377,
+          "opaque_rgb_mean_absolute_error": 2.455163018704759
+        },
+        {
+          "frame": 5,
+          "reference_path": "人物透明序列/LZ016/frame_000005.png",
+          "reference_sha256": "0ce61e6c892f9b093cadb81605f954e6caa5c0d52e045919b346266986839ea8",
+          "decoded_pixels_sha256": "45fb2e0467091d098d6869096cc3f7563bbb52a8043936bf2a53878bdc01c349",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995230232984773,
+          "opaque_rgb_mean_absolute_error": 2.3921295753358613
+        },
+        {
+          "frame": 6,
+          "reference_path": "人物透明序列/LZ016/frame_000006.png",
+          "reference_sha256": "019baab89e5f6aa0fdf30ba3e571cc93e23a7be7bc83e870f8f2fea855186edd",
+          "decoded_pixels_sha256": "53736bae42220f979e9d10c62d4d7c474de815cbaf78359c71bbb0023def942d",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.99934684172287,
+          "opaque_rgb_mean_absolute_error": 2.568822813287765
+        },
+        {
+          "frame": 7,
+          "reference_path": "人物透明序列/LZ016/frame_000007.png",
+          "reference_sha256": "feddc5321d916cee8eaa5933895699d303926450ae475b07ddd46bfd8b3e27b1",
+          "decoded_pixels_sha256": "83a75d9d11522c28acc7388f8ecba514ae6ca38fa893e7f35c4896d50795404f",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994497351391803,
+          "opaque_rgb_mean_absolute_error": 2.5845599545328932
+        },
+        {
+          "frame": 8,
+          "reference_path": "人物透明序列/LZ016/frame_000008.png",
+          "reference_sha256": "b001b449b7f06ebb3aa2c9a045aeb72e5660f81f9fe0a49214651d8c77a07d28",
+          "decoded_pixels_sha256": "f669f6e2f2448c15583d98d3cbe85b6657201b18d1b4dfdedd480d640d397d74",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993614678899082,
+          "opaque_rgb_mean_absolute_error": 2.708662054139795
+        },
+        {
+          "frame": 9,
+          "reference_path": "人物透明序列/LZ016/frame_000009.png",
+          "reference_sha256": "93be3d96ef0ea95c622924a946dcd4b32ba60d8d4d57dd46868aad8b008eb7f4",
+          "decoded_pixels_sha256": "c2148a5c2ddeaad86389cc4371fe22d5ae65c687eefe42688032a27ecc20a9b6",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996551445824682,
+          "opaque_rgb_mean_absolute_error": 2.2882321797891123
+        },
+        {
+          "frame": 10,
+          "reference_path": "人物透明序列/LZ016/frame_000010.png",
+          "reference_sha256": "c582be25830ad4ef382e38080b327304bdeed525f20e414e6bfb45fcc044a6ea",
+          "decoded_pixels_sha256": "8027b1eb538c121f834b0fd821220a5bcbf40e0072befa51ce4ef710106f27ee",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9992221667791834,
+          "opaque_rgb_mean_absolute_error": 2.5912801208355183
+        },
+        {
+          "frame": 11,
+          "reference_path": "人物透明序列/LZ016/frame_000011.png",
+          "reference_sha256": "de1e789ee02be094878a968e5d495fef08f25875dba56336bc97b62291077777",
+          "decoded_pixels_sha256": "7bbf2f8464989d4974d26abe8014bdcc88dfc2d1cedd6e2ca0964c069271419b",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996997238924572,
+          "opaque_rgb_mean_absolute_error": 2.4316189492518316
+        },
+        {
+          "frame": 12,
+          "reference_path": "人物透明序列/LZ016/frame_000012.png",
+          "reference_sha256": "c3614d8b35e07f398900edfb9a5f4beb5cdba14e8a1d340eb1c25075b9ffca29",
+          "decoded_pixels_sha256": "4628a7b3ebbb05baa19ab762c88c9a89c9d8aad81a71cfea698f3e00485b36f2",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993392021967856,
+          "opaque_rgb_mean_absolute_error": 2.7157077797275844
+        },
+        {
+          "frame": 13,
+          "reference_path": "人物透明序列/LZ016/frame_000013.png",
+          "reference_sha256": "441bbe7675dff773e45fa3bba805e39f884655e0d187868cc980daca7a306c2e",
+          "decoded_pixels_sha256": "31f331f01b1f479b19cbd7c4848fab61a407a359bad315b70beeb2905c0fc469",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995447168799888,
+          "opaque_rgb_mean_absolute_error": 2.592713665665854
+        },
+        {
+          "frame": 14,
+          "reference_path": "人物透明序列/LZ016/frame_000014.png",
+          "reference_sha256": "6c8ffcb5a28a2b11eb12fd2adee2fc9fdb2a0f59f8a424200f02ae80631dea20",
+          "decoded_pixels_sha256": "b035ba4d5632dc4c581f4c1a3237ac235d7899a49656654ecfa7bb9ddd33acca",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993171505352658,
+          "opaque_rgb_mean_absolute_error": 2.7868427177560022
+        },
+        {
+          "frame": 15,
+          "reference_path": "人物透明序列/LZ016/frame_000015.png",
+          "reference_sha256": "7f1caccac662b361274af480937421ad07f743a57e1807ce2bb26764f97f0eb2",
+          "decoded_pixels_sha256": "9426accd4b5711a4d59ab22c98a26e8e3c0310a7ca6a682a8f59ffc4243a0ba5",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993977894466273,
+          "opaque_rgb_mean_absolute_error": 2.7696707676856445
+        },
+        {
+          "frame": 16,
+          "reference_path": "人物透明序列/LZ016/frame_000016.png",
+          "reference_sha256": "33f29ed4ab72a4f6e3c3c1049e85b27bbe3fbc853ca63d5701024a95f2f05fcf",
+          "decoded_pixels_sha256": "64496a60a166d60d9500032da932633014413c1a0888c14bdbcb1c8c29e88b45",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993903245236452,
+          "opaque_rgb_mean_absolute_error": 2.8593406593406594
+        },
+        {
+          "frame": 17,
+          "reference_path": "人物透明序列/LZ016/frame_000017.png",
+          "reference_sha256": "be4cd9961aa67bb2e6c23a6e9a2711cffef25f0972d5da06532a46e6314a3b84",
+          "decoded_pixels_sha256": "40acd58e66a6b6ed5d3e94e13f6b645377bea531bdd6ef75899835dfb0a88815",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996549395042875,
+          "opaque_rgb_mean_absolute_error": 2.345386247035098
+        },
+        {
+          "frame": 18,
+          "reference_path": "人物透明序列/LZ016/frame_000018.png",
+          "reference_sha256": "89ac2ae6b0093fab34149135aa4182fe26d570f4b6300ba2979d1c699b4bb81d",
+          "decoded_pixels_sha256": "9393de39e88fe240e4fb3cf84a263e1d5f7561e0a40ca5b84ff2f5537f7e737f",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993323942835344,
+          "opaque_rgb_mean_absolute_error": 2.8344185269052264
+        },
+        {
+          "frame": 19,
+          "reference_path": "人物透明序列/LZ016/frame_000019.png",
+          "reference_sha256": "6a92bc530495cdd85717ac4c0151f3480a67627dc84f700dec9c3e3e3018fcd2",
+          "decoded_pixels_sha256": "a6c19a91c752de0638d8fe305c73d0a76211aa0754efb537f89043e13227cf5e",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999502196193265,
+          "opaque_rgb_mean_absolute_error": 2.7532201062576553
+        },
+        {
+          "frame": 20,
+          "reference_path": "人物透明序列/LZ016/frame_000020.png",
+          "reference_sha256": "89b5e39c08b856c7e941de0174e7dec0983cce899ab429faf903654df3c1d96e",
+          "decoded_pixels_sha256": "36eb7657f148aa6d4398591b0923adbe203b4e2919b374f6c5ff2bade303707c",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993522137549039,
+          "opaque_rgb_mean_absolute_error": 2.929326422729585
+        },
+        {
+          "frame": 21,
+          "reference_path": "人物透明序列/LZ016/frame_000021.png",
+          "reference_sha256": "1088b1be9eef5eead85a0178979c59b9f085bd10e6c1fa037de8e2f100061ec5",
+          "decoded_pixels_sha256": "7188851bbfee5d6ca7028bc037d79ab09f618457bed3014de26902105140d316",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9998111439591489,
+          "opaque_rgb_mean_absolute_error": 2.3144594817286697
+        },
+        {
+          "frame": 22,
+          "reference_path": "人物透明序列/LZ016/frame_000022.png",
+          "reference_sha256": "0ef287de6eac4a82ffe8a439d7d8a2b318fa6b31d02a2c80662764b290489416",
+          "decoded_pixels_sha256": "b831ebce2313bde73a6489926343d104cf60e514b44d82f3e6ae00eb4dd4b259",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993834503568735,
+          "opaque_rgb_mean_absolute_error": 2.8554901960784314
+        },
+        {
+          "frame": 23,
+          "reference_path": "人物透明序列/LZ016/frame_000023.png",
+          "reference_sha256": "8b38a452905068bb99885a89fd5281c5cd472cf6eb234593b33bdf4696bfa90f",
+          "decoded_pixels_sha256": "f6fe66293ca6e1d9fa9201882fcd1fab327436a5c268e6f0a860b7f7f2732bb4",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993780060029653,
+          "opaque_rgb_mean_absolute_error": 2.7821550638604067
+        },
+        {
+          "frame": 24,
+          "reference_path": "人物透明序列/LZ016/frame_000024.png",
+          "reference_sha256": "98d45e24d5c6d915f65bb2afdb993e41fe1acc4e890ed75af3ac8febad508fa6",
+          "decoded_pixels_sha256": "84fb82da92ba4d7e565f63c3ecdfa54319687f46936712a752d2787913e8a84f",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993778170058528,
+          "opaque_rgb_mean_absolute_error": 2.955533135143739
+        },
+        {
+          "frame": 25,
+          "reference_path": "人物透明序列/LZ016/frame_000025.png",
+          "reference_sha256": "9f58f1c27ceab70bcb1fbcfd2a11bb7b428b1042bdc2d119a283d4ea7e205a90",
+          "decoded_pixels_sha256": "4c1c229bfc2ad64ee172ceb907a9b74917a2499b63cc735c8716582452e90700",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996772203652431,
+          "opaque_rgb_mean_absolute_error": 2.293612768359858
+        },
+        {
+          "frame": 26,
+          "reference_path": "人物透明序列/LZ016/frame_000026.png",
+          "reference_sha256": "9010d4446d0e8c41ecd42e7f135426520b7c23433ccc5a64e1d290e21a56189e",
+          "decoded_pixels_sha256": "875c4d4dee14d9134fc4d3b2e68b8c77c5091176c25e21de3120c0ffea09b305",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9992838625589023,
+          "opaque_rgb_mean_absolute_error": 2.8963489776680107
+        },
+        {
+          "frame": 27,
+          "reference_path": "人物透明序列/LZ016/frame_000027.png",
+          "reference_sha256": "35de9beca738ba43feeca76d7bb2c87ded0fcdb115825f0b885892f6d30ab475",
+          "decoded_pixels_sha256": "ce4643907e1874d65d4358d736b8a43faa26a3bc3f60a65cbeb7ead977733f34",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999414561706624,
+          "opaque_rgb_mean_absolute_error": 2.7320240010368937
+        },
+        {
+          "frame": 28,
+          "reference_path": "人物透明序列/LZ016/frame_000028.png",
+          "reference_sha256": "024fe5acefc7da3f5838e695609b4384b6698aa2a20488dd6291ddc159c73d8c",
+          "decoded_pixels_sha256": "4e3045d7989ccd1bc60ce01112e0cae4409b36dde2b016f50f23923ce89263d1",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9992805499163016,
+          "opaque_rgb_mean_absolute_error": 2.9403005526880737
+        },
+        {
+          "frame": 29,
+          "reference_path": "人物透明序列/LZ016/frame_000029.png",
+          "reference_sha256": "3dafcc9057ba32cada35a5f269186c2f18fd9d2f31c9da1956923ae3cf1e681f",
+          "decoded_pixels_sha256": "49b9e3b902008f58ef8855ef2dea239a89299c22317c914f1582b2e0f1f198dc",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995849688374907,
+          "opaque_rgb_mean_absolute_error": 2.5881188019532932
+        },
+        {
+          "frame": 30,
+          "reference_path": "人物透明序列/LZ016/frame_000030.png",
+          "reference_sha256": "331c1bffa850c4909a587033da7e263fb5c5086836ba7daf0e76a19d37afd4bd",
+          "decoded_pixels_sha256": "85b3c1bebb3e9070114016ca47197c0054156062d9abd27ad4a6e63bcb703dce",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993213033773903,
+          "opaque_rgb_mean_absolute_error": 2.9584664536741214
+        },
+        {
+          "frame": 31,
+          "reference_path": "人物透明序列/LZ016/frame_000031.png",
+          "reference_sha256": "993513a3d7cb95b57082a3646330cbeb5b2692f599d662565976b7a8116287aa",
+          "decoded_pixels_sha256": "85a90f3fda1e37f13ed6ccd7fce11f8a3f9d6d76e7e4fd876e2510053a1cac26",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996408740572944,
+          "opaque_rgb_mean_absolute_error": 2.244620547605545
+        },
+        {
+          "frame": 32,
+          "reference_path": "人物透明序列/LZ016/frame_000032.png",
+          "reference_sha256": "ad1ef32d98d14dcba9e5f4bcc19a60f0b849be423ff2abcde9bccc65839a59e0",
+          "decoded_pixels_sha256": "11ac0f01d8a9464e2e6aa84ca009f69e93553f295c9a8fc0de2ae8e211f32890",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993005170687551,
+          "opaque_rgb_mean_absolute_error": 2.8722633780933875
+        },
+        {
+          "frame": 33,
+          "reference_path": "人物透明序列/LZ016/frame_000033.png",
+          "reference_sha256": "1ce6c459635d35a947d8435339a9c2346e7f6fba2f885189c5c8979f0e9a8a28",
+          "decoded_pixels_sha256": "947df25bfa73d93e1cb0332260f1a80f210c03abc9f8bd59331632839cd95852",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996599217820099,
+          "opaque_rgb_mean_absolute_error": 2.234896640265651
+        },
+        {
+          "frame": 34,
+          "reference_path": "人物透明序列/LZ016/frame_000034.png",
+          "reference_sha256": "1d895f08f4261cb039a723fae978a0394042428116f0712f4eb677f8b71029a1",
+          "decoded_pixels_sha256": "211a3cbe1327b1187825036f488ade6712afec8cb4364c6457df32718be3b08f",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994099654795896,
+          "opaque_rgb_mean_absolute_error": 2.806408156097467
+        },
+        {
+          "frame": 35,
+          "reference_path": "人物透明序列/LZ016/frame_000035.png",
+          "reference_sha256": "2be298775e4b4ccdc99eb51215569860027cad555529556c70429f7aa2b46ab5",
+          "decoded_pixels_sha256": "d7b5245f354a2bde020cfa37928394582ddaeab515cbe955a5bf8d46e3fdb002",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994804626616718,
+          "opaque_rgb_mean_absolute_error": 2.6400820234394384
+        },
+        {
+          "frame": 36,
+          "reference_path": "人物透明序列/LZ016/frame_000036.png",
+          "reference_sha256": "1e8a351b2fef972fd5ecd2bcb95cb9d1168cfb60da9369264154a9c9622b34ed",
+          "decoded_pixels_sha256": "a924553d163314122155726c6e8aa7a73901e9dca71e43c551279fd68e4056ba",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994129527776419,
+          "opaque_rgb_mean_absolute_error": 2.7965235555223993
+        },
+        {
+          "frame": 37,
+          "reference_path": "人物透明序列/LZ016/frame_000037.png",
+          "reference_sha256": "af97b91f7cf1b7b83eeceda59f0fd78849f6ff71add9113445f91adf973aa350",
+          "decoded_pixels_sha256": "bcd499295d4424bfd6c465b43dc7f9b456ead532f67cf8afd9618371a2bdb08a",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996040080046953,
+          "opaque_rgb_mean_absolute_error": 2.439519056261343
+        },
+        {
+          "frame": 38,
+          "reference_path": "人物透明序列/LZ016/frame_000038.png",
+          "reference_sha256": "07097ce07d84eb1484c64bb44bc443b6be0b105450c247bd265a42df401d48d4",
+          "decoded_pixels_sha256": "30d4e7306829133afb67dfc33b0898263e7b56595a3955153c9cbe8675bbbd16",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994147897266337,
+          "opaque_rgb_mean_absolute_error": 2.611296431967328
+        },
+        {
+          "frame": 39,
+          "reference_path": "人物透明序列/LZ016/frame_000039.png",
+          "reference_sha256": "53c6561a7a8f3d83b657208c82d3ca2d0489124e15c38e7624f31540f1cf0f04",
+          "decoded_pixels_sha256": "525a4a8f151551ae61f1b320a7ad191bed28a880f51d896f624a42b2c6cd2064",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994754456864643,
+          "opaque_rgb_mean_absolute_error": 2.441015429256557
+        },
+        {
+          "frame": 40,
+          "reference_path": "人物透明序列/LZ016/frame_000040.png",
+          "reference_sha256": "afb95bc797981223bf5c636acd715f6de578bcfa395afa0dfc6e5b960b3abb97",
+          "decoded_pixels_sha256": "129d5e377a3b789f16f3221d1f2185db1883abda4873bcbde6f16b603d85a64d",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993509524226247,
+          "opaque_rgb_mean_absolute_error": 2.673896099140524
+        },
+        {
+          "frame": 41,
+          "reference_path": "人物透明序列/LZ016/frame_000041.png",
+          "reference_sha256": "544f4ed4b9e781d1e96d92cd4b8d47ec5512086fa8a91157e21c76749b8781a7",
+          "decoded_pixels_sha256": "13ace70547efba8c138008891afbe0b52268454832524b305d487f7a43a148bc",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996546812276083,
+          "opaque_rgb_mean_absolute_error": 2.0916808587500646
+        },
+        {
+          "frame": 42,
+          "reference_path": "人物透明序列/LZ016/frame_000042.png",
+          "reference_sha256": "6a4b7569810999fda18070b2d7f64fe8317f9ac76e61787dd9c22516925a61de",
+          "decoded_pixels_sha256": "872d233c6f57259affae4e88812261019f36b4e64b353899bb5779ffdea6e2b5",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994662743061566,
+          "opaque_rgb_mean_absolute_error": 2.488040814131278
+        },
+        {
+          "frame": 43,
+          "reference_path": "人物透明序列/LZ016/frame_000043.png",
+          "reference_sha256": "50dd67bdcfd34f05e6ad9404d4518ce783447b627243058505fa01e0680a0192",
+          "decoded_pixels_sha256": "3d5af238ccab1fc8f128bd331cef65c04ba715c4b9cb1e384d5f95effd999515",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999323197577466,
+          "opaque_rgb_mean_absolute_error": 2.435282629107981
+        },
+        {
+          "frame": 44,
+          "reference_path": "人物透明序列/LZ016/frame_000044.png",
+          "reference_sha256": "ddaa5092ecf2ea36caf360dfba410303523079a09018a0d9c72a3b2b0327a0c3",
+          "decoded_pixels_sha256": "da2db2ba75aa6fb9aba3dcf1ee7f47d4e3c2d7d99018f97908d98afa22952945",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9991540413750672,
+          "opaque_rgb_mean_absolute_error": 2.6586771882881455
+        },
+        {
+          "frame": 45,
+          "reference_path": "人物透明序列/LZ016/frame_000045.png",
+          "reference_sha256": "4a13bd0930d869731fb4b060e13eff0e533fa7f8449816ca68aa9c85b3dfd365",
+          "decoded_pixels_sha256": "b15c93d8a68b2bd8b59d145e5ee43148d5fddcb953f6557c782b3624e6f9d326",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994689663961935,
+          "opaque_rgb_mean_absolute_error": 2.3086546177066216
+        },
+        {
+          "frame": 46,
+          "reference_path": "人物透明序列/LZ016/frame_000046.png",
+          "reference_sha256": "240a6614c0e07d7fd994f0199ef283f1b8b0954ea1e5b2b5a75a7b53432d6648",
+          "decoded_pixels_sha256": "e13d72e0c3e2efb1022b336b3e22475345ebee957b6384731a17ae6320a981df",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993613433317785,
+          "opaque_rgb_mean_absolute_error": 2.624419305832693
+        },
+        {
+          "frame": 47,
+          "reference_path": "人物透明序列/LZ016/frame_000047.png",
+          "reference_sha256": "1cca98094bc1d30e7d66d54505919a3e5d1b7546f022ac7618f5223714d7e192",
+          "decoded_pixels_sha256": "0ba9e6d118af9120f42dfc0c3c664398b1a4def9af9339ad884cab054d833364",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994312174134976,
+          "opaque_rgb_mean_absolute_error": 2.3974186412913054
+        },
+        {
+          "frame": 48,
+          "reference_path": "人物透明序列/LZ016/frame_000048.png",
+          "reference_sha256": "a64a7878ccc6ca98828e19a0a7f6f3a8b34f815f3d0a9d8cbd1f0655230fbaf8",
+          "decoded_pixels_sha256": "9c2e03fec3693a1f9c1aa55bcceb70469afe8ad224ca2f3a27c84f6373c9eb86",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994530227882533,
+          "opaque_rgb_mean_absolute_error": 2.595675180091683
+        },
+        {
+          "frame": 49,
+          "reference_path": "人物透明序列/LZ016/frame_000049.png",
+          "reference_sha256": "186ebe3bbd32bf53e19d98f11571762d4361de766eb2424e9d6dfbb6eac4475c",
+          "decoded_pixels_sha256": "2d78d44e147301614a11e996430f085feb3500544de537c79d58a231be565655",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9997147284909137,
+          "opaque_rgb_mean_absolute_error": 2.0142905081888047
+        },
+        {
+          "frame": 50,
+          "reference_path": "人物透明序列/LZ016/frame_000050.png",
+          "reference_sha256": "ee1b74d256b4e133edb1ee484111ca55f4d913ac81a60e06bb4cdcc79a8958dc",
+          "decoded_pixels_sha256": "b5e5e0e8cfcdd56c12a30a3b96392a4ab5d76b61177033661590e44fde8c193c",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995260120025993,
+          "opaque_rgb_mean_absolute_error": 2.6157535643734433
+        },
+        {
+          "frame": 51,
+          "reference_path": "人物透明序列/LZ016/frame_000051.png",
+          "reference_sha256": "bd85762974edc4a3ac52b01e5fa76048ffb756fae8a970db1c0f83d4015d7ce8",
+          "decoded_pixels_sha256": "6d4ff35e2967f49b482094b68d0d513010c4fe8af2c4a015ceaf577c8d2594d8",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9997024097371534,
+          "opaque_rgb_mean_absolute_error": 2.0546873139718547
+        },
+        {
+          "frame": 52,
+          "reference_path": "人物透明序列/LZ016/frame_000052.png",
+          "reference_sha256": "1271d074ddd7a79add6a1b66c0b4d0842bc09c6a53d102ddda2921c30c5678e2",
+          "decoded_pixels_sha256": "b6cc6b474d6c420e9c0282aeaf50ed6a8f713b0b9868d2e0a944cb7b7b9ccb56",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993233446109232,
+          "opaque_rgb_mean_absolute_error": 2.806745297749165
+        },
+        {
+          "frame": 53,
+          "reference_path": "人物透明序列/LZ016/frame_000053.png",
+          "reference_sha256": "a2e8a18a9cf0af65a30746381986b4c21442b97133971b3c1e1dcbfdf5f232d6",
+          "decoded_pixels_sha256": "246ec5226cffc7861091ece6dee51db3414e052b9077b13636caecba65aa4933",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999620185670774,
+          "opaque_rgb_mean_absolute_error": 2.5080042268626586
+        },
+        {
+          "frame": 54,
+          "reference_path": "人物透明序列/LZ016/frame_000054.png",
+          "reference_sha256": "07d7d300f8530c8b528115b69f69c732f978403e2c49b6f8463525565279a411",
+          "decoded_pixels_sha256": "c7993bc8f40217e63fabaa1d5046b8ebe835aa5aa6d55c6c7ce1ad1eddefb7b2",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9992282020681326,
+          "opaque_rgb_mean_absolute_error": 2.8569080044112742
+        },
+        {
+          "frame": 55,
+          "reference_path": "人物透明序列/LZ016/frame_000055.png",
+          "reference_sha256": "c9ecc13a680bbab38e4565abd3c8fc8533d85a750ae747027d111dd39c3764fd",
+          "decoded_pixels_sha256": "898deb1cbc98f0810a82ac550ab81a6703282009064fe653e7d15f835f258807",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993172313732184,
+          "opaque_rgb_mean_absolute_error": 2.6926468634724054
+        },
+        {
+          "frame": 56,
+          "reference_path": "人物透明序列/LZ016/frame_000056.png",
+          "reference_sha256": "1acb022a3996c2e173ed4f75e8d45f9fcf720a8e86892861b0809ef288de9fd0",
+          "decoded_pixels_sha256": "ca6e959b060c612ac27b2f6275ff7b1c3f5c5298c0d7885b87f515d103bd3530",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993479678330798,
+          "opaque_rgb_mean_absolute_error": 2.948275472295276
+        },
+        {
+          "frame": 57,
+          "reference_path": "人物透明序列/LZ016/frame_000057.png",
+          "reference_sha256": "f721048b7560b6c2febaf41396a403e0780406005bf7f786803793847a4e74fc",
+          "decoded_pixels_sha256": "1d4664ae7d9823182436be95f1124ecf600efca3d5be594a7d39aaf818dc3dae",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9997355107355514,
+          "opaque_rgb_mean_absolute_error": 2.2480853890912806
+        },
+        {
+          "frame": 58,
+          "reference_path": "人物透明序列/LZ016/frame_000058.png",
+          "reference_sha256": "cdf9230130ebc2679f28bd48727da21ba4d85cd42216bd403c917d3105f21b6c",
+          "decoded_pixels_sha256": "4834fc7b7463cea6edeec6cd8878c2b7eb6327c828a8a9fff347177493de1c92",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994333408887881,
+          "opaque_rgb_mean_absolute_error": 2.840565424532682
+        },
+        {
+          "frame": 59,
+          "reference_path": "人物透明序列/LZ016/frame_000059.png",
+          "reference_sha256": "8ce84b9d92bda5e51c4daca5ded4930ee99f9e264a728dd29e07c5b434214216",
+          "decoded_pixels_sha256": "ff57fbfa54811d8e84e08bc072fede507bf3a03fc34b7a33123856cbcf2372d9",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993047554725676,
+          "opaque_rgb_mean_absolute_error": 2.6356158633359037
+        },
+        {
+          "frame": 60,
+          "reference_path": "人物透明序列/LZ016/frame_000060.png",
+          "reference_sha256": "7068da15c196e853287dcb03999ecb976cbd0d848230f7b1927848aef33a3d76",
+          "decoded_pixels_sha256": "666fe84728c7a47b56c228521f84ed08b0f4b13f8ebb35885d2369b3f72908dd",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993351063829787,
+          "opaque_rgb_mean_absolute_error": 2.825228425920725
+        },
+        {
+          "frame": 61,
+          "reference_path": "人物透明序列/LZ016/frame_000061.png",
+          "reference_sha256": "bf7571f77c92d6e9a5c91d3d194fc21be952a9ab3e089bca9d95246feedf06b1",
+          "decoded_pixels_sha256": "42aa6ac50ace47b343118c30fab1bf6d29339dc8e7b2a5c0467ba29714967639",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9997529281354756,
+          "opaque_rgb_mean_absolute_error": 2.2454460493783346
+        },
+        {
+          "frame": 62,
+          "reference_path": "人物透明序列/LZ016/frame_000062.png",
+          "reference_sha256": "57cecfaeb7068b2e20282c1e0cce8c20eaf03f18801bd58a1388c3c20e0d27bd",
+          "decoded_pixels_sha256": "8338d84a2c48ea2368cefb07e48ba1dce4349ffe2cd5302e0790fba6d4c6fe79",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994059501688898,
+          "opaque_rgb_mean_absolute_error": 2.740442729458537
+        },
+        {
+          "frame": 63,
+          "reference_path": "人物透明序列/LZ016/frame_000063.png",
+          "reference_sha256": "8a856a3d522a89cdd793c8711ad3e41abbf405f18ef457db77cb7c772c3d4f27",
+          "decoded_pixels_sha256": "5446516b62f0bdf9fb787147b499a911cf75aaf1cf35aa873777f66454825c6d",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995199197477788,
+          "opaque_rgb_mean_absolute_error": 2.561614824283743
+        },
+        {
+          "frame": 64,
+          "reference_path": "人物透明序列/LZ016/frame_000064.png",
+          "reference_sha256": "f838548279e9d8a0086234898385d4174749a5331fd10007036898cf6efd6674",
+          "decoded_pixels_sha256": "2329cdef8140f5194b0ec5d547336011c48f4914b18bf41d4d060e59c17cc893",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993861352215624,
+          "opaque_rgb_mean_absolute_error": 2.764653050278425
+        },
+        {
+          "frame": 65,
+          "reference_path": "人物透明序列/LZ016/frame_000065.png",
+          "reference_sha256": "565ca29ec935b78dd124d4dfd9210b48088931fc2d02067d554955a3c8f1ba77",
+          "decoded_pixels_sha256": "63ddb55f5d732f3ca415e660a04f10b05fe6569f86ccd04b6c88744422583814",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996441487893797,
+          "opaque_rgb_mean_absolute_error": 2.1072309392379576
+        },
+        {
+          "frame": 66,
+          "reference_path": "人物透明序列/LZ016/frame_000066.png",
+          "reference_sha256": "ae0ede95f91e1b990912c18302c00fb0fb43f1376bc091bc6389141b52c48b50",
+          "decoded_pixels_sha256": "bc306d9d61ef11112b5700f7d99335d0122ce5b3ec919d47941df771ec722c8b",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995858558477154,
+          "opaque_rgb_mean_absolute_error": 2.582365439283236
+        },
+        {
+          "frame": 67,
+          "reference_path": "人物透明序列/LZ016/frame_000067.png",
+          "reference_sha256": "d823951b50f5be3815f3aedb996a4cd0b42443c37c841791895458eba2a05c1b",
+          "decoded_pixels_sha256": "0d95036748ccb4358aca0bb867ac9b8af2da9420b849bbc896589fe60fbbf93a",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995210577557238,
+          "opaque_rgb_mean_absolute_error": 2.4345758113384175
+        },
+        {
+          "frame": 68,
+          "reference_path": "人物透明序列/LZ016/frame_000068.png",
+          "reference_sha256": "410037902468580f936dfc5afa5429b916cf2397674cc7af7efe7b0529d7dc91",
+          "decoded_pixels_sha256": "16051fe679bbea5f5d79cdaf246d3f97c89c4a3983a30e24457ccc0f542590fe",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993832919559132,
+          "opaque_rgb_mean_absolute_error": 2.660681837968697
+        },
+        {
+          "frame": 69,
+          "reference_path": "人物透明序列/LZ016/frame_000069.png",
+          "reference_sha256": "50b826ead79a64929e1a5a23d77fdc8906a7e73fc0331f0b4fedb461d71642f2",
+          "decoded_pixels_sha256": "b5354a4db4c9fbe5512cd15c9fb9ff1e467633a562ff4d63fe92d279ffb5ab6e",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995521084494741,
+          "opaque_rgb_mean_absolute_error": 2.3469725676256585
+        },
+        {
+          "frame": 70,
+          "reference_path": "人物透明序列/LZ016/frame_000070.png",
+          "reference_sha256": "9e3714ed56f75e30e86673d2c4f2a6821f9195c602b8986aa4cfd2563a68e335",
+          "decoded_pixels_sha256": "80ddc1ea6cf0a99ed97ffef15019bb1a8e2a9148d375555944361e78e807f995",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9992365676675289,
+          "opaque_rgb_mean_absolute_error": 2.642144691326585
+        },
+        {
+          "frame": 71,
+          "reference_path": "人物透明序列/LZ016/frame_000071.png",
+          "reference_sha256": "56daedcff6eab8f5e2ead6ab9bc49799e137819e785d160dbc4a06a90b704e83",
+          "decoded_pixels_sha256": "cf7ff2985e83af7eb64fa48a10cbdb45c951d631825e12cadc986602da7be374",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9997627380034403,
+          "opaque_rgb_mean_absolute_error": 2.0489314641248826
+        },
+        {
+          "frame": 72,
+          "reference_path": "人物透明序列/LZ016/frame_000072.png",
+          "reference_sha256": "d3171a43dda2c7e3b2302c324a1f11c2224eb670239be75cb9ec276ae1ff8e73",
+          "decoded_pixels_sha256": "afb43e4d4131c0f0a5daa4c0d5dcce764fd7d111abf1117297f3a44c061b22ae",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994810586403736,
+          "opaque_rgb_mean_absolute_error": 2.683496751644188
+        },
+        {
+          "frame": 73,
+          "reference_path": "人物透明序列/LZ016/frame_000073.png",
+          "reference_sha256": "0e179f3102f628cb883116e4178f5c2c0bf2c8522988a46e92427bdcdbb8d5af",
+          "decoded_pixels_sha256": "730138d0a553caf6474790bde3cf4d55bbcbf9cc918bb0ec53000927cbe19ef1",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996475952043581,
+          "opaque_rgb_mean_absolute_error": 2.1022721282091834
+        },
+        {
+          "frame": 74,
+          "reference_path": "人物透明序列/LZ016/frame_000074.png",
+          "reference_sha256": "20a08cb9a4ac7170728463a06136ad0fcecc5f904002e87885a5bd6503a82cd6",
+          "decoded_pixels_sha256": "84fbc341b55c14054b92acd98f00ebaaafd52ef4ea453d42a23b05bdd64af144",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999319404295803,
+          "opaque_rgb_mean_absolute_error": 2.6476898468638557
+        },
+        {
+          "frame": 75,
+          "reference_path": "人物透明序列/LZ016/frame_000075.png",
+          "reference_sha256": "502fdedc24f242cbb6464cfb94e7f1048ae9e8e919280acbb1a1b56df362e553",
+          "decoded_pixels_sha256": "8f366c70b187fa1a91ac453c17f4f362496831f7dce297122882fda15ebde260",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994354780343055,
+          "opaque_rgb_mean_absolute_error": 2.5986702009815805
+        },
+        {
+          "frame": 76,
+          "reference_path": "人物透明序列/LZ016/frame_000076.png",
+          "reference_sha256": "f0461729d6d1582bb7c3a3705dd0b4695b437ba0ff26072ed794a19b8fc2c0c0",
+          "decoded_pixels_sha256": "f8725f2fe5656c3c1bc00da269de0b2df99918354f046f15d0c7db5a7c8c1dc4",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999237305818781,
+          "opaque_rgb_mean_absolute_error": 2.753576057682606
+        },
+        {
+          "frame": 77,
+          "reference_path": "人物透明序列/LZ016/frame_000077.png",
+          "reference_sha256": "ce2f21af3602589f88b75d136fe718e35858a97c399066c9cc04802a347a151d",
+          "decoded_pixels_sha256": "4151af29ad030befd1d9aaef8a92eabdb220fec63efddd34bd0de045af5a067a",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994993371505937,
+          "opaque_rgb_mean_absolute_error": 2.419178061367972
+        },
+        {
+          "frame": 78,
+          "reference_path": "人物透明序列/LZ016/frame_000078.png",
+          "reference_sha256": "b166787c60e4b8b184388ecd8c05b3f6c7f1e9202b9c0349199e7be1fb087d3f",
+          "decoded_pixels_sha256": "76e7cd810c60821637e1e0268750eb6734718b79b1d4f4cfe7becfd137e13674",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9992983096278936,
+          "opaque_rgb_mean_absolute_error": 2.7241045084237134
+        },
+        {
+          "frame": 79,
+          "reference_path": "人物透明序列/LZ016/frame_000079.png",
+          "reference_sha256": "4b09fbb9c44ef3bec8c1fd68c35e75b0feb71e4b77a3e1b4937c7a0628e62d8a",
+          "decoded_pixels_sha256": "3cd0d07045c9e944a5cec3bba8ebeeabda43e0b34e09fb51b484a195b9b8788a",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994256802953644,
+          "opaque_rgb_mean_absolute_error": 2.529971890286641
+        },
+        {
+          "frame": 80,
+          "reference_path": "人物透明序列/LZ016/frame_000080.png",
+          "reference_sha256": "c5828de5e20fed86bcbad4cd56318bbcf0b12fff288012f09045e77655f15b69",
+          "decoded_pixels_sha256": "daf13d8d481e90ec70b197c227d3a2b38c15564f84d17b42a2929db7fb58188f",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999236847437023,
+          "opaque_rgb_mean_absolute_error": 2.7708867173362286
+        },
+        {
+          "frame": 81,
+          "reference_path": "人物透明序列/LZ016/frame_000081.png",
+          "reference_sha256": "b232b2948286067514801825c60cecf8641278b17102a9cf9394b33e44730bd9",
+          "decoded_pixels_sha256": "a8043df81f63b8e27cd6ee6ba7d9f8413cd1b43faea5e7b0e12b26e872ac1bc1",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9997196074504306,
+          "opaque_rgb_mean_absolute_error": 2.1099190235330436
+        },
+        {
+          "frame": 82,
+          "reference_path": "人物透明序列/LZ016/frame_000082.png",
+          "reference_sha256": "8b9ba3c0cea1249fae20690d9b0b21d813f45f9943eb5adfb9b298a93622ada2",
+          "decoded_pixels_sha256": "d24639cca706223923962354fc5148a5be5e8b80e86600e561e07a3aebd5f1ba",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994865989152757,
+          "opaque_rgb_mean_absolute_error": 2.634141617782258
+        },
+        {
+          "frame": 83,
+          "reference_path": "人物透明序列/LZ016/frame_000083.png",
+          "reference_sha256": "07d44bd8e902ce346b5b60bef7e352f9c1fbb434beaf6f3f76389ac8098e02bf",
+          "decoded_pixels_sha256": "96398a2f99f529f96f016c73f222b26499c5edfb4b4bcb646e19e212b6069ee7",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995153896529142,
+          "opaque_rgb_mean_absolute_error": 2.4987745098039214
+        },
+        {
+          "frame": 84,
+          "reference_path": "人物透明序列/LZ016/frame_000084.png",
+          "reference_sha256": "69defa72c69e6c0581bbdc3c47c02156dc99c2f197eab17bf8a4ab3ae3350b21",
+          "decoded_pixels_sha256": "6ae394691ee36d718886cc2c736fe7191a3ca617317ef85d796cdeb8b864dce0",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993864674085029,
+          "opaque_rgb_mean_absolute_error": 2.704913854272153
+        },
+        {
+          "frame": 85,
+          "reference_path": "人物透明序列/LZ016/frame_000085.png",
+          "reference_sha256": "ef26489a2b8777f95c564f0d88d24654e2e4cdd3247a4356e6768cb662621cf1",
+          "decoded_pixels_sha256": "212c79eb75cea844df80072b11abb4c8cd6a3a564dd84463921f75e8f8334893",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994714110745826,
+          "opaque_rgb_mean_absolute_error": 2.3692117234624854
+        },
+        {
+          "frame": 86,
+          "reference_path": "人物透明序列/LZ016/frame_000086.png",
+          "reference_sha256": "860c834b256be315048380965fab27624bd7dcb5bb2f603095d3e9cda3922da4",
+          "decoded_pixels_sha256": "f7a3525c05ddefa22c2d493e3085d754c60ee1693b7771730a24e07937f39efd",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993792715079223,
+          "opaque_rgb_mean_absolute_error": 2.580596227410632
+        },
+        {
+          "frame": 87,
+          "reference_path": "人物透明序列/LZ016/frame_000087.png",
+          "reference_sha256": "88cce0e7cc71779a6b2b855df8e43593d73bc8218417a504eb5d1ab05dbd3df4",
+          "decoded_pixels_sha256": "5cb75e849007271cfd8c2c68e73483309583733670a1bcde0ffc64e14c41076c",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999376226429806,
+          "opaque_rgb_mean_absolute_error": 2.478492797819131
+        },
+        {
+          "frame": 88,
+          "reference_path": "人物透明序列/LZ016/frame_000088.png",
+          "reference_sha256": "3055b026a2e904af7f5849b8a9d93da68b58dcf75b284fba2a1a08d10ba5c329",
+          "decoded_pixels_sha256": "487140b48bb3f2d796ef273c2d24b9718ac92e68175184e019b99b3f7827ca71",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9992931335781186,
+          "opaque_rgb_mean_absolute_error": 2.6735876636264715
+        },
+        {
+          "frame": 89,
+          "reference_path": "人物透明序列/LZ016/frame_000089.png",
+          "reference_sha256": "48f26ddf04cc36f82581943897f90860c7001b8af64b22c9eb0698a8ff46e9e8",
+          "decoded_pixels_sha256": "39c5aaf0859053c5757fec0abaee431978a58ef06a79bea0d97b4eb3285bfa3d",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996321217877543,
+          "opaque_rgb_mean_absolute_error": 2.080906380441264
+        },
+        {
+          "frame": 90,
+          "reference_path": "人物透明序列/LZ016/frame_000090.png",
+          "reference_sha256": "001da118ec1989a160662f3bde0fee7bb89c7b5378da0d952639ce0aa39bd051",
+          "decoded_pixels_sha256": "da076fb70ebed669629fe7aac7c8e4334a8f696992459816ebb3e58499e92e7c",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993753643707837,
+          "opaque_rgb_mean_absolute_error": 2.6412576099976537
+        },
+        {
+          "frame": 91,
+          "reference_path": "人物透明序列/LZ016/frame_000091.png",
+          "reference_sha256": "dba71b0c657ad2d511dc34d9f6bb75e809028cbd665744ba677c54068e938eec",
+          "decoded_pixels_sha256": "3e2158a3e5f149f2d6d7ba92db706d31516d2b9b1b697320f422050afa11d26d",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996957453884199,
+          "opaque_rgb_mean_absolute_error": 2.0771584041726223
+        },
+        {
+          "frame": 92,
+          "reference_path": "人物透明序列/LZ016/frame_000092.png",
+          "reference_sha256": "c0cefa0b170a6b2aa453547d80789d5689b591d16e3849ae4b45e95cca6a2ed8",
+          "decoded_pixels_sha256": "763964201298e8b536153250444c870fc84cd06e819d7873973cc2b0c91d916a",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993725003969124,
+          "opaque_rgb_mean_absolute_error": 2.691313551354168
+        },
+        {
+          "frame": 93,
+          "reference_path": "人物透明序列/LZ016/frame_000093.png",
+          "reference_sha256": "d9502fa3dab563bc6c265ec06067bac7c43e1cf76334b6519fcad3d042428747",
+          "decoded_pixels_sha256": "7eb24e09a913086db441eace1d73777c6edc8588fc8f8523fbcd8f2d4f2ad7dc",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999521335320049,
+          "opaque_rgb_mean_absolute_error": 2.393088902419625
+        },
+        {
+          "frame": 94,
+          "reference_path": "人物透明序列/LZ016/frame_000094.png",
+          "reference_sha256": "f9bf9ff3532d7427e994cdda75a7adab9b874e482d8c3fc5b7556bbc560bbc44",
+          "decoded_pixels_sha256": "6fc2cf3b2c161beaa6242a48e6b0294b81d85f4dbbe14bb270359ccbd8b02892",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993667224367895,
+          "opaque_rgb_mean_absolute_error": 2.7251387963579834
+        },
+        {
+          "frame": 95,
+          "reference_path": "人物透明序列/LZ016/frame_000095.png",
+          "reference_sha256": "1a700e0fe4a2cf3c0ae1a9ea9eae826f7fe78940aaaffdc62c5407830a756631",
+          "decoded_pixels_sha256": "589df42cced65af2a0508dcbaa31da594117a72defe5a4331bcdd576068e60da",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995060140825192,
+          "opaque_rgb_mean_absolute_error": 2.6041848420644484
+        },
+        {
+          "frame": 96,
+          "reference_path": "人物透明序列/LZ016/frame_000096.png",
+          "reference_sha256": "6e65aa10b920c0706d453d8499ce39bd7f5f26b5d2986db091a3d4e596966e1c",
+          "decoded_pixels_sha256": "4f7528f2a10d82245dc8e5466143ba4387e00ee8b35c47741f1b96915ce51afa",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993500765981153,
+          "opaque_rgb_mean_absolute_error": 2.8271358641965088
+        },
+        {
+          "frame": 97,
+          "reference_path": "人物透明序列/LZ016/frame_000097.png",
+          "reference_sha256": "b9b95d702a42a7673e82235ae15a648bc6f118eeece58e6f0a519b8a9ff264c1",
+          "decoded_pixels_sha256": "3d4a013f583d0eb51d74377d3bd07ebccc6a796414d0272a71d05a36924a9540",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9997640779132692,
+          "opaque_rgb_mean_absolute_error": 2.159405997875183
+        },
+        {
+          "frame": 98,
+          "reference_path": "人物透明序列/LZ016/frame_000098.png",
+          "reference_sha256": "097b4595435abc7f486200e249c3e110e9d68b0208ad9b1bd64b3ee65979b0bd",
+          "decoded_pixels_sha256": "f65cfb1c81d1a934063e6de86ac2df7ee023a349001bc2b85c47bacd067a27bf",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993106851064447,
+          "opaque_rgb_mean_absolute_error": 2.7694631936109078
+        },
+        {
+          "frame": 99,
+          "reference_path": "人物透明序列/LZ016/frame_000099.png",
+          "reference_sha256": "1e053287205ec2e760adb8358e5d11cdf4a9afa9d73a88ed23e648aab815304c",
+          "decoded_pixels_sha256": "959bfea72e4fa7cc58403f1ecd285d77bce0d74d051bf86364d050c6aa361937",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994081743247483,
+          "opaque_rgb_mean_absolute_error": 2.6741696250051006
+        },
+        {
+          "frame": 100,
+          "reference_path": "人物透明序列/LZ016/frame_000100.png",
+          "reference_sha256": "826f0be9346cad00650906a661f0254670478e4ee5947ccae50f76b7f8a1d94c",
+          "decoded_pixels_sha256": "83dd185cdad0dc58fa50bd288dcdfd5aedc1c351092ac12e50cbc535038778ce",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995131725626879,
+          "opaque_rgb_mean_absolute_error": 2.8972831496667726
+        },
+        {
+          "frame": 101,
+          "reference_path": "人物透明序列/LZ016/frame_000101.png",
+          "reference_sha256": "67f64e4e68c617f5a1e537d0d7985f5e984874e788b26ee1090f1525e3d334b2",
+          "decoded_pixels_sha256": "7bb2492fa133b1f27f610ed31894914c139f934358dccbb30b06dfd51f88f16e",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9997470222409613,
+          "opaque_rgb_mean_absolute_error": 2.2140081257728315
+        },
+        {
+          "frame": 102,
+          "reference_path": "人物透明序列/LZ016/frame_000102.png",
+          "reference_sha256": "d688988235e69fce8085c2ee75f5f2594f278909487adfab0e8286c3eedb4dd9",
+          "decoded_pixels_sha256": "917f3452681cfd73affd037d01e84f04317e915ab27f7416b0fda6a698a8c493",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9992752399448338,
+          "opaque_rgb_mean_absolute_error": 2.8078116623755123
+        },
+        {
+          "frame": 103,
+          "reference_path": "人物透明序列/LZ016/frame_000103.png",
+          "reference_sha256": "65fec38a8eadaff2899da13bc6e4c40e7fa5a8940efbf3199ae05a56e90e8e26",
+          "decoded_pixels_sha256": "593e8e8d1b46e4bd233e421bf859d9fe8aa7009517096cd15595a2e2f17621b3",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995487046412908,
+          "opaque_rgb_mean_absolute_error": 2.705079706493591
+        },
+        {
+          "frame": 104,
+          "reference_path": "人物透明序列/LZ016/frame_000104.png",
+          "reference_sha256": "df14c04c1154fc9b6e2fc7e2e4d81d80d90692db4d25e458b6ba15120ea6f5a8",
+          "decoded_pixels_sha256": "d54bb225f9719a840b7d667d028a62fb94425fe5115e74da1ea84d586bab3bd7",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9992123134566666,
+          "opaque_rgb_mean_absolute_error": 2.8979356230347406
+        },
+        {
+          "frame": 105,
+          "reference_path": "人物透明序列/LZ016/frame_000105.png",
+          "reference_sha256": "23859669cffb827d976f10e4090863f92d7a4667c63e70cd31e1fb17660b9da7",
+          "decoded_pixels_sha256": "44ce9c88d96d47221f67a927ebc8ee6f49ac44e62e25d4d1c19cb1b8ce8023ae",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996448258225834,
+          "opaque_rgb_mean_absolute_error": 2.24696033384894
+        },
+        {
+          "frame": 106,
+          "reference_path": "人物透明序列/LZ016/frame_000106.png",
+          "reference_sha256": "7dd627d42b07120a3faf98a270f60f0bb130738a39d5baef72c14d4b9247ad21",
+          "decoded_pixels_sha256": "3b459e8ad5f72b0c98762110a63f29a0174de57141f12486734162719542e26e",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9991661484538413,
+          "opaque_rgb_mean_absolute_error": 2.8968075918833924
+        },
+        {
+          "frame": 107,
+          "reference_path": "人物透明序列/LZ016/frame_000107.png",
+          "reference_sha256": "a0cb78d9d4fece4d565f8e8fba65d543694182010f4ea5b6843411ce6f6b7435",
+          "decoded_pixels_sha256": "bdaccda3d3f55737d863397dd37ee4364749aa4f4b4c58ec137f3818d7b01f84",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993433038173114,
+          "opaque_rgb_mean_absolute_error": 2.738140974937287
+        },
+        {
+          "frame": 108,
+          "reference_path": "人物透明序列/LZ016/frame_000108.png",
+          "reference_sha256": "66a49df1eec221806747fc3f94565e9c941ca008ce2da0bea1784a7ae96b5e58",
+          "decoded_pixels_sha256": "8fc650fd73f906b3b77c069f5d61415e563cd0431b6d504cc5cbe7d827f45e9c",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999268055229852,
+          "opaque_rgb_mean_absolute_error": 2.9398461683007158
+        },
+        {
+          "frame": 109,
+          "reference_path": "人物透明序列/LZ016/frame_000109.png",
+          "reference_sha256": "fb6a40397b7d3282150c73248d61ddfd6fecda7d68ec9f80892f50f59faca546",
+          "decoded_pixels_sha256": "2480471e7066e7a6c4519cb35857f5f9120c002196e67fd42b215a96373735de",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995540075606337,
+          "opaque_rgb_mean_absolute_error": 2.6037718228878775
+        },
+        {
+          "frame": 110,
+          "reference_path": "人物透明序列/LZ016/frame_000110.png",
+          "reference_sha256": "abaf500361b2d0702de2d55015c59f77804390e5bf774b5e94742009dde1c0b9",
+          "decoded_pixels_sha256": "91615820a28d42d39f63dfe2032bf31343ba78c928a5342b6cdce0b3f7cab47c",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993942254185831,
+          "opaque_rgb_mean_absolute_error": 2.9242514167799842
+        },
+        {
+          "frame": 111,
+          "reference_path": "人物透明序列/LZ016/frame_000111.png",
+          "reference_sha256": "53208b65768adb31cf8394d79e2a692737b6d00fbeebb78285c4564b3d0839f4",
+          "decoded_pixels_sha256": "26c399969004ee5e0c64d79b141ffd99d3313d4a6fce865ebb5b3f2d0d2d0557",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9996281745474954,
+          "opaque_rgb_mean_absolute_error": 2.302245910733294
+        },
+        {
+          "frame": 112,
+          "reference_path": "人物透明序列/LZ016/frame_000112.png",
+          "reference_sha256": "02079d0e1784f75f4a3353c61507bec2c76c2742a6140d41eba64ee1dab9029a",
+          "decoded_pixels_sha256": "943b7f7fabb564d3111f41d4b5fd6d9f6c44d0975bafa1428f2f79a8d5f27226",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993859851101389,
+          "opaque_rgb_mean_absolute_error": 2.900679140267348
+        },
+        {
+          "frame": 113,
+          "reference_path": "人物透明序列/LZ016/frame_000113.png",
+          "reference_sha256": "c1512d5d5ac3bad6cbebb6a3c34a17c64ef01f78e13e79d30f7eb9076b3a8198",
+          "decoded_pixels_sha256": "727296d07c92f4b6308246f5589cd0ad93054fcd63b98876718c23b6464e6018",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9997199134532571,
+          "opaque_rgb_mean_absolute_error": 2.270579122113543
+        },
+        {
+          "frame": 114,
+          "reference_path": "人物透明序列/LZ016/frame_000114.png",
+          "reference_sha256": "8f9aa6adae489b3c225d0c057c868a8c43e28b11fb9b3a01f0aad3e661ab79c1",
+          "decoded_pixels_sha256": "421ab859d7bce7d20eab32456b1bec94e4d32adba019446f571fa62906f742df",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999409950758986,
+          "opaque_rgb_mean_absolute_error": 2.8797062419827917
+        },
+        {
+          "frame": 115,
+          "reference_path": "人物透明序列/LZ016/frame_000115.png",
+          "reference_sha256": "dc52da51474001d8e2e30e75ce642dadf7b30d87e37ec5987a39689fb873a847",
+          "decoded_pixels_sha256": "25855866320210ca6e0a9d07870a766240dc23548ae518c61590bc4acbb1a316",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9994550948630306,
+          "opaque_rgb_mean_absolute_error": 2.756264277061249
+        },
+        {
+          "frame": 116,
+          "reference_path": "人物透明序列/LZ016/frame_000116.png",
+          "reference_sha256": "259006ce985915ea38de6225f2505f818d04344138545ef621125c2e21a0f4f2",
+          "decoded_pixels_sha256": "332a88b7d258ccd4efb25e830f50e679e516d35fac2e9393483924445508fb79",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.999298096352228,
+          "opaque_rgb_mean_absolute_error": 2.955121567797571
+        },
+        {
+          "frame": 117,
+          "reference_path": "人物透明序列/LZ016/frame_000117.png",
+          "reference_sha256": "b54568ca3037a27b53e983c5986fa96d73845d7306fcf95363f0a4783eea41cd",
+          "decoded_pixels_sha256": "04bb5dc44ef805988b5657087dabea1572fdc069bfdc25ad4d346b81e1753560",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995407907010116,
+          "opaque_rgb_mean_absolute_error": 2.6046050496610476
+        },
+        {
+          "frame": 118,
+          "reference_path": "人物透明序列/LZ016/frame_000118.png",
+          "reference_sha256": "2e5a6190d8ebe17007e95a1fbe2024a6a3b8943b1757fbe58ed186a01270f715",
+          "decoded_pixels_sha256": "0727295553bdb215561699be2e39ed62d9c44db570fe9faea2a185c1e8027cc1",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993572150801675,
+          "opaque_rgb_mean_absolute_error": 2.9677615196229756
+        },
+        {
+          "frame": 119,
+          "reference_path": "人物透明序列/LZ016/frame_000119.png",
+          "reference_sha256": "f1f3c1c8d0be9734a11adf30819c74c5abe12d0f3e200daea029423fe1e95578",
+          "decoded_pixels_sha256": "0716bac87cc2574ff0f44dc50f2cdd7da87aa239504b22cc52ebefb05efe3177",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9995920953914064,
+          "opaque_rgb_mean_absolute_error": 2.8198068913881045
+        },
+        {
+          "frame": 120,
+          "reference_path": "人物透明序列/LZ016/frame_000120.png",
+          "reference_sha256": "9c907e9eee2364d9d9b2a39ca5d7026f80a3cfc36b395af4b3d923dca16ebac9",
+          "decoded_pixels_sha256": "e64ac1be8d60e21b1cf2811e916f9391b73e2898b04579cb1a26980c3fae1078",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9993068627880167,
+          "opaque_rgb_mean_absolute_error": 2.955635716293451
+        },
+        {
+          "frame": 121,
+          "reference_path": "人物透明序列/LZ016/frame_000121.png",
+          "reference_sha256": "10b893d51846b1a9a1e9a7abc7e58d5501b07ae0d8555668b1cb1c53284067bc",
+          "decoded_pixels_sha256": "ba667e568a3e221bb4a334c967da24048b92f407a8474deeaa256038d6d7bb42",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0,
+          "alpha_silhouette_iou": 0.9997144426139484,
+          "opaque_rgb_mean_absolute_error": 2.321731163766777
+        }
+      ]
+    },
+    "comparison": {
+      "path": "视频/LZ016_对照.mp4",
+      "sha256": "d940176133594232189d95f231dfa00d8d2e37cecadf68ef817a7a358568faca",
+      "decoded_frame_count": 121,
+      "max_source_pts_error_sec": 0.0003333333333337407,
+      "decoder": "ffmpeg h264",
+      "frames": [
+        {
+          "frame": 1,
+          "reference_path": ".cache/comparison/LZ016/frame_000001.jpg",
+          "reference_sha256": "5e462fa33b0d71c210970f26ba5aea74e8506e7d18cacb25dcffbcd732f85032",
+          "decoded_pixels_sha256": "c12e2b3956016498e98fc7dcef3261f34b36b8212aa84397954f8f432b0f17ed",
+          "rgb_mean_absolute_error": 0.7089251089787137
+        },
+        {
+          "frame": 2,
+          "reference_path": ".cache/comparison/LZ016/frame_000002.jpg",
+          "reference_sha256": "79a79c0fbc2c9ec35483555d081c3c1149a0af6f2b929d9602fa0747caca11a3",
+          "decoded_pixels_sha256": "38c55da58ea7fa6a8b65b7ba46d3760633912360379eb3b0454e6294414c419f",
+          "rgb_mean_absolute_error": 0.7775206634963768
+        },
+        {
+          "frame": 3,
+          "reference_path": ".cache/comparison/LZ016/frame_000003.jpg",
+          "reference_sha256": "462bf42b95c2a66565cfc02124e7492e9c648bfca24122f7f84c6056b1b6cd7c",
+          "decoded_pixels_sha256": "27519c8f8f4310af85b828e0efe2bf2f2f976c964f4cb97f1a783ee40bff7018",
+          "rgb_mean_absolute_error": 0.7880996482959692
+        },
+        {
+          "frame": 4,
+          "reference_path": ".cache/comparison/LZ016/frame_000004.jpg",
+          "reference_sha256": "e3ff0794cfda3704df6dfd2031ed05aa33ce6b285a7ee5f7d0ddf4f83cecd38b",
+          "decoded_pixels_sha256": "ffb3da61faee3267db99bd3b860bafbf252e4d50e99f05908f2aee4a8341590a",
+          "rgb_mean_absolute_error": 0.7963040116904438
+        },
+        {
+          "frame": 5,
+          "reference_path": ".cache/comparison/LZ016/frame_000005.jpg",
+          "reference_sha256": "f64035990e5213a1204517ead8eb6b963917849d0943a56f1f860208baa5031e",
+          "decoded_pixels_sha256": "14324eb106ba745265a23c46f91d2902e1433c4e0dc25b38fc1e7e807449de99",
+          "rgb_mean_absolute_error": 0.7596161330955616
+        },
+        {
+          "frame": 6,
+          "reference_path": ".cache/comparison/LZ016/frame_000006.jpg",
+          "reference_sha256": "3e319360bf629a9b80a5b2bc33e89d0fbb24d88dbf35172bc7c7e2a0ed07ce63",
+          "decoded_pixels_sha256": "4d331dee1a80316bbe70efe7ff6d92a0c1bba19f465b5c61ca4826c06a01066a",
+          "rgb_mean_absolute_error": 0.7530760834182518
+        },
+        {
+          "frame": 7,
+          "reference_path": ".cache/comparison/LZ016/frame_000007.jpg",
+          "reference_sha256": "d2ce27282b694f1e1729bfb5a23cbe9093e245a284ca67b49d00a9e33c5c25c9",
+          "decoded_pixels_sha256": "38f13787cb3f769f70049906cd8041270a8a7bd085b31b7e15bf368c89abf328",
+          "rgb_mean_absolute_error": 0.7996764252151268
+        },
+        {
+          "frame": 8,
+          "reference_path": ".cache/comparison/LZ016/frame_000008.jpg",
+          "reference_sha256": "1ad3da6634f8249aca1445b1dcaa7e40150e680fb50e0028259a800be94c649c",
+          "decoded_pixels_sha256": "62f828b06b4c7e7ce3d32b81d0b7c63be268f517a57449985d25423ee5825fe6",
+          "rgb_mean_absolute_error": 0.7616608108299366
+        },
+        {
+          "frame": 9,
+          "reference_path": ".cache/comparison/LZ016/frame_000009.jpg",
+          "reference_sha256": "0b4c221e0373a93af5d51b24f56a04987c1f54c089ce377d34c1e075faa65998",
+          "decoded_pixels_sha256": "94581d5a544009ffccac5fcc7fad91f986f164d464e32a7fe862b0695d531a1d",
+          "rgb_mean_absolute_error": 0.8302094832710598
+        },
+        {
+          "frame": 10,
+          "reference_path": ".cache/comparison/LZ016/frame_000010.jpg",
+          "reference_sha256": "91d9210b2165052a8d90b354e9fd7df0ae9c67930f48c718deb3a6ec12d82aa6",
+          "decoded_pixels_sha256": "1a619c8ad3bdc48647a4e14a5ca9dd554d64ab21bfc63a44c24422f345c96531",
+          "rgb_mean_absolute_error": 0.829147560009058
+        },
+        {
+          "frame": 11,
+          "reference_path": ".cache/comparison/LZ016/frame_000011.jpg",
+          "reference_sha256": "d259cd249237308ac3feed7bc9d6ae3a008ad206b17588e0b6d95da5332d53ad",
+          "decoded_pixels_sha256": "d191fb7b26baf85add5ed5727e6802f32f91b3a009482da8ea4f53b21c16e061",
+          "rgb_mean_absolute_error": 0.9233230369678442
+        },
+        {
+          "frame": 12,
+          "reference_path": ".cache/comparison/LZ016/frame_000012.jpg",
+          "reference_sha256": "2c505effd46e7d65fb9ecd8500c3615ed6f12a6866fe42d655e86fe4d264fe14",
+          "decoded_pixels_sha256": "2ab6e7cf2a38e471c6dfb64f7177f6865a920c8fbbdd4a84e29cede34bfc523f",
+          "rgb_mean_absolute_error": 0.7879271576370018
+        },
+        {
+          "frame": 13,
+          "reference_path": ".cache/comparison/LZ016/frame_000013.jpg",
+          "reference_sha256": "2a48fc2bb4ddde221630e5fd78db311d74a4dd9e1d14ca8164fc1817548f7dd2",
+          "decoded_pixels_sha256": "5b2729f34f643d3ff511e2991cd00283020216a1519d8986fb66faed9254870a",
+          "rgb_mean_absolute_error": 0.8481657608695652
+        },
+        {
+          "frame": 14,
+          "reference_path": ".cache/comparison/LZ016/frame_000014.jpg",
+          "reference_sha256": "6fd2017fe53cfe020650798848db4dad7b43731bfccfd4da534795848a667b37",
+          "decoded_pixels_sha256": "fc9d93da715613aec90f27acc66b7cd2ea028cc2f876eff0ff163f9667771d46",
+          "rgb_mean_absolute_error": 0.8377769580785779
+        },
+        {
+          "frame": 15,
+          "reference_path": ".cache/comparison/LZ016/frame_000015.jpg",
+          "reference_sha256": "0b98b3e941c5bb86bd86f201997ac6db943ec3e17ce00d99a6010445417066c0",
+          "decoded_pixels_sha256": "1354766e2a1e4c13392b725549c1bb3dc20ffd8d9e7302c226814795180f3570",
+          "rgb_mean_absolute_error": 0.8820756552875906
+        },
+        {
+          "frame": 16,
+          "reference_path": ".cache/comparison/LZ016/frame_000016.jpg",
+          "reference_sha256": "de08aed4a49af833173a557eff3586126ca36aab8c60d7abd2781fea16c7137a",
+          "decoded_pixels_sha256": "dc68fd778e2c50742f43a389bfa95ba7626b601ef0bbdba81eaa2cc8772799f4",
+          "rgb_mean_absolute_error": 0.8069648189821105
+        },
+        {
+          "frame": 17,
+          "reference_path": ".cache/comparison/LZ016/frame_000017.jpg",
+          "reference_sha256": "dc49cbd0419651067cd04d67642a225571fbc77f43ecb14020265fcbac59b967",
+          "decoded_pixels_sha256": "88f06bc6647d7fcfa22db22d3c0ddc7fd6bca0bfe366f2a02b695a64f7c4eb04",
+          "rgb_mean_absolute_error": 0.9204424429630887
+        },
+        {
+          "frame": 18,
+          "reference_path": ".cache/comparison/LZ016/frame_000018.jpg",
+          "reference_sha256": "a1e89fcc54364718b83a4b2e3a3f0ad2ab95916ea85445c030209fbc52a574de",
+          "decoded_pixels_sha256": "263ffedd8df1c7f27c4f12823401afe321fca67f3185c7c5d70846061d14b2d7",
+          "rgb_mean_absolute_error": 0.8965228536854619
+        },
+        {
+          "frame": 19,
+          "reference_path": ".cache/comparison/LZ016/frame_000019.jpg",
+          "reference_sha256": "15d4487d50c4ba3e62530d193f4e4025a5a47db90b0b1829edf899782d6209f5",
+          "decoded_pixels_sha256": "1c1325caaa25d07aad20f3ad6992502815b0b07b2e7aa6f122e51a1acbddf816",
+          "rgb_mean_absolute_error": 0.9734072477921195
+        },
+        {
+          "frame": 20,
+          "reference_path": ".cache/comparison/LZ016/frame_000020.jpg",
+          "reference_sha256": "88bad2c8f2ff495432f546e80cdc47a7774427086cde96aa3ca081beec3a4ce0",
+          "decoded_pixels_sha256": "6497218a2b68ddbd6dd01bcaa99c028bea593cf6ba4a78e8902c355fbe5666bf",
+          "rgb_mean_absolute_error": 0.8556624702785326
+        },
+        {
+          "frame": 21,
+          "reference_path": ".cache/comparison/LZ016/frame_000021.jpg",
+          "reference_sha256": "6fe9dfc2add009407205933d3cbf887aa23f0f8032203fa2c7de434e736ca568",
+          "decoded_pixels_sha256": "4d833e2ce8395b665f17e72128d9ca84d5266757397322db62a9c34fde7f27cc",
+          "rgb_mean_absolute_error": 0.9504664324331975
+        },
+        {
+          "frame": 22,
+          "reference_path": ".cache/comparison/LZ016/frame_000022.jpg",
+          "reference_sha256": "8dff578d672ab3621d8de233945335204472e94099f9c2bfbb602829479edc4f",
+          "decoded_pixels_sha256": "dd15aa83b9306a17db6069c7cb5b904a1418ad7e15d7de44a53d584ec48d4182",
+          "rgb_mean_absolute_error": 0.9597499681555707
+        },
+        {
+          "frame": 23,
+          "reference_path": ".cache/comparison/LZ016/frame_000023.jpg",
+          "reference_sha256": "c9541579e56885b77919493fb2ba0aa9373e55e5c7c8d6a3033404b6eb21c005",
+          "decoded_pixels_sha256": "be4b2479ef65487fcfee6a50e86645c5d0e090c0dfd950d8ea98845f390c6904",
+          "rgb_mean_absolute_error": 0.8838509822237319
+        },
+        {
+          "frame": 24,
+          "reference_path": ".cache/comparison/LZ016/frame_000024.jpg",
+          "reference_sha256": "207f8eb35b7d1756763208e59ffdb3ca75dece261c60d15eaa27540289044b2c",
+          "decoded_pixels_sha256": "d357d6cca333a9fa0a3b385537917d9c0a5bbe1ef63dc121f267d1b76a9ab13c",
+          "rgb_mean_absolute_error": 0.9094985740772192
+        },
+        {
+          "frame": 25,
+          "reference_path": ".cache/comparison/LZ016/frame_000025.jpg",
+          "reference_sha256": "61e1924d04cf52bbaf2a69b89f1486f0034ce9bbb0677e353ad7445ed74cd75a",
+          "decoded_pixels_sha256": "cd2d616dc9ae3530807005be9db9fa76ff627f5e67c63b270f852d377554775a",
+          "rgb_mean_absolute_error": 0.9027183643285779
+        },
+        {
+          "frame": 26,
+          "reference_path": ".cache/comparison/LZ016/frame_000026.jpg",
+          "reference_sha256": "7454a2d7101ef0d67763ec227bca11ff637b8b13fc5e6e39c7778b41b812ecbd",
+          "decoded_pixels_sha256": "6f508a611566c940feb17728a998cce93d573d08a1ef3862a72ffb1a7fb49935",
+          "rgb_mean_absolute_error": 0.9389352107393569
+        },
+        {
+          "frame": 27,
+          "reference_path": ".cache/comparison/LZ016/frame_000027.jpg",
+          "reference_sha256": "aa881fa382e79fa08704710fe351294a707362ed1f6c6a7d42b6976dc0e031d9",
+          "decoded_pixels_sha256": "d936694da28fcce0e144df03bbe57fc25b8cf6d30c8d2131216556cdd4983aba",
+          "rgb_mean_absolute_error": 1.0422836524852808
+        },
+        {
+          "frame": 28,
+          "reference_path": ".cache/comparison/LZ016/frame_000028.jpg",
+          "reference_sha256": "3f16874f46033b0bc24c74acd0b39ff0fe9934ee95b7cc583126ffe9a0ba4dc8",
+          "decoded_pixels_sha256": "6eeaeb2cdfc27709cca436cdba9b5562fdf63d8c70cf4f4a41f517d783760abf",
+          "rgb_mean_absolute_error": 0.9573713661967844
+        },
+        {
+          "frame": 29,
+          "reference_path": ".cache/comparison/LZ016/frame_000029.jpg",
+          "reference_sha256": "a511552c7c963af63a187ea9d112923f6da60b3ceabcb3683ec9eb39c47a3d41",
+          "decoded_pixels_sha256": "0b1cd5951edbde29edb5feaa344d254b0117bc5d4ca06811daf4392b12311467",
+          "rgb_mean_absolute_error": 1.0169571586277173
+        },
+        {
+          "frame": 30,
+          "reference_path": ".cache/comparison/LZ016/frame_000030.jpg",
+          "reference_sha256": "0371b24f80ba4263f2f44a44e1f539293e78aed1f69fbd142bd642fbeb3d6050",
+          "decoded_pixels_sha256": "77c9ce38f585317ee3fee429d8c9c0cd27954e9189c4d90d458ffd454b000474",
+          "rgb_mean_absolute_error": 1.0321810072746829
+        },
+        {
+          "frame": 31,
+          "reference_path": ".cache/comparison/LZ016/frame_000031.jpg",
+          "reference_sha256": "4757b900f04d60fee5dfff55c5cfcbae058c126b866a9966bc70e75b646ec8d4",
+          "decoded_pixels_sha256": "d6f4961ad7786dcc0d9e3626df47b22fa4591a90538ddc5bcd0e5824c07a7b45",
+          "rgb_mean_absolute_error": 0.9353115800498188
+        },
+        {
+          "frame": 32,
+          "reference_path": ".cache/comparison/LZ016/frame_000032.jpg",
+          "reference_sha256": "a4b15b06f50d81e69a8b54da4688388bb633db0b734fc7e08f41174555d23711",
+          "decoded_pixels_sha256": "0be41286b5313662c47db571bb0f37131e736fbfb1d2af569f7f2d02eb517eaa",
+          "rgb_mean_absolute_error": 0.9830070163892664
+        },
+        {
+          "frame": 33,
+          "reference_path": ".cache/comparison/LZ016/frame_000033.jpg",
+          "reference_sha256": "35764309aaa6a3149417b897a96ad66f38a6bbb723410a07b3e17bdfcc33b5cf",
+          "decoded_pixels_sha256": "91129d1f6c96bdd346816e99423729d70f48d08e87808cccb7c897dd6159721f",
+          "rgb_mean_absolute_error": 0.9742086659307065
+        },
+        {
+          "frame": 34,
+          "reference_path": ".cache/comparison/LZ016/frame_000034.jpg",
+          "reference_sha256": "d8617ac45aac48b601547a1a6ad177e38d22dc085d737e9e171bd09a3e4632e2",
+          "decoded_pixels_sha256": "43d79c65fb474d25b8f0fb5d4bfed5320c25643afb6f51765dae9a009e9b262f",
+          "rgb_mean_absolute_error": 0.9792542388473732
+        },
+        {
+          "frame": 35,
+          "reference_path": ".cache/comparison/LZ016/frame_000035.jpg",
+          "reference_sha256": "9986f9a61aa87ac2cffdc143c9e4b27664a5739f6746ff5c6f6688305f70d2dc",
+          "decoded_pixels_sha256": "51b8369f00bb284b657bc24866badb8bbf27a95ab1a8997ecc0c48bb12a778ea",
+          "rgb_mean_absolute_error": 0.9665129288383152
+        },
+        {
+          "frame": 36,
+          "reference_path": ".cache/comparison/LZ016/frame_000036.jpg",
+          "reference_sha256": "57859a078eef2aef8f950ded0c206b9d07c7c70547ad566e2f4c873318a7912f",
+          "decoded_pixels_sha256": "d2753715fea56b9efcf96ddf0aa8c2c8458ef25ca5bf558aec2aeb51f5a6693c",
+          "rgb_mean_absolute_error": 0.9752471481544384
+        },
+        {
+          "frame": 37,
+          "reference_path": ".cache/comparison/LZ016/frame_000037.jpg",
+          "reference_sha256": "59628793a8f57480e28864fd97e868a9f6f0b1dddd9ad6aead51ce51e59e0176",
+          "decoded_pixels_sha256": "65c29722bb48609d95300c92ee30ad14ba2dd09b28c451a86e7a3e699c00df92",
+          "rgb_mean_absolute_error": 1.0203348795572917
+        },
+        {
+          "frame": 38,
+          "reference_path": ".cache/comparison/LZ016/frame_000038.jpg",
+          "reference_sha256": "a9f2d6cb180de8542534cc9793d5dde11e5735ce39d7be7cc249805af32b2624",
+          "decoded_pixels_sha256": "fa306bb650904eccaa47e73b639b469b81fdf342be81947bbe79d265737bdc2a",
+          "rgb_mean_absolute_error": 0.9250700577445652
+        },
+        {
+          "frame": 39,
+          "reference_path": ".cache/comparison/LZ016/frame_000039.jpg",
+          "reference_sha256": "3b5ed2340e58085daa563a80500dcb8919cecb9fe6b0738ef6f088d0ef16cc78",
+          "decoded_pixels_sha256": "d1eb0558397ff4ea083997650d53967df03f8642bbbc1e59ba4e71050e177be9",
+          "rgb_mean_absolute_error": 0.9595849963201992
+        },
+        {
+          "frame": 40,
+          "reference_path": ".cache/comparison/LZ016/frame_000040.jpg",
+          "reference_sha256": "cd27b700e736f60fe730d1f7f7696baf2378acef5ae964cc75ed28d0f152065e",
+          "decoded_pixels_sha256": "a1eca65686a3d0b71a7247292e8aa04b337b506202a183f877bad1bfd9c5018b",
+          "rgb_mean_absolute_error": 0.9181116076483242
+        },
+        {
+          "frame": 41,
+          "reference_path": ".cache/comparison/LZ016/frame_000041.jpg",
+          "reference_sha256": "ec3bbc0d48067357320809623025e0965ee7441cd5b5d39b64b518332d97ccb0",
+          "decoded_pixels_sha256": "804383fbe6bc4b701f5dc341fe67a16475405b4246c92edb9405adf75a5829a8",
+          "rgb_mean_absolute_error": 1.0106289628623188
+        },
+        {
+          "frame": 42,
+          "reference_path": ".cache/comparison/LZ016/frame_000042.jpg",
+          "reference_sha256": "02d777f3e108161476cae66f89bfc25ce68e16418dcfb5901b959f21d0bdb901",
+          "decoded_pixels_sha256": "383db441112e4a541beb6fd3f91b51cacf575b3b68be5fef4be4c3018957b118",
+          "rgb_mean_absolute_error": 0.9484527145606884
+        },
+        {
+          "frame": 43,
+          "reference_path": ".cache/comparison/LZ016/frame_000043.jpg",
+          "reference_sha256": "b4ec4f7973473d9d24a57e305adfb21082152d21a1914d9ee6a8d8dec0287b33",
+          "decoded_pixels_sha256": "b42da0c4e801be2da3fcb38affca37b71c6568b1409f4b3913ac8b004013c640",
+          "rgb_mean_absolute_error": 1.0318930805593296
+        },
+        {
+          "frame": 44,
+          "reference_path": ".cache/comparison/LZ016/frame_000044.jpg",
+          "reference_sha256": "aead833189f0429a3367150c126a7af66c1a722d7e6b71a19567fa10c55c0cbf",
+          "decoded_pixels_sha256": "1bce9b91e88ecad0ad5bbb1f0a39cc7e66ae65a2f723012dc77f8aa6ad11eca6",
+          "rgb_mean_absolute_error": 0.9458759694859602
+        },
+        {
+          "frame": 45,
+          "reference_path": ".cache/comparison/LZ016/frame_000045.jpg",
+          "reference_sha256": "281055a3cb5c8d3792d989ae1a6a82fe8e585b6b9c59b32340d4c0cec8e4a1bb",
+          "decoded_pixels_sha256": "6bfc9ef171c185db167f26f7cc7000a8648ccf49a7124c533799c121e9e6b8e9",
+          "rgb_mean_absolute_error": 1.06191308947577
+        },
+        {
+          "frame": 46,
+          "reference_path": ".cache/comparison/LZ016/frame_000046.jpg",
+          "reference_sha256": "65729caf8b75b2f19492b0754dbdbe3ba2ecd0615ba938b5689ee5009c85779c",
+          "decoded_pixels_sha256": "daeeec0bb56e1fd8ac2831a3f61e873971784ce25bffb846d4742411e9fba528",
+          "rgb_mean_absolute_error": 0.9878730221071105
+        },
+        {
+          "frame": 47,
+          "reference_path": ".cache/comparison/LZ016/frame_000047.jpg",
+          "reference_sha256": "728c068a6d0ce90d087cb8b9a7231515068a45012bce420fce81ce79fc5f270c",
+          "decoded_pixels_sha256": "45fe31f3c60a3c9c7596bf8a7dcb2e306ef53e121822c6e40f7e322faeea3410",
+          "rgb_mean_absolute_error": 1.0035267705502717
+        },
+        {
+          "frame": 48,
+          "reference_path": ".cache/comparison/LZ016/frame_000048.jpg",
+          "reference_sha256": "e5387791cce0b426543ee969f6153febce260a4803371e034afbb533d7e6b547",
+          "decoded_pixels_sha256": "26b9e05a40682bfa2d448a802be026b2dcd6404c6fd6e49ee53e395d03c9cff5",
+          "rgb_mean_absolute_error": 0.9003707222316576
+        },
+        {
+          "frame": 49,
+          "reference_path": ".cache/comparison/LZ016/frame_000049.jpg",
+          "reference_sha256": "92edd92fbb2a5e8126fdd01bc32bb67381867ffe54ecdc1645e2cb299995c503",
+          "decoded_pixels_sha256": "47af051c9b16cc057d1ca1e9f049411f13b94dda5b797b3f9b4c468a38891bf4",
+          "rgb_mean_absolute_error": 0.9748247671818387
+        },
+        {
+          "frame": 50,
+          "reference_path": ".cache/comparison/LZ016/frame_000050.jpg",
+          "reference_sha256": "9a51844218e3d0fb860cb4bebc46c4e7bed160493aed820bc640b208e2d5578a",
+          "decoded_pixels_sha256": "2383bda79fa61753f30b91f8f2d420791a654493e759439603fb84addf4287c8",
+          "rgb_mean_absolute_error": 0.9019819618999094
+        },
+        {
+          "frame": 51,
+          "reference_path": ".cache/comparison/LZ016/frame_000051.jpg",
+          "reference_sha256": "bfb51e763208efcc4c37e15fed23bb27d783469a9ef75251aaca1c0236186551",
+          "decoded_pixels_sha256": "f44579d63c4e708d3638ce4c9810b431ca86e434cc9484dcd3a0302330584a8a",
+          "rgb_mean_absolute_error": 1.0007120768229167
+        },
+        {
+          "frame": 52,
+          "reference_path": ".cache/comparison/LZ016/frame_000052.jpg",
+          "reference_sha256": "f1e9abff4de32d07b31bff8ba3e021fb66d928fcd6ed76fdd752ba8eabd8ff39",
+          "decoded_pixels_sha256": "11284a2d40608750540bccbd4b714beda206e57a92bcb804bc1d94b75ca12a38",
+          "rgb_mean_absolute_error": 0.9385022149569746
+        },
+        {
+          "frame": 53,
+          "reference_path": ".cache/comparison/LZ016/frame_000053.jpg",
+          "reference_sha256": "9d65dc144a4d8ea4b215cf8c8778ece26dbd91f3a0209642cb1c93bcd28e03e4",
+          "decoded_pixels_sha256": "0736fcd7ca98343553f899d60020cb82f76469a2f21016af15af556898823b88",
+          "rgb_mean_absolute_error": 1.0502872190613677
+        },
+        {
+          "frame": 54,
+          "reference_path": ".cache/comparison/LZ016/frame_000054.jpg",
+          "reference_sha256": "b8f62e02d9f1730237a2953cf724214aff63a14a58d6ce74e8875f91a25bf97b",
+          "decoded_pixels_sha256": "f49bdd82a58c1f94c779f4aac601ba0adf3af01a5fcc55b475a0d9535bced1b9",
+          "rgb_mean_absolute_error": 1.0364724864130435
+        },
+        {
+          "frame": 55,
+          "reference_path": ".cache/comparison/LZ016/frame_000055.jpg",
+          "reference_sha256": "26cd43305b670fa952b8c398df1c34c32d5f9fe69282b81f22d60dd0a51c1944",
+          "decoded_pixels_sha256": "9dc134b4540d29be188825b0941c04f69f1a1d3e336f2f9d0310d453de05d2a5",
+          "rgb_mean_absolute_error": 0.9416848887567935
+        },
+        {
+          "frame": 56,
+          "reference_path": ".cache/comparison/LZ016/frame_000056.jpg",
+          "reference_sha256": "b70ecc026003da31cf86955987e5ff6572076089ec1d982c1d3dc37996d1ed46",
+          "decoded_pixels_sha256": "53fe035dadbd98f6a3b983ef3566712972a1ddf4b6b112236f6da92a914df1c6",
+          "rgb_mean_absolute_error": 1.047736568727355
+        },
+        {
+          "frame": 57,
+          "reference_path": ".cache/comparison/LZ016/frame_000057.jpg",
+          "reference_sha256": "8d4ea374f6020dd17285952f33bb6c2f19ece5b0173dc4987a6f96059d5b933d",
+          "decoded_pixels_sha256": "27320eec3f5865a6747ba05f5d46012ea019eb07dd3221741fe58b5bbf8be725",
+          "rgb_mean_absolute_error": 1.028479534646739
+        },
+        {
+          "frame": 58,
+          "reference_path": ".cache/comparison/LZ016/frame_000058.jpg",
+          "reference_sha256": "218e793c73f17669c8f86cf232b949a02b251ac506c8661bb7cc93cd5485e09d",
+          "decoded_pixels_sha256": "7b48f911cebeff5b12b8d36c935f04fe22965500554eebeab723bb8db64cce8c",
+          "rgb_mean_absolute_error": 1.0623500658118206
+        },
+        {
+          "frame": 59,
+          "reference_path": ".cache/comparison/LZ016/frame_000059.jpg",
+          "reference_sha256": "f48ed3a924e9ddfd823c559ee7c07d318fdda0073e69033ff96f410b8fa3fed6",
+          "decoded_pixels_sha256": "081e6e523a530812c16951482a469066142d0797da0758c0769e85b6f280119a",
+          "rgb_mean_absolute_error": 0.960113967674366
+        },
+        {
+          "frame": 60,
+          "reference_path": ".cache/comparison/LZ016/frame_000060.jpg",
+          "reference_sha256": "85b2be76422771caf9247e2867001bb85863721f55bab68121e0c9bbaa1766b1",
+          "decoded_pixels_sha256": "fbf9ec8a7d8549162e5b6d6fd2fae9e5d80857bf7434f5e01ad4c1cd8d052d31",
+          "rgb_mean_absolute_error": 1.0427458389945652
+        },
+        {
+          "frame": 61,
+          "reference_path": ".cache/comparison/LZ016/frame_000061.jpg",
+          "reference_sha256": "a7cf6d56f96e349dd3eec251247a93244960da1ae2663f74cad390ea49ee3044",
+          "decoded_pixels_sha256": "d20169719d21230b74b0c9282d5fb4f9a3920fab763611d72b8d0a95b652f4f9",
+          "rgb_mean_absolute_error": 1.1378355164458787
+        },
+        {
+          "frame": 62,
+          "reference_path": ".cache/comparison/LZ016/frame_000062.jpg",
+          "reference_sha256": "bc9cb4ba43f5bfe8df2aa362569abe187eac185aea6ce81ea43ef74e75661b9e",
+          "decoded_pixels_sha256": "e44ba33170b4b6d624ffafa7fb11e30775ec092595cab1c9487f4fac915191b4",
+          "rgb_mean_absolute_error": 1.0014559980751812
+        },
+        {
+          "frame": 63,
+          "reference_path": ".cache/comparison/LZ016/frame_000063.jpg",
+          "reference_sha256": "4fdfa8314c71940d7872698d0102491e3843e4cd49b7820178a70517b3632ba3",
+          "decoded_pixels_sha256": "938f3b5447f76c792265028abcd959d2d05a2e750f36b29b657ea397b8f2310e",
+          "rgb_mean_absolute_error": 1.0265604654947917
+        },
+        {
+          "frame": 64,
+          "reference_path": ".cache/comparison/LZ016/frame_000064.jpg",
+          "reference_sha256": "1e2b701f7c55c45467b457ea011bc9b01ff7d1dee4161111cbad39f34dacaf29",
+          "decoded_pixels_sha256": "5c46cdd0e493b586c0c0cf2fc5e86e39406958394efa26c3f2e0de96ced80fb7",
+          "rgb_mean_absolute_error": 0.9456804800724637
+        },
+        {
+          "frame": 65,
+          "reference_path": ".cache/comparison/LZ016/frame_000065.jpg",
+          "reference_sha256": "4087be35ac48d3cea3afb6a825367a29ea9b44aaed4a7768ae06ce3722d79515",
+          "decoded_pixels_sha256": "b98cc4f8ed01205d56cece6b3471e13fc1582da70e822fe80044ebb987e51580",
+          "rgb_mean_absolute_error": 1.022184952445652
+        },
+        {
+          "frame": 66,
+          "reference_path": ".cache/comparison/LZ016/frame_000066.jpg",
+          "reference_sha256": "48d257cbe508e77ba9ed39dddba85646d0ebb8c715d2d5e677b245cbf6a8febd",
+          "decoded_pixels_sha256": "2cb12141f2ae85e13812220143d5a60f638176a6d5712c59086f0479a54c81c6",
+          "rgb_mean_absolute_error": 0.913512741310009
+        },
+        {
+          "frame": 67,
+          "reference_path": ".cache/comparison/LZ016/frame_000067.jpg",
+          "reference_sha256": "17c7d57a193a782f6c003a8289df0c1bdd5afe2f34c2d6211772ef0c7311f725",
+          "decoded_pixels_sha256": "5129e5fb7d2ad8da731d347bf0430526b7bc19820cc0b3aaa0f110e85e00be01",
+          "rgb_mean_absolute_error": 0.9653497225996377
+        },
+        {
+          "frame": 68,
+          "reference_path": ".cache/comparison/LZ016/frame_000068.jpg",
+          "reference_sha256": "001fb8ecc24c0112310e38894c62cd3cf82265765eca28755dab505df67e0176",
+          "decoded_pixels_sha256": "6cb1d81302ec321ab588b014df59ea8e135185aded6e2a9451dcf02f0da4ba9f",
+          "rgb_mean_absolute_error": 0.8910752448482789
+        },
+        {
+          "frame": 69,
+          "reference_path": ".cache/comparison/LZ016/frame_000069.jpg",
+          "reference_sha256": "18ccaeb78353ae6ea2d984cb51aac8b2b07f857fd4ec65b6f7ea5ed8467bd6ef",
+          "decoded_pixels_sha256": "ffb35a2e9b190502e283b68a05196f966693686218e74dec1d0ccb28e8187f21",
+          "rgb_mean_absolute_error": 0.9883334394814312
+        },
+        {
+          "frame": 70,
+          "reference_path": ".cache/comparison/LZ016/frame_000070.jpg",
+          "reference_sha256": "5ee03d54028292e1a9c0d80e177c99c70f066d321ffb9f5d3d852284df0182ae",
+          "decoded_pixels_sha256": "30effa7e5ccd3432d01792d338fa257c84c6298513b8777e5a3502db5db296cd",
+          "rgb_mean_absolute_error": 0.9419073574784873
+        },
+        {
+          "frame": 71,
+          "reference_path": ".cache/comparison/LZ016/frame_000071.jpg",
+          "reference_sha256": "d5d8eb739829825a10882530281a73b11046b6b629cea2d47f79fa62caf0fd43",
+          "decoded_pixels_sha256": "e4d576e017ce38f4bb7b4ef0c8bc45b46e088b15ff96eebea02b1f049c6fa8a2",
+          "rgb_mean_absolute_error": 0.9940154587013134
+        },
+        {
+          "frame": 72,
+          "reference_path": ".cache/comparison/LZ016/frame_000072.jpg",
+          "reference_sha256": "396b99a9cefd84294f049d030da3c3ed4c8e81885739406061b59211816e422f",
+          "decoded_pixels_sha256": "2e7aa7b31d28810f5cfd39bebc310b562c8ce5e6787fc58d61d7467fdd4d1a04",
+          "rgb_mean_absolute_error": 0.9248471467391305
+        },
+        {
+          "frame": 73,
+          "reference_path": ".cache/comparison/LZ016/frame_000073.jpg",
+          "reference_sha256": "2f2cc96f8133db5217efbec788e7d00d68e6561c56b41ded9db39e954bd21f51",
+          "decoded_pixels_sha256": "a0039b9b9dcaddbf5685437ca9d741bc33e28fc6626044f44ae6e9ebfbecc159",
+          "rgb_mean_absolute_error": 0.9336105567821558
+        },
+        {
+          "frame": 74,
+          "reference_path": ".cache/comparison/LZ016/frame_000074.jpg",
+          "reference_sha256": "02a433427f57917ec476ae91a951a7fc3af26ed0a4161cc08804e45635357899",
+          "decoded_pixels_sha256": "254be30625768d5de6f26d00b28b685e00eb5b91acb405b8611816e284b07855",
+          "rgb_mean_absolute_error": 0.9742391835088315
+        },
+        {
+          "frame": 75,
+          "reference_path": ".cache/comparison/LZ016/frame_000075.jpg",
+          "reference_sha256": "3cd0918514a0cadb2de31898cf3f006e04359e9aec4636c4b218e4d747ae3957",
+          "decoded_pixels_sha256": "bc6a654991e8c77dbb69559bcca718b5fb0e43fe7b19673ef9b45b27a80f3393",
+          "rgb_mean_absolute_error": 0.962112205615942
+        },
+        {
+          "frame": 76,
+          "reference_path": ".cache/comparison/LZ016/frame_000076.jpg",
+          "reference_sha256": "c1014a0082afa28088b971863918fdbc2bed289c379e342a0ed8ab2b1b140aa1",
+          "decoded_pixels_sha256": "41cb0ae5c8ecb837000f49ed9b8e6c90833bb1322d23a6b5349618d344b915ab",
+          "rgb_mean_absolute_error": 0.9987408181895381
+        },
+        {
+          "frame": 77,
+          "reference_path": ".cache/comparison/LZ016/frame_000077.jpg",
+          "reference_sha256": "c7e9b396969e802d4774d572ec72110e7d37cb8968f9f139fa0dc29c8abbf70a",
+          "decoded_pixels_sha256": "76c4accd4476fa881ea2f22c884ecaf71e929aa9dc674e4f47a5b96f3ee95ca5",
+          "rgb_mean_absolute_error": 0.9481320588485055
+        },
+        {
+          "frame": 78,
+          "reference_path": ".cache/comparison/LZ016/frame_000078.jpg",
+          "reference_sha256": "d1e34976f5787a68c5c06ef4b38eca0432ed886f202fd958a7bb5145bf4085ed",
+          "decoded_pixels_sha256": "18c7c3e4c7fb3c4754c317ffe69afdcc53a25c64bedddec2f4da87ef62c9c3ce",
+          "rgb_mean_absolute_error": 0.9964820751245471
+        },
+        {
+          "frame": 79,
+          "reference_path": ".cache/comparison/LZ016/frame_000079.jpg",
+          "reference_sha256": "de295d9aff8ee301feabb6f4d7d4814b3f9de1807288ee0342f5d74995f6529e",
+          "decoded_pixels_sha256": "7d99dec3f9ad6eeeeaa686c3db0d41755800bacc2d1bd74d845c80885c02f8aa",
+          "rgb_mean_absolute_error": 1.0706504047780796
+        },
+        {
+          "frame": 80,
+          "reference_path": ".cache/comparison/LZ016/frame_000080.jpg",
+          "reference_sha256": "74d43a0cd93b1df20271d770857b2fe1db57713580699954c90d98613cdd5a96",
+          "decoded_pixels_sha256": "b82c3fa1a3b49bead84aadf317e63cf6cdfc0a6ae377718ff90c2dcf05ed47d1",
+          "rgb_mean_absolute_error": 1.0227846891983696
+        },
+        {
+          "frame": 81,
+          "reference_path": ".cache/comparison/LZ016/frame_000081.jpg",
+          "reference_sha256": "a36f721dc189fd9aa22841cbe545c37da0ff9687551bfaac2fcb9e657e6d46fc",
+          "decoded_pixels_sha256": "7ed2125e746a12ff00ecdbb8af95e3674903372f8cfdb7fdbaf75dce989f5383",
+          "rgb_mean_absolute_error": 1.088051173997962
+        },
+        {
+          "frame": 82,
+          "reference_path": ".cache/comparison/LZ016/frame_000082.jpg",
+          "reference_sha256": "0904203f3a533c516a13aa7ce9904ec2fc33fc021801687c27ec4fc2ef4a40d5",
+          "decoded_pixels_sha256": "ec873169c0cc77a59e8a57b137660c236670458faaa3d76388f8bd7414cb1baa",
+          "rgb_mean_absolute_error": 0.9712559796761775
+        },
+        {
+          "frame": 83,
+          "reference_path": ".cache/comparison/LZ016/frame_000083.jpg",
+          "reference_sha256": "03fa65d15a2cefea0d0f9ca763f9f6b0e3d575246df605319f66eedb5e7d394e",
+          "decoded_pixels_sha256": "79175fee3b6fd35f6e0c18cee78e27fee512decc441265523bf0f85e52b95930",
+          "rgb_mean_absolute_error": 1.0618936289911685
+        },
+        {
+          "frame": 84,
+          "reference_path": ".cache/comparison/LZ016/frame_000084.jpg",
+          "reference_sha256": "8dfb697befffb18bd58e5e69b63dd0dd7dfcdf8e0be32ca35dbaf286da958010",
+          "decoded_pixels_sha256": "4b4eb39bd7020d2747040c158755b336992a41071a002b1244cfe9dc8fb467bd",
+          "rgb_mean_absolute_error": 1.0072233780570652
+        },
+        {
+          "frame": 85,
+          "reference_path": ".cache/comparison/LZ016/frame_000085.jpg",
+          "reference_sha256": "21bf8e9fea7bdc118d5fb378ab87a3fa16445a5a29adcbc64e3f5d57611ab712",
+          "decoded_pixels_sha256": "83a3d99d7c432e5d36fa80244321489c20b7ac5572318c6f21fe4c5ff4e16df8",
+          "rgb_mean_absolute_error": 1.0812201016191123
+        },
+        {
+          "frame": 86,
+          "reference_path": ".cache/comparison/LZ016/frame_000086.jpg",
+          "reference_sha256": "743a3d59621ee8a8938d41b192dbef4ddbd08f5c444f02baab5cad7a49014b1d",
+          "decoded_pixels_sha256": "6930c2c1bf1ef2633720a8486e79810009b12036393e9a5c9b732cd5e7ba8ff6",
+          "rgb_mean_absolute_error": 0.9708747310914855
+        },
+        {
+          "frame": 87,
+          "reference_path": ".cache/comparison/LZ016/frame_000087.jpg",
+          "reference_sha256": "1b0c3cf83267d89606ed229b9ad42337c35bcf6d8081c593ab61d5de4732a751",
+          "decoded_pixels_sha256": "ae246c0e3529a85a2a48f96a0d83af3d8a258dcc37eebe9ac5ae7168cc051d9e",
+          "rgb_mean_absolute_error": 1.0600939764492754
+        },
+        {
+          "frame": 88,
+          "reference_path": ".cache/comparison/LZ016/frame_000088.jpg",
+          "reference_sha256": "9683b0382f8077e27d3f6c84fb7ed66dc5d9ca00506689a482eed771cc80e853",
+          "decoded_pixels_sha256": "3c104e65729f10f1f1d8d1ca75c74b9bafb85727173c787648ada4da0694aa17",
+          "rgb_mean_absolute_error": 0.9897991677989131
+        },
+        {
+          "frame": 89,
+          "reference_path": ".cache/comparison/LZ016/frame_000089.jpg",
+          "reference_sha256": "0edf11fa7bd25f8e7cd24b6d751b81225f41fa2287126853bae9a8ecab4d7098",
+          "decoded_pixels_sha256": "2f7768d200eb3d75453bc178c9e0067866569b274d6aa24167db16260b325608",
+          "rgb_mean_absolute_error": 1.0668153624603713
+        },
+        {
+          "frame": 90,
+          "reference_path": ".cache/comparison/LZ016/frame_000090.jpg",
+          "reference_sha256": "dd2b6d06ab9617a2440239f5414a98846d4b622a25dc12ae18e2099464a200e6",
+          "decoded_pixels_sha256": "9d1e0f3ba19dade520803f91e8dc5db677d7dd3de601463ea4cfe76f580486b3",
+          "rgb_mean_absolute_error": 0.9421970533288043
+        },
+        {
+          "frame": 91,
+          "reference_path": ".cache/comparison/LZ016/frame_000091.jpg",
+          "reference_sha256": "424486139d89343be1754c1b8ccc4e295f96574f110dd2c89babdfcb4447b20c",
+          "decoded_pixels_sha256": "1fdfba57e2b5a2fd8865158da1fd2b47141556df9cc0e0e8257c5f689872a937",
+          "rgb_mean_absolute_error": 1.010072127632473
+        },
+        {
+          "frame": 92,
+          "reference_path": ".cache/comparison/LZ016/frame_000092.jpg",
+          "reference_sha256": "f699a83c1b91b0ce05db7d1654dc9663616cbafd04abeb5a69c85f0389e2ff75",
+          "decoded_pixels_sha256": "44b7a12f662f5973caa0ffb4efc3b5d18f54dff77bb67f83edf0e6d01b209288",
+          "rgb_mean_absolute_error": 0.9361143250396287
+        },
+        {
+          "frame": 93,
+          "reference_path": ".cache/comparison/LZ016/frame_000093.jpg",
+          "reference_sha256": "6681913181c7a8ff3c17ab4b06b0d4bf1dedf4342c38ab84148926603f1d0b43",
+          "decoded_pixels_sha256": "469fa59da069da6395d549135b56b92c9eb34619c4a17387baadc7193c64da6c",
+          "rgb_mean_absolute_error": 0.9792767953181613
+        },
+        {
+          "frame": 94,
+          "reference_path": ".cache/comparison/LZ016/frame_000094.jpg",
+          "reference_sha256": "af87219c4011150663434021c2b1941770e49baa2bec13adc01bed3604651965",
+          "decoded_pixels_sha256": "36cdd011f36bf6cce8d33a12fc53f86ec9416c6ef792a9a2945e00275cd3c0c4",
+          "rgb_mean_absolute_error": 0.8712848165760869
+        },
+        {
+          "frame": 95,
+          "reference_path": ".cache/comparison/LZ016/frame_000095.jpg",
+          "reference_sha256": "c10e382b452e65cb79487564ecf1b7afbded6bfcab6c415fbf744c8f56f06630",
+          "decoded_pixels_sha256": "df383850f4118d7009b83c3ab1e16758de0fdcc33bc1fc74a51be81c21f1bc08",
+          "rgb_mean_absolute_error": 0.9539082845052084
+        },
+        {
+          "frame": 96,
+          "reference_path": ".cache/comparison/LZ016/frame_000096.jpg",
+          "reference_sha256": "40aa1577ff78df60af3655d25d799f1ad43382b8843359a499d96f2240b61b80",
+          "decoded_pixels_sha256": "14ed54636d57e986a65e3db0a1f499fdfb01ddedac55263fb61234931be75585",
+          "rgb_mean_absolute_error": 0.9520369819972826
+        },
+        {
+          "frame": 97,
+          "reference_path": ".cache/comparison/LZ016/frame_000097.jpg",
+          "reference_sha256": "c8b03aa7f07a72bf467347a91832574d97ccaedf8b81587cb0f3e8e8afb5ee36",
+          "decoded_pixels_sha256": "ee4fb821d6fefede5ccc00e22404f63a799e1d4245ecf235c6850bba14ea513d",
+          "rgb_mean_absolute_error": 1.0214481077332427
+        },
+        {
+          "frame": 98,
+          "reference_path": ".cache/comparison/LZ016/frame_000098.jpg",
+          "reference_sha256": "2a72af087f0f6f0ff03c3cbcd489124278b32c367dcde321ee2905289c774688",
+          "decoded_pixels_sha256": "28f0c67140b521c8afebbe8651e12a737b0e56191c26394bc9a5c9a20b5c067a",
+          "rgb_mean_absolute_error": 0.9503903596297555
+        },
+        {
+          "frame": 99,
+          "reference_path": ".cache/comparison/LZ016/frame_000099.jpg",
+          "reference_sha256": "c4be7bac0fdc07d13501ef5013cfc9045150b9bde7ff56799d12a2158ddab40e",
+          "decoded_pixels_sha256": "ad861b342c9b3e529b89a212be51ea9efb12799d04f17ffa600b0b73f316663a",
+          "rgb_mean_absolute_error": 1.061073192651721
+        },
+        {
+          "frame": 100,
+          "reference_path": ".cache/comparison/LZ016/frame_000100.jpg",
+          "reference_sha256": "059012fcea2034fea4c290925ec5d1e42f49b97119498736b1306ac55d9946fa",
+          "decoded_pixels_sha256": "037b596e1b9f0d94c86d74cc4685a89dea2cd4ef74e87846aa5f11b0d5649543",
+          "rgb_mean_absolute_error": 0.9708765002264492
+        },
+        {
+          "frame": 101,
+          "reference_path": ".cache/comparison/LZ016/frame_000101.jpg",
+          "reference_sha256": "58eee614472c7dad2e9e7b7fdbc8cd0acc4acddf97f28d8f11efdcbff1303a14",
+          "decoded_pixels_sha256": "378835fdb141252656d48ea989bbc5b698fbcfdf933e4b1af9ac5a7918fc128f",
+          "rgb_mean_absolute_error": 1.0792634383491848
+        },
+        {
+          "frame": 102,
+          "reference_path": ".cache/comparison/LZ016/frame_000102.jpg",
+          "reference_sha256": "a7a87b161211161781d066eb21f5c953e33720c06d50bd32af322621cc186812",
+          "decoded_pixels_sha256": "01f738fe63af8306fbe6dde8e12ec47e46a7a2fb88eb9652ae9f0e9314dbd75b",
+          "rgb_mean_absolute_error": 1.0057771102241848
+        },
+        {
+          "frame": 103,
+          "reference_path": ".cache/comparison/LZ016/frame_000103.jpg",
+          "reference_sha256": "5e71903a32f6c88ce0819698ed95350c0f0a5521c6c64c195e61d4db2338fc1e",
+          "decoded_pixels_sha256": "c4b96279c997add8a37fab0d67494c8938db3e08f82f220be10f71c170ebdfa6",
+          "rgb_mean_absolute_error": 1.0728489972543025
+        },
+        {
+          "frame": 104,
+          "reference_path": ".cache/comparison/LZ016/frame_000104.jpg",
+          "reference_sha256": "7c3c489751e44d6e4b9e0eb28a56ac3e74fb191521471ecc08e479d1bdecce1f",
+          "decoded_pixels_sha256": "864959414b0dd9a0cd1fa21418a166cd653b49e937c3a4c52686e4bf7d9bee48",
+          "rgb_mean_absolute_error": 0.9648862092391305
+        },
+        {
+          "frame": 105,
+          "reference_path": ".cache/comparison/LZ016/frame_000105.jpg",
+          "reference_sha256": "9adfd0f272eee99c36e0fa3bc05a04ce4d82d388a26ed99cbc12c930dca69ec3",
+          "decoded_pixels_sha256": "ad53c180d4b5b20cb95c6fb8690bddcc86b8842bd6e4294bb1c8a0d6a4754e02",
+          "rgb_mean_absolute_error": 1.070677384086277
+        },
+        {
+          "frame": 106,
+          "reference_path": ".cache/comparison/LZ016/frame_000106.jpg",
+          "reference_sha256": "15d3f917548900186782c65ede3387ab43fa084457de8780224ba04170f948bf",
+          "decoded_pixels_sha256": "ac6524e3c97fe7c9ac69bd0cc183b2dcf62e753d46a358e74f8eb10d2426f36e",
+          "rgb_mean_absolute_error": 1.0118532042572463
+        },
+        {
+          "frame": 107,
+          "reference_path": ".cache/comparison/LZ016/frame_000107.jpg",
+          "reference_sha256": "ead39dc69f7c7c187463a5f9cafe5d9bb6c4059222fd7cef50a60bbc841f4c70",
+          "decoded_pixels_sha256": "d18e7ad7d1ac5d5d822ce82dca4d42a041d6bdbe0ef965cbb1959592b4ea08f5",
+          "rgb_mean_absolute_error": 1.0578648663949275
+        },
+        {
+          "frame": 108,
+          "reference_path": ".cache/comparison/LZ016/frame_000108.jpg",
+          "reference_sha256": "71efcb93de261385fdbe82a135721447e6f5ba3b0e1fbb4d9754db82614110c0",
+          "decoded_pixels_sha256": "d1b4c34da46a38f60809e9afebe77b2d07eb07d0a07fe85d39b711695314f594",
+          "rgb_mean_absolute_error": 0.9541984226392664
+        },
+        {
+          "frame": 109,
+          "reference_path": ".cache/comparison/LZ016/frame_000109.jpg",
+          "reference_sha256": "f987d4ad1723e89f3416663d529c0659c2e3f7d2127d1784f0ad2d0501620ad5",
+          "decoded_pixels_sha256": "b7ac32d1f94814ad56fb64c3d4d6d2311be665cbe1141fb37e698f1d0784156c",
+          "rgb_mean_absolute_error": 1.0710948999377266
+        },
+        {
+          "frame": 110,
+          "reference_path": ".cache/comparison/LZ016/frame_000110.jpg",
+          "reference_sha256": "3f8f2c00c21f5f1a42f6a8f508c079bff34353f79e9cbe8e3e0cd5e6276fdd1f",
+          "decoded_pixels_sha256": "33e953b59bfe972650992a6b959d1567163ad12109c1ec446456d20604679add",
+          "rgb_mean_absolute_error": 1.0091194484544836
+        },
+        {
+          "frame": 111,
+          "reference_path": ".cache/comparison/LZ016/frame_000111.jpg",
+          "reference_sha256": "41895c47667f3ab2a51e09c829e2dcf51fb1b17c13dc9466f481401207bd2101",
+          "decoded_pixels_sha256": "f9069076c577ec819096800e683bb374d3eaef9f5f9228bc67e02626e1e291eb",
+          "rgb_mean_absolute_error": 1.1134966421818389
+        },
+        {
+          "frame": 112,
+          "reference_path": ".cache/comparison/LZ016/frame_000112.jpg",
+          "reference_sha256": "6167f92045796c1a54eb0e90702dca7e58209a3976f8b001cd0e982b41b2fe16",
+          "decoded_pixels_sha256": "7eba733246e9a86c36740d203d9d9859c0b3a5248b949bd2737626888c12319b",
+          "rgb_mean_absolute_error": 0.9334743333899457
+        },
+        {
+          "frame": 113,
+          "reference_path": ".cache/comparison/LZ016/frame_000113.jpg",
+          "reference_sha256": "bee66ebc89bc779d91b0fc2fc10ef8a49d2081ac634f0abb2599a8abc87f590e",
+          "decoded_pixels_sha256": "6f8d3980d358fdc1e7ed5354ab331159b95c69bdeb4efa8cd095fe1143940f9b",
+          "rgb_mean_absolute_error": 1.051331450973732
+        },
+        {
+          "frame": 114,
+          "reference_path": ".cache/comparison/LZ016/frame_000114.jpg",
+          "reference_sha256": "b4850e76f39e1ae4d75e79e4352078b1f2098cad9dd2f328590586cb0161709b",
+          "decoded_pixels_sha256": "a8d9822205d44150b9399ec7ab970633f01dca2a916028b7b1addb944f4ff42c",
+          "rgb_mean_absolute_error": 1.0054197449615037
+        },
+        {
+          "frame": 115,
+          "reference_path": ".cache/comparison/LZ016/frame_000115.jpg",
+          "reference_sha256": "c67a2e45b2fd1aea756e54c5e3576736ae43f7146971640fa5ad32927c2ff48f",
+          "decoded_pixels_sha256": "d0972ce5e0ac09085deed272141ad85488b487978bdc84c53d3c9b1ef7a398d5",
+          "rgb_mean_absolute_error": 1.0452301467674365
+        },
+        {
+          "frame": 116,
+          "reference_path": ".cache/comparison/LZ016/frame_000116.jpg",
+          "reference_sha256": "58609fff27e12fcde4d926ddccadf3a47ef04ad238d9d85b83908737339f98bc",
+          "decoded_pixels_sha256": "788ace18d27bf373e7d7e293da99dc61636cbe231f5a25cb51bc6432ccfe11de",
+          "rgb_mean_absolute_error": 0.944412010303442
+        },
+        {
+          "frame": 117,
+          "reference_path": ".cache/comparison/LZ016/frame_000117.jpg",
+          "reference_sha256": "3b4a282ba60e2ebf71efe9afaf97940d12878024de2d4dccf5c078169949670d",
+          "decoded_pixels_sha256": "9977255225d1766601dc31dc4caff86e9e2b2d7bab0a5966f35e011c96d22083",
+          "rgb_mean_absolute_error": 1.0405317665874094
+        },
+        {
+          "frame": 118,
+          "reference_path": ".cache/comparison/LZ016/frame_000118.jpg",
+          "reference_sha256": "dfdf60d4d3e9122b204f16c0e4df3c2012c67be9d56561a32d8f783e4ce71fac",
+          "decoded_pixels_sha256": "e3ec2594e3338c56a4afc50a39b7f9416dfc3a3938a1214f6de743c01745d045",
+          "rgb_mean_absolute_error": 0.9889101774796195
+        },
+        {
+          "frame": 119,
+          "reference_path": ".cache/comparison/LZ016/frame_000119.jpg",
+          "reference_sha256": "2ccbf21b08b5a29432c93a4acc783b2236a778841640911ed47973dd990d647b",
+          "decoded_pixels_sha256": "b45571ced0090145096e67761b035cc09684b4ae2b1342b21021e9bec1a6a828",
+          "rgb_mean_absolute_error": 1.053404434867527
+        },
+        {
+          "frame": 120,
+          "reference_path": ".cache/comparison/LZ016/frame_000120.jpg",
+          "reference_sha256": "0943bb0741fcd05726efeb4aea7118f4645e6a2be51a2c9431490c0075b3637a",
+          "decoded_pixels_sha256": "1d46597357e2b661c7a84a5230de2b3f042a4a16a9ee3bf325c9a9b42cb8e596",
+          "rgb_mean_absolute_error": 1.0282424705615942
+        },
+        {
+          "frame": 121,
+          "reference_path": ".cache/comparison/LZ016/frame_000121.jpg",
+          "reference_sha256": "ccc35898fd4c847f0a9adbc5ba029861f639e77e09c40e3c87e7cb9e65d2114b",
+          "decoded_pixels_sha256": "8c7f823db23678ef064fc85e9f28a99d3594ed3bbc665108a03f5c2b05cf65e7",
+          "rgb_mean_absolute_error": 1.0742903999660327
+        }
+      ]
+    }
+  },
+  "status": "passed_all_frame_video_checks"
+}

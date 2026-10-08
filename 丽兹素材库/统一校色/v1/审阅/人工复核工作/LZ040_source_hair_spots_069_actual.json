@@ -1,0 +1,25 @@
+{
+  "clip_id": "LZ040",
+  "status": "source_patch_actual_viewed_new_RGB_pending",
+  "reviewed_frames": [
+    69
+  ],
+  "finding": "Corrected upper showed two white spots absent in original Source and with alpha255. Native2x and Source10x prove these 24 pixels belong to cool hair, not coat or cloth. CanonicalSource row-mask inspection confirms false skirt islands make holes in hair. Exact removal patch and mid/tips restoration reviewed, not new RGB approved.",
+  "manifest_path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_hair_white_spots_069_v1\\manifest.json",
+  "manifest_sha256": "62e328662b1b192fe397b47e13c4aed79807746ecaa4c704e1e57e336597f1a1",
+  "actual_viewed_images": [
+    {
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_hair_white_spots_069_v1\\source_before_10x.png",
+      "sha256": "d4360249e27fe562bf85aea36b9e01c2ed646a4a699475cf9997608fc75af6f6"
+    },
+    {
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_hair_white_spots_069_v1\\source_patch_10x.png",
+      "sha256": "6807c743479ca3f5627ecf4c75a1b29e9cdaac6db7682d224aee00adcee1fc41"
+    },
+    {
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_boundary_extra_native\\069_upper_2x.png",
+      "sha256": "ee3eca5f9c9cf41d9046ae918b39fdbfc58f34f25a9fec0f5c2c4ff5f3550dc4"
+    }
+  ],
+  "pending": "Root integrate onlySource69 patch, guarded re-export, actual native69 upper and new formal upperpage6 required before uppercompleted."
+}

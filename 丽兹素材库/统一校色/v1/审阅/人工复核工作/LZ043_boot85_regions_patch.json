@@ -1,0 +1,70 @@
+{
+  "clip_id": "LZ043",
+  "status": "source_and_native_RGB_actually_reviewed",
+  "base_config_sha256": "2a00f258a209d7d3f928448350e651a49886ade1cf8af242245fd0f392fe9a42",
+  "region_additions": {
+    "actual_boot_seam_guard_000085": {
+      "material": "brown_boot",
+      "palette_eligible": false,
+      "flow_strength": 0,
+      "margin_source_px": 0,
+      "active_ranges": [
+        [
+          85,
+          85
+        ]
+      ],
+      "keyframes": {
+        "85": [
+          [
+            [
+              526,
+              583.8
+            ],
+            [
+              529,
+              584.5
+            ],
+            [
+              532,
+              585.4
+            ],
+            [
+              534,
+              587.1
+            ],
+            [
+              539,
+              589.2
+            ],
+            [
+              540,
+              595
+            ],
+            [
+              537,
+              605
+            ],
+            [
+              526,
+              605
+            ]
+          ]
+        ]
+      },
+      "contour_source": "Actual Source native boot junction, dark leather below diagonal skin boundary. Local non-skirt guard only; retains existing RGB palette without new recolouring."
+    }
+  },
+  "frames": [
+    85
+  ],
+  "no_global_recipe_change": true,
+  "changed_pixels_vs_current_formal": 60,
+  "changed_canvas_bbox": [
+    869,
+    920,
+    877,
+    937
+  ],
+  "instructions": "Add region_additions after other regions-only patches. Frame85 only. Preserve all clip-level and global fields. Final formal PNG requires final review."
+}

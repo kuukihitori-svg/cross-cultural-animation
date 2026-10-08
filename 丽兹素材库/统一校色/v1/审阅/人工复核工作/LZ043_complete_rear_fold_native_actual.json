@@ -1,0 +1,93 @@
+{
+  "clip_id": "LZ043",
+  "status": "actual_native_and_full_lower_candidate_review_passed_final_formal_pending",
+  "reviewer": "group02_lz028",
+  "created_at": "2026-10-08T04:26:08.911296+00:00",
+  "patch_sha256": "cd2eaa20abb2d4d71a58bf862d1903af29b44ac40fa4e00d4fdf62f462b3eed5",
+  "candidate_config_sha256": "ad7c3ef58ecf4576f2f9b6d9900d153a7c87764138de05ef513501fa5ec4ada7",
+  "tone_source_L_range": [
+    31.01806640625,
+    92.706298828125
+  ],
+  "images": [
+    {
+      "frame": 104,
+      "path": "审阅/人工复核图/LZ043/complete_rear_fold/real_cloth_grid_104.png",
+      "sha256": "c97891c947826388146d094ef772e4c9d3c6d14e95f4afe873e2bf7f414f210e",
+      "actual_viewed": true
+    },
+    {
+      "frame": 104,
+      "path": "审阅/人工复核图/LZ043/complete_rear_fold/real_cloth_v2_compare_104.png",
+      "sha256": "5fbb413bd64681bb7d87f28bf047a332ab56aa81fe92d13e120aedf68492f84f",
+      "actual_viewed": true
+    },
+    {
+      "frame": 104,
+      "path": "审阅/人工复核图/LZ043/complete_rear_fold/real_cloth_v2_lower_104.png",
+      "sha256": "666878a8e662190452a778fd880db1f7d4ea452dacc1d586450a42ab556aa246",
+      "actual_viewed": true
+    },
+    {
+      "frame": 145,
+      "path": "审阅/人工复核图/LZ043/complete_rear_fold/real_cloth_grid_145.png",
+      "sha256": "85ee31acc2a5dd732677fa941e057886deecdcf7cfd79d93e9ac086942b14443",
+      "actual_viewed": true
+    },
+    {
+      "frame": 145,
+      "path": "审阅/人工复核图/LZ043/complete_rear_fold/real_cloth_v2_compare_145.png",
+      "sha256": "2c1af43aa3bf3cea85e7c4d293f777f03e1be5eb41bc7da3dae15f0f4971bbc8",
+      "actual_viewed": true
+    },
+    {
+      "frame": 145,
+      "path": "审阅/人工复核图/LZ043/complete_rear_fold/real_cloth_v2_lower_145.png",
+      "sha256": "07b1e52111762a9c8c99c1a1d5e4f0491d7111190de75676452976a129bcbf3b",
+      "actual_viewed": true
+    }
+  ],
+  "frames": [
+    {
+      "frame": 104,
+      "source_rgba_sha256": "a9cdb7aed0160d401bbe6fe79128703a73fa570f2f4d07322ee0ea2bf1566265",
+      "current_formal_sha256": "6c26afbf32cbc04a6c9d1a987439ebd9a74ea573aa0d10e71765a40cccd243ca",
+      "candidate_png_sha256": "009daa11be7b956358ea439112c9b61c72dc55624b4cabecb1be0076006887da",
+      "candidate_decoded_rgba_sha256": "92ad46cfe65dc4540693c0a66229797fe4a1c7233a0e112a26e85a4f1b1d18fa",
+      "changed_pixels": 485,
+      "changed_canvas_bbox": [
+        877,
+        873,
+        907,
+        936
+      ],
+      "alpha_unchanged": true
+    },
+    {
+      "frame": 145,
+      "source_rgba_sha256": "1c1d3177fe61b405ad519672e7f141a1435bad80ad94d05ad556b7b1f90f5196",
+      "current_formal_sha256": "b103035cb9edf284eaec34b576b4ea051ba8d2ae0d62582f9412f62f1864ee31",
+      "candidate_png_sha256": "8ce76b61bba7b5978d3de23efec4ee89bb66cfb467d47bb6ca16b775f46688f7",
+      "candidate_decoded_rgba_sha256": "141522a0a7da4ba110cd306da490c1b820c93d0e08539b8b15759ddfb2fec25c",
+      "changed_pixels": 324,
+      "changed_canvas_bbox": [
+        855,
+        863,
+        883,
+        923
+      ],
+      "alpha_unchanged": true
+    }
+  ],
+  "observations": [
+    "104 Source shows complete blue rear-cloth triangle, and145 narrow rear-cloth beside the knee; earlier threshold-derived islands did not represent complete material shape.",
+    "Full Source continuous cloth support plus corrected independent knee support resolves both blue-white fragments.",
+    "Actual enlarged Source/final/candidate comparison and entire lower view preserve adjacent warm skin, original fold dark lines and boot outlines. Alpha/canvas/position/timing untouched."
+  ],
+  "abandoned_candidates": [
+    "Pixel-centre knee-only margin variants do not resolve fragments.",
+    "Simply concatenating skirt polygons in one region does not resolve fragments.",
+    "Larger initial complete-fold candidate with pixel-centre whole knees was superseded by pixel-cell-boundary variant with smaller changes."
+  ],
+  "final_requirement": "Review actual formal changed pages and bind proof to final metadata/hash after parent merges all independent fixes."
+}

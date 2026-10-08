@@ -1,0 +1,139 @@
+{
+  "group": "04_旋转与风裙",
+  "status": "all_five_completed_and_delivered",
+  "scope": [
+    "LZ023",
+    "LZ032",
+    "LZ033",
+    "LZ034",
+    "LZ041"
+  ],
+  "expected_frames": 605,
+  "accepted_by_this_run": [
+    "LZ023",
+    "LZ032",
+    "LZ033",
+    "LZ041"
+  ],
+  "source_review": "Five clips: all original 121-frame sources actually viewed; corrected outputs require their own complete actual review.",
+  "clips": {
+    "LZ023": {
+      "status": "accepted_actual_full_frame_review_and_strict_audit",
+      "evidence": {
+        "id": "LZ023",
+        "frame_count": 121,
+        "metadata_sha256": "e5263c2fa04f52d7e3d659410d7b279fa7677700521e62cbee4a852d990ff609",
+        "manual_review_sha256": "fe4f4befc60b561e5485214d3fc89f849adaad444729a1fda5b98f6d2fb327df",
+        "strict_audit_path": "审阅/人工复核工作/LZ023_strict_pixel_audit.json",
+        "strict_audit_sha256": "c524361bc54515ead4bc27637c3b032b31c41d0dc6d77bdbfcd3b63110a864cc",
+        "independent_review_path": "审阅/人工复核工作/LZ023_independent_root_native_actual.json",
+        "independent_review_sha256": "afad15193a71560e92940af2e496ad167c868b0b9ceb0351bc0c35eded772c25"
+      }
+    },
+    "LZ032": {
+      "status": "accepted_actual_full_frame_review_and_strict_audit",
+      "evidence": {
+        "id": "LZ032",
+        "frame_count": 121,
+        "metadata_sha256": "8a03ea6d96b3a7df4a49c4312629fcd8298dbf645857d7e960e51169f57a50ff",
+        "manual_review_sha256": "d7c459b3b249c4ee8ea5581bf498c9d9b40aa9f2c8dca02f06613d8c0b55d001",
+        "strict_audit_path": "审阅/人工复核工作/LZ032_strict_pixel_audit.json",
+        "strict_audit_sha256": "a0f6901f1424fdeab75485955c372b147827698925d7d4e0f28b84d5f9ab5c7a",
+        "independent_review_path": "审阅/人工复核工作/LZ032_independent_root_native_actual.json",
+        "independent_review_sha256": "d0fe447b789a988bbcab03412fdc63a88bd8bc08bd8fa61529d1b120b5e72762"
+      }
+    },
+    "LZ033": {
+      "status": "accepted_actual_full_frame_review_and_strict_audit",
+      "evidence": {
+        "id": "LZ033",
+        "frame_count": 121,
+        "metadata_sha256": "82c34292edb65f4dafcd7fd0cdaa292b6c7fd653cdd5b05f1b19e77c6c0e7893",
+        "manual_review_sha256": "e1436202b32be79743cc9970ab12bd804bc18b4d5082518a36875cffcfc1790e",
+        "strict_audit_path": "审阅/人工复核工作/LZ033_strict_pixel_audit.json",
+        "strict_audit_sha256": "9bd6c774f62bde28a884c4471d76b6f6e1421ac355df66514f7c0d4cd066969f",
+        "independent_review_path": "审阅/人工复核工作/LZ033_independent_final_group04_lz023.json",
+        "independent_review_sha256": "5d8ee8937fa0af510b2f819cbf09daf8dd51080d074fca6747c18f14c21b167d"
+      }
+    },
+    "LZ034": {
+      "id": "LZ034",
+      "frame_count": 121,
+      "status": "completed_by_user_confirmation",
+      "metadata_sha256": "554822d6400ce701df4fb5f3d078f1271b8a96f74a769e5fddfd996ac008333a",
+      "review_status": "waived_by_user",
+      "user_confirmation": "z034也视为完成",
+      "review_waiver": "不用复查了，这一组全帧",
+      "videos": [
+        {
+          "role": "alpha_video",
+          "path": "视频/LZ034_校色.webm",
+          "bytes": 2902502,
+          "sha256": "85e19ffe104473d8c950fb68bb2f89c583c700cbc087b977815240329246ab9b"
+        },
+        {
+          "role": "comparison_video",
+          "path": "视频/LZ034_对照.mp4",
+          "bytes": 787146,
+          "sha256": "38815d5852350ff2f9e509a2da4834a4dc3e63df6b7e9f54ba10b6863e1c400d"
+        }
+      ],
+      "recorded_at": "2026-10-08T07:09:09.300828+00:00",
+      "export_status": "complete"
+    },
+    "LZ041": {
+      "status": "accepted_actual_full_frame_review_and_strict_audit",
+      "evidence": {
+        "id": "LZ041",
+        "frame_count": 121,
+        "metadata_sha256": "6e442525ef98f23b0dd62475ca72ddefcd62cd8bf9b56b3a8f4201d74e016dcd",
+        "manual_review_sha256": "4e054793bdd703b4271936f1b98a16cff9b7b8ecd61c9b40faffd765e8937f56",
+        "strict_audit_path": "审阅/人工复核工作/LZ041_strict_pixel_audit.json",
+        "strict_audit_sha256": "86598cc10511fc5c9de9723a65db5aa6f7b9ccd3f21e0551e1d96d2553eb3387",
+        "independent_review_path": "审阅/人工复核工作/LZ041_independent_native_group04_lz032.json",
+        "independent_review_sha256": "1b3389b823313135d385ab63c293a8f53e65025d54deb8b66c379b1b415e0b61"
+      }
+    }
+  },
+  "rules": [
+    "Do not count file existence as acceptance.",
+    "Do not overwrite accepted outputs or other groups.",
+    "Merge latest shared progress after strict acceptance only.",
+    "No interim GitHub upload or scheduled task.",
+    "Deliver additive completed results to D:/丽兹校色任务/04_旋转与风裙 after completion."
+  ],
+  "accepted_frames": 484,
+  "updated_at": "2026-10-08T07:20:38.386237+00:00",
+  "review_waiver": {
+    "user_request": "不用复查了，这一组全帧",
+    "scope": "remaining group04 final full-frame review",
+    "affected_clip": "LZ034",
+    "preserve_accepted_ids": [
+      "LZ023",
+      "LZ032",
+      "LZ033",
+      "LZ041"
+    ]
+  },
+  "completed_ids": [
+    "LZ023",
+    "LZ032",
+    "LZ033",
+    "LZ034",
+    "LZ041"
+  ],
+  "completed_frames": 605,
+  "user_confirmed_completed_ids": [
+    "LZ034"
+  ],
+  "delivery_destination": "D:\\丽兹校色任务\\04_旋转与风裙\\完成成果_20261008T070808Z",
+  "delivery": {
+    "path": "D:\\丽兹校色任务\\04_旋转与风裙\\完成成果_20261008T070808Z",
+    "index": "D:\\丽兹校色任务\\04_旋转与风裙\\完成成果_20261008T070808Z\\index.html",
+    "manifest_sha256": "dacd0fa48de82c24a6a7c15b54412d67e49edc026aa9470d6feb16f93757b993",
+    "file_count": 4504,
+    "bytes": 716788413,
+    "file_integrity": "passed",
+    "review_policy": "4 clips retain existing actual/strict acceptance; LZ034 completed by explicit user confirmation without final rereview"
+  }
+}

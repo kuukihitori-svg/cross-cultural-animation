@@ -1,0 +1,64 @@
+{
+  "clip_id": "LZ041",
+  "status": "draft_material_repairs_visually_checked_full_export_pending",
+  "candidate_config_sha256": "60d10e06cc823cdc88e1b0b84453f8fc1aa39b57e25c1ad98ef40a5212389232",
+  "actually_viewed_v2_upper_lower_frames": [
+    1,
+    12,
+    18,
+    24,
+    31,
+    45,
+    61,
+    75,
+    91,
+    121
+  ],
+  "v2_findings": [
+    "Fragmented pale regions on inner-skirt highlights and edges; rejected as final.",
+    "Underarm background and isolated right-sleeve hair labels corrected; original gap alpha retained."
+  ],
+  "actually_viewed_v5_skirt_frames": [
+    1,
+    45,
+    61,
+    75,
+    91
+  ],
+  "v5_pages": [
+    {
+      "path": "丽兹素材库\\.cache\\group04_root041\\rgb_drafts_v5\\skirt_001.png",
+      "sha256": "5e835cc5034033519b3ad73825217b980503c459003cca9dd0ad2e978533ecc6"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\group04_root041\\rgb_drafts_v5\\skirt_045.png",
+      "sha256": "0e1c27ce79fd67e8ab38668b48a696ceedf7df98ac1079c37dab0248ea02f0c8"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\group04_root041\\rgb_drafts_v5\\skirt_061.png",
+      "sha256": "c0c1ec8946a39fc82fbc6474d55bd465ad31a4a87c8c672f84efcc6b7b59a4f7"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\group04_root041\\rgb_drafts_v5\\skirt_075.png",
+      "sha256": "647e24e853bca84242b6a09208b4380045c0aee2971eae527f696c46886c8c8f"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\group04_root041\\rgb_drafts_v5\\skirt_091.png",
+      "sha256": "1e5cb63f0300a7d263af25441fd9193acc91da7dfd8ff5399e3b4852e35020b1"
+    }
+  ],
+  "corrections": [
+    "Manual inner/outer cloth boundaries tracked across121 source frames; local six-pixel edge registration retains original crease geometry and rear-cloth pale highlights.",
+    "Removed accidental gold protection on pale cuff/underarm highlights; retained true six torso and sleeve-tab ornaments.",
+    "Skin support widened only0.65Sourcepx to preserve antialiased knee outlines."
+  ],
+  "original_limits": [
+    "Original alpha gaps within front-left skirt and some underarm background remnants are preserved byte-identically, not filled/repainted.",
+    "Original compression/light differences persist."
+  ],
+  "remaining_requirements": [
+    "Full121-frame four-view actual corrected RGB review",
+    "Video encoding and all-frame video verification",
+    "Strict audit and independent review before acceptance"
+  ]
+}

@@ -1,0 +1,1140 @@
+{
+  "schema_version": 1,
+  "purpose": "逐帧局部 RGB 校色的参考色彩锚点，作为可审阅样片 v1 的目标色调依据。",
+  "reference": {
+    "file": "原始四视图.png",
+    "sha256": "142dd219b0c87e6f83bbfdc25096fdf08389429eeb9934f1282737b5b1ecf500",
+    "pixel_size": [
+      1774,
+      887
+    ],
+    "colour_space_assumption": "sRGB; D65。图像自身未做色彩校准，因此锚点并非唯一精确物理颜色。",
+    "views_from_left": [
+      "正面",
+      "朝左侧视，展示人物左侧",
+      "朝右侧视，展示人物右侧",
+      "背面"
+    ]
+  },
+  "sampling": {
+    "status": "已实际目视四视图并只读采样，未编辑参考图",
+    "roi_definition": "原图像素坐标 [x0,y0,x1,y1]，右、下边界不包含；多框像素合并后过滤。",
+    "rgb_units": "0..255",
+    "ordering_luma": "0.2126*R + 0.7152*G + 0.0722*B，直接作用于图中 sRGB 数值，用于采样排序，不是线性相对亮度或 CIELAB L。",
+    "default_filter": "18<luma<252；inner_skirt、white_bow 使用其各自独立筛选。",
+    "anchor_method": "过滤后的像素按 luma 排序；分别在 7–13%、47–53%、87–93% 分位段内取每个 RGB 通道的中位数并四舍五入。",
+    "limitations": [
+      "框内筛选降低背景、肤色、金钮和线稿混入，但无法代替逐帧语义蒙版。",
+      "三锚点概括局部颜色分布，并非所有像素的唯一标准；绝对亮度受画法、视角和照明影响。",
+      "发梢采样使用蓝紫筛选，避免将邻近深紫袖子统计为发梢。"
+    ]
+  },
+  "materials": {
+    "hair_crown": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            120,
+            90,
+            170
+          ],
+          "hex": "#785AAA",
+          "lab_d65": [
+            44.529129,
+            29.676469,
+            -38.618267
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            187,
+            143,
+            209
+          ],
+          "hex": "#BB8FD1",
+          "lab_d65": [
+            65.603504,
+            28.562317,
+            -27.55592
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            203,
+            164,
+            219
+          ],
+          "hex": "#CBA4DB",
+          "lab_d65": [
+            72.470269,
+            24.133607,
+            -22.427954
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          1442,
+          40,
+          1548,
+          113
+        ]
+      ],
+      "views": [
+        "背面"
+      ],
+      "retained_pixel_count": 6076,
+      "filter": "B>G+10; R>G+3; B>R-5; luma<238"
+    },
+    "hair_mid": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            142,
+            108,
+            189
+          ],
+          "hex": "#8E6CBD",
+          "lab_d65": [
+            52.006397,
+            30.195689,
+            -37.733567
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            194,
+            151,
+            214
+          ],
+          "hex": "#C297D6",
+          "lab_d65": [
+            68.35709,
+            27.385684,
+            -26.040694
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            209,
+            174,
+            224
+          ],
+          "hex": "#D1AEE0",
+          "lab_d65": [
+            75.581782,
+            21.611767,
+            -20.374102
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          1459,
+          155,
+          1538,
+          255
+        ]
+      ],
+      "views": [
+        "背面"
+      ],
+      "retained_pixel_count": 7860,
+      "filter": "B>G+10; R>G+3; B>R-5; luma<238"
+    },
+    "hair_tips": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            154,
+            149,
+            194
+          ],
+          "hex": "#9A95C2",
+          "lab_d65": [
+            63.556804,
+            11.353686,
+            -22.570404
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            188,
+            186,
+            231
+          ],
+          "hex": "#BCBAE7",
+          "lab_d65": [
+            77.027827,
+            9.831432,
+            -22.132733
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            208,
+            203,
+            240
+          ],
+          "hex": "#D0CBF0",
+          "lab_d65": [
+            83.132355,
+            8.870988,
+            -17.571169
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          1410,
+          278,
+          1466,
+          326
+        ],
+        [
+          1542,
+          278,
+          1587,
+          326
+        ],
+        [
+          108,
+          262,
+          139,
+          315
+        ],
+        [
+          366,
+          274,
+          392,
+          318
+        ],
+        [
+          787,
+          269,
+          825,
+          306
+        ],
+        [
+          949,
+          261,
+          981,
+          300
+        ]
+      ],
+      "views": [
+        "正面",
+        "朝左侧视",
+        "朝右侧视",
+        "背面"
+      ],
+      "retained_pixel_count": 2709,
+      "filter": "135<luma<240; B>R+8; B>G+8; abs(R-G)<22"
+    },
+    "jacket": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            49,
+            31,
+            94
+          ],
+          "hex": "#311F5E",
+          "lab_d65": [
+            17.649521,
+            25.574146,
+            -34.733962
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            86,
+            50,
+            130
+          ],
+          "hex": "#563282",
+          "lab_d65": [
+            29.085445,
+            33.619184,
+            -39.221702
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            114,
+            63,
+            152
+          ],
+          "hex": "#723F98",
+          "lab_d65": [
+            36.742593,
+            39.107759,
+            -40.290886
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          141,
+          177,
+          189,
+          283
+        ],
+        [
+          282,
+          182,
+          346,
+          321
+        ],
+        [
+          203,
+          267,
+          280,
+          346
+        ]
+      ],
+      "views": [
+        "正面"
+      ],
+      "retained_pixel_count": 15299,
+      "filter": "B>R+12; R>G+8; luma<130"
+    },
+    "skirt": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            222,
+            212,
+            229
+          ],
+          "hex": "#DED4E5",
+          "lab_d65": [
+            86.143236,
+            6.498031,
+            -7.116291
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            243,
+            236,
+            242
+          ],
+          "hex": "#F3ECF2",
+          "lab_d65": [
+            94.079563,
+            3.398951,
+            -2.059808
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            252,
+            249,
+            250
+          ],
+          "hex": "#FCF9FA",
+          "lab_d65": [
+            98.173035,
+            1.167739,
+            -0.126796
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          170,
+          392,
+          287,
+          552
+        ],
+        [
+          662,
+          362,
+          718,
+          520
+        ],
+        [
+          1440,
+          396,
+          1540,
+          572
+        ]
+      ],
+      "views": [
+        "正面",
+        "朝左侧视",
+        "背面"
+      ],
+      "retained_pixel_count": 23813,
+      "filter": "luma>135; max(R,G,B)-min(R,G,B)<53; B>=R-8; R>=G-4"
+    },
+    "inner_skirt": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            165,
+            157,
+            214
+          ],
+          "hex": "#A59DD6",
+          "lab_d65": [
+            67.252839,
+            14.934269,
+            -27.95668
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            188,
+            181,
+            227
+          ],
+          "hex": "#BCB5E3",
+          "lab_d65": [
+            75.628104,
+            11.68328,
+            -22.097485
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            230,
+            222,
+            236
+          ],
+          "hex": "#E6DEEC",
+          "lab_d65": [
+            89.450042,
+            5.225715,
+            -5.850355
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          213,
+          585,
+          261,
+          646
+        ],
+        [
+          109,
+          576,
+          151,
+          610
+        ],
+        [
+          746,
+          558,
+          798,
+          626
+        ]
+      ],
+      "views": [
+        "正面",
+        "朝左侧视"
+      ],
+      "retained_pixel_count": 5644,
+      "filter": "110<luma<252; B>R+3; B>G+5; abs(R-G)<30"
+    },
+    "cuffs": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            232,
+            205,
+            237
+          ],
+          "hex": "#E8CDED",
+          "lab_d65": [
+            85.470463,
+            15.006062,
+            -12.270916
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            237,
+            214,
+            242
+          ],
+          "hex": "#EDD6F2",
+          "lab_d65": [
+            88.213113,
+            12.835771,
+            -10.78139
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            240,
+            217,
+            243
+          ],
+          "hex": "#F0D9F3",
+          "lab_d65": [
+            89.216027,
+            12.436876,
+            -9.789286
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          126,
+          332,
+          154,
+          353
+        ],
+        [
+          331,
+          332,
+          361,
+          352
+        ],
+        [
+          1394,
+          339,
+          1420,
+          356
+        ]
+      ],
+      "views": [
+        "正面",
+        "背面"
+      ],
+      "retained_pixel_count": 1357,
+      "filter": "luma>135; max(R,G,B)-min(R,G,B)<53; B>=R-8; R>=G-4"
+    },
+    "gloves": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            56,
+            32,
+            39
+          ],
+          "hex": "#382027",
+          "lab_d65": [
+            15.594088,
+            12.786666,
+            0.192626
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            83,
+            49,
+            59
+          ],
+          "hex": "#53313B",
+          "lab_d65": [
+            24.80185,
+            16.997628,
+            0.242625
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            93,
+            56,
+            65
+          ],
+          "hex": "#5D3841",
+          "lab_d65": [
+            28.214636,
+            17.825652,
+            1.387089
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          98,
+          373,
+          137,
+          431
+        ],
+        [
+          341,
+          370,
+          379,
+          430
+        ],
+        [
+          1426,
+          381,
+          1451,
+          448
+        ],
+        [
+          1559,
+          381,
+          1584,
+          448
+        ]
+      ],
+      "views": [
+        "正面",
+        "背面"
+      ],
+      "retained_pixel_count": 1974,
+      "filter": "R>B+9; B>G+3; luma<95"
+    },
+    "brown_boot": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            50,
+            29,
+            24
+          ],
+          "hex": "#321D18",
+          "lab_d65": [
+            13.369191,
+            9.575031,
+            7.716079
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            62,
+            37,
+            32
+          ],
+          "hex": "#3E2520",
+          "lab_d65": [
+            17.699114,
+            11.14621,
+            8.249792
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            77,
+            51,
+            48
+          ],
+          "hex": "#4D3330",
+          "lab_d65": [
+            24.190733,
+            11.2971,
+            6.644138
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          180,
+          642,
+          217,
+          752
+        ],
+        [
+          1038,
+          641,
+          1081,
+          753
+        ],
+        [
+          1555,
+          664,
+          1593,
+          768
+        ]
+      ],
+      "views": [
+        "正面",
+        "朝右侧视",
+        "背面"
+      ],
+      "retained_pixel_count": 10202,
+      "filter": "R>G+8; G>=B-2; luma<105"
+    },
+    "navy_boot": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            33,
+            41,
+            68
+          ],
+          "hex": "#212944",
+          "lab_d65": [
+            17.114713,
+            5.228453,
+            -18.101501
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            42,
+            52,
+            83
+          ],
+          "hex": "#2A3453",
+          "lab_d65": [
+            22.204739,
+            5.444912,
+            -20.186947
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            53,
+            63,
+            96
+          ],
+          "hex": "#353F60",
+          "lab_d65": [
+            27.175097,
+            5.596967,
+            -20.852005
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          274,
+          642,
+          311,
+          752
+        ],
+        [
+          684,
+          641,
+          722,
+          752
+        ],
+        [
+          1429,
+          664,
+          1464,
+          767
+        ]
+      ],
+      "views": [
+        "正面",
+        "朝左侧视",
+        "背面"
+      ],
+      "retained_pixel_count": 9804,
+      "filter": "B>R+14; B>G+8; luma<110"
+    },
+    "skin": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            238,
+            192,
+            169
+          ],
+          "hex": "#EEC0A9",
+          "lab_d65": [
+            81.150517,
+            13.175743,
+            17.8231
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            253,
+            223,
+            205
+          ],
+          "hex": "#FDDFCD",
+          "lab_d65": [
+            90.810872,
+            7.556461,
+            12.609596
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            254,
+            237,
+            223
+          ],
+          "hex": "#FEEDDF",
+          "lab_d65": [
+            94.724799,
+            3.467406,
+            8.843407
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          188,
+          580,
+          207,
+          620
+        ],
+        [
+          279,
+          577,
+          301,
+          621
+        ],
+        [
+          233,
+          115,
+          261,
+          145
+        ]
+      ],
+      "views": [
+        "正面"
+      ],
+      "retained_pixel_count": 2511,
+      "filter": "R>G+9; G>B+5; luma>155"
+    },
+    "metal": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            163,
+            125,
+            87
+          ],
+          "hex": "#A37D57",
+          "lab_d65": [
+            55.21967,
+            9.745186,
+            26.348135
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            199,
+            161,
+            112
+          ],
+          "hex": "#C7A170",
+          "lab_d65": [
+            68.608875,
+            7.562242,
+            30.784389
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            237,
+            223,
+            179
+          ],
+          "hex": "#EDDFB3",
+          "lab_d65": [
+            88.939529,
+            -1.978703,
+            23.336018
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          227,
+          282,
+          236,
+          298
+        ],
+        [
+          260,
+          283,
+          272,
+          298
+        ],
+        [
+          259,
+          305,
+          271,
+          319
+        ],
+        [
+          259,
+          325,
+          272,
+          341
+        ]
+      ],
+      "views": [
+        "正面"
+      ],
+      "retained_pixel_count": 187,
+      "filter": "R>G+7; G>B+12; luma>100"
+    },
+    "white_bow": {
+      "anchors": {
+        "shadow": {
+          "rgb": [
+            146,
+            128,
+            168
+          ],
+          "hex": "#9280A8",
+          "lab_d65": [
+            56.462872,
+            14.875665,
+            -18.708278
+          ],
+          "sampling_luma_percentile": 10,
+          "sampling_percentile_band": [
+            7,
+            13
+          ]
+        },
+        "mid": {
+          "rgb": [
+            204,
+            192,
+            216
+          ],
+          "hex": "#CCC0D8",
+          "lab_d65": [
+            79.325355,
+            8.640305,
+            -10.456289
+          ],
+          "sampling_luma_percentile": 50,
+          "sampling_percentile_band": [
+            47,
+            53
+          ]
+        },
+        "highlight": {
+          "rgb": [
+            237,
+            231,
+            242
+          ],
+          "hex": "#EDE7F2",
+          "lab_d65": [
+            92.383541,
+            3.979311,
+            -4.604861
+          ],
+          "sampling_luma_percentile": 90,
+          "sampling_percentile_band": [
+            87,
+            93
+          ]
+        }
+      },
+      "roi_xyxy_exclusive_end": [
+        [
+          211,
+          199,
+          282,
+          242
+        ]
+      ],
+      "views": [
+        "正面"
+      ],
+      "retained_pixel_count": 1023,
+      "filter": "110<luma<252; B>R+3; B>G+5; abs(R-G)<30"
+    }
+  },
+  "interpolation": {
+    "implementation": "tools/colour_reference_palette.py:reference_target_lab",
+    "lab_convention": "标准 sRGB 逆 gamma → XYZ(D65) → CIELAB；L=0..100，a/b 为有符号浮点。",
+    "target_ab": "在参考锚点自身的 Lab L 上对 a/b 分段线性插值，锚点外取最近锚点；输入 HxW，输出 HxWx2 float32。",
+    "skirt_dark_L": "skirt 的参考序列增加 inner_skirt 的 shadow、mid 两个暗部锚点，保留裙摆内层蓝紫色。",
+    "very_bright_L": "L=93..100 以 smoothstep 将目标 a/b 平滑渐至 0,0，保留近白高光。",
+    "outline_L": "L<=8 的线稿保护由调用者控制；该模块仅返回目标 a/b，不修改 L、alpha 或任何图像。",
+    "caller_requirements": [
+      "逐帧检查材料蒙版及转身、交叉腿和遮挡处的左右身份。",
+      "校色仅改 RGB，保持每像素 alpha、图像尺寸、固定人物变换与源运动。",
+      "局部强度应允许保留原 L、高频线稿、折痕、阴影和材质高光。"
+    ]
+  },
+  "invariants": [
+    "发冠紫色→粉薰衣草中段→浅蓝紫发梢，按发束长度定位而非画面固定高度。",
+    "上衣深紫、裙面白色且暗部淡紫；裙摆内层更偏蓝紫；袖口浅粉紫。",
+    "手套深酒棕，人物右手全指、左手露指，不能由调色改变结构。",
+    "人物自身右靴深棕、左靴海军蓝。正面屏幕左棕右蓝；背面屏幕左蓝右棕。",
+    "朝左侧视图展示左侧蓝靴；朝右侧视图展示右侧棕靴。",
+    "肤色暖桃、按钮暖金、胸针紫色；局部调色保护肤色、金属、眼部和原有轮廓。"
+  ]
+}

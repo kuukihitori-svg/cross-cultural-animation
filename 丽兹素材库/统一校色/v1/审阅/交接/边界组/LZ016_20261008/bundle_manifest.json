@@ -1,0 +1,609 @@
+{
+  "clip_id": "LZ016",
+  "status": "pending_not_passed",
+  "config_path": "材质标注/LZ016.json",
+  "config_sha256": "bfaac88e89db56b6926231523e0be06e14632a4f880f9fae0daa2d42ab40246a",
+  "metadata_sha256": "6a86c0e5cbda18ce4a91dbc890bb73ad5c4c8bdc76d3b63c5cc54d1d4ffc23c8",
+  "review_manifest_sha256": "681347baff524c7d2102f190f26e79eb89614912737418c6dc7b1ad547805198",
+  "formal_png_count": 121,
+  "formal_review_pages_generated": 44,
+  "formal_review_pages_actual_viewed": 0,
+  "source_full_frame_masks_not_copied": true,
+  "self_contained_geometry": "正式配方包含121帧独立Source连续pixel-cell轮廓，渲染不依赖SAM缓存。",
+  "files": [
+    {
+      "source_path": "统一校色/v1/审阅/人工复核工作/LZ016_candidate_rgb_v7_selected_review.json",
+      "path": "实际证据/LZ016_candidate_rgb_v7_selected_review.json",
+      "sha256": "4f998f227f612704454c6decf411c7136779e93e82c3c5e1de2ef8860e9da429",
+      "bytes": 5315
+    },
+    {
+      "source_path": "统一校色/v1/审阅/人工复核工作/LZ016_candidate_rgb_v4_review.json",
+      "path": "实际证据/LZ016_candidate_rgb_v4_review.json",
+      "sha256": "79e951ded17d04848c50b90645eafe140af83c51cc3d608a8a4346f47ea294d2",
+      "bytes": 6651
+    },
+    {
+      "source_path": "统一校色/v1/审阅/人工复核工作/LZ016_candidate_rgb_v7_selected_review.json",
+      "path": "实际证据/LZ016_candidate_rgb_v7_selected_review.json",
+      "sha256": "4f998f227f612704454c6decf411c7136779e93e82c3c5e1de2ef8860e9da429",
+      "bytes": 5315
+    },
+    {
+      "source_path": "统一校色/v1/审阅/人工复核工作/LZ016_lower_source_seeds.json",
+      "path": "实际证据/LZ016_lower_source_seeds.json",
+      "sha256": "23e2bad5f0da6fb8e75c585e4e7044ec1844b7e5ee6594948af9c3f3bf695a21",
+      "bytes": 13608
+    },
+    {
+      "source_path": "统一校色/v1/审阅/人工复核工作/LZ016_manual_face_seed_review.json",
+      "path": "实际证据/LZ016_manual_face_seed_review.json",
+      "sha256": "58a8a4782cf1fd2aa5664684ef17689655b5b0901168f955680f82d44c423a52",
+      "bytes": 4466
+    },
+    {
+      "source_path": "统一校色/v1/审阅/人工复核工作/LZ016_manual_skirt_seed_review.json",
+      "path": "实际证据/LZ016_manual_skirt_seed_review.json",
+      "sha256": "af694efcf0e940dfe1bfb9452e9fdc9d620c64026a8139cdb56926193a23fd1b",
+      "bytes": 3891
+    },
+    {
+      "source_path": "统一校色/v1/审阅/人工复核工作/LZ016_sam_whole_skirt_source_review.json",
+      "path": "实际证据/LZ016_sam_whole_skirt_source_review.json",
+      "sha256": "78aef75f96711437b3786f524fefe255b7369800f8c0643e290c57958e3ba187",
+      "bytes": 9818
+    },
+    {
+      "source_path": "统一校色/v1/审阅/人工复核工作/LZ016_source_local_seams_and_lower.json",
+      "path": "实际证据/LZ016_source_local_seams_and_lower.json",
+      "sha256": "ee1eee651cbbb083e90ba2088743e2c017cde11ea221bc5d9c99443c69a34e97",
+      "bytes": 15612
+    },
+    {
+      "source_path": "统一校色/v1/审阅/人工复核工作/LZ016_upper_source_tracking.json",
+      "path": "实际证据/LZ016_upper_source_tracking.json",
+      "sha256": "677cf03edca2dfffae240f2896f7f03dfd1efc5c826e1317baf9209eb767bf5b",
+      "bytes": 25203
+    },
+    {
+      "source_path": ".cache/build_LZ016_full_tracked_recipe_v7.py",
+      "path": "工作辅助脚本/build_LZ016_full_tracked_recipe_v7.py",
+      "sha256": "2c28e4ff64dfcff9dfcf63197f1fe909afa82e24129dd3430ea4f2042f727650",
+      "bytes": 4662
+    },
+    {
+      "source_path": ".cache/refine_LZ016_upper_local_source_v2.py",
+      "path": "工作辅助脚本/refine_LZ016_upper_local_source_v2.py",
+      "sha256": "c86ea26f9e56095eb3947f204860d1bbeda542902107518cadf35056cf431a8f",
+      "bytes": 5271
+    },
+    {
+      "source_path": ".cache/refine_LZ016_forelock65_v3.py",
+      "path": "工作辅助脚本/refine_LZ016_forelock65_v3.py",
+      "sha256": "5dcdb7f51b1bc941a0daf2de0a0170769197409a9a76596c4f51cfb8fe76744b",
+      "bytes": 2499
+    },
+    {
+      "source_path": ".cache/refine_LZ016_lower_scope.py",
+      "path": "工作辅助脚本/refine_LZ016_lower_scope.py",
+      "sha256": "f0af700606f68ca97e74bd494875bffd13e11128c778ecaab0bd7435f2cd78ff",
+      "bytes": 1425
+    },
+    {
+      "source_path": ".cache/refine_LZ016_outer_cloth_v3.py",
+      "path": "工作辅助脚本/refine_LZ016_outer_cloth_v3.py",
+      "sha256": "2a5cdebad8b6e37d2911ca1936138c7b9073399909c98207ffec345ab98d24e1",
+      "bytes": 3669
+    },
+    {
+      "source_path": ".cache/preview_candidate_rgb.py",
+      "path": "工作辅助脚本/preview_candidate_rgb.py",
+      "sha256": "95923929d9da64107688838103ec40ce75dada3e28ef1697f4e38414436626f0",
+      "bytes": 2030
+    },
+    {
+      "source_path": ".cache/render_candidate_rgba_views.py",
+      "path": "工作辅助脚本/render_candidate_rgba_views.py",
+      "sha256": "0f296707d229e1e2702aa25d8aee8eb9d0f16c2efbe7f661587f1f5a4ef3aa4d",
+      "bytes": 1606
+    },
+    {
+      "source_path": ".cache/sam2-local/tracks/LZ016/000001_000121_7d3261ad15f6_manual_seed_exact_physical_head_scope_face_material_scope_local_seams_v3/manifest.json",
+      "path": "仅缓存追踪清单/000001_000121_7d3261ad15f6_manual_seed_exact_physical_head_scope_face_material_scope_local_seams_v3.json",
+      "sha256": "5dc23cdff2d5e400259df6179881821d25083351d5c5a48358659cf1dd5fb75d",
+      "bytes": 667618
+    },
+    {
+      "source_path": ".cache/sam2-local/tracks/LZ016/000001_000121_ff6c6fa99dc3_manual_seed_exact_physical_lower_scope/manifest.json",
+      "path": "仅缓存追踪清单/000001_000121_ff6c6fa99dc3_manual_seed_exact_physical_lower_scope.json",
+      "sha256": "f3c72485be26b3c8c2a3ba59b984caf0fc56c55e53bd20405db9bb199ef3e07b",
+      "bytes": 254594
+    },
+    {
+      "source_path": ".cache/sam2-local/tracks/LZ016/000001_000121_8414927376eb_physical_outer_cloth_v3/manifest.json",
+      "path": "仅缓存追踪清单/000001_000121_8414927376eb_physical_outer_cloth_v3.json",
+      "sha256": "31b4ef0395a75562f763741010943c7f08124d0c0e1baf344b375cbe855ded5e",
+      "bytes": 108497
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/prompts.json",
+      "path": "Source关键帧种子/source_upper_tracking_v2/prompts.json",
+      "sha256": "7d3261ad15f6107448740bf845a5ceae4df483ad9e849f802c0c4cb9574ef9b2",
+      "bytes": 124412
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000001_whole_coat.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000001_whole_coat.png",
+      "sha256": "209e2347559f0f96a5031cd10821a0f7429d13a98702d433d5602b9b93bd2c9f",
+      "bytes": 2196
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000031_whole_coat.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000031_whole_coat.png",
+      "sha256": "ee856af60e8d0a00d3208a60b4ff9e12cb03275d97e160791bdee6f8c3da44ac",
+      "bytes": 2617
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000061_whole_coat.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000061_whole_coat.png",
+      "sha256": "64b86abd161feaca18d202ded632c821fe345d1309c58d593a74fc4c717f9e3f",
+      "bytes": 2325
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000075_whole_coat.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000075_whole_coat.png",
+      "sha256": "e30fb9c65cda0999309dc97993617ff1147b7ab785d2b29efe4bb33b60b2f90f",
+      "bytes": 2317
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000091_whole_coat.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000091_whole_coat.png",
+      "sha256": "77266f1dc499f3af8cdd6d19e2c2a201a8be3c0ac16987e6aff17ea0dad62540",
+      "bytes": 1957
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000121_whole_coat.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000121_whole_coat.png",
+      "sha256": "c97bfccde8e71183101fa94bc12dc33b94d28faa840e8846268039ce9f2f76b9",
+      "bytes": 2277
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000001_body_right_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000001_body_right_glove.png",
+      "sha256": "c95fb59dd319deaf42e36df1a0f70c8d2e72c19df08d6c33b7fbd4fec8f21e87",
+      "bytes": 1478
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000031_body_right_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000031_body_right_glove.png",
+      "sha256": "fca32b81fa81ddddde6590a59f32eea99978ce5b8b3bd029de710602d8ff06b0",
+      "bytes": 1463
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000061_body_right_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000061_body_right_glove.png",
+      "sha256": "aaee076306a33ce34b7fb494b06f9c58de0a76c0fd34b7a1da6d4402c0267f3c",
+      "bytes": 1455
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000075_body_right_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000075_body_right_glove.png",
+      "sha256": "12f8b2e1cd64afab0854e1e1ec9b882aff31b24a3fd603d4da25ce900660f763",
+      "bytes": 1411
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000091_body_right_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000091_body_right_glove.png",
+      "sha256": "6e8424649dd0bf14574a5d87f7864eb6782814afcaed6374b78691cf3e75dec7",
+      "bytes": 1184
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000121_body_right_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000121_body_right_glove.png",
+      "sha256": "25ffa7bc5d54903bdfa930e951ff8385997a5a51b2b69b41fb25fe09851f505f",
+      "bytes": 1493
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000001_body_left_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000001_body_left_glove.png",
+      "sha256": "b7076d5cf66c007752c7c3470cc7362b89c8c075efdf5ea609e5e963dfef1745",
+      "bytes": 1361
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000031_body_left_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000031_body_left_glove.png",
+      "sha256": "5775961056cbbe75192687d7f03cea10a298a36f5b93a6487964abc109e02f4f",
+      "bytes": 1259
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000061_body_left_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000061_body_left_glove.png",
+      "sha256": "1bc762dfd9757816d8f8317dc72c9555c5c8f1c913791bc88830fdb1a3a98c78",
+      "bytes": 1267
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000075_body_left_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000075_body_left_glove.png",
+      "sha256": "f3c08b72d95aa9b20ba5491c33d79163cba959d9e83f73b56030e28a561fd733",
+      "bytes": 1245
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000091_body_left_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000091_body_left_glove.png",
+      "sha256": "394a2c32323544677c8813378ae15ab5e43779119ecc62d0b769ca2e7c78a140",
+      "bytes": 1319
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000121_body_left_glove.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000121_body_left_glove.png",
+      "sha256": "85e90fd626ffac6a815ee9a4d951fde4f3eb738e30cc7b1db6d9c27fe9ab114f",
+      "bytes": 1373
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000001_body_right_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000001_body_right_cuff.png",
+      "sha256": "e00203c65e2c009ac45762d11bc5fec085d775dac828aea17eaf566dc6f32f2d",
+      "bytes": 1218
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000031_body_right_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000031_body_right_cuff.png",
+      "sha256": "1fa2bb07522763c08b30c617981b8fc9355afe0195ab0e3ee488df6fc9dc1268",
+      "bytes": 1272
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000061_body_right_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000061_body_right_cuff.png",
+      "sha256": "3b731a909b7674e8cbca0c74d1a840ecc05151ec8457d7d98b3432a1dc326ee3",
+      "bytes": 1252
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000075_body_right_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000075_body_right_cuff.png",
+      "sha256": "8a5cdb708699198b8f85306ff07862a237bf454b6795b60c287d88630a26625a",
+      "bytes": 1246
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000091_body_right_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000091_body_right_cuff.png",
+      "sha256": "ec61fb15da07c7c36af4c4a1adb978250c690278bfdbfc232bd7131414143b3a",
+      "bytes": 1183
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000121_body_right_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000121_body_right_cuff.png",
+      "sha256": "92f20c9a947a5b8e168b98094de5810f58c55cec63f6a309b74ce9babbc2be22",
+      "bytes": 1225
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000001_body_left_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000001_body_left_cuff.png",
+      "sha256": "c3051cc1983c99a778f4ead3a1dc284df4ea0005a4d92854a86b791f30b9c401",
+      "bytes": 1219
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000031_body_left_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000031_body_left_cuff.png",
+      "sha256": "8f3357694fd3f80856edfa05c2fa2e837e85c367a77900d1c323613e04dea11e",
+      "bytes": 1225
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000061_body_left_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000061_body_left_cuff.png",
+      "sha256": "fcca32834c9368d5ce7451e8d530fbde95000487be9c799c9421596eda6f2606",
+      "bytes": 1194
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000075_body_left_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000075_body_left_cuff.png",
+      "sha256": "05dff452030eee902b5a4c7b5b5684b66d4e07d982ec71b4a7e40b36ffaa18f8",
+      "bytes": 1226
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000091_body_left_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000091_body_left_cuff.png",
+      "sha256": "81be62994f25584b06218169f3b3db2b2e35ae996ccaf9c864957b28177c22ee",
+      "bytes": 1249
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000121_body_left_cuff.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000121_body_left_cuff.png",
+      "sha256": "24c3e85055fb2937c09c780c0b7c33621f275c45d804e113edb72efa56413e45",
+      "bytes": 1215
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000001_whole_hair.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000001_whole_hair.png",
+      "sha256": "3ddc0be3d6d10cd315356e47bbdb237cb89b81613ae45015e25aa05fc7e713ac",
+      "bytes": 3190
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000031_whole_hair.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000031_whole_hair.png",
+      "sha256": "d73808909598871319c18b3c9b4c92e58bf737c6a857129b7626bf8df4e270e2",
+      "bytes": 3268
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000061_whole_hair.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000061_whole_hair.png",
+      "sha256": "91cecc1328ec307f541d1c9d685cd2fcef3ed78cd4f9d05cf2297a9564ca2cc7",
+      "bytes": 2841
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000075_whole_hair.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000075_whole_hair.png",
+      "sha256": "a5615c859d97939a5579de56f2ceac3aec1dc7f46c467c49e62f16e64c459b71",
+      "bytes": 2425
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000091_whole_hair.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000091_whole_hair.png",
+      "sha256": "7c09d1aabd670414264e1edc7955c7955184184d714cc89dd23cd6683e856720",
+      "bytes": 2342
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000121_whole_hair.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000121_whole_hair.png",
+      "sha256": "523b1f283a91e5ea7f8a1ecd0db37b251fbe2e75ac4d075a55782b1b74b86693",
+      "bytes": 3206
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000001_head_skin.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000001_head_skin.png",
+      "sha256": "f57e7ccf74e06ae8aef5b79fff42651116f40d86a1c230a513ebc56069097e62",
+      "bytes": 1354
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000031_head_skin.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000031_head_skin.png",
+      "sha256": "c8a803fed0c0cdae745a714fc0826c3d3d31627fdc731113bdccf83d8eb61028",
+      "bytes": 1345
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000061_head_skin.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000061_head_skin.png",
+      "sha256": "b736091059988cb3958354450b78f9a0a75dd47a878ce32cc0d1d68fa473c7ef",
+      "bytes": 1309
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000075_head_skin.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000075_head_skin.png",
+      "sha256": "d43a974150702fd2aa589f9dc543b339d52d706580a748da82f2c34aae588eb9",
+      "bytes": 1012
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000091_head_skin.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000091_head_skin.png",
+      "sha256": "aa5bbdd40389dc8ba928c7b96b8587c3f17fa1a314b0f86d22969418afdb2cc6",
+      "bytes": 1280
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000121_head_skin.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000121_head_skin.png",
+      "sha256": "c8f1f2ba7d704a7fad31d174acedff7c1a72eabc6eff4a1fd2f809ee99678a9f",
+      "bytes": 1348
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000001_bare_body_left_fingers.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000001_bare_body_left_fingers.png",
+      "sha256": "0815036adeb2bdc42bea3b5cf97199ac12c1daba1bb979a7ae7070b97efbd490",
+      "bytes": 1156
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000031_bare_body_left_fingers.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000031_bare_body_left_fingers.png",
+      "sha256": "433fd0280a5c1ef45c92ec5dd5240e847f29073534079a3bbc1e9906731c724e",
+      "bytes": 1149
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000061_bare_body_left_fingers.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000061_bare_body_left_fingers.png",
+      "sha256": "7e6ab21167ef52063bb08945059e55d46813429c82db4c4f54a1ae364983655d",
+      "bytes": 1173
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000075_bare_body_left_fingers.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000075_bare_body_left_fingers.png",
+      "sha256": "01fd8f7b3d6a41b9b053c62c0005eb7860e53188df6a045d255598dab54bb875",
+      "bytes": 1148
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000091_bare_body_left_fingers.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000091_bare_body_left_fingers.png",
+      "sha256": "624315361b3d4805092bdfb0df480a1b5662f8adeccf725356c8b5f08683020a",
+      "bytes": 1128
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000121_bare_body_left_fingers.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000121_bare_body_left_fingers.png",
+      "sha256": "3bc2e4ad19b5d7fb078fd23e33594b982819f957058803031bd07d37f61350d5",
+      "bytes": 1147
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000001_true_visible_white_bow_collar_lapels.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000001_true_visible_white_bow_collar_lapels.png",
+      "sha256": "d87ef20f987a7091c3b95dc26cf82261440e7a3a95fa14111e3756f24f865523",
+      "bytes": 1626
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000031_true_visible_white_bow_collar_lapels.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000031_true_visible_white_bow_collar_lapels.png",
+      "sha256": "c57ca46843b3eaed43d0425df60220de7552cb1709a26fbff5f66f7db43ca12e",
+      "bytes": 1592
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000061_true_visible_white_bow_collar_lapels.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000061_true_visible_white_bow_collar_lapels.png",
+      "sha256": "ff22a81308b24c08a95d744c0d4ad608f0ac2a1b6c0ac70db4434de9c97b24fb",
+      "bytes": 1543
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000075_true_visible_white_bow_collar_lapels.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000075_true_visible_white_bow_collar_lapels.png",
+      "sha256": "6683c98c3419428d36394a86649a19834a766958302914f26ae2fe979acc3167",
+      "bytes": 979
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000091_true_visible_white_bow_collar_lapels.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000091_true_visible_white_bow_collar_lapels.png",
+      "sha256": "e99e6053742aabb8807f33fee519d3cbef8b96bd6894dc47e4df7b20c8191732",
+      "bytes": 1354
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/source_upper_tracking_v2/000121_true_visible_white_bow_collar_lapels.png",
+      "path": "Source关键帧种子/source_upper_tracking_v2/000121_true_visible_white_bow_collar_lapels.png",
+      "sha256": "09dcd868443a8c4d13b37c8fa1486b13048f4070ca06931444bbc85f4787872a",
+      "bytes": 1627
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/prompts.json",
+      "path": "Source关键帧种子/manual_lower_physical_v5/prompts.json",
+      "sha256": "ff6c6fa99dc301fc6c4984f2234d7ad92511a1963c6812523a4590fe875c1797",
+      "bytes": 49079
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000001_physical_boot_brown.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000001_physical_boot_brown.png",
+      "sha256": "d6e6287c57a2139d53b59fdd6c5ff2f52b7766f1bbb36be6049ebc1f64210ac0",
+      "bytes": 1568
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000031_physical_boot_brown.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000031_physical_boot_brown.png",
+      "sha256": "7694466b66c61af4334534dff426f4b353af4e469d9fed08a348bb0d2c82be50",
+      "bytes": 1614
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000061_physical_boot_brown.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000061_physical_boot_brown.png",
+      "sha256": "7274cb9f2897119bf77aebd76b970b2d9a98437f660c9bf745490c23cb9c223e",
+      "bytes": 1801
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000075_physical_boot_brown.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000075_physical_boot_brown.png",
+      "sha256": "d6cbbba358bb187fe31aa3eca142550fc58dfeb42286601ce04afaf3e543898a",
+      "bytes": 1625
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000091_physical_boot_brown.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000091_physical_boot_brown.png",
+      "sha256": "1c1c2b4e7d3f26d9f4417a292d2bf75311f2f58102dc73ca36a972dddb512b60",
+      "bytes": 1996
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000121_physical_boot_brown.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000121_physical_boot_brown.png",
+      "sha256": "0b86e9413ab3e0e161a6dd09c319f1ddaec64eee8795e75edc74783738e27d8f",
+      "bytes": 1638
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000001_physical_boot_navy.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000001_physical_boot_navy.png",
+      "sha256": "bd24d41197fca87e35d53c160880aaa49336ee489c0b0bba995ebdcf6a939372",
+      "bytes": 1595
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000031_physical_boot_navy.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000031_physical_boot_navy.png",
+      "sha256": "4f4d170d61d65d9858bf9efc4b98b56b5d3635f40e84218ae4d04bfc3470411e",
+      "bytes": 1771
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000061_physical_boot_navy.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000061_physical_boot_navy.png",
+      "sha256": "5b59d794e5cc5750cf6cd28ff2180d283a5b27d7ae27b55d189d5debd0be7cb1",
+      "bytes": 1643
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000075_physical_boot_navy.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000075_physical_boot_navy.png",
+      "sha256": "abd38f52531685edb413b368dd2100459edad64c166048d7cc4c63ed3b225821",
+      "bytes": 1580
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000091_physical_boot_navy.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000091_physical_boot_navy.png",
+      "sha256": "c98266e86930ccbb872ae5c4f1000cbd876d5a6e3a193912ab911a2915a8fbcb",
+      "bytes": 1689
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000121_physical_boot_navy.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000121_physical_boot_navy.png",
+      "sha256": "1de2af7cb382d85dba9383483ff46f235c79d99c40447e5341f6a2c65676cd49",
+      "bytes": 1591
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000001_body_right_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000001_body_right_bare_leg.png",
+      "sha256": "fd7c357c9d8be27bc7e31c432e7bc413a63cbc602e8474abc7738c96ff7c8f4a",
+      "bytes": 1212
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000031_body_right_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000031_body_right_bare_leg.png",
+      "sha256": "fb6b01830a995a170210e7013ff222b0b4cc2070b7e27465fd3f396c3a30a783",
+      "bytes": 1296
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000061_body_right_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000061_body_right_bare_leg.png",
+      "sha256": "c0f6fb017919902fe6f37e2163b919e3dea5278f7988cd0f7f0fbd41eabfd4d1",
+      "bytes": 1270
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000075_body_right_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000075_body_right_bare_leg.png",
+      "sha256": "39af2a0b281842a42cdf134e158c5e3acbcd63860739da2223085fb7db0e435d",
+      "bytes": 1160
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000091_body_right_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000091_body_right_bare_leg.png",
+      "sha256": "d0e01b84027d2012f9bf66d794d7a1fcd1032e0a44fe04b62d1279b77bae140d",
+      "bytes": 1098
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000121_body_right_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000121_body_right_bare_leg.png",
+      "sha256": "adf049915a49ba521abb2e180dae26e5eedda8fcdc2ceb32b9988bc147da26d2",
+      "bytes": 1216
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000001_body_left_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000001_body_left_bare_leg.png",
+      "sha256": "8e13a1b16f46a3f5da0b177707554ba3e3256c2b82b44c80f45f5f3e4e334199",
+      "bytes": 1211
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000031_body_left_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000031_body_left_bare_leg.png",
+      "sha256": "5088216549095c12fc8f0367915f56309d788260c6087206a6ff4982985bb501",
+      "bytes": 1215
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000061_body_left_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000061_body_left_bare_leg.png",
+      "sha256": "f8c05cff796595538922873cc2ee0d0c4ec9fa1743a65b99f60f49d4b7545c07",
+      "bytes": 1299
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000075_body_left_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000075_body_left_bare_leg.png",
+      "sha256": "b214f341507a5e9b49d4ea99008994c05f4902440312a06d779ac3e89d406864",
+      "bytes": 1085
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000091_body_left_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000091_body_left_bare_leg.png",
+      "sha256": "09d58a771fb5fc1bb392eecbd9381eea9881570b1b1aafbe67860645e440ad6d",
+      "bytes": 1174
+    },
+    {
+      "source_path": ".cache/sam2-local/prompts/LZ016/manual_lower_physical_v5/000121_body_left_bare_leg.png",
+      "path": "Source关键帧种子/manual_lower_physical_v5/000121_body_left_bare_leg.png",
+      "sha256": "2ac1629ab0f8587df8a378336c651e397915b2c73da747770a4b2b60252104c6",
+      "bytes": 1207
+    }
+  ]
+}

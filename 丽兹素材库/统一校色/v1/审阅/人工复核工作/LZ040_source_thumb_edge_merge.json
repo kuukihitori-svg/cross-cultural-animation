@@ -1,0 +1,57 @@
+{
+  "status": "actual_source_cloth_boundaries_merged_RGB_review_pending",
+  "old_config_sha256": "65412710e95a3ec7e28931b5956eee38293119f49a5b83455ecf0335b060793f",
+  "new_config_sha256": "8db1a1f89e4269a586d4ef224d28565d949d52f886996546f9b97120f47513a9",
+  "frames": [
+    {
+      "frame": 103,
+      "patch_manifest_sha256": "2ccf763eb401949124706361de07991862ad213f3caca625a953364bd3097c6b",
+      "patch_mask_sha256": "223f0617303ee18d41b02a4e544d34570b791d83d51c07c98167735a71fc2867",
+      "physical_material": "rear_skirt",
+      "patch_source_pixels": 24,
+      "changed_regions": [
+        {
+          "region": "source_whole_visible_skirt_000103",
+          "added_source_pixels": 24,
+          "removed_source_pixels": 0
+        },
+        {
+          "region": "source_actual_cool_inner_skirt_000103",
+          "added_source_pixels": 24,
+          "removed_source_pixels": 0
+        },
+        {
+          "region": "source_bare_fingers_000103",
+          "added_source_pixels": 0,
+          "removed_source_pixels": 24
+        }
+      ]
+    },
+    {
+      "frame": 104,
+      "patch_manifest_sha256": "2ccf763eb401949124706361de07991862ad213f3caca625a953364bd3097c6b",
+      "patch_mask_sha256": "432c8f92be41b7f45c4e31ee628f68dd70d3aad05c747e057bd9eceb1359f576",
+      "physical_material": "rear_skirt",
+      "patch_source_pixels": 37,
+      "changed_regions": [
+        {
+          "region": "source_whole_visible_skirt_000104",
+          "added_source_pixels": 37,
+          "removed_source_pixels": 0
+        },
+        {
+          "region": "source_actual_cool_inner_skirt_000104",
+          "added_source_pixels": 37,
+          "removed_source_pixels": 0
+        },
+        {
+          "region": "source_bare_fingers_000104",
+          "added_source_pixels": 0,
+          "removed_source_pixels": 37
+        }
+      ]
+    }
+  ],
+  "unchanged_global_inputs": true,
+  "method": "Independent exact Source pixel row polygons; only actually traced cloth overrides false non-cloth protection. No dilation or hull fill."
+}

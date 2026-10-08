@@ -1,0 +1,111 @@
+{
+  "clip_id": "LZ016",
+  "status": "strict_passed_pending_root_integration",
+  "frame_count": 121,
+  "actual_four_view_page_count": 44,
+  "native_detail_pairs_actually_viewed": 13,
+  "updated_frames": [
+    36,
+    39,
+    92
+  ],
+  "unchanged_output_frames": 118,
+  "global_progress_modified": false,
+  "github_uploaded": false,
+  "unresolved_issues": [],
+  "source_limitations": [
+    "旋转期间原始裙褶、发丝几何漂移和压缩色边保留；无重新绘制或变形。"
+  ],
+  "artifacts": [
+    {
+      "path": "材质标注/LZ016.json",
+      "sha256": "a0c9c614ffbe866842598fda12e8ac9ad8f27423e9b44cfc590a023f742943fe"
+    },
+    {
+      "path": "人物透明序列/LZ016/metadata.json",
+      "sha256": "738a1e604adde4e80fefcac7e0d5b8bd564f597acdc04170214be288448c6e95"
+    },
+    {
+      "path": "审阅/全帧/LZ016/manifest.json",
+      "sha256": "13e0e3ef736bddc8453f8954317e06d62a309fc8b6bb86f30e06593441f34a09"
+    },
+    {
+      "path": "审阅/人工复核/LZ016.json",
+      "sha256": "9511d2717bde9709de3e7a5065d740735297f75084a896eb2e4ce647af39ca69"
+    },
+    {
+      "path": "审阅/人工复核工作/LZ016_group01_actual_review.json",
+      "sha256": "586f8ec78830f016fa340caae648082deaffb2cb59d72173dfbefd9294b178e4"
+    },
+    {
+      "path": "审阅/人工复核工作/LZ016_group01_native_actual.json",
+      "sha256": "aa26e75cb9ac933957fe27d818972c38685e8490c3bb20af3dd4e453d3f56f41"
+    },
+    {
+      "path": "审阅/人工复核工作/LZ016_group01_local_patch.json",
+      "sha256": "e9221a0e9f2e3f528ae1d02522a270327bd8ca61c4f5abef58ed5d03471c0434"
+    },
+    {
+      "path": "审阅/人工复核工作/LZ016_group01_local_frame_refresh.json",
+      "sha256": "c9a3b2f417f0b343514bb1d36666490263f8e0952b2a2af43dae4f3b361ff593"
+    },
+    {
+      "path": "审阅/人工复核工作/LZ016_all_frame_video_check.json",
+      "sha256": "306c965ea3ca9ae241bdfc1d44275cad17949ab016d1e8cfdc9a38c25fadf80d"
+    },
+    {
+      "path": "视频/LZ016_校色.webm",
+      "sha256": "5ed8761a8b006288d113bdcd42b7c11006badc4296a439558ce96e8275133285"
+    },
+    {
+      "path": "视频/LZ016_对照.mp4",
+      "sha256": "d940176133594232189d95f231dfa00d8d2e37cecadf68ef817a7a358568faca"
+    },
+    {
+      "path": "审阅/交接/第01组_20261008/LZ016_strict.json",
+      "sha256": "a1727f35c56f891b713a0ace0e1b9d8d4f6430d714bd25a3afbc747c3318c2ff"
+    }
+  ],
+  "strict_result": {
+    "id": "LZ016",
+    "status": "passed",
+    "frame_count": 121,
+    "metadata_path": "人物透明序列/LZ016/metadata.json",
+    "metadata_sha256": "738a1e604adde4e80fefcac7e0d5b8bd564f597acdc04170214be288448c6e95",
+    "source_metadata_sha256": "b2c9b6023db154743738bb04ff9e361e00bee40c633e4e4622dbe26b78c78d20",
+    "config_sha256": "a0c9c614ffbe866842598fda12e8ac9ad8f27423e9b44cfc590a023f742943fe",
+    "generation": "explicit_material_palette_and_white_fold_grade",
+    "alpha_identical_frames": 121,
+    "transparent_rgb_identical_frames": 121,
+    "changed_rgb_pixels": 14512221,
+    "global_protected_changed_pixels": 0,
+    "residual_saturated_gold_pixels": 0,
+    "videos": {
+      "alpha_video": {
+        "path": "视频/LZ016_校色.webm",
+        "sha256": "5ed8761a8b006288d113bdcd42b7c11006badc4296a439558ce96e8275133285",
+        "decoded_frame_count": 121,
+        "max_source_pts_error_sec": 0.0003333333333337407,
+        "alpha_sample": {
+          "decoder": "ffmpeg libvpx-vp9",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0
+        }
+      },
+      "comparison_video": {
+        "path": "视频/LZ016_对照.mp4",
+        "sha256": "d940176133594232189d95f231dfa00d8d2e37cecadf68ef817a7a358568faca",
+        "decoded_frame_count": 121,
+        "max_source_pts_error_sec": 0.0003333333333337407
+      }
+    },
+    "manual_review_path": "审阅/人工复核/LZ016.json",
+    "manual_review_sha256": "9511d2717bde9709de3e7a5065d740735297f75084a896eb2e4ce647af39ca69",
+    "review_manifest_path": "审阅/全帧/LZ016/manifest.json",
+    "review_manifest_sha256": "13e0e3ef736bddc8453f8954317e06d62a309fc8b6bb86f30e06593441f34a09",
+    "reviewed_frame_count": 121,
+    "review_page_count": 44,
+    "evidence_type": "current_full_frame_visual_review"
+  },
+  "generated_at": "2026-10-07T22:26:24.966918+00:00"
+}

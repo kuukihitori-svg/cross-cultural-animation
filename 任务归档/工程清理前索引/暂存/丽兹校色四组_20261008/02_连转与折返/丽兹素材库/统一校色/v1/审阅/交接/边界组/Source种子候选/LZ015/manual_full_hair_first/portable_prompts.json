@@ -1,0 +1,28 @@
+{
+  "clip_id": "LZ015",
+  "status": "first_source_complete_hair_seed_pending_actual_inspection",
+  "raw_image_manifest_sha256": "ccd2f57c504e83d516ac99417e327afc26a96836cfc7123411ee90b48b189904",
+  "raw_source_mask_sha256": "c8d00332bfb433314f186609fdee051adc3dc3ceca9ba8ebb4f9dcfd63ed1cff",
+  "seed_polish_script_sha256": "da9dfeed0fe0bd43c7e04fab763cb4a2fd6f53d353f5ab5430966cf436f9500e",
+  "changes": [
+    "Added actual first-source pink hair curl contour after source 5px grid inspection; filled internal actual hair highlight/ink holes, removed true source face/skin/CF/glove/white-bow/gold/other regions. Coat cannot veto actual pink hair curls; later candidate merge must subtract true hair from coat.",
+    "Removed first-source central blouse-tip area x230:270 y245:330 where no physical hair is present; original RGB unchanged."
+  ],
+  "objects": [
+    {
+      "object_id": 1,
+      "material": "hair_mid",
+      "region": "true_whole_hair",
+      "prompts": [
+        {
+          "frame": 1,
+          "mask_path": "丽兹素材库/统一校色/v1/审阅/交接/边界组/Source种子候选/LZ015/manual_full_hair_first/masks/object_1_frame_000001.png",
+          "sha256": "6ca0db71c487e759f4633dfe9a2361098b6fc158a5109037115c07fb7db14d4b",
+          "source_sha256": "1b9e14af926b5b82d81d3cc87d2b390c609563986c483c4f2d9178ad45e0800b",
+          "original_mask_path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\sam2-local\\prompts\\LZ015\\manual_full_hair_first\\000001_true_whole_hair.png"
+        }
+      ]
+    }
+  ],
+  "handoff_notice": "Source seed/candidate only. Portable mask paths preserve exact saved binary bytes. Does not infer visual approval. See boundary handoff for actual viewed and unviewed objects."
+}

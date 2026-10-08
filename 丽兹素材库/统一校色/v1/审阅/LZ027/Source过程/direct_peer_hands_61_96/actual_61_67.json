@@ -1,0 +1,68 @@
+{
+  "status": "source_native_read_candidate_for_RGB_validation",
+  "reviewer": "peer025",
+  "frames": {
+    "61": {
+      "review_sha256": "01a83bbcf002d45893d0f958c33ee8a0f70a2caefbca51ce2f8826cc69d37ab1",
+      "masks": {
+        "gloves": "f19f2dd7b1185ef13b5f79c1b886ff3b5a883c2ccf4ac80889596ddce7203d44",
+        "cuffs": "212971c925e27f09a98d87ef939ff02c851fd44d4a1b1d64829e3a327d6ea663",
+        "fingers": "68fe12852aac6c755ea29d8240e2e454a8c2aa786aff051ab82870f67abc9500"
+      }
+    },
+    "62": {
+      "review_sha256": "cadbb79c332dbc6f8876fa9bf48f74cb9c8acbdcca962df56a2cfc9aedb450fb",
+      "masks": {
+        "gloves": "5c5ce0aaf20bd72f3cede8928455932654b409460aa37d7d42fcf292ccaf449e",
+        "cuffs": "5f9cc6148f1f9c0ba258997711da2f3085c3cb16bd2078a3865b7618fd1b8740",
+        "fingers": "a9c4a75b07e68d17829bc91b37cc6bce7415e22d6cc71a730f29333ed5d8f71b"
+      }
+    },
+    "63": {
+      "review_sha256": "9ab2d8a641c7666305666b49c7155587238c9cef7127ef4fdfd7f2cec5887d4b",
+      "masks": {
+        "gloves": "9aa747fa3230d0fba61d3b20dd0431d5a130e9863174f187d640138b8e6019e5",
+        "cuffs": "2d08b3120327ad6ae9879e955a74b37dd2d1d2e4c4ef6bb94386bfb6ea4cc0fc",
+        "fingers": "73ec72d8380859b8450cb545a04a3e0671f0eb660d1733d51d3959c063b9b5fa"
+      }
+    },
+    "64": {
+      "review_sha256": "dffcfa84747b182b44d2ee608343588c4faf4d3109f0aa9f47e1562ef3f01239",
+      "masks": {
+        "gloves": "8dc85f07e0733e946c5c7cde63b7e9c41d2b9582b9e27a4d10c59b101bbc2925",
+        "cuffs": "18e451a5fc12353d0a11e1a8e2753473de7e7dc8f8f15268cc156a7f5dd00826",
+        "fingers": "084ad4608873b483b04bbfe03ebd3afc9080de630eea4f39b35a8aea78ad61b7"
+      }
+    },
+    "65": {
+      "review_sha256": "203bcb180ba7d259495a0e79ce7cd0af328b889f10692a08a22f87415309961e",
+      "masks": {
+        "gloves": "ef7fd94aa94d15f0f16a90c9aad5f2d567fc63d26995d7a0291e6a0b01e64421",
+        "cuffs": "c39cd01f46ccc64ac62143108c5b8d18525eff112550f216fc85a91b741a4a26",
+        "fingers": "b48600e66f69897c88065aaf06d51064b5768213c01059246788f98b441372ff"
+      }
+    },
+    "66": {
+      "review_sha256": "fd421bef91e78af51f24550d20ea928928701fd71b23751bf5c225fe9a744855",
+      "masks": {
+        "gloves": "a52017afc1e91809f431b0a13d363ee744b1cbbedef7b9c7b636aaa416c48744",
+        "cuffs": "0401819240e9db48c343595a1f2da6c74dc43325e172065f580b3e901a8a3163",
+        "fingers": "7fb572583377d057b40f58f0948a8091f99c891ca7bc471e9806438040fd3243"
+      }
+    },
+    "67": {
+      "review_sha256": "740815a7456e26c39ba6b3ca1296a33ac969d90cb0040ebcafff5dae34261014",
+      "masks": {
+        "gloves": "e303c359da97d48e7968b07014b20a514878d22d5b65f5c6b16f606a952febc3",
+        "cuffs": "1ccdb2c8b2b9c838310d6ec6b3e2d667f0faf4b2d5cefb5d9b3cb80ae2d0f18a",
+        "fingers": "44803dfac213c79422a28ae39d64854c50c5bb651fec95aaf3f720f60e16324f"
+      }
+    }
+  },
+  "actual_notes": [
+    "61–67全7原图/3材质近景已实际读取，手套轮廓及抬指漂移已独立重做。",
+    "66/67左后发孤立肤色点已按Source排除并实际重看。",
+    "袖口暖色亮面通过直接几何支持补齐；原Source低分辨率模糊轮廓保留，最终RGB边缘和近后发处仍需owner复核。"
+  ],
+  "rgb_accepted": false
+}

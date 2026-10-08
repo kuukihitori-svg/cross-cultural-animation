@@ -1,0 +1,380 @@
+{
+  "clip_id": "LZ029",
+  "stage": "Source native corrected seeds; not full-track or final RGB acceptance",
+  "prompts_sha256": "f56f2997f258ab8a6932ef9027d523e95b855d2d679b2d79d47797f41dcb363c",
+  "actual_view_count": 40,
+  "frames": [
+    1,
+    21,
+    81,
+    121
+  ],
+  "notes": [
+    "Original 40 image candidates and 22 local retries required Source-specific manual correction.",
+    "Original cyan mesh threads retain their color while holes remain eligible for underlying materials.",
+    "Raw seed fringes are subject to later per-frame material priority and actual RGB review."
+  ],
+  "records": [
+    {
+      "frame": 1,
+      "role": "brown_boot",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000001_brown_boot_inspect.png",
+      "inspection_sha256": "780ef1445ffe244941295084c177cf909c709f87cd8d489c4c292d483bc5b365",
+      "actual_viewed_mask_sha256": "360998c50b6bc275c15ffe94e900fb65dffce59186714285f1d7471100d4b3f4",
+      "final_seed_sha256": "360998c50b6bc275c15ffe94e900fb65dffce59186714285f1d7471100d4b3f4",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 1,
+      "role": "face_neck",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000001_face_neck_inspect.png",
+      "inspection_sha256": "85c1401b93ef132fe62457c21797f64ff26fd056eeeb3e0432576efaddec1af1",
+      "actual_viewed_mask_sha256": "39939ed5613e4fc632ced4aa5ab61273ef89d26c564ecf8fe824ee67734556f0",
+      "final_seed_sha256": "39939ed5613e4fc632ced4aa5ab61273ef89d26c564ecf8fe824ee67734556f0",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 1,
+      "role": "hair",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000001_hair_inspect.png",
+      "inspection_sha256": "7225efff6cfa7d4b99107f465e01cdd0a7dfd66789ec7a501f526aa0b864cfa3",
+      "actual_viewed_mask_sha256": "779a7be36692614db473c1baea0b5bcd12cb2527d5ab5dc72b790a4a90e62a1f",
+      "final_seed_sha256": "779a7be36692614db473c1baea0b5bcd12cb2527d5ab5dc72b790a4a90e62a1f",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 1,
+      "role": "jacket",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v7\\000001_jacket_inspect.png",
+      "inspection_sha256": "ee5c10ee9914a8300622e8c6513b88a846b9eaf9efde25af5bcc3683d88abd19",
+      "actual_viewed_mask_sha256": "898932095c0ceae85657c7bd70ed218f94c116c6cb019d1cbf9aa8d3a72cdb22",
+      "final_seed_sha256": "898932095c0ceae85657c7bd70ed218f94c116c6cb019d1cbf9aa8d3a72cdb22",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 1,
+      "role": "left_cuff",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000001_left_cuff_inspect.png",
+      "inspection_sha256": "b70fb56d6e9ac70e574a0f7b88200d863dcd58ecb3a11c431fc68790168941b6",
+      "actual_viewed_mask_sha256": "5f563eb068dff8eb5b92cc9c7d2ba35557c7991c75b1840212bffd18ef77dbf6",
+      "final_seed_sha256": "5f563eb068dff8eb5b92cc9c7d2ba35557c7991c75b1840212bffd18ef77dbf6",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 1,
+      "role": "left_glove",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000001_left_glove_inspect.png",
+      "inspection_sha256": "40b2678abfa99b7f8384c30ac4d134754c9e4e67c39dfe5c56bbcfc310d1f10e",
+      "actual_viewed_mask_sha256": "6ef6efda2f34e9895176c374f501f1d0005d34d451c161cc794b1ad36bcb9ddd",
+      "final_seed_sha256": "6ef6efda2f34e9895176c374f501f1d0005d34d451c161cc794b1ad36bcb9ddd",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 1,
+      "role": "navy_boot",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000001_navy_boot_inspect.png",
+      "inspection_sha256": "e491edf93637bbfb0e9641071bef0e595275c86e7f4fd5ca10359e56667df9d5",
+      "actual_viewed_mask_sha256": "a26bf2753151414f350f1a7dbb142fa5ee2e3af2fd88811d9bbf16db7956a377",
+      "final_seed_sha256": "a26bf2753151414f350f1a7dbb142fa5ee2e3af2fd88811d9bbf16db7956a377",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 1,
+      "role": "right_cuff",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v5\\000001_right_cuff_inspect.png",
+      "inspection_sha256": "99ef88ea9f2e4d7ca8d153cdb1a593ebca96b2367f0344fe0c25d07361fdaec2",
+      "actual_viewed_mask_sha256": "d47d1c61853e5a05aa68d338ae97b824110d2e6201be916a6cec0e6deb471887",
+      "final_seed_sha256": "d47d1c61853e5a05aa68d338ae97b824110d2e6201be916a6cec0e6deb471887",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 1,
+      "role": "right_glove",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v5\\000001_right_glove_inspect.png",
+      "inspection_sha256": "b5c61d8ad13962683d8436be180f9712d3a879b990df12ee97d714c2668967d8",
+      "actual_viewed_mask_sha256": "289f8c56e2b71445b6668799ecddf32c819ed9259e62f08a80ae6c2b993660fd",
+      "final_seed_sha256": "289f8c56e2b71445b6668799ecddf32c819ed9259e62f08a80ae6c2b993660fd",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 1,
+      "role": "white_bow",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000001_white_bow_inspect.png",
+      "inspection_sha256": "216d8ed49cc990732d0e7e7bd8820201dc71f1f54c4c0d48a5fc7e1911421116",
+      "actual_viewed_mask_sha256": "901ad1a3806b7a41aa18c0ce160cb57fb3c5cef5eeca967c7ec2b97a51c205ee",
+      "final_seed_sha256": "901ad1a3806b7a41aa18c0ce160cb57fb3c5cef5eeca967c7ec2b97a51c205ee",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 21,
+      "role": "brown_boot",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000021_brown_boot_inspect.png",
+      "inspection_sha256": "99667ae7809766dc99fbcae2ac06dad63de877b45e0d7bf7d0f0fc6d0666a3d9",
+      "actual_viewed_mask_sha256": "a9e81953d405b165b4bd3278e32bbcd0f344d5314d2f6a13fd4e4da33acddece",
+      "final_seed_sha256": "a9e81953d405b165b4bd3278e32bbcd0f344d5314d2f6a13fd4e4da33acddece",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 21,
+      "role": "face_neck",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000021_face_neck_inspect.png",
+      "inspection_sha256": "a780955ea9e8ec5ccb8542a7d2ebf28cf525b75b2a76dbf3f79732ec530db1f2",
+      "actual_viewed_mask_sha256": "262dd65b6c39f0c00f2cb366db62f2180bac393cb5cc81a2fb5fbd1bf0674e43",
+      "final_seed_sha256": "262dd65b6c39f0c00f2cb366db62f2180bac393cb5cc81a2fb5fbd1bf0674e43",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 21,
+      "role": "hair",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000021_hair_inspect.png",
+      "inspection_sha256": "b96c9747e01ad2150a885282edffbc70150d664b3614b5e6929ac2c348476941",
+      "actual_viewed_mask_sha256": "755455f83a649de0e2a7d2e5b77ccf07c9cd948d1e5764f2035be65aa22f2646",
+      "final_seed_sha256": "755455f83a649de0e2a7d2e5b77ccf07c9cd948d1e5764f2035be65aa22f2646",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 21,
+      "role": "jacket",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v7\\000021_jacket_inspect.png",
+      "inspection_sha256": "7a1437965b7e3fe376aaf4eb4a431d8285bf901961fd5e73c67a76ecbd408a76",
+      "actual_viewed_mask_sha256": "969b306f865f1f657d5efd110e44edb43d248ea16d125cfb08f5209e9deba948",
+      "final_seed_sha256": "969b306f865f1f657d5efd110e44edb43d248ea16d125cfb08f5209e9deba948",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 21,
+      "role": "left_cuff",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000021_left_cuff_inspect.png",
+      "inspection_sha256": "2768ca715b3029c0535ebd178dff842c7a3c3cb1d952254f1730ddeb458e6da2",
+      "actual_viewed_mask_sha256": "e4d3bd0fd068965d398f6dec582accfd904f627c2331c89e611093d2957cd8dd",
+      "final_seed_sha256": "e4d3bd0fd068965d398f6dec582accfd904f627c2331c89e611093d2957cd8dd",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 21,
+      "role": "left_glove",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000021_left_glove_inspect.png",
+      "inspection_sha256": "e8748f2c8197bd477d1761c0214d789f59db5f1157bba803ef1a3d15047dc9fc",
+      "actual_viewed_mask_sha256": "ecb50f827e34f6689a4f4e9125cee44d5dc9d1401af715f51234002399603c1c",
+      "final_seed_sha256": "ecb50f827e34f6689a4f4e9125cee44d5dc9d1401af715f51234002399603c1c",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 21,
+      "role": "navy_boot",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000021_navy_boot_inspect.png",
+      "inspection_sha256": "a51899da728882d68401b1a2771ee89131904f0668bb17bafb7dba39fd6a29a4",
+      "actual_viewed_mask_sha256": "4033f2b42fcc897b11376f696eaffbb16c7b5568f2adeae7f16e5b120a16cf85",
+      "final_seed_sha256": "4033f2b42fcc897b11376f696eaffbb16c7b5568f2adeae7f16e5b120a16cf85",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 21,
+      "role": "right_cuff",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v4\\000021_right_cuff_inspect.png",
+      "inspection_sha256": "b69ea6446e83700b178cd2cfba5a5dd159483778f721543c524edb9b1562eebc",
+      "actual_viewed_mask_sha256": "b600ffa473039715eff30becf43888f51af88eb7e8aec7e2cd0cb49383488439",
+      "final_seed_sha256": "b600ffa473039715eff30becf43888f51af88eb7e8aec7e2cd0cb49383488439",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 21,
+      "role": "right_glove",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v4\\000021_right_glove_inspect.png",
+      "inspection_sha256": "6aa2834ee0e7240e321df3d0e9b608f2a41a4f7d7e38099541298e4571cf03b3",
+      "actual_viewed_mask_sha256": "ffd668eb38d1a26078fd119effe6f1b5c8cee50fef39d2266482ad3a1adfdac4",
+      "final_seed_sha256": "ffd668eb38d1a26078fd119effe6f1b5c8cee50fef39d2266482ad3a1adfdac4",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 21,
+      "role": "white_bow",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000021_white_bow_inspect.png",
+      "inspection_sha256": "68975511a269b8cb88c471e45ed9dafcebc04f6c46925fe6f5b57a3af3108b3f",
+      "actual_viewed_mask_sha256": "52ecfc26d833b442580c2ac51e3e58c3acbc4be5fbbab43b7518e74ad601db44",
+      "final_seed_sha256": "52ecfc26d833b442580c2ac51e3e58c3acbc4be5fbbab43b7518e74ad601db44",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 81,
+      "role": "brown_boot",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000081_brown_boot_inspect.png",
+      "inspection_sha256": "ed9426bd2d2b89e58309ae42fb1b79d52faa6685b30fea28ff8b97a2c2d7dd8b",
+      "actual_viewed_mask_sha256": "485da7bdbb3b4787b5677991dbbe5e0aff2124085885e75ff89bf524f5f0d7b2",
+      "final_seed_sha256": "485da7bdbb3b4787b5677991dbbe5e0aff2124085885e75ff89bf524f5f0d7b2",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 81,
+      "role": "face_neck",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000081_face_neck_inspect.png",
+      "inspection_sha256": "1170dff77f7686b4569d88ab24834b05f0ff53d5bdc36e331c95e2b1d8c86561",
+      "actual_viewed_mask_sha256": "3bcbe4b22b7eb210ef1c276473b84b10401b4b37068c8ca145557d8c7040c868",
+      "final_seed_sha256": "3bcbe4b22b7eb210ef1c276473b84b10401b4b37068c8ca145557d8c7040c868",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 81,
+      "role": "hair",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v7\\000081_hair_inspect.png",
+      "inspection_sha256": "5bb5b239edb13add70c0632e505425e4aeebe71eeaeaec4bd3c5bad7434f4009",
+      "actual_viewed_mask_sha256": "7e69ce073ed08d58a0428c61aad54b517bc55ee1ab8c9681aa781dea10d21c87",
+      "final_seed_sha256": "7e69ce073ed08d58a0428c61aad54b517bc55ee1ab8c9681aa781dea10d21c87",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 81,
+      "role": "jacket",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v7\\000081_jacket_inspect.png",
+      "inspection_sha256": "a79f8e0a7740167042b2934b354aaab0df488951b6099526483218b1a031b4ae",
+      "actual_viewed_mask_sha256": "f29e371a26e6b59ab726f2308ff66bca6f6db6ad3e05a20bea393558ce1632ef",
+      "final_seed_sha256": "f29e371a26e6b59ab726f2308ff66bca6f6db6ad3e05a20bea393558ce1632ef",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 81,
+      "role": "left_cuff",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000081_left_cuff_inspect.png",
+      "inspection_sha256": "1cf9dbd5e93f42dd781aaa5470c3bbb1431ddfc6355ecacd3f5e067768bdf123",
+      "actual_viewed_mask_sha256": "f6a4fb4aef95be29ca424a7b00945fd1b93adf3d17aebe433ea629de562b69dc",
+      "final_seed_sha256": "f6a4fb4aef95be29ca424a7b00945fd1b93adf3d17aebe433ea629de562b69dc",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 81,
+      "role": "left_glove",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000081_left_glove_inspect.png",
+      "inspection_sha256": "0f44a686044333b93ddd066eb6e87d4aa8f279873908cd637016a3dda49a9d2f",
+      "actual_viewed_mask_sha256": "64aee8f691ccd1fa6abba774a8777951c80e3fa8d3bfc4e4703712778bb88bf4",
+      "final_seed_sha256": "64aee8f691ccd1fa6abba774a8777951c80e3fa8d3bfc4e4703712778bb88bf4",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 81,
+      "role": "navy_boot",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000081_navy_boot_inspect.png",
+      "inspection_sha256": "41d1290a3a89562719944732236835e8f4cf34fe21ea2ce55118a15fa1fac435",
+      "actual_viewed_mask_sha256": "d76fa40a13adad1eb0b1ab01c26403c1bf4d59cc5e930986ca0b6aa1efaf1084",
+      "final_seed_sha256": "d76fa40a13adad1eb0b1ab01c26403c1bf4d59cc5e930986ca0b6aa1efaf1084",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 81,
+      "role": "right_cuff",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v7\\000081_right_cuff_inspect.png",
+      "inspection_sha256": "5bd6387bb1cd7d4a02cd568a186b7b32032e0806b2228c1da4d289e3a95c6bb9",
+      "actual_viewed_mask_sha256": "01a35b6a2818b5be23ffc0007a0bc72d4fe4b4a4857a9a7c60e03f88259fc026",
+      "final_seed_sha256": "01a35b6a2818b5be23ffc0007a0bc72d4fe4b4a4857a9a7c60e03f88259fc026",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 81,
+      "role": "right_glove",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v5\\000081_right_glove_inspect.png",
+      "inspection_sha256": "ef2b85d63673ddf140ed5db3e96cf6d1b87168a5b960f9ac1ff32d8f0706620a",
+      "actual_viewed_mask_sha256": "d20ce9242602648f75de1508a7abffe31b18f626fcfeb6e250ab71917a01bbcc",
+      "final_seed_sha256": "d20ce9242602648f75de1508a7abffe31b18f626fcfeb6e250ab71917a01bbcc",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 81,
+      "role": "white_bow",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000081_white_bow_inspect.png",
+      "inspection_sha256": "4368b529411cfe539ff54f7403433017d8d86f49e460a3ea990289778dc2010f",
+      "actual_viewed_mask_sha256": "18fbe7dbb87f0288853b7143c0b0cdf4b281fb85b943b03ab4aecf790648bc94",
+      "final_seed_sha256": "18fbe7dbb87f0288853b7143c0b0cdf4b281fb85b943b03ab4aecf790648bc94",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 121,
+      "role": "brown_boot",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000121_brown_boot_inspect.png",
+      "inspection_sha256": "6d3964a240543f0548b0a1411a8b6ffda40b28c017e5a149817430fda9899d11",
+      "actual_viewed_mask_sha256": "db9e7319ab78fc097b0029a66397c0f7921b2e5809bae4584483ff2d3ad4e0ca",
+      "final_seed_sha256": "db9e7319ab78fc097b0029a66397c0f7921b2e5809bae4584483ff2d3ad4e0ca",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 121,
+      "role": "face_neck",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000121_face_neck_inspect.png",
+      "inspection_sha256": "1bd00adcd8f0a544ab399ff7c2ccc8b9eadf711e34b8ed41d1f952f36863298d",
+      "actual_viewed_mask_sha256": "811b773a9b899afe0893c05e5db47e5fe1c60ea44fa5791101ec7a5f1f94210a",
+      "final_seed_sha256": "811b773a9b899afe0893c05e5db47e5fe1c60ea44fa5791101ec7a5f1f94210a",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 121,
+      "role": "hair",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000121_hair_inspect.png",
+      "inspection_sha256": "8b18e89dafecf71e36cb78a77722d38d01303b3451c2ddf724ac77be4f3bc642",
+      "actual_viewed_mask_sha256": "5a8e3e5d6650d45861fc4d0feff854759f1226f1462d55d5e4c7200aae393b0c",
+      "final_seed_sha256": "5a8e3e5d6650d45861fc4d0feff854759f1226f1462d55d5e4c7200aae393b0c",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 121,
+      "role": "jacket",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v7\\000121_jacket_inspect.png",
+      "inspection_sha256": "71a6ce770efcc32b4a13a41c7224ce27d63739e754d34eb70a55e161504e783b",
+      "actual_viewed_mask_sha256": "1232fdb8971293fccf3eb46d4510fac07fdee62ecb581b3d4b9cd860953e57ea",
+      "final_seed_sha256": "1232fdb8971293fccf3eb46d4510fac07fdee62ecb581b3d4b9cd860953e57ea",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 121,
+      "role": "left_cuff",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000121_left_cuff_inspect.png",
+      "inspection_sha256": "64fa8fb3d2f48987b5644941e8160b9810c9745db30dbe990171cc42f669b5a7",
+      "actual_viewed_mask_sha256": "30915c799a1d7c06200b604beb584cf55fb98d415babd83511ee553517621c0c",
+      "final_seed_sha256": "30915c799a1d7c06200b604beb584cf55fb98d415babd83511ee553517621c0c",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 121,
+      "role": "left_glove",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000121_left_glove_inspect.png",
+      "inspection_sha256": "d1f257b80cd3ad0ec750bc1a36445d21df5687f34c2b1abc936382e1aeb74f43",
+      "actual_viewed_mask_sha256": "8ae6e02709c7f6d75e2799cc1645469ec56236e78c08e12d08da26f80dfbba46",
+      "final_seed_sha256": "8ae6e02709c7f6d75e2799cc1645469ec56236e78c08e12d08da26f80dfbba46",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 121,
+      "role": "navy_boot",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000121_navy_boot_inspect.png",
+      "inspection_sha256": "2f467d4b680b262773a27e0dd384f41b670cdfbe85d80e8daf8f95973e13e0a5",
+      "actual_viewed_mask_sha256": "56ae0c6923050783e59c5f5f381c12a8f62c108bf63bcddffb279888e8982c0a",
+      "final_seed_sha256": "56ae0c6923050783e59c5f5f381c12a8f62c108bf63bcddffb279888e8982c0a",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 121,
+      "role": "right_cuff",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v5\\000121_right_cuff_inspect.png",
+      "inspection_sha256": "b679b4e4027ecab4403cb8bd83227dff04f23de23d4cdd653fe5323aa3967f97",
+      "actual_viewed_mask_sha256": "bb8b96ab994a588ab9c5006af8a6628de7339713d1aae7be8e0fb41baf1049cb",
+      "final_seed_sha256": "bb8b96ab994a588ab9c5006af8a6628de7339713d1aae7be8e0fb41baf1049cb",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 121,
+      "role": "right_glove",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v7\\000121_right_glove_inspect.png",
+      "inspection_sha256": "ff7c88594e8b97031260b82ce2e34b0cb1590dea387eb50e619c1ecf4c69dd40",
+      "actual_viewed_mask_sha256": "8c7a6a1e32510a99f291c50621f51ce8de9b729c329b71588228d49bbaa68c49",
+      "final_seed_sha256": "8c7a6a1e32510a99f291c50621f51ce8de9b729c329b71588228d49bbaa68c49",
+      "byte_identical_to_actual_viewed_mask": true
+    },
+    {
+      "frame": 121,
+      "role": "white_bow",
+      "actual_viewed_inspection": ".cache\\g03_hat\\corrected_seeds_v6\\000121_white_bow_inspect.png",
+      "inspection_sha256": "d72407fed4261c54fc9eca7f935f9b5292627c2b456acb55d858265de50659c7",
+      "actual_viewed_mask_sha256": "14814081640c68dea0c9a76959c68279d2700eff02993ee0f9dd8c2bd836e4a4",
+      "final_seed_sha256": "14814081640c68dea0c9a76959c68279d2700eff02993ee0f9dd8c2bd836e4a4",
+      "byte_identical_to_actual_viewed_mask": true
+    }
+  ],
+  "missing_exact_viewed_masks": []
+}

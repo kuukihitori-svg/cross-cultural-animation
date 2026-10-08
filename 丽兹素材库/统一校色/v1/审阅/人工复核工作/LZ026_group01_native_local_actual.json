@@ -1,0 +1,1168 @@
+{
+  "clip_id": "LZ026",
+  "status": "native_local_candidate_review_completed_formal_all_frame_review_pending",
+  "config_sha256": "7ff735d0807120ea61f86b0dcd72804dc1e1550d1a0e0ef1e4515dc8966102bb",
+  "reviewed_at": "2026-10-08T01:08:30.077866+00:00",
+  "actual_source_coverage": {
+    "boot_restore_native_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+    ],
+    "upper_glove_finger_delta_native_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97
+    ],
+    "finger_6x_source_frames": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "far_hand_coordinate_source_frames": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ]
+  },
+  "actual_draft_rgb_frames": [
+    1,
+    4,
+    5,
+    8,
+    21,
+    29,
+    42,
+    55,
+    57,
+    67,
+    84,
+    97
+  ],
+  "method": "Read each Source component chart, selected true boot/fingertip components and rejected true cloth components individually. F21 continuous far wrist separately hand-traced against native Source and inspected at 6x before/after. Drafts only; no acceptance claimed.",
+  "repair_plan": {
+    "status": "local_repairs_pending_render_review",
+    "base": "semantic_v9",
+    "boot_restore_components": {
+      "4": [
+        3
+      ],
+      "5": [
+        7,
+        14
+      ],
+      "6": [
+        4,
+        12
+      ],
+      "7": [
+        4,
+        3,
+        9
+      ],
+      "8": [
+        1,
+        2
+      ],
+      "9": [
+        2,
+        3
+      ],
+      "10": [
+        2
+      ],
+      "17": [
+        1
+      ],
+      "18": [
+        3
+      ],
+      "19": [
+        6
+      ],
+      "20": [
+        4
+      ],
+      "25": [
+        2,
+        4,
+        5
+      ],
+      "26": [
+        1,
+        2
+      ],
+      "27": [
+        2,
+        3,
+        4
+      ],
+      "28": [
+        1,
+        3
+      ],
+      "29": [
+        1
+      ],
+      "30": [
+        1
+      ],
+      "31": [
+        1,
+        2,
+        10
+      ],
+      "34": [
+        1,
+        8,
+        9,
+        10
+      ],
+      "38": [
+        8
+      ],
+      "39": [
+        8
+      ],
+      "41": [
+        7
+      ],
+      "42": [
+        1
+      ],
+      "43": [
+        1
+      ],
+      "44": [
+        2
+      ],
+      "46": [
+        2
+      ],
+      "49": [
+        1
+      ],
+      "50": [
+        1,
+        2,
+        3
+      ],
+      "51": [
+        1,
+        3
+      ],
+      "52": [
+        2,
+        3
+      ],
+      "53": [
+        1,
+        2
+      ],
+      "54": [
+        1,
+        4
+      ],
+      "55": [
+        1,
+        5,
+        7
+      ],
+      "56": [
+        3
+      ],
+      "57": [
+        3
+      ],
+      "59": [
+        1
+      ],
+      "60": [
+        4
+      ],
+      "66": [
+        11,
+        12
+      ]
+    },
+    "glove_rejected_cloth_components": {
+      "1": [
+        18,
+        21,
+        23,
+        27
+      ],
+      "2": [
+        19,
+        22,
+        24
+      ],
+      "3": [
+        20,
+        21,
+        23
+      ],
+      "5": [
+        25
+      ],
+      "12": [
+        15
+      ],
+      "13": [
+        13
+      ],
+      "21": [
+        15
+      ],
+      "29": [
+        1
+      ],
+      "30": [
+        3
+      ],
+      "31": [
+        3,
+        10
+      ],
+      "32": [
+        3,
+        13
+      ],
+      "33": [
+        11,
+        12
+      ],
+      "34": [
+        9
+      ],
+      "35": [
+        6
+      ],
+      "36": [
+        7
+      ],
+      "40": [
+        10
+      ],
+      "41": [
+        6,
+        13,
+        14
+      ],
+      "45": [
+        3
+      ],
+      "48": [
+        3
+      ],
+      "50": [
+        4,
+        12
+      ],
+      "51": [
+        4
+      ],
+      "54": [
+        1
+      ],
+      "55": [
+        3,
+        5
+      ],
+      "56": [
+        3
+      ],
+      "58": [
+        3,
+        5
+      ],
+      "59": [
+        3
+      ],
+      "60": [
+        4
+      ],
+      "61": [
+        2,
+        4
+      ],
+      "62": [
+        3,
+        4
+      ],
+      "65": [
+        2
+      ],
+      "67": [
+        2,
+        3
+      ],
+      "68": [
+        1,
+        2
+      ],
+      "69": [
+        1,
+        2,
+        3
+      ],
+      "72": [
+        1
+      ],
+      "73": [
+        2,
+        3,
+        4
+      ],
+      "74": [
+        1,
+        2
+      ],
+      "75": [
+        1
+      ],
+      "76": [
+        1
+      ],
+      "77": [
+        1
+      ],
+      "78": [
+        1,
+        2
+      ],
+      "79": [
+        1,
+        2
+      ],
+      "80": [
+        1
+      ],
+      "81": [
+        1,
+        2
+      ],
+      "82": [
+        1,
+        2
+      ],
+      "83": [
+        1
+      ],
+      "84": [
+        1
+      ],
+      "86": [
+        1
+      ],
+      "87": [
+        1
+      ],
+      "88": [
+        1,
+        2
+      ],
+      "90": [
+        1
+      ],
+      "91": [
+        1
+      ],
+      "92": [
+        1,
+        2
+      ],
+      "93": [
+        1,
+        2,
+        3
+      ],
+      "94": [
+        1
+      ],
+      "97": [
+        3,
+        4
+      ]
+    },
+    "finger_accepted_components": {
+      "2": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "3": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "4": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "5": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "6": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "7": [
+        2,
+        3,
+        5,
+        6
+      ],
+      "8": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "9": [
+        1,
+        2
+      ],
+      "10": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "15": [
+        1
+      ],
+      "20": [
+        1
+      ],
+      "26": [
+        1
+      ],
+      "32": [
+        1
+      ]
+    },
+    "finger4_component2_polygon": [
+      [
+        967,
+        357
+      ],
+      [
+        972,
+        357
+      ],
+      [
+        972,
+        369
+      ],
+      [
+        967,
+        374
+      ],
+      [
+        964,
+        373
+      ],
+      [
+        965,
+        366
+      ]
+    ],
+    "actual_native_chart_coverage": {
+      "boot_restore": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "upper_added": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97
+      ],
+      "finger_6x_zoom": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "reviewed_chart_hashes": [
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_001.png",
+        "sha256": "ae6171f6535fe3711770072f5637952559780517e10a48f55c249b0b7cfcecf5"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_002.png",
+        "sha256": "8d44dac157655c290e5fdfaa6a1415c3b24252f3a867a67716f2a7fb265f0ae4"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_003.png",
+        "sha256": "7c868179171537632cb4b2c8126f2bafc24a312caba49e1bbc2194367a3ad204"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_004.png",
+        "sha256": "6a3af554ae3b56c12a0d0f19536f715b821e7cf22e127cbe7bea18ded625c1d9"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_005.png",
+        "sha256": "2d57914bfa24c3e43285fbed6edeb8c87f0b2d089febf980fd06434c699cfa24"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_006.png",
+        "sha256": "b55f209fdd64851e444a5c11f0cbf2bff05625e893960405b2b7ad2766e560d3"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_007.png",
+        "sha256": "b67aff38d599ae0d15bca2cea368ea93f627c2538e24b8ae18e4ee78e9cb4ee1"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_008.png",
+        "sha256": "71c59c8459d63e4b22d4b9692476c934c303639230ba27f15e82cc37fc47a428"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_009.png",
+        "sha256": "fc247cf3dc60f05e5405cea64be25c23b1d6eb2135c4a7d85db478509bc479e6"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_010.png",
+        "sha256": "87ec19bdb74cda942aeca9962eb5504bd7fef3fa98f8e6d2943fbe51eadaf6a3"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_011.png",
+        "sha256": "60d15bec36752d1d293877797c53f284dbedb904b6ab4751e88cc8544bb93ffa"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_012.png",
+        "sha256": "4d8df851f439e4023c7bbc6c04639c63fb88fac1bc114b2847a832664c583da4"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_013.png",
+        "sha256": "c8097eed092300823f411754e1fde96f41fb7599552ca7b5585e418d708441f8"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_014.png",
+        "sha256": "22059f00d7bc297ecf6910c816e64311cab879426141c0c6dd8f3236264ac355"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_015.png",
+        "sha256": "7572864974c36b7af03f10326e327765333f441542dd39538bf988d24443d274"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_016.png",
+        "sha256": "5ef9ea03ed2a1fc27c5ce3d8cf94a0ae3d3fb096851b7082ac0404b2b61abfd5"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\boot_restore_017.png",
+        "sha256": "cd77192b834f436505be4944c8a8fbd603734d4a8d420ac2c973be756db76d26"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_001.png",
+        "sha256": "6c9c628534936c79c1e63f000e7e12579fd63cfc3ddb7f5c4fef9e60f5ebe592"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_002.png",
+        "sha256": "a708e8d03748fe6e45f74fc25256537228c05fcf4bb802d5fafc2f70fa065289"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_003.png",
+        "sha256": "65b04230e276ac0465b1cd94cb9f739ac48883142d1794a40b19895a5e3a5ad8"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_004.png",
+        "sha256": "4a964f033cb1a4bf6ff3012907d508b9878257ec9ac57bac0d80c5bda76c95c5"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_005.png",
+        "sha256": "23cda243a55ce8ab858953bd384aa9a50d797ba304d0894983c8547520a702fd"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_006.png",
+        "sha256": "e41e4cefaad65c5c7ee302ce128668cee4673afcdd4f3a8b45be46a45deb9074"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_007.png",
+        "sha256": "2d578251682e736401321ea1c56298144395dafe0f709e201740b92363338937"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_008.png",
+        "sha256": "3ccab4de5641f11e139ec4a7042eb7776f644952813f7e6c62ea6bce282d0aa1"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_009.png",
+        "sha256": "20ee7df283b3bcc346abe16c8d25d9074bab65df2f33a5367a1f574012f04abe"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_010.png",
+        "sha256": "af50299d628ed24e168614148ac01f1be3c5e5d0d4813d4bfcc42e87562f1ca2"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_011.png",
+        "sha256": "619c4b9b5fa93a9923bb0e5c1c7856552295a13c8afd7029733c5fd65d1edf39"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_012.png",
+        "sha256": "25e2becc64b1159cf74d259ce34b4e32c51bd9ccf66a242e448a768d1af7933f"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_013.png",
+        "sha256": "db7b1c4bc0b729cd3825374d69a89280c13a67420a49779008580026448d00e8"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_014.png",
+        "sha256": "c2a55afcf8925e310d20cb0c89cdf10babdce5df54c5a2648954498bb3d78cf0"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_015.png",
+        "sha256": "e195885c0d84e7a0e084168657ddf6012a27359c1f0e7ca9a9d0c465033e8757"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_016.png",
+        "sha256": "8746ab6c80a609012fd9dd7378cdc9e975477e3aa021ec9fe4ceda162bf3ec61"
+      },
+      {
+        "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\upper_added_017.png",
+        "sha256": "7638f6f11215bdfff403e844de2b36117669b5eb6f8170883b5ea10d1c7da86b"
+      }
+    ],
+    "manual_far_hand21_polygon": [
+      [
+        795,
+        297
+      ],
+      [
+        817,
+        298
+      ],
+      [
+        816,
+        309
+      ],
+      [
+        814,
+        320
+      ],
+      [
+        812,
+        333
+      ],
+      [
+        812,
+        343
+      ],
+      [
+        812,
+        355
+      ],
+      [
+        812,
+        366
+      ],
+      [
+        810,
+        376
+      ],
+      [
+        808,
+        379
+      ],
+      [
+        804,
+        376
+      ],
+      [
+        800,
+        368
+      ],
+      [
+        795,
+        340
+      ]
+    ],
+    "far_hand_occlusion_source_reviewed": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ]
+  },
+  "native_supplements": [
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\finger_zoom_001.png",
+      "sha256": "f2b0137c0e1dc18d8cdd8b695b9297356cec1fa97e5eb33928082e5c63738a75"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\finger_zoom_006.png",
+      "sha256": "b84e0686c9fc0908d584f0905e5705611ec55d8a1491ad23ed2641d5a3e5fa6c"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\farhand_source_013.png",
+      "sha256": "38cf76e90a5d9ae14bc70f69ef33e6a56939f7383cef835b8f4cbded1d18db65"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\farhand_source_017.png",
+      "sha256": "b2a270a19a558503dd06831dd54265f4b9da8953838f637737f7e75ca53f7789"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\farhand_source_021.png",
+      "sha256": "51c67612536ada99ad0ff9dd47d7d61e177678af71ddbf7586dac3a52286c36d"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\farhand_source_025.png",
+      "sha256": "199179f5e87efcbe8b947955d6ed509f7995b851e77365618d589f46ef56de66"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_repairs\\farhand_source_029.png",
+      "sha256": "8cf33e91b254fc08d79d1b71d3e807be17c0306b1df1550f04cae09938bf1b06"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\config_candidates\\LZ026\\group01_native_local_v1\\far_hand21_native.png",
+      "sha256": "0a18f2f274bfd032a8b732cc5bf8ee9d91b4f2a77fc1e32ca26954eb9915af68",
+      "actual_viewed": true
+    }
+  ],
+  "remaining": [
+    "Export all97 current PNG and videos",
+    "Actually review every formal whole/head/upper/lower view and final native supplements",
+    "Independent strict audit"
+  ],
+  "observations": [
+    "F21 has one-frame visible far hand before Source22 occludes it. Continuous local polygon protects purple midtone leather while keeping adjacent actual skirt fold outside the glove.",
+    "Source54/82/97 enclosed skirt holes are entirely original alpha-transparent pixels; separately recorded and preserved."
+  ]
+}

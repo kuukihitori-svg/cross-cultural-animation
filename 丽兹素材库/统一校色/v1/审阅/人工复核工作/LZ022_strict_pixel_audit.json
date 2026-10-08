@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "status": "passed",
+  "scope": "selected_clip_probe",
+  "generated_at": "2026-10-07T18:21:11.063491+00:00",
+  "clip_count": 1,
+  "frame_count": 121,
+  "reviewed_frame_count": 121,
+  "source_catalog_sha256": "2e71e8d311d52668aeb40bff1e98a70f0dd9cceefc4abd3bcd52e7f7d74b7e88",
+  "source_manifest_sha256": "169fddfaf9141e60cecc8888a11de35651379a6e52c36dcbaf24463e122ec67d",
+  "clips": [
+    {
+      "id": "LZ022",
+      "status": "passed",
+      "frame_count": 121,
+      "metadata_path": "人物透明序列/LZ022/metadata.json",
+      "metadata_sha256": "912aeaf4a938dba68363196cc2b61c1c9c95cc4b9bd26a9b60c76f5aaf48c539",
+      "source_metadata_sha256": "5fbfc122d42c390d86a74563f802b024a3018ffef69fce925a27eae1a55d31ef",
+      "config_sha256": "5ad8c57d3a957c84b6d0bc7c016d54cc62eec9eb2c8c5304a70a238e5dad2519",
+      "generation": "explicit_material_palette_and_white_fold_grade",
+      "alpha_identical_frames": 121,
+      "transparent_rgb_identical_frames": 121,
+      "changed_rgb_pixels": 12696735,
+      "global_protected_changed_pixels": 0,
+      "residual_saturated_gold_pixels": 0,
+      "videos": {
+        "alpha_video": {
+          "path": "视频/LZ022_校色.webm",
+          "sha256": "83724006d8b4859919167f46bbf234ad78c320c24863cdf7c06d92179c7da65f",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407,
+          "alpha_sample": {
+            "decoder": "ffmpeg libvpx-vp9",
+            "transparent_exterior_median": 0.0,
+            "opaque_interior_median": 255.0
+          }
+        },
+        "comparison_video": {
+          "path": "视频/LZ022_对照.mp4",
+          "sha256": "b1800f18364144c0957aa79338102703b31741c3712561809a42ae9a7c242d46",
+          "decoded_frame_count": 121,
+          "max_source_pts_error_sec": 0.0003333333333337407
+        }
+      },
+      "manual_review_path": "审阅/人工复核/LZ022.json",
+      "manual_review_sha256": "f26e71433fb3718badf708526d7e4281adad73b740ec94e66994a69df96675c0",
+      "review_manifest_path": "审阅/全帧/LZ022/manifest.json",
+      "review_manifest_sha256": "f316c76a321a04d491db17c0d96165a291320f1acb3865d793b1b3a42be0ebe8",
+      "reviewed_frame_count": 121,
+      "review_page_count": 44,
+      "evidence_type": "current_full_frame_visual_review"
+    }
+  ]
+}

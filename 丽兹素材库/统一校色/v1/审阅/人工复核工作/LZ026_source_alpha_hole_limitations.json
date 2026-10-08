@@ -1,0 +1,52 @@
+{
+  "clip_id": "LZ026",
+  "status": "verified_original_source_limitations",
+  "method": "Source native RGB and candidate mask holes inspected; these enclosed missing skirt pixels are already transparent in original source alpha. Original alpha retained, no inpainting.",
+  "rows": [
+    {
+      "frame": 54,
+      "source_box_xywh": [
+        772,
+        410,
+        24,
+        25
+      ],
+      "enclosed_hole_pixels": 243,
+      "original_alpha_le8_pixels": 243,
+      "source_alpha_sha256": "d1e4c9218d37d38faf2a4c503cd1e25f860a30640d59e560eb7e978848b04353",
+      "source_frame_sha256": "55f9f55141f1e8588335ec2e8702b52ceb4d6d8191002036a302d70b22f497ed",
+      "candidate_skirt_mask_sha256": "65a08e2032486ad213105ed48fbf8d96869485a29bbe196f028bdd10a6dc01a9"
+    },
+    {
+      "frame": 82,
+      "source_box_xywh": [
+        514,
+        410,
+        19,
+        23
+      ],
+      "enclosed_hole_pixels": 156,
+      "original_alpha_le8_pixels": 156,
+      "source_alpha_sha256": "53d409d9dbce7dcb1858f687ecb4398c4c88faddc9d98b13c5c22f6fa94cebba",
+      "source_frame_sha256": "f8637fab093d3a2585858c93845dd5b807ab7d1264c44b39a993ef6cec385f01",
+      "candidate_skirt_mask_sha256": "e460dc9d722a26e1bb9c952ab6a6ad650f3062afae1621ec1e101658cebd0127"
+    },
+    {
+      "frame": 97,
+      "source_box_xywh": [
+        549,
+        432,
+        10,
+        19
+      ],
+      "enclosed_hole_pixels": 98,
+      "original_alpha_le8_pixels": 98,
+      "source_alpha_sha256": "fedc2b4d3c900835546042792a96fec6f8abf6594e7740dfd41f3ec9a07537b0",
+      "source_frame_sha256": "3df05b2057f1ffb9cb27658f986168ac9bc949fd32679969d4c5843e30ebe421",
+      "candidate_skirt_mask_sha256": "63ebe1590e3146b5b93655de59e398b9b56a5b7b1d10d75266d5629766b51d21"
+    }
+  ],
+  "limitations": [
+    "Original linework, garment geometry variation, source edge colour fringe and transparent holes are preserved. Local colour correction cannot restore absent source pixels."
+  ]
+}

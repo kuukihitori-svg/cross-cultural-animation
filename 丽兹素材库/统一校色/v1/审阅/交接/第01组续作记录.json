@@ -1,0 +1,66 @@
+{
+  "user_instruction": "继续处理01",
+  "scope": [
+    "LZ016",
+    "LZ025",
+    "LZ026",
+    "LZ027",
+    "LZ039"
+  ],
+  "frames": 605,
+  "status": "completed_and_D_delivery_verified",
+  "started_local_date": "2026-10-08",
+  "destination_snapshot": "D:\\丽兹校色任务\\01_回旋与举指",
+  "execution_workspace": "D:\\文嗡嗡嗡\\跨文化动画",
+  "constraints": [
+    "Only group01 in this session",
+    "Do not overwrite other groups or prior accepted outputs",
+    "No phase GitHub upload or scheduler",
+    "Actual full-frame Source/RGB review and strict verification before acceptance"
+  ],
+  "concurrent_workspace_note": "On-disk AGENTS.md now records another group02 session. This group01 session writes only assigned CIDs and independent evidence until an additive, conflict-aware final status merge.",
+  "completed_in_this_session": [
+    {
+      "id": "LZ016",
+      "frame_count": 121,
+      "handoff_path": "丽兹素材库\\统一校色\\v1\\审阅\\交接\\第01组_20261008\\LZ016_完成交接.json",
+      "handoff_sha256": "a811250347190bf2d9383bb28bda11c8272a2da293ab0ac24f29dfd086ef5d4b"
+    },
+    {
+      "id": "LZ025",
+      "frame_count": 121,
+      "handoff_path": "丽兹素材库\\统一校色\\v1\\审阅\\交接\\第01组_20261008\\LZ025_完成交接.json",
+      "handoff_sha256": "13950307631b790ec1ad8c663c8cbefc2ad3319f6fca139f9030125f7378acd6"
+    },
+    {
+      "id": "LZ026",
+      "frame_count": 97,
+      "handoff_path": "丽兹素材库\\统一校色\\v1\\审阅\\交接\\第01组_20261008\\LZ026_完成交接.json",
+      "handoff_sha256": "c6b33ab14de71ad46f6e0196f00f49c3fdc6519643c2ab4b9ba0020aec5b6947"
+    },
+    {
+      "id": "LZ027",
+      "frame_count": 145,
+      "handoff_path": "丽兹素材库\\统一校色\\v1\\审阅\\交接\\第01组_20261008\\LZ027_完成交接.json",
+      "handoff_sha256": "8bbad69e8a74e7e9aa6dd14e9f5d77238a5196177429803fc81b91bda3956a64"
+    },
+    {
+      "id": "LZ039",
+      "frame_count": 121,
+      "handoff_path": "丽兹素材库\\统一校色\\v1\\审阅\\交接\\第01组_20261008\\LZ039_完成交接.json",
+      "handoff_sha256": "5754651744c03f56b0e9d2dec615bdb6a36dc43b443bd2d552b972f31f24f9ec"
+    }
+  ],
+  "completed_frames": 605,
+  "remaining_in_group": [],
+  "updated_at": "2026-10-08T07:24:44.867491+00:00",
+  "active_clip": null,
+  "delivery_verification": {
+    "path": "丽兹素材库/统一校色/v1/审阅/交接/第01组_20261008/回交核验.json",
+    "sha256": "3698bed7c2e06a1605b695642de2b5e6fb06fee7a7e4ab4556c1983669a02657",
+    "destination": "D:\\丽兹校色任务\\01_回旋与举指",
+    "package_manifest_sha256": "10167dc52484502a8eacba4614eddc8643ff88cd0c1ed622b9ddd50f8c77beb7",
+    "file_count": 20589,
+    "total_bytes": 3692351549
+  }
+}

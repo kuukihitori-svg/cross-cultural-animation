@@ -1,0 +1,73 @@
+{
+  "clip_id": "LZ029",
+  "stage": "actual_corrected_key_pose_RGB_review",
+  "frames": [
+    1,
+    21,
+    81,
+    121
+  ],
+  "views": [
+    "head",
+    "upper",
+    "lower"
+  ],
+  "actual_viewed_files": [
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000001_head.png",
+      "sha256": "e39e6ba3c75b2cb7a3da57c16b4f218a5b520614f810a7536c665d20927f39be"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000001_upper.png",
+      "sha256": "5c575058fcce65905e208a256053cfcdd353c6a9c43004de575996ec7ec073aa"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000001_lower.png",
+      "sha256": "4cc3e133e8372eb1c7e00a2f0b30ce84a7ec147e1f27207962ac7f58b36ee774"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000021_head.png",
+      "sha256": "6781e0e991cc28d8d5d279e0eb2ceb521b7fe2ea95b74110907771b7aaa0bfa8"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000021_upper.png",
+      "sha256": "f81f2c20b621448d50f78fb0f65d413085410953ff1c7fa25379bd0807e9ed68"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000021_lower.png",
+      "sha256": "e2790004bd22b347665de84f5893df23cc1c1cd5a3de882947ca99119f667980"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000081_head.png",
+      "sha256": "6a18e2c06b0cd9040075473644e7e471bfa7a0067a29e0965ab55fb385538cb8"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000081_upper.png",
+      "sha256": "8cfe7dcd12c8efd39718bb3225ec55ba3db18896a03964d7447375a4b0164ce8"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000081_lower.png",
+      "sha256": "187dd9a24266b7c984ec12e5d7b93bd9ef2e9baec1d01d27f4c15b3446cf7c37"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000121_head.png",
+      "sha256": "52814e2ce4fced971904880d821c75bd1d352056b7402603f28ba7fcf9496711"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000121_upper.png",
+      "sha256": "7abbd9544b19fcecaf7671bea2f35c59afe362797176508b796a48c1d570592b"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat\\draft_rgb\\000121_lower.png",
+      "sha256": "a655fa24886f4de22d460a945dcdc6a5377ce7eeb9cfffacc47b9c74c454e302"
+    }
+  ],
+  "config_sha256": "94b29a14ffdbac22bb1f22751d3bbfcdc9bff8a234e847a85d027e7625659995",
+  "result": "key_pose_candidate_reviewed; full sequence not reviewed/accepted",
+  "findings": [
+    "Rear cloth threshold mosaic removed by physical hem support and direct Source registration.",
+    "Cream front skirt is excluded from exposed-knee protection using independently reviewed Source cloth support.",
+    "Cyan/white/dark-blue cap threads retain original color; pore materials use their own masks.",
+    "Cuffs, fingers, face, hair and boot geometry remain Source-derived."
+  ]
+}

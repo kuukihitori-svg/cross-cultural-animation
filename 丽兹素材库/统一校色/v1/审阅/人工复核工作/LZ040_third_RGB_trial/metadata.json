@@ -1,0 +1,2988 @@
+{
+  "version": 1,
+  "clip_id": "LZ040",
+  "frame_count": 9,
+  "source_frame_count": 121,
+  "status": "draft_keyframes_only",
+  "generated_at": "2026-10-07T19:38:54.061229+00:00",
+  "source_metadata_sha256": "0bcdfd4a0afa1d0ba7e9ace7c43371b7b55e3e9d869f5d6592be3aff6bf727f5",
+  "source_video_sha256": "afcddf95346ee40be368d146c755cc1b2a426b37fbc7ce8f2c38ed124faadbf7",
+  "transform": {
+    "canvas_size": [
+      1792,
+      1216
+    ],
+    "target_character_height": 840,
+    "median_source_character_height": 569.0,
+    "union_bbox": [
+      438,
+      91,
+      1054,
+      672
+    ],
+    "reference_frame": 121,
+    "reference_bbox": [
+      487,
+      98,
+      732,
+      672
+    ],
+    "reference_source_height": 574.0,
+    "reference_method": "manually reviewed upright head-to-foot reference frame",
+    "actual_reference_height_pixels": 840.0,
+    "scale": 1.4634146341463414,
+    "translation": [
+      -195.70731707317077,
+      188.58536585365857
+    ],
+    "bottom_baseline": 1172,
+    "scale_reduced_to_fit": false,
+    "minimum_required_canvas_size": [
+      990,
+      939
+    ],
+    "alignment": "one union-centre/bottom affine transform for all source frames",
+    "height_variation_ratio": 1.033989266547406
+  },
+  "fixed_crop_bbox": [
+    427,
+    303,
+    1365,
+    1190
+  ],
+  "engine_snapshot": {
+    "id": "ef5bb4a81b4479aa",
+    "files": [
+      {
+        "name": "colour_full_masks.py",
+        "path": "算法快照/ef5bb4a81b4479aa/colour_full_masks.py",
+        "sha256": "d22084a56ee6dce8b5fd074a20044eeb57405dea0582be4e213218c6f820f2a3"
+      },
+      {
+        "name": "colour_full_palette.py",
+        "path": "算法快照/ef5bb4a81b4479aa/colour_full_palette.py",
+        "sha256": "670440ef17ccfc05224b36fd859fd8338dcc21beb8d2a0afcd91e29d029fa305"
+      },
+      {
+        "name": "colour_reference_palette.py",
+        "path": "算法快照/ef5bb4a81b4479aa/colour_reference_palette.py",
+        "sha256": "4aee85b11ec1713978402b036428d44e5d70ce8c608868cb7da9f4c80aacd693"
+      },
+      {
+        "name": "skirt_temporal_v3.py",
+        "path": "算法快照/ef5bb4a81b4479aa/skirt_temporal_v3.py",
+        "sha256": "f53ddf78235b4e1beef7f991f5dc9d3b55a9ab4944ec739169241f49932e93cb"
+      },
+      {
+        "name": "skirt_fold_colour_v3.py",
+        "path": "算法快照/ef5bb4a81b4479aa/skirt_fold_colour_v3.py",
+        "sha256": "40fc1ce6ae22e5250765d337fe9c3ee0f0f53ab5435b1c3dcc550971fcf0b008"
+      }
+    ]
+  },
+  "config_path": "材质标注/LZ040.json",
+  "config_sha256": "611f5e78dda0a7b3b0887e12da8d4bf5bf66ab7d483c42e78d024d3be47ac979",
+  "reference_sha256": "142dd219b0c87e6f83bbfdc25096fdf08389429eeb9934f1282737b5b1ecf500",
+  "palette_sha256": "2c253d4185a2be907ee0c12785e6ce186fca2f4c238ac80b43582a5aed272258",
+  "tone_source_L_range": [
+    34.710693359375,
+    93.255615234375
+  ],
+  "tone_anchor_frames": [
+    1,
+    30,
+    60,
+    91,
+    121
+  ],
+  "dark_leather_reference": false,
+  "generation": "explicit_material_palette_and_white_fold_grade",
+  "approved_v4_metadata_path": null,
+  "approved_v4_metadata_sha256": null,
+  "alpha_pixel_identical_all_frames": true,
+  "transparent_rgb_identical_all_frames": true,
+  "frames": [
+    {
+      "frame": 1,
+      "time_sec": 0.0,
+      "source_rgba_sha256": "a3aa8d90bdf550eb3a344d2ba49b22c47649fa9a3373b921d0375452e05ab927",
+      "output_rgba_sha256": "33357c5ce70e045eb92ba4dbc206fff520e7235028fe23ccd8fcd78307d231cc",
+      "alpha_sha256": "7082cec794385ad47910dc38e4bfd05ed6053c74e2274e10ae23c034d26c34bd",
+      "alpha_pixel_identical": true,
+      "transparent_rgb_identical": true,
+      "changed_rgb_pixels": 105856,
+      "masks_sha256": {
+        "裙子蒙版": "17ca4d4b629b300f1a8e4a3a9186aee68640d78f241e88a57d7b8a8baa0cd8eb",
+        "上衣保护蒙版": "033e212176cfc6bd679531b8a7bfedc815f2b01b2da3bf3af5855bae046a6465",
+        "非裙保护蒙版": "41e335d993344d3f8d7e27343f8544f95f20f56eec50a015495426112a9edfef",
+        "原色保护蒙版": "7d4f4c5db833d1ea781ae0bf706919d9965d298c6c298cd27b68ffeb1ca2ca4b",
+        "应用蒙版": "f613ec3292fee3d66aaa7fc16108c3a5bad1ef60a619a478268cb5f1c7f9c13f"
+      },
+      "diagnostics": {
+        "palette": {
+          "method": "explicit_material_reference_Lab_chroma_original_L",
+          "changed_rgb_pixels": 56846,
+          "lightness_abs_mean": 0.10362203943040457,
+          "lightness_abs_max": 0.33556395251784465,
+          "gamut_attenuated_pixels": 209,
+          "gamut_unresolved_preserved_pixels": 79,
+          "protected_colour_pixels": 63018,
+          "transparent_rgb_unchanged": true,
+          "outside_explicit_masks_rgb_unchanged": true,
+          "protected_rgb_unchanged": true,
+          "alpha_input_unchanged": true,
+          "strengths": {
+            "hair_crown": 0.82,
+            "hair_mid": 0.82,
+            "hair_tips": 0.78,
+            "jacket": 0.94,
+            "cuffs": 0.78,
+            "gloves": 0.94,
+            "brown_boot": 1.0,
+            "navy_boot": 1.0
+          },
+          "material_correction": {
+            "hair_crown": {
+              "effective_pixels_gt_01": 10316,
+              "source_to_reference_ab_mean": 21.69187355041504
+            },
+            "hair_mid": {
+              "effective_pixels_gt_01": 6249,
+              "source_to_reference_ab_mean": 24.28458595275879
+            },
+            "hair_tips": {
+              "effective_pixels_gt_01": 2074,
+              "source_to_reference_ab_mean": 8.711782455444336
+            },
+            "jacket": {
+              "effective_pixels_gt_01": 19152,
+              "source_to_reference_ab_mean": 22.136436462402344
+            },
+            "cuffs": {
+              "effective_pixels_gt_01": 844,
+              "source_to_reference_ab_mean": 5.854489803314209
+            },
+            "gloves": {
+              "effective_pixels_gt_01": 4041,
+              "source_to_reference_ab_mean": 7.834545612335205
+            },
+            "brown_boot": {
+              "effective_pixels_gt_01": 8922,
+              "source_to_reference_ab_mean": 9.424300193786621
+            },
+            "navy_boot": {
+              "effective_pixels_gt_01": 6038,
+              "source_to_reference_ab_mean": 6.232110023498535
+            }
+          },
+          "explicit_overlap_pixels_normalised": 2169
+        },
+        "skirt": {
+          "method": "fixed_clip_tone_multiscale_cold_fold_residual_with_vertical_ink_guard",
+          "gold_core_pixels": 1361,
+          "observed_gold_core_pixels": 1361,
+          "decoration_support_pixels": 0,
+          "decoration_support_threshold": 0.35,
+          "erase_pixels": 2706,
+          "protected_vertical_ink_pixels": 2564,
+          "warm_boundary_remnant_recoloured_pixels": 0,
+          "remaining_warm_gold_pixels": 0,
+          "warm_gold_rule": {
+            "hue_inclusive": [
+              12,
+              42
+            ],
+            "saturation_gt": 0.14,
+            "value_gt": 0.24
+          },
+          "ridge_pixels_gt_5": 10838,
+          "source_L_range": [
+            34.710693359375,
+            93.255615234375
+          ],
+          "tone_power": 0.9,
+          "ridge_sigmas": [
+            1.4,
+            3.0,
+            7.0
+          ],
+          "ridge_scale_weights": [
+            1.0,
+            0.95,
+            0.7
+          ],
+          "ridge_soft_gate": [
+            1.2,
+            4.0
+          ],
+          "ridge_gain": 0.9,
+          "max_line_drop": 25.0,
+          "decoration_radius": 3,
+          "fill_smoothing_sigma": 1.4,
+          "fill_feather_sigma": 1.1,
+          "vertical_ink_guard": {
+            "source_L_lt": 55,
+            "negative_residual_gt": 7,
+            "gradient_energy_x_to_y_gt": 1.5,
+            "density_window_xy": [
+              5,
+              31
+            ],
+            "density_gt": 0.12
+          },
+          "alpha_unchanged": true,
+          "transparent_rgb_unchanged": true,
+          "outside_eligible_rgb_unchanged": true
+        },
+        "skirt_edit_pixels": 49010,
+        "changed_rgb_pixels": 105856,
+        "alpha_input_unchanged": true,
+        "skirt_stage_protected_rgb_identical": true,
+        "global_protected_original_rgb_identical": true,
+        "transparent_rgb_unchanged": true,
+        "no_geometry_or_timing_operation": true,
+        "mask_diagnostics": {
+          "algorithm_version": 1,
+          "frame": 1,
+          "roi_xyxy": [
+            425,
+            299,
+            1368,
+            1193
+          ],
+          "source_annotation_coordinates": true,
+          "independent_region_keyframes": true,
+          "no_recursive_tracking": true,
+          "no_keyframe_reset": true,
+          "roles": {
+            "source_whole_visible_skirt_000001": {
+              "material": "skirt",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 49643,
+              "direct_registration": false
+            },
+            "source_actual_cool_inner_skirt_000001": {
+              "material": "skirt_inner",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4369,
+              "direct_registration": false
+            },
+            "source_face_eyes_neck_000001": {
+              "material": "protected_face",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3296,
+              "direct_registration": false
+            },
+            "source_white_bow_000001": {
+              "material": "protected_white_bow",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4594,
+              "direct_registration": false
+            },
+            "source_bare_fingers_000001": {
+              "material": "protected_skin",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 678,
+              "direct_registration": false
+            },
+            "source_bare_knees_000001": {
+              "material": "protected_skin",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3984,
+              "direct_registration": false
+            },
+            "source_gold_ornaments_000001": {
+              "material": "protected_gold",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 1606,
+              "direct_registration": false
+            },
+            "source_jacket_000001": {
+              "material": "jacket",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 21385,
+              "direct_registration": false
+            },
+            "source_cuffs_000001": {
+              "material": "cuffs",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3170,
+              "direct_registration": false
+            },
+            "source_gloves_000001": {
+              "material": "gloves",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 5118,
+              "direct_registration": false
+            },
+            "source_brown_boot_000001": {
+              "material": "brown_boot",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 10615,
+              "direct_registration": false
+            },
+            "source_navy_boot_000001": {
+              "material": "navy_boot",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11200,
+              "direct_registration": false
+            },
+            "source_hair_crown_000001": {
+              "material": "hair_crown",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11198,
+              "direct_registration": false
+            },
+            "source_hair_mid_000001": {
+              "material": "hair_mid",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 7020,
+              "direct_registration": false
+            },
+            "source_hair_tips_000001": {
+              "material": "hair_tips",
+              "anchors": [
+                1,
+                1
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3968,
+              "direct_registration": false
+            }
+          },
+          "skirt_pixels_gt_05": 47808,
+          "protected_nonskirt_pixels": 81551,
+          "coat_skirt_overlap": 0,
+          "protected_skirt_overlap": 0,
+          "annotation_status": "native_source_semantic_candidate_pending_actual_all_frame_source_and_RGB_review",
+          "explicit_material_priority": {
+            "cuffs_over_hair": true,
+            "cuffs_over_gloves": true,
+            "cuffs_over_jacket": true
+          },
+          "feather_policy": "Editable material side only; hard explicit non-skirt regions win."
+        },
+        "skirt_nonskirt_overlap_pixels": 0,
+        "global_protected_changed_pixels": 0
+      }
+    },
+    {
+      "frame": 12,
+      "time_sec": 0.4666666666666667,
+      "source_rgba_sha256": "61f6fd961f49f5ad62d53ad6a03a8f7bf0deb9763e58beb5aaa243f10c074a86",
+      "output_rgba_sha256": "36967b94888df80a841a8fd703afcf2aa0374a8ead4a00ec20993a95590e1cab",
+      "alpha_sha256": "536365ff3f9630caadfb1f12b23da75f017008a22ff1dad0f0d44b790fc1a159",
+      "alpha_pixel_identical": true,
+      "transparent_rgb_identical": true,
+      "changed_rgb_pixels": 112873,
+      "masks_sha256": {
+        "裙子蒙版": "a377036080a7c79939155a3154022a2b48d7e3ba854834f2c21bbc97450c24fa",
+        "上衣保护蒙版": "2e75234c856df326fcabe8b5beaf91031130be856b600639d9a9d3be91974f77",
+        "非裙保护蒙版": "fcb5a0bac41c4884032ce13e01dd57f382ef52b716f1d3ab839ed7d93e280e48",
+        "原色保护蒙版": "fcd7f06c55df1c5f7028f2c2d8586914b579a9411c4844830e249e7c003c5397",
+        "应用蒙版": "cbd21b2acfc02ff69121207b55427cc186fccc7e425584b4c6065d2b711d89b1"
+      },
+      "diagnostics": {
+        "palette": {
+          "method": "explicit_material_reference_Lab_chroma_original_L",
+          "changed_rgb_pixels": 62057,
+          "lightness_abs_mean": 0.10438114027003875,
+          "lightness_abs_max": 0.34515253598053164,
+          "gamut_attenuated_pixels": 72,
+          "gamut_unresolved_preserved_pixels": 56,
+          "protected_colour_pixels": 66301,
+          "transparent_rgb_unchanged": true,
+          "outside_explicit_masks_rgb_unchanged": true,
+          "protected_rgb_unchanged": true,
+          "alpha_input_unchanged": true,
+          "strengths": {
+            "hair_crown": 0.82,
+            "hair_mid": 0.82,
+            "hair_tips": 0.78,
+            "jacket": 0.94,
+            "cuffs": 0.78,
+            "gloves": 0.94,
+            "brown_boot": 1.0,
+            "navy_boot": 1.0
+          },
+          "material_correction": {
+            "hair_crown": {
+              "effective_pixels_gt_01": 9850,
+              "source_to_reference_ab_mean": 19.786588668823242
+            },
+            "hair_mid": {
+              "effective_pixels_gt_01": 11835,
+              "source_to_reference_ab_mean": 20.510271072387695
+            },
+            "hair_tips": {
+              "effective_pixels_gt_01": 1535,
+              "source_to_reference_ab_mean": 7.904044151306152
+            },
+            "jacket": {
+              "effective_pixels_gt_01": 15987,
+              "source_to_reference_ab_mean": 18.79067039489746
+            },
+            "cuffs": {
+              "effective_pixels_gt_01": 961,
+              "source_to_reference_ab_mean": 5.906030654907227
+            },
+            "gloves": {
+              "effective_pixels_gt_01": 4925,
+              "source_to_reference_ab_mean": 8.508077621459961
+            },
+            "brown_boot": {
+              "effective_pixels_gt_01": 9532,
+              "source_to_reference_ab_mean": 9.89388656616211
+            },
+            "navy_boot": {
+              "effective_pixels_gt_01": 8284,
+              "source_to_reference_ab_mean": 6.4782938957214355
+            }
+          },
+          "explicit_overlap_pixels_normalised": 2925
+        },
+        "skirt": {
+          "method": "fixed_clip_tone_multiscale_cold_fold_residual_with_vertical_ink_guard",
+          "gold_core_pixels": 1274,
+          "observed_gold_core_pixels": 1274,
+          "decoration_support_pixels": 0,
+          "decoration_support_threshold": 0.35,
+          "erase_pixels": 2720,
+          "protected_vertical_ink_pixels": 2928,
+          "warm_boundary_remnant_recoloured_pixels": 0,
+          "remaining_warm_gold_pixels": 0,
+          "warm_gold_rule": {
+            "hue_inclusive": [
+              12,
+              42
+            ],
+            "saturation_gt": 0.14,
+            "value_gt": 0.24
+          },
+          "ridge_pixels_gt_5": 12196,
+          "source_L_range": [
+            34.710693359375,
+            93.255615234375
+          ],
+          "tone_power": 0.9,
+          "ridge_sigmas": [
+            1.4,
+            3.0,
+            7.0
+          ],
+          "ridge_scale_weights": [
+            1.0,
+            0.95,
+            0.7
+          ],
+          "ridge_soft_gate": [
+            1.2,
+            4.0
+          ],
+          "ridge_gain": 0.9,
+          "max_line_drop": 25.0,
+          "decoration_radius": 3,
+          "fill_smoothing_sigma": 1.4,
+          "fill_feather_sigma": 1.1,
+          "vertical_ink_guard": {
+            "source_L_lt": 55,
+            "negative_residual_gt": 7,
+            "gradient_energy_x_to_y_gt": 1.5,
+            "density_window_xy": [
+              5,
+              31
+            ],
+            "density_gt": 0.12
+          },
+          "alpha_unchanged": true,
+          "transparent_rgb_unchanged": true,
+          "outside_eligible_rgb_unchanged": true
+        },
+        "skirt_edit_pixels": 50816,
+        "changed_rgb_pixels": 112873,
+        "alpha_input_unchanged": true,
+        "skirt_stage_protected_rgb_identical": true,
+        "global_protected_original_rgb_identical": true,
+        "transparent_rgb_unchanged": true,
+        "no_geometry_or_timing_operation": true,
+        "mask_diagnostics": {
+          "algorithm_version": 1,
+          "frame": 12,
+          "roi_xyxy": [
+            425,
+            299,
+            1368,
+            1193
+          ],
+          "source_annotation_coordinates": true,
+          "independent_region_keyframes": true,
+          "no_recursive_tracking": true,
+          "no_keyframe_reset": true,
+          "roles": {
+            "source_whole_visible_skirt_000012": {
+              "material": "skirt",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 51352,
+              "direct_registration": false
+            },
+            "source_actual_cool_inner_skirt_000012": {
+              "material": "skirt_inner",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4944,
+              "direct_registration": false
+            },
+            "source_face_eyes_neck_000012": {
+              "material": "protected_face",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3703,
+              "direct_registration": false
+            },
+            "source_white_bow_000012": {
+              "material": "protected_white_bow",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 5305,
+              "direct_registration": false
+            },
+            "source_bare_fingers_000012": {
+              "material": "protected_skin",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 457,
+              "direct_registration": false
+            },
+            "source_bare_knees_000012": {
+              "material": "protected_skin",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4153,
+              "direct_registration": false
+            },
+            "source_gold_ornaments_000012": {
+              "material": "protected_gold",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 1887,
+              "direct_registration": false
+            },
+            "source_jacket_000012": {
+              "material": "jacket",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 18187,
+              "direct_registration": false
+            },
+            "source_cuffs_000012": {
+              "material": "cuffs",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3088,
+              "direct_registration": false
+            },
+            "source_gloves_000012": {
+              "material": "gloves",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 6026,
+              "direct_registration": false
+            },
+            "source_brown_boot_000012": {
+              "material": "brown_boot",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 10870,
+              "direct_registration": false
+            },
+            "source_navy_boot_000012": {
+              "material": "navy_boot",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11294,
+              "direct_registration": false
+            },
+            "source_hair_crown_000012": {
+              "material": "hair_crown",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 10538,
+              "direct_registration": false
+            },
+            "source_hair_mid_000012": {
+              "material": "hair_mid",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 12553,
+              "direct_registration": false
+            },
+            "source_hair_tips_000012": {
+              "material": "hair_tips",
+              "anchors": [
+                12,
+                12
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3003,
+              "direct_registration": false
+            }
+          },
+          "skirt_pixels_gt_05": 49683,
+          "protected_nonskirt_pixels": 84779,
+          "coat_skirt_overlap": 0,
+          "protected_skirt_overlap": 0,
+          "annotation_status": "native_source_semantic_candidate_pending_actual_all_frame_source_and_RGB_review",
+          "explicit_material_priority": {
+            "cuffs_over_hair": true,
+            "cuffs_over_gloves": true,
+            "cuffs_over_jacket": true
+          },
+          "feather_policy": "Editable material side only; hard explicit non-skirt regions win."
+        },
+        "skirt_nonskirt_overlap_pixels": 0,
+        "global_protected_changed_pixels": 0
+      }
+    },
+    {
+      "frame": 30,
+      "time_sec": 1.2166666666666666,
+      "source_rgba_sha256": "c05a3776842b00bea7b105d069aa860eadd60fa558c5f246132b7bb214befc5f",
+      "output_rgba_sha256": "0492597ea25530e1f29582e12b8b81d32b3217c28d1b5420146d0750df500b75",
+      "alpha_sha256": "8088b652b542223714bc388eb5f3329fc7aa6edda45b5e2f54861e6a032e78f8",
+      "alpha_pixel_identical": true,
+      "transparent_rgb_identical": true,
+      "changed_rgb_pixels": 109643,
+      "masks_sha256": {
+        "裙子蒙版": "1af29e6527844fda4a7bff7615c6f6d7f050da93066549c6313d5f8473ef105e",
+        "上衣保护蒙版": "db0b1bd950d8c30e00dd01b752613ab7e61cac2890d1e6fc42e0c365df5fa2f1",
+        "非裙保护蒙版": "6c7f2c8464e4b2974af034bbb654caa3698c72b40e46cf8f76106362e50baf23",
+        "原色保护蒙版": "cd71687a4c6cce2e3568db3ec71222d64faf5a5441fc1f2b5fe491b79e3db1a2",
+        "应用蒙版": "5d71346e7b718f9de2cbb398561ead364d3c02cd416ea9ffad598b66945e75b9"
+      },
+      "diagnostics": {
+        "palette": {
+          "method": "explicit_material_reference_Lab_chroma_original_L",
+          "changed_rgb_pixels": 58342,
+          "lightness_abs_mean": 0.10473838984215049,
+          "lightness_abs_max": 0.3448513488174001,
+          "gamut_attenuated_pixels": 87,
+          "gamut_unresolved_preserved_pixels": 76,
+          "protected_colour_pixels": 64699,
+          "transparent_rgb_unchanged": true,
+          "outside_explicit_masks_rgb_unchanged": true,
+          "protected_rgb_unchanged": true,
+          "alpha_input_unchanged": true,
+          "strengths": {
+            "hair_crown": 0.82,
+            "hair_mid": 0.82,
+            "hair_tips": 0.78,
+            "jacket": 0.94,
+            "cuffs": 0.78,
+            "gloves": 0.94,
+            "brown_boot": 1.0,
+            "navy_boot": 1.0
+          },
+          "material_correction": {
+            "hair_crown": {
+              "effective_pixels_gt_01": 10388,
+              "source_to_reference_ab_mean": 19.873523712158203
+            },
+            "hair_mid": {
+              "effective_pixels_gt_01": 11939,
+              "source_to_reference_ab_mean": 20.97722053527832
+            },
+            "hair_tips": {
+              "effective_pixels_gt_01": 3605,
+              "source_to_reference_ab_mean": 7.788756847381592
+            },
+            "jacket": {
+              "effective_pixels_gt_01": 12653,
+              "source_to_reference_ab_mean": 19.161325454711914
+            },
+            "cuffs": {
+              "effective_pixels_gt_01": 609,
+              "source_to_reference_ab_mean": 6.760753631591797
+            },
+            "gloves": {
+              "effective_pixels_gt_01": 1789,
+              "source_to_reference_ab_mean": 5.667923927307129
+            },
+            "brown_boot": {
+              "effective_pixels_gt_01": 10589,
+              "source_to_reference_ab_mean": 10.569188117980957
+            },
+            "navy_boot": {
+              "effective_pixels_gt_01": 8473,
+              "source_to_reference_ab_mean": 6.3441314697265625
+            }
+          },
+          "explicit_overlap_pixels_normalised": 3206
+        },
+        "skirt": {
+          "method": "fixed_clip_tone_multiscale_cold_fold_residual_with_vertical_ink_guard",
+          "gold_core_pixels": 1332,
+          "observed_gold_core_pixels": 1332,
+          "decoration_support_pixels": 0,
+          "decoration_support_threshold": 0.35,
+          "erase_pixels": 2725,
+          "protected_vertical_ink_pixels": 2571,
+          "warm_boundary_remnant_recoloured_pixels": 0,
+          "remaining_warm_gold_pixels": 0,
+          "warm_gold_rule": {
+            "hue_inclusive": [
+              12,
+              42
+            ],
+            "saturation_gt": 0.14,
+            "value_gt": 0.24
+          },
+          "ridge_pixels_gt_5": 11802,
+          "source_L_range": [
+            34.710693359375,
+            93.255615234375
+          ],
+          "tone_power": 0.9,
+          "ridge_sigmas": [
+            1.4,
+            3.0,
+            7.0
+          ],
+          "ridge_scale_weights": [
+            1.0,
+            0.95,
+            0.7
+          ],
+          "ridge_soft_gate": [
+            1.2,
+            4.0
+          ],
+          "ridge_gain": 0.9,
+          "max_line_drop": 25.0,
+          "decoration_radius": 3,
+          "fill_smoothing_sigma": 1.4,
+          "fill_feather_sigma": 1.1,
+          "vertical_ink_guard": {
+            "source_L_lt": 55,
+            "negative_residual_gt": 7,
+            "gradient_energy_x_to_y_gt": 1.5,
+            "density_window_xy": [
+              5,
+              31
+            ],
+            "density_gt": 0.12
+          },
+          "alpha_unchanged": true,
+          "transparent_rgb_unchanged": true,
+          "outside_eligible_rgb_unchanged": true
+        },
+        "skirt_edit_pixels": 51301,
+        "changed_rgb_pixels": 109643,
+        "alpha_input_unchanged": true,
+        "skirt_stage_protected_rgb_identical": true,
+        "global_protected_original_rgb_identical": true,
+        "transparent_rgb_unchanged": true,
+        "no_geometry_or_timing_operation": true,
+        "mask_diagnostics": {
+          "algorithm_version": 1,
+          "frame": 30,
+          "roi_xyxy": [
+            425,
+            299,
+            1368,
+            1193
+          ],
+          "source_annotation_coordinates": true,
+          "independent_region_keyframes": true,
+          "no_recursive_tracking": true,
+          "no_keyframe_reset": true,
+          "roles": {
+            "source_whole_visible_skirt_000030": {
+              "material": "skirt",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 51985,
+              "direct_registration": false
+            },
+            "source_actual_cool_inner_skirt_000030": {
+              "material": "skirt_inner",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 7672,
+              "direct_registration": false
+            },
+            "source_face_eyes_neck_000030": {
+              "material": "protected_face",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3408,
+              "direct_registration": false
+            },
+            "source_white_bow_000030": {
+              "material": "protected_white_bow",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4286,
+              "direct_registration": false
+            },
+            "source_bare_fingers_000030": {
+              "material": "protected_skin",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 647,
+              "direct_registration": false
+            },
+            "source_bare_knees_000030": {
+              "material": "protected_skin",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4096,
+              "direct_registration": false
+            },
+            "source_gold_ornaments_000030": {
+              "material": "protected_gold",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 969,
+              "direct_registration": false
+            },
+            "source_jacket_000030": {
+              "material": "jacket",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 13888,
+              "direct_registration": false
+            },
+            "source_cuffs_000030": {
+              "material": "cuffs",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 1916,
+              "direct_registration": false
+            },
+            "source_gloves_000030": {
+              "material": "gloves",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 2301,
+              "direct_registration": false
+            },
+            "source_brown_boot_000030": {
+              "material": "brown_boot",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11274,
+              "direct_registration": false
+            },
+            "source_navy_boot_000030": {
+              "material": "navy_boot",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11693,
+              "direct_registration": false
+            },
+            "source_hair_crown_000030": {
+              "material": "hair_crown",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11190,
+              "direct_registration": false
+            },
+            "source_hair_mid_000030": {
+              "material": "hair_mid",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 12842,
+              "direct_registration": false
+            },
+            "source_hair_tips_000030": {
+              "material": "hair_tips",
+              "anchors": [
+                30,
+                30
+              ],
+              "palette_eligible": true,
+              "support_pixels": 5442,
+              "direct_registration": false
+            }
+          },
+          "skirt_pixels_gt_05": 49979,
+          "protected_nonskirt_pixels": 77693,
+          "coat_skirt_overlap": 0,
+          "protected_skirt_overlap": 0,
+          "annotation_status": "native_source_semantic_candidate_pending_actual_all_frame_source_and_RGB_review",
+          "explicit_material_priority": {
+            "cuffs_over_hair": true,
+            "cuffs_over_gloves": true,
+            "cuffs_over_jacket": true
+          },
+          "feather_policy": "Editable material side only; hard explicit non-skirt regions win."
+        },
+        "skirt_nonskirt_overlap_pixels": 0,
+        "global_protected_changed_pixels": 0
+      }
+    },
+    {
+      "frame": 45,
+      "time_sec": 1.8333333333333333,
+      "source_rgba_sha256": "59360b51c98e11c7d80be09f693bc23fdc7a00d227db1d12e187de753ae9f88f",
+      "output_rgba_sha256": "829d94f458d8817b85241a79942b8bed3bac0d7e25c86c33578cddd9cdfe0f5a",
+      "alpha_sha256": "00560989f481ea55bf9981b873597d9f048d43c61fea8f64bc06f0939dc96da5",
+      "alpha_pixel_identical": true,
+      "transparent_rgb_identical": true,
+      "changed_rgb_pixels": 107675,
+      "masks_sha256": {
+        "裙子蒙版": "a20195df1a44c4f94f28e398b7daf04faa8cbc239a0bb471200f4a6d925a284f",
+        "上衣保护蒙版": "cf5663c98eed5fe973d3f40be3c7c0a15c3f02c83000c2d6c2e441f723459c87",
+        "非裙保护蒙版": "9eb3dd8e34cc4b7846a461fd19e34db7dbab8d720670713cbeb5f4a359592579",
+        "原色保护蒙版": "09940c4ca85832093a9c70a02f2e41de4a2fe39a12d87f08a1ccf41fd35fe005",
+        "应用蒙版": "4ae7eb71e1ba66c748d4456c0c0d236f2f8ffbc248d875beaa98c1ec86b74b63"
+      },
+      "diagnostics": {
+        "palette": {
+          "method": "explicit_material_reference_Lab_chroma_original_L",
+          "changed_rgb_pixels": 58792,
+          "lightness_abs_mean": 0.10497905283012066,
+          "lightness_abs_max": 0.3503570543115444,
+          "gamut_attenuated_pixels": 90,
+          "gamut_unresolved_preserved_pixels": 75,
+          "protected_colour_pixels": 64682,
+          "transparent_rgb_unchanged": true,
+          "outside_explicit_masks_rgb_unchanged": true,
+          "protected_rgb_unchanged": true,
+          "alpha_input_unchanged": true,
+          "strengths": {
+            "hair_crown": 0.82,
+            "hair_mid": 0.82,
+            "hair_tips": 0.78,
+            "jacket": 0.94,
+            "cuffs": 0.78,
+            "gloves": 0.94,
+            "brown_boot": 1.0,
+            "navy_boot": 1.0
+          },
+          "material_correction": {
+            "hair_crown": {
+              "effective_pixels_gt_01": 9146,
+              "source_to_reference_ab_mean": 19.422222137451172
+            },
+            "hair_mid": {
+              "effective_pixels_gt_01": 12545,
+              "source_to_reference_ab_mean": 20.46230125427246
+            },
+            "hair_tips": {
+              "effective_pixels_gt_01": 1694,
+              "source_to_reference_ab_mean": 7.270497798919678
+            },
+            "jacket": {
+              "effective_pixels_gt_01": 14618,
+              "source_to_reference_ab_mean": 19.18862533569336
+            },
+            "cuffs": {
+              "effective_pixels_gt_01": 574,
+              "source_to_reference_ab_mean": 6.216860771179199
+            },
+            "gloves": {
+              "effective_pixels_gt_01": 2115,
+              "source_to_reference_ab_mean": 7.014604568481445
+            },
+            "brown_boot": {
+              "effective_pixels_gt_01": 10020,
+              "source_to_reference_ab_mean": 10.393102645874023
+            },
+            "navy_boot": {
+              "effective_pixels_gt_01": 9209,
+              "source_to_reference_ab_mean": 6.323221683502197
+            }
+          },
+          "explicit_overlap_pixels_normalised": 2803
+        },
+        "skirt": {
+          "method": "fixed_clip_tone_multiscale_cold_fold_residual_with_vertical_ink_guard",
+          "gold_core_pixels": 1212,
+          "observed_gold_core_pixels": 1212,
+          "decoration_support_pixels": 0,
+          "decoration_support_threshold": 0.35,
+          "erase_pixels": 2560,
+          "protected_vertical_ink_pixels": 2939,
+          "warm_boundary_remnant_recoloured_pixels": 0,
+          "remaining_warm_gold_pixels": 0,
+          "warm_gold_rule": {
+            "hue_inclusive": [
+              12,
+              42
+            ],
+            "saturation_gt": 0.14,
+            "value_gt": 0.24
+          },
+          "ridge_pixels_gt_5": 11881,
+          "source_L_range": [
+            34.710693359375,
+            93.255615234375
+          ],
+          "tone_power": 0.9,
+          "ridge_sigmas": [
+            1.4,
+            3.0,
+            7.0
+          ],
+          "ridge_scale_weights": [
+            1.0,
+            0.95,
+            0.7
+          ],
+          "ridge_soft_gate": [
+            1.2,
+            4.0
+          ],
+          "ridge_gain": 0.9,
+          "max_line_drop": 25.0,
+          "decoration_radius": 3,
+          "fill_smoothing_sigma": 1.4,
+          "fill_feather_sigma": 1.1,
+          "vertical_ink_guard": {
+            "source_L_lt": 55,
+            "negative_residual_gt": 7,
+            "gradient_energy_x_to_y_gt": 1.5,
+            "density_window_xy": [
+              5,
+              31
+            ],
+            "density_gt": 0.12
+          },
+          "alpha_unchanged": true,
+          "transparent_rgb_unchanged": true,
+          "outside_eligible_rgb_unchanged": true
+        },
+        "skirt_edit_pixels": 48883,
+        "changed_rgb_pixels": 107675,
+        "alpha_input_unchanged": true,
+        "skirt_stage_protected_rgb_identical": true,
+        "global_protected_original_rgb_identical": true,
+        "transparent_rgb_unchanged": true,
+        "no_geometry_or_timing_operation": true,
+        "mask_diagnostics": {
+          "algorithm_version": 1,
+          "frame": 45,
+          "roi_xyxy": [
+            425,
+            299,
+            1368,
+            1193
+          ],
+          "source_annotation_coordinates": true,
+          "independent_region_keyframes": true,
+          "no_recursive_tracking": true,
+          "no_keyframe_reset": true,
+          "roles": {
+            "source_whole_visible_skirt_000045": {
+              "material": "skirt",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 49601,
+              "direct_registration": false
+            },
+            "source_actual_cool_inner_skirt_000045": {
+              "material": "skirt_inner",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 6203,
+              "direct_registration": false
+            },
+            "source_face_eyes_neck_000045": {
+              "material": "protected_face",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3941,
+              "direct_registration": false
+            },
+            "source_white_bow_000045": {
+              "material": "protected_white_bow",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4969,
+              "direct_registration": false
+            },
+            "source_bare_fingers_000045": {
+              "material": "protected_skin",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 812,
+              "direct_registration": false
+            },
+            "source_bare_knees_000045": {
+              "material": "protected_skin",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4905,
+              "direct_registration": false
+            },
+            "source_gold_ornaments_000045": {
+              "material": "protected_gold",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 1213,
+              "direct_registration": false
+            },
+            "source_jacket_000045": {
+              "material": "jacket",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 16101,
+              "direct_registration": false
+            },
+            "source_cuffs_000045": {
+              "material": "cuffs",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 1755,
+              "direct_registration": false
+            },
+            "source_gloves_000045": {
+              "material": "gloves",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 2807,
+              "direct_registration": false
+            },
+            "source_brown_boot_000045": {
+              "material": "brown_boot",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 10839,
+              "direct_registration": false
+            },
+            "source_navy_boot_000045": {
+              "material": "navy_boot",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11267,
+              "direct_registration": false
+            },
+            "source_hair_crown_000045": {
+              "material": "hair_crown",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 9795,
+              "direct_registration": false
+            },
+            "source_hair_mid_000045": {
+              "material": "hair_mid",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 13218,
+              "direct_registration": false
+            },
+            "source_hair_tips_000045": {
+              "material": "hair_tips",
+              "anchors": [
+                45,
+                45
+              ],
+              "palette_eligible": true,
+              "support_pixels": 2878,
+              "direct_registration": false
+            }
+          },
+          "skirt_pixels_gt_05": 47581,
+          "protected_nonskirt_pixels": 79203,
+          "coat_skirt_overlap": 0,
+          "protected_skirt_overlap": 0,
+          "annotation_status": "native_source_semantic_candidate_pending_actual_all_frame_source_and_RGB_review",
+          "explicit_material_priority": {
+            "cuffs_over_hair": true,
+            "cuffs_over_gloves": true,
+            "cuffs_over_jacket": true
+          },
+          "feather_policy": "Editable material side only; hard explicit non-skirt regions win."
+        },
+        "skirt_nonskirt_overlap_pixels": 0,
+        "global_protected_changed_pixels": 0
+      }
+    },
+    {
+      "frame": 60,
+      "time_sec": 2.466666666666667,
+      "source_rgba_sha256": "eecf96a15980fa83533da249ebe2d7ab789825d4f0e4727783bbe8a39153e679",
+      "output_rgba_sha256": "bf2be569e431b8bc8427e6543a12b2e5edc5c501a94fb86123beaea883c5352d",
+      "alpha_sha256": "86c140387e63d74237694b6cfc3f9b42c7bb55b24b996089928441e42f7b7812",
+      "alpha_pixel_identical": true,
+      "transparent_rgb_identical": true,
+      "changed_rgb_pixels": 112202,
+      "masks_sha256": {
+        "裙子蒙版": "adea4c98951be928440e9e6a944dfad334e5642acb2bb07c54cf97e6d648c247",
+        "上衣保护蒙版": "5c710008dd61678974615e29bcab5f23ff1cfe10cb0cd00b3ace94fbf16eb817",
+        "非裙保护蒙版": "05ebb5361442c8cef057f8dc90e7915b253b1fd53aa799ce106a2c026fd5b958",
+        "原色保护蒙版": "f45e83869e03ba862e3dca081eb9bdb54f1b7666c42e9ea5292eea138d30f1a5",
+        "应用蒙版": "b7adcb3cd8f48ad0bee6c1ef2f150dc7d3ea21f9ec5058ea96074c6fe1a35106"
+      },
+      "diagnostics": {
+        "palette": {
+          "method": "explicit_material_reference_Lab_chroma_original_L",
+          "changed_rgb_pixels": 60968,
+          "lightness_abs_mean": 0.1024936133770665,
+          "lightness_abs_max": 0.3398797460876182,
+          "gamut_attenuated_pixels": 97,
+          "gamut_unresolved_preserved_pixels": 80,
+          "protected_colour_pixels": 65182,
+          "transparent_rgb_unchanged": true,
+          "outside_explicit_masks_rgb_unchanged": true,
+          "protected_rgb_unchanged": true,
+          "alpha_input_unchanged": true,
+          "strengths": {
+            "hair_crown": 0.82,
+            "hair_mid": 0.82,
+            "hair_tips": 0.78,
+            "jacket": 0.94,
+            "cuffs": 0.78,
+            "gloves": 0.94,
+            "brown_boot": 1.0,
+            "navy_boot": 1.0
+          },
+          "material_correction": {
+            "hair_crown": {
+              "effective_pixels_gt_01": 9724,
+              "source_to_reference_ab_mean": 20.24462890625
+            },
+            "hair_mid": {
+              "effective_pixels_gt_01": 9774,
+              "source_to_reference_ab_mean": 22.265289306640625
+            },
+            "hair_tips": {
+              "effective_pixels_gt_01": 1796,
+              "source_to_reference_ab_mean": 7.608766078948975
+            },
+            "jacket": {
+              "effective_pixels_gt_01": 17350,
+              "source_to_reference_ab_mean": 18.624855041503906
+            },
+            "cuffs": {
+              "effective_pixels_gt_01": 886,
+              "source_to_reference_ab_mean": 5.560270309448242
+            },
+            "gloves": {
+              "effective_pixels_gt_01": 3829,
+              "source_to_reference_ab_mean": 8.097850799560547
+            },
+            "brown_boot": {
+              "effective_pixels_gt_01": 10199,
+              "source_to_reference_ab_mean": 10.709037780761719
+            },
+            "navy_boot": {
+              "effective_pixels_gt_01": 8377,
+              "source_to_reference_ab_mean": 6.479708194732666
+            }
+          },
+          "explicit_overlap_pixels_normalised": 2830
+        },
+        "skirt": {
+          "method": "fixed_clip_tone_multiscale_cold_fold_residual_with_vertical_ink_guard",
+          "gold_core_pixels": 1157,
+          "observed_gold_core_pixels": 1157,
+          "decoration_support_pixels": 0,
+          "decoration_support_threshold": 0.35,
+          "erase_pixels": 2204,
+          "protected_vertical_ink_pixels": 2918,
+          "warm_boundary_remnant_recoloured_pixels": 0,
+          "remaining_warm_gold_pixels": 0,
+          "warm_gold_rule": {
+            "hue_inclusive": [
+              12,
+              42
+            ],
+            "saturation_gt": 0.14,
+            "value_gt": 0.24
+          },
+          "ridge_pixels_gt_5": 12494,
+          "source_L_range": [
+            34.710693359375,
+            93.255615234375
+          ],
+          "tone_power": 0.9,
+          "ridge_sigmas": [
+            1.4,
+            3.0,
+            7.0
+          ],
+          "ridge_scale_weights": [
+            1.0,
+            0.95,
+            0.7
+          ],
+          "ridge_soft_gate": [
+            1.2,
+            4.0
+          ],
+          "ridge_gain": 0.9,
+          "max_line_drop": 25.0,
+          "decoration_radius": 3,
+          "fill_smoothing_sigma": 1.4,
+          "fill_feather_sigma": 1.1,
+          "vertical_ink_guard": {
+            "source_L_lt": 55,
+            "negative_residual_gt": 7,
+            "gradient_energy_x_to_y_gt": 1.5,
+            "density_window_xy": [
+              5,
+              31
+            ],
+            "density_gt": 0.12
+          },
+          "alpha_unchanged": true,
+          "transparent_rgb_unchanged": true,
+          "outside_eligible_rgb_unchanged": true
+        },
+        "skirt_edit_pixels": 51234,
+        "changed_rgb_pixels": 112202,
+        "alpha_input_unchanged": true,
+        "skirt_stage_protected_rgb_identical": true,
+        "global_protected_original_rgb_identical": true,
+        "transparent_rgb_unchanged": true,
+        "no_geometry_or_timing_operation": true,
+        "mask_diagnostics": {
+          "algorithm_version": 1,
+          "frame": 60,
+          "roi_xyxy": [
+            425,
+            299,
+            1368,
+            1193
+          ],
+          "source_annotation_coordinates": true,
+          "independent_region_keyframes": true,
+          "no_recursive_tracking": true,
+          "no_keyframe_reset": true,
+          "roles": {
+            "source_whole_visible_skirt_000060": {
+              "material": "skirt",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 51657,
+              "direct_registration": false
+            },
+            "source_actual_cool_inner_skirt_000060": {
+              "material": "skirt_inner",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 6934,
+              "direct_registration": false
+            },
+            "source_face_eyes_neck_000060": {
+              "material": "protected_face",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3739,
+              "direct_registration": false
+            },
+            "source_white_bow_000060": {
+              "material": "protected_white_bow",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4651,
+              "direct_registration": false
+            },
+            "source_bare_fingers_000060": {
+              "material": "protected_skin",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 578,
+              "direct_registration": false
+            },
+            "source_bare_knees_000060": {
+              "material": "protected_skin",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4219,
+              "direct_registration": false
+            },
+            "source_gold_ornaments_000060": {
+              "material": "protected_gold",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 792,
+              "direct_registration": false
+            },
+            "source_jacket_000060": {
+              "material": "jacket",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 18780,
+              "direct_registration": false
+            },
+            "source_cuffs_000060": {
+              "material": "cuffs",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3068,
+              "direct_registration": false
+            },
+            "source_gloves_000060": {
+              "material": "gloves",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4837,
+              "direct_registration": false
+            },
+            "source_brown_boot_000060": {
+              "material": "brown_boot",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11287,
+              "direct_registration": false
+            },
+            "source_navy_boot_000060": {
+              "material": "navy_boot",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11480,
+              "direct_registration": false
+            },
+            "source_hair_crown_000060": {
+              "material": "hair_crown",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 10511,
+              "direct_registration": false
+            },
+            "source_hair_mid_000060": {
+              "material": "hair_mid",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 10872,
+              "direct_registration": false
+            },
+            "source_hair_tips_000060": {
+              "material": "hair_tips",
+              "anchors": [
+                60,
+                60
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4055,
+              "direct_registration": false
+            }
+          },
+          "skirt_pixels_gt_05": 50254,
+          "protected_nonskirt_pixels": 82953,
+          "coat_skirt_overlap": 0,
+          "protected_skirt_overlap": 0,
+          "annotation_status": "native_source_semantic_candidate_pending_actual_all_frame_source_and_RGB_review",
+          "explicit_material_priority": {
+            "cuffs_over_hair": true,
+            "cuffs_over_gloves": true,
+            "cuffs_over_jacket": true
+          },
+          "feather_policy": "Editable material side only; hard explicit non-skirt regions win."
+        },
+        "skirt_nonskirt_overlap_pixels": 0,
+        "global_protected_changed_pixels": 0
+      }
+    },
+    {
+      "frame": 75,
+      "time_sec": 3.0833333333333335,
+      "source_rgba_sha256": "1c91ca137ee02cda9f17ccffbc41051dc3f391bde977afa5805946813719c4cc",
+      "output_rgba_sha256": "692e44558b42cfbbbef3227e35b712d90b5839e22c95a134e976df285cdac5a7",
+      "alpha_sha256": "31fbf48ede47744a2ef721f90c1cbc0d5fe51ed818a61c52c1c9834de16668af",
+      "alpha_pixel_identical": true,
+      "transparent_rgb_identical": true,
+      "changed_rgb_pixels": 111362,
+      "masks_sha256": {
+        "裙子蒙版": "1ad81500144fcd2d0a949fa2753b10642602379c417f1704aae5a82cedeef34e",
+        "上衣保护蒙版": "33f0cdabefce80ed59e536633243586511383e17d5a8464f09709d9e8c03c145",
+        "非裙保护蒙版": "e6f04b8c3ca6c11b86a40789af3b409a89ad891164f4e074963320acd83c1e4a",
+        "原色保护蒙版": "3bed7cdb73e0ee24ca3728b4b3e4d107bbeef28050392a6b75bef49adc6b312c",
+        "应用蒙版": "d6fc0371a7d5fb529dee87a70c903b5820000ee3fa3cc3cbfbc453e28b5d0b4b"
+      },
+      "diagnostics": {
+        "palette": {
+          "method": "explicit_material_reference_Lab_chroma_original_L",
+          "changed_rgb_pixels": 58745,
+          "lightness_abs_mean": 0.10242029666788645,
+          "lightness_abs_max": 0.34007739791937297,
+          "gamut_attenuated_pixels": 272,
+          "gamut_unresolved_preserved_pixels": 135,
+          "protected_colour_pixels": 68742,
+          "transparent_rgb_unchanged": true,
+          "outside_explicit_masks_rgb_unchanged": true,
+          "protected_rgb_unchanged": true,
+          "alpha_input_unchanged": true,
+          "strengths": {
+            "hair_crown": 0.82,
+            "hair_mid": 0.82,
+            "hair_tips": 0.78,
+            "jacket": 0.94,
+            "cuffs": 0.78,
+            "gloves": 0.94,
+            "brown_boot": 1.0,
+            "navy_boot": 1.0
+          },
+          "material_correction": {
+            "hair_crown": {
+              "effective_pixels_gt_01": 8630,
+              "source_to_reference_ab_mean": 20.206506729125977
+            },
+            "hair_mid": {
+              "effective_pixels_gt_01": 10595,
+              "source_to_reference_ab_mean": 21.090085983276367
+            },
+            "hair_tips": {
+              "effective_pixels_gt_01": 1273,
+              "source_to_reference_ab_mean": 8.046804428100586
+            },
+            "jacket": {
+              "effective_pixels_gt_01": 15986,
+              "source_to_reference_ab_mean": 18.657384872436523
+            },
+            "cuffs": {
+              "effective_pixels_gt_01": 938,
+              "source_to_reference_ab_mean": 5.715195178985596
+            },
+            "gloves": {
+              "effective_pixels_gt_01": 5259,
+              "source_to_reference_ab_mean": 8.906827926635742
+            },
+            "brown_boot": {
+              "effective_pixels_gt_01": 8361,
+              "source_to_reference_ab_mean": 10.966265678405762
+            },
+            "navy_boot": {
+              "effective_pixels_gt_01": 8398,
+              "source_to_reference_ab_mean": 6.580227375030518
+            }
+          },
+          "explicit_overlap_pixels_normalised": 2410
+        },
+        "skirt": {
+          "method": "fixed_clip_tone_multiscale_cold_fold_residual_with_vertical_ink_guard",
+          "gold_core_pixels": 1464,
+          "observed_gold_core_pixels": 1464,
+          "decoration_support_pixels": 0,
+          "decoration_support_threshold": 0.35,
+          "erase_pixels": 3307,
+          "protected_vertical_ink_pixels": 3046,
+          "warm_boundary_remnant_recoloured_pixels": 0,
+          "remaining_warm_gold_pixels": 0,
+          "warm_gold_rule": {
+            "hue_inclusive": [
+              12,
+              42
+            ],
+            "saturation_gt": 0.14,
+            "value_gt": 0.24
+          },
+          "ridge_pixels_gt_5": 12611,
+          "source_L_range": [
+            34.710693359375,
+            93.255615234375
+          ],
+          "tone_power": 0.9,
+          "ridge_sigmas": [
+            1.4,
+            3.0,
+            7.0
+          ],
+          "ridge_scale_weights": [
+            1.0,
+            0.95,
+            0.7
+          ],
+          "ridge_soft_gate": [
+            1.2,
+            4.0
+          ],
+          "ridge_gain": 0.9,
+          "max_line_drop": 25.0,
+          "decoration_radius": 3,
+          "fill_smoothing_sigma": 1.4,
+          "fill_feather_sigma": 1.1,
+          "vertical_ink_guard": {
+            "source_L_lt": 55,
+            "negative_residual_gt": 7,
+            "gradient_energy_x_to_y_gt": 1.5,
+            "density_window_xy": [
+              5,
+              31
+            ],
+            "density_gt": 0.12
+          },
+          "alpha_unchanged": true,
+          "transparent_rgb_unchanged": true,
+          "outside_eligible_rgb_unchanged": true
+        },
+        "skirt_edit_pixels": 52617,
+        "changed_rgb_pixels": 111362,
+        "alpha_input_unchanged": true,
+        "skirt_stage_protected_rgb_identical": true,
+        "global_protected_original_rgb_identical": true,
+        "transparent_rgb_unchanged": true,
+        "no_geometry_or_timing_operation": true,
+        "mask_diagnostics": {
+          "algorithm_version": 1,
+          "frame": 75,
+          "roi_xyxy": [
+            425,
+            299,
+            1368,
+            1193
+          ],
+          "source_annotation_coordinates": true,
+          "independent_region_keyframes": true,
+          "no_recursive_tracking": true,
+          "no_keyframe_reset": true,
+          "roles": {
+            "source_whole_visible_skirt_000075": {
+              "material": "skirt",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 53098,
+              "direct_registration": false
+            },
+            "source_actual_cool_inner_skirt_000075": {
+              "material": "skirt_inner",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 7019,
+              "direct_registration": false
+            },
+            "source_face_eyes_neck_000075": {
+              "material": "protected_face",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3964,
+              "direct_registration": false
+            },
+            "source_white_bow_000075": {
+              "material": "protected_white_bow",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 5609,
+              "direct_registration": false
+            },
+            "source_bare_fingers_000075": {
+              "material": "protected_skin",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 541,
+              "direct_registration": false
+            },
+            "source_bare_knees_000075": {
+              "material": "protected_skin",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3850,
+              "direct_registration": false
+            },
+            "source_gold_ornaments_000075": {
+              "material": "protected_gold",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 2184,
+              "direct_registration": false
+            },
+            "source_jacket_000075": {
+              "material": "jacket",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 18435,
+              "direct_registration": false
+            },
+            "source_cuffs_000075": {
+              "material": "cuffs",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 2688,
+              "direct_registration": false
+            },
+            "source_gloves_000075": {
+              "material": "gloves",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 6140,
+              "direct_registration": false
+            },
+            "source_brown_boot_000075": {
+              "material": "brown_boot",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 8928,
+              "direct_registration": false
+            },
+            "source_navy_boot_000075": {
+              "material": "navy_boot",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 10827,
+              "direct_registration": false
+            },
+            "source_hair_crown_000075": {
+              "material": "hair_crown",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 9321,
+              "direct_registration": false
+            },
+            "source_hair_mid_000075": {
+              "material": "hair_mid",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11564,
+              "direct_registration": false
+            },
+            "source_hair_tips_000075": {
+              "material": "hair_tips",
+              "anchors": [
+                75,
+                75
+              ],
+              "palette_eligible": true,
+              "support_pixels": 2789,
+              "direct_registration": false
+            }
+          },
+          "skirt_pixels_gt_05": 51464,
+          "protected_nonskirt_pixels": 80600,
+          "coat_skirt_overlap": 0,
+          "protected_skirt_overlap": 0,
+          "annotation_status": "native_source_semantic_candidate_pending_actual_all_frame_source_and_RGB_review",
+          "explicit_material_priority": {
+            "cuffs_over_hair": true,
+            "cuffs_over_gloves": true,
+            "cuffs_over_jacket": true
+          },
+          "feather_policy": "Editable material side only; hard explicit non-skirt regions win."
+        },
+        "skirt_nonskirt_overlap_pixels": 0,
+        "global_protected_changed_pixels": 0
+      }
+    },
+    {
+      "frame": 91,
+      "time_sec": 3.75,
+      "source_rgba_sha256": "2b35d7cfe774798ce7dac5176f5c270ab60d9aeb2554c7a6298ff6640ea13bfb",
+      "output_rgba_sha256": "7bfb1754e5e5bb7bc8f2a30b40288c6de18dcd438039089d29a8902993481cc5",
+      "alpha_sha256": "eef2bf57890a862053bd8fff2a0f6b170b78b9b1164ad70641a3b4170aae1a42",
+      "alpha_pixel_identical": true,
+      "transparent_rgb_identical": true,
+      "changed_rgb_pixels": 119883,
+      "masks_sha256": {
+        "裙子蒙版": "c5e1eefcc219018e79d74a96b42e6ba971814ca7503e1c51f81d5bc756f7343a",
+        "上衣保护蒙版": "cf13270a20ad35d6cb9751eec650266984b1a88c1eeb962bb409e84f9462e5bb",
+        "非裙保护蒙版": "3ddc4bd38069001481c4862b85713b02136a27083a9b1d8af5b4c9738cfcf5a0",
+        "原色保护蒙版": "08e7d0f2bc58a5cc29b483d66ee871d1470b93eead3b3c89d1ece8f5688f2d61",
+        "应用蒙版": "5f15ee0481a9d971785fe0b43ff35245f71710e283338eb8ce0d40b9ead43fe5"
+      },
+      "diagnostics": {
+        "palette": {
+          "method": "explicit_material_reference_Lab_chroma_original_L",
+          "changed_rgb_pixels": 61667,
+          "lightness_abs_mean": 0.10051244721322009,
+          "lightness_abs_max": 0.34237221109044214,
+          "gamut_attenuated_pixels": 317,
+          "gamut_unresolved_preserved_pixels": 138,
+          "protected_colour_pixels": 77498,
+          "transparent_rgb_unchanged": true,
+          "outside_explicit_masks_rgb_unchanged": true,
+          "protected_rgb_unchanged": true,
+          "alpha_input_unchanged": true,
+          "strengths": {
+            "hair_crown": 0.82,
+            "hair_mid": 0.82,
+            "hair_tips": 0.78,
+            "jacket": 0.94,
+            "cuffs": 0.78,
+            "gloves": 0.94,
+            "brown_boot": 1.0,
+            "navy_boot": 1.0
+          },
+          "material_correction": {
+            "hair_crown": {
+              "effective_pixels_gt_01": 8803,
+              "source_to_reference_ab_mean": 19.383169174194336
+            },
+            "hair_mid": {
+              "effective_pixels_gt_01": 10134,
+              "source_to_reference_ab_mean": 20.846263885498047
+            },
+            "hair_tips": {
+              "effective_pixels_gt_01": 2307,
+              "source_to_reference_ab_mean": 8.652558326721191
+            },
+            "jacket": {
+              "effective_pixels_gt_01": 18461,
+              "source_to_reference_ab_mean": 17.024452209472656
+            },
+            "cuffs": {
+              "effective_pixels_gt_01": 1197,
+              "source_to_reference_ab_mean": 5.917783260345459
+            },
+            "gloves": {
+              "effective_pixels_gt_01": 3785,
+              "source_to_reference_ab_mean": 8.679107666015625
+            },
+            "brown_boot": {
+              "effective_pixels_gt_01": 8776,
+              "source_to_reference_ab_mean": 10.850136756896973
+            },
+            "navy_boot": {
+              "effective_pixels_gt_01": 8912,
+              "source_to_reference_ab_mean": 7.077069282531738
+            }
+          },
+          "explicit_overlap_pixels_normalised": 2290
+        },
+        "skirt": {
+          "method": "fixed_clip_tone_multiscale_cold_fold_residual_with_vertical_ink_guard",
+          "gold_core_pixels": 724,
+          "observed_gold_core_pixels": 724,
+          "decoration_support_pixels": 0,
+          "decoration_support_threshold": 0.35,
+          "erase_pixels": 2751,
+          "protected_vertical_ink_pixels": 3416,
+          "warm_boundary_remnant_recoloured_pixels": 0,
+          "remaining_warm_gold_pixels": 0,
+          "warm_gold_rule": {
+            "hue_inclusive": [
+              12,
+              42
+            ],
+            "saturation_gt": 0.14,
+            "value_gt": 0.24
+          },
+          "ridge_pixels_gt_5": 15108,
+          "source_L_range": [
+            34.710693359375,
+            93.255615234375
+          ],
+          "tone_power": 0.9,
+          "ridge_sigmas": [
+            1.4,
+            3.0,
+            7.0
+          ],
+          "ridge_scale_weights": [
+            1.0,
+            0.95,
+            0.7
+          ],
+          "ridge_soft_gate": [
+            1.2,
+            4.0
+          ],
+          "ridge_gain": 0.9,
+          "max_line_drop": 25.0,
+          "decoration_radius": 3,
+          "fill_smoothing_sigma": 1.4,
+          "fill_feather_sigma": 1.1,
+          "vertical_ink_guard": {
+            "source_L_lt": 55,
+            "negative_residual_gt": 7,
+            "gradient_energy_x_to_y_gt": 1.5,
+            "density_window_xy": [
+              5,
+              31
+            ],
+            "density_gt": 0.12
+          },
+          "alpha_unchanged": true,
+          "transparent_rgb_unchanged": true,
+          "outside_eligible_rgb_unchanged": true
+        },
+        "skirt_edit_pixels": 58216,
+        "changed_rgb_pixels": 119883,
+        "alpha_input_unchanged": true,
+        "skirt_stage_protected_rgb_identical": true,
+        "global_protected_original_rgb_identical": true,
+        "transparent_rgb_unchanged": true,
+        "no_geometry_or_timing_operation": true,
+        "mask_diagnostics": {
+          "algorithm_version": 1,
+          "frame": 91,
+          "roi_xyxy": [
+            425,
+            299,
+            1368,
+            1193
+          ],
+          "source_annotation_coordinates": true,
+          "independent_region_keyframes": true,
+          "no_recursive_tracking": true,
+          "no_keyframe_reset": true,
+          "roles": {
+            "source_whole_visible_skirt_000091": {
+              "material": "skirt",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 58802,
+              "direct_registration": false
+            },
+            "source_actual_cool_inner_skirt_000091": {
+              "material": "skirt_inner",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 12555,
+              "direct_registration": false
+            },
+            "source_face_eyes_neck_000091": {
+              "material": "protected_face",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 3974,
+              "direct_registration": false
+            },
+            "source_white_bow_000091": {
+              "material": "protected_white_bow",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 7679,
+              "direct_registration": false
+            },
+            "source_bare_fingers_000091": {
+              "material": "protected_skin",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 672,
+              "direct_registration": false
+            },
+            "source_bare_knees_000091": {
+              "material": "protected_skin",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 5727,
+              "direct_registration": false
+            },
+            "source_gold_ornaments_000091": {
+              "material": "protected_gold",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 1279,
+              "direct_registration": false
+            },
+            "source_jacket_000091": {
+              "material": "jacket",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 20210,
+              "direct_registration": false
+            },
+            "source_cuffs_000091": {
+              "material": "cuffs",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 2772,
+              "direct_registration": false
+            },
+            "source_gloves_000091": {
+              "material": "gloves",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4919,
+              "direct_registration": false
+            },
+            "source_brown_boot_000091": {
+              "material": "brown_boot",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 9671,
+              "direct_registration": false
+            },
+            "source_navy_boot_000091": {
+              "material": "navy_boot",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 10846,
+              "direct_registration": false
+            },
+            "source_hair_crown_000091": {
+              "material": "hair_crown",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 9465,
+              "direct_registration": false
+            },
+            "source_hair_mid_000091": {
+              "material": "hair_mid",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 11502,
+              "direct_registration": false
+            },
+            "source_hair_tips_000091": {
+              "material": "hair_tips",
+              "anchors": [
+                91,
+                91
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4290,
+              "direct_registration": false
+            }
+          },
+          "skirt_pixels_gt_05": 56673,
+          "protected_nonskirt_pixels": 86971,
+          "coat_skirt_overlap": 0,
+          "protected_skirt_overlap": 0,
+          "annotation_status": "native_source_semantic_candidate_pending_actual_all_frame_source_and_RGB_review",
+          "explicit_material_priority": {
+            "cuffs_over_hair": true,
+            "cuffs_over_gloves": true,
+            "cuffs_over_jacket": true
+          },
+          "feather_policy": "Editable material side only; hard explicit non-skirt regions win."
+        },
+        "skirt_nonskirt_overlap_pixels": 0,
+        "global_protected_changed_pixels": 0
+      }
+    },
+    {
+      "frame": 105,
+      "time_sec": 4.333333333333333,
+      "source_rgba_sha256": "618058df696b4c9549c88e0dede78057d8c3893844d0f53eca247f9f589f5ead",
+      "output_rgba_sha256": "a6b8ffa7baacc5225e24f06a518be772834aafe9166298e176c1f24ada2a7f25",
+      "alpha_sha256": "f611a52fb14e04f48239eef389a7dc21cc0bcea11f5648cb214ce88e086096ee",
+      "alpha_pixel_identical": true,
+      "transparent_rgb_identical": true,
+      "changed_rgb_pixels": 122949,
+      "masks_sha256": {
+        "裙子蒙版": "dbee6143ebebbb526d888addbc876aa59cfb61ab1d8249c095f1992cb9bdfe9f",
+        "上衣保护蒙版": "ee6c1ede8ea04d41cbd4b71ac7d4a2002469c3e53152059592b89e0727d0a394",
+        "非裙保护蒙版": "69777f576616aef0a06dc858e3e173b5731233649f86434e131bab8bce9eaa74",
+        "原色保护蒙版": "1fc3422a73afe3f501fc6fa7275ac8832c7c193934f7afd31fefa87c068277fa",
+        "应用蒙版": "8bec720dc42114edad3ff3414e9a1ed0b01491fd710a26d2cf05227706fcd988"
+      },
+      "diagnostics": {
+        "palette": {
+          "method": "explicit_material_reference_Lab_chroma_original_L",
+          "changed_rgb_pixels": 59700,
+          "lightness_abs_mean": 0.09823444711617642,
+          "lightness_abs_max": 0.35520546573481226,
+          "gamut_attenuated_pixels": 286,
+          "gamut_unresolved_preserved_pixels": 106,
+          "protected_colour_pixels": 83410,
+          "transparent_rgb_unchanged": true,
+          "outside_explicit_masks_rgb_unchanged": true,
+          "protected_rgb_unchanged": true,
+          "alpha_input_unchanged": true,
+          "strengths": {
+            "hair_crown": 0.82,
+            "hair_mid": 0.82,
+            "hair_tips": 0.78,
+            "jacket": 0.94,
+            "cuffs": 0.78,
+            "gloves": 0.94,
+            "brown_boot": 1.0,
+            "navy_boot": 1.0
+          },
+          "material_correction": {
+            "hair_crown": {
+              "effective_pixels_gt_01": 8743,
+              "source_to_reference_ab_mean": 19.44742202758789
+            },
+            "hair_mid": {
+              "effective_pixels_gt_01": 4968,
+              "source_to_reference_ab_mean": 21.052961349487305
+            },
+            "hair_tips": {
+              "effective_pixels_gt_01": 2865,
+              "source_to_reference_ab_mean": 8.328346252441406
+            },
+            "jacket": {
+              "effective_pixels_gt_01": 21923,
+              "source_to_reference_ab_mean": 16.079620361328125
+            },
+            "cuffs": {
+              "effective_pixels_gt_01": 1000,
+              "source_to_reference_ab_mean": 6.607383728027344
+            },
+            "gloves": {
+              "effective_pixels_gt_01": 3910,
+              "source_to_reference_ab_mean": 8.941075325012207
+            },
+            "brown_boot": {
+              "effective_pixels_gt_01": 8187,
+              "source_to_reference_ab_mean": 10.899213790893555
+            },
+            "navy_boot": {
+              "effective_pixels_gt_01": 8538,
+              "source_to_reference_ab_mean": 8.010858535766602
+            }
+          },
+          "explicit_overlap_pixels_normalised": 1774
+        },
+        "skirt": {
+          "method": "fixed_clip_tone_multiscale_cold_fold_residual_with_vertical_ink_guard",
+          "gold_core_pixels": 620,
+          "observed_gold_core_pixels": 620,
+          "decoration_support_pixels": 0,
+          "decoration_support_threshold": 0.35,
+          "erase_pixels": 2271,
+          "protected_vertical_ink_pixels": 4216,
+          "warm_boundary_remnant_recoloured_pixels": 0,
+          "remaining_warm_gold_pixels": 0,
+          "warm_gold_rule": {
+            "hue_inclusive": [
+              12,
+              42
+            ],
+            "saturation_gt": 0.14,
+            "value_gt": 0.24
+          },
+          "ridge_pixels_gt_5": 16546,
+          "source_L_range": [
+            34.710693359375,
+            93.255615234375
+          ],
+          "tone_power": 0.9,
+          "ridge_sigmas": [
+            1.4,
+            3.0,
+            7.0
+          ],
+          "ridge_scale_weights": [
+            1.0,
+            0.95,
+            0.7
+          ],
+          "ridge_soft_gate": [
+            1.2,
+            4.0
+          ],
+          "ridge_gain": 0.9,
+          "max_line_drop": 25.0,
+          "decoration_radius": 3,
+          "fill_smoothing_sigma": 1.4,
+          "fill_feather_sigma": 1.1,
+          "vertical_ink_guard": {
+            "source_L_lt": 55,
+            "negative_residual_gt": 7,
+            "gradient_energy_x_to_y_gt": 1.5,
+            "density_window_xy": [
+              5,
+              31
+            ],
+            "density_gt": 0.12
+          },
+          "alpha_unchanged": true,
+          "transparent_rgb_unchanged": true,
+          "outside_eligible_rgb_unchanged": true
+        },
+        "skirt_edit_pixels": 63249,
+        "changed_rgb_pixels": 122949,
+        "alpha_input_unchanged": true,
+        "skirt_stage_protected_rgb_identical": true,
+        "global_protected_original_rgb_identical": true,
+        "transparent_rgb_unchanged": true,
+        "no_geometry_or_timing_operation": true,
+        "mask_diagnostics": {
+          "algorithm_version": 1,
+          "frame": 105,
+          "roi_xyxy": [
+            425,
+            299,
+            1368,
+            1193
+          ],
+          "source_annotation_coordinates": true,
+          "independent_region_keyframes": true,
+          "no_recursive_tracking": true,
+          "no_keyframe_reset": true,
+          "roles": {
+            "source_whole_visible_skirt_000105": {
+              "material": "skirt",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 64058,
+              "direct_registration": false
+            },
+            "source_actual_cool_inner_skirt_000105": {
+              "material": "skirt_inner",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 13196,
+              "direct_registration": false
+            },
+            "source_face_eyes_neck_000105": {
+              "material": "protected_face",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 7737,
+              "direct_registration": false
+            },
+            "source_white_bow_000105": {
+              "material": "protected_white_bow",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 7877,
+              "direct_registration": false
+            },
+            "source_bare_fingers_000105": {
+              "material": "protected_skin",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 752,
+              "direct_registration": false
+            },
+            "source_bare_knees_000105": {
+              "material": "protected_skin",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 5504,
+              "direct_registration": false
+            },
+            "source_gold_ornaments_000105": {
+              "material": "protected_gold",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 1925,
+              "direct_registration": false
+            },
+            "source_jacket_000105": {
+              "material": "jacket",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 24529,
+              "direct_registration": false
+            },
+            "source_cuffs_000105": {
+              "material": "cuffs",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 2786,
+              "direct_registration": false
+            },
+            "source_gloves_000105": {
+              "material": "gloves",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4788,
+              "direct_registration": false
+            },
+            "source_brown_boot_000105": {
+              "material": "brown_boot",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 9192,
+              "direct_registration": false
+            },
+            "source_navy_boot_000105": {
+              "material": "navy_boot",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 9168,
+              "direct_registration": false
+            },
+            "source_hair_crown_000105": {
+              "material": "hair_crown",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 9321,
+              "direct_registration": false
+            },
+            "source_hair_mid_000105": {
+              "material": "hair_mid",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 5905,
+              "direct_registration": false
+            },
+            "source_hair_tips_000105": {
+              "material": "hair_tips",
+              "anchors": [
+                105,
+                105
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4939,
+              "direct_registration": false
+            }
+          },
+          "skirt_pixels_gt_05": 61949,
+          "protected_nonskirt_pixels": 85051,
+          "coat_skirt_overlap": 0,
+          "protected_skirt_overlap": 0,
+          "annotation_status": "native_source_semantic_candidate_pending_actual_all_frame_source_and_RGB_review",
+          "explicit_material_priority": {
+            "cuffs_over_hair": true,
+            "cuffs_over_gloves": true,
+            "cuffs_over_jacket": true
+          },
+          "feather_policy": "Editable material side only; hard explicit non-skirt regions win."
+        },
+        "skirt_nonskirt_overlap_pixels": 0,
+        "global_protected_changed_pixels": 0
+      }
+    },
+    {
+      "frame": 121,
+      "time_sec": 5.0,
+      "source_rgba_sha256": "7c1e980d270ebc3bfef94c5bf2a599a709edf2e4369104643834796e58590f15",
+      "output_rgba_sha256": "f3fe44e6753a1583f35ac85da3ec874979a571e1d32833495fb2b0baf7207a5d",
+      "alpha_sha256": "e3e1be37cd07ac34cbfb214d26cb2b9b79c680c8bbfeb8d541611f7db20d7179",
+      "alpha_pixel_identical": true,
+      "transparent_rgb_identical": true,
+      "changed_rgb_pixels": 117108,
+      "masks_sha256": {
+        "裙子蒙版": "bff2d222a6e7fe1aa2cd6549de46f393618a19ffd0261630ccaaef35440cb7b8",
+        "上衣保护蒙版": "81ce72447cfe64cc43d84edec8cd639f4c90bfb46b224db0c3cf158dc7618b20",
+        "非裙保护蒙版": "9f2a95eb4cf108aec402c16a58649e9fc5e2af7a7105d062123176e8cb7f65bc",
+        "原色保护蒙版": "968aef4d958befc51ba6c1b3ffce2a7d6e9cff45b85f02d8923c7b931f5eb060",
+        "应用蒙版": "621321a572612bd8a9fbc34f7da2c658f6dc0b23a3e448fc755b5a0c041ae7cb"
+      },
+      "diagnostics": {
+        "palette": {
+          "method": "explicit_material_reference_Lab_chroma_original_L",
+          "changed_rgb_pixels": 57865,
+          "lightness_abs_mean": 0.09778264376098408,
+          "lightness_abs_max": 0.33371349758009927,
+          "gamut_attenuated_pixels": 245,
+          "gamut_unresolved_preserved_pixels": 139,
+          "protected_colour_pixels": 79525,
+          "transparent_rgb_unchanged": true,
+          "outside_explicit_masks_rgb_unchanged": true,
+          "protected_rgb_unchanged": true,
+          "alpha_input_unchanged": true,
+          "strengths": {
+            "hair_crown": 0.82,
+            "hair_mid": 0.82,
+            "hair_tips": 0.78,
+            "jacket": 0.94,
+            "cuffs": 0.78,
+            "gloves": 0.94,
+            "brown_boot": 1.0,
+            "navy_boot": 1.0
+          },
+          "material_correction": {
+            "hair_crown": {
+              "effective_pixels_gt_01": 8867,
+              "source_to_reference_ab_mean": 19.615345001220703
+            },
+            "hair_mid": {
+              "effective_pixels_gt_01": 6911,
+              "source_to_reference_ab_mean": 21.68813133239746
+            },
+            "hair_tips": {
+              "effective_pixels_gt_01": 3116,
+              "source_to_reference_ab_mean": 8.13094425201416
+            },
+            "jacket": {
+              "effective_pixels_gt_01": 20478,
+              "source_to_reference_ab_mean": 15.332928657531738
+            },
+            "cuffs": {
+              "effective_pixels_gt_01": 1158,
+              "source_to_reference_ab_mean": 7.635171413421631
+            },
+            "gloves": {
+              "effective_pixels_gt_01": 1509,
+              "source_to_reference_ab_mean": 8.269411087036133
+            },
+            "brown_boot": {
+              "effective_pixels_gt_01": 8163,
+              "source_to_reference_ab_mean": 10.861948013305664
+            },
+            "navy_boot": {
+              "effective_pixels_gt_01": 8642,
+              "source_to_reference_ab_mean": 8.233582496643066
+            }
+          },
+          "explicit_overlap_pixels_normalised": 2140
+        },
+        "skirt": {
+          "method": "fixed_clip_tone_multiscale_cold_fold_residual_with_vertical_ink_guard",
+          "gold_core_pixels": 414,
+          "observed_gold_core_pixels": 414,
+          "decoration_support_pixels": 0,
+          "decoration_support_threshold": 0.35,
+          "erase_pixels": 1552,
+          "protected_vertical_ink_pixels": 4516,
+          "warm_boundary_remnant_recoloured_pixels": 0,
+          "remaining_warm_gold_pixels": 0,
+          "warm_gold_rule": {
+            "hue_inclusive": [
+              12,
+              42
+            ],
+            "saturation_gt": 0.14,
+            "value_gt": 0.24
+          },
+          "ridge_pixels_gt_5": 16711,
+          "source_L_range": [
+            34.710693359375,
+            93.255615234375
+          ],
+          "tone_power": 0.9,
+          "ridge_sigmas": [
+            1.4,
+            3.0,
+            7.0
+          ],
+          "ridge_scale_weights": [
+            1.0,
+            0.95,
+            0.7
+          ],
+          "ridge_soft_gate": [
+            1.2,
+            4.0
+          ],
+          "ridge_gain": 0.9,
+          "max_line_drop": 25.0,
+          "decoration_radius": 3,
+          "fill_smoothing_sigma": 1.4,
+          "fill_feather_sigma": 1.1,
+          "vertical_ink_guard": {
+            "source_L_lt": 55,
+            "negative_residual_gt": 7,
+            "gradient_energy_x_to_y_gt": 1.5,
+            "density_window_xy": [
+              5,
+              31
+            ],
+            "density_gt": 0.12
+          },
+          "alpha_unchanged": true,
+          "transparent_rgb_unchanged": true,
+          "outside_eligible_rgb_unchanged": true
+        },
+        "skirt_edit_pixels": 59243,
+        "changed_rgb_pixels": 117108,
+        "alpha_input_unchanged": true,
+        "skirt_stage_protected_rgb_identical": true,
+        "global_protected_original_rgb_identical": true,
+        "transparent_rgb_unchanged": true,
+        "no_geometry_or_timing_operation": true,
+        "mask_diagnostics": {
+          "algorithm_version": 1,
+          "frame": 121,
+          "roi_xyxy": [
+            425,
+            299,
+            1368,
+            1193
+          ],
+          "source_annotation_coordinates": true,
+          "independent_region_keyframes": true,
+          "no_recursive_tracking": true,
+          "no_keyframe_reset": true,
+          "roles": {
+            "source_whole_visible_skirt_000121": {
+              "material": "skirt",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 59676,
+              "direct_registration": false
+            },
+            "source_actual_cool_inner_skirt_000121": {
+              "material": "skirt_inner",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 8325,
+              "direct_registration": false
+            },
+            "source_face_eyes_neck_000121": {
+              "material": "protected_face",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 4100,
+              "direct_registration": false
+            },
+            "source_white_bow_000121": {
+              "material": "protected_white_bow",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 8428,
+              "direct_registration": false
+            },
+            "source_bare_fingers_000121": {
+              "material": "protected_skin",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 635,
+              "direct_registration": false
+            },
+            "source_bare_knees_000121": {
+              "material": "protected_skin",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 5866,
+              "direct_registration": false
+            },
+            "source_gold_ornaments_000121": {
+              "material": "protected_gold",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 1362,
+              "direct_registration": false
+            },
+            "source_jacket_000121": {
+              "material": "jacket",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 22667,
+              "direct_registration": false
+            },
+            "source_cuffs_000121": {
+              "material": "cuffs",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 2312,
+              "direct_registration": false
+            },
+            "source_gloves_000121": {
+              "material": "gloves",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 2112,
+              "direct_registration": false
+            },
+            "source_brown_boot_000121": {
+              "material": "brown_boot",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 9381,
+              "direct_registration": false
+            },
+            "source_navy_boot_000121": {
+              "material": "navy_boot",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 9451,
+              "direct_registration": false
+            },
+            "source_hair_crown_000121": {
+              "material": "hair_crown",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 9641,
+              "direct_registration": false
+            },
+            "source_hair_mid_000121": {
+              "material": "hair_mid",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 8721,
+              "direct_registration": false
+            },
+            "source_hair_tips_000121": {
+              "material": "hair_tips",
+              "anchors": [
+                121,
+                121
+              ],
+              "palette_eligible": true,
+              "support_pixels": 5823,
+              "direct_registration": false
+            }
+          },
+          "skirt_pixels_gt_05": 58091,
+          "protected_nonskirt_pixels": 83163,
+          "coat_skirt_overlap": 0,
+          "protected_skirt_overlap": 0,
+          "annotation_status": "native_source_semantic_candidate_pending_actual_all_frame_source_and_RGB_review",
+          "explicit_material_priority": {
+            "cuffs_over_hair": true,
+            "cuffs_over_gloves": true,
+            "cuffs_over_jacket": true
+          },
+          "feather_policy": "Editable material side only; hard explicit non-skirt regions win."
+        },
+        "skirt_nonskirt_overlap_pixels": 0,
+        "global_protected_changed_pixels": 0
+      }
+    }
+  ],
+  "review_status": "full_frame_visual_review_required",
+  "manual_review_path": "审阅/人工复核/LZ040.json"
+}

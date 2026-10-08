@@ -1,0 +1,68 @@
+{
+  "clip_id": "LZ021",
+  "reviewer": "group03_hat",
+  "status": "ambiguous_source_material_retain_original_recommended",
+  "frames": [
+    63,
+    64,
+    83,
+    84
+  ],
+  "actual_evidence": [
+    {
+      "frame": 63,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\g03_hat_021\\anchor_063.png",
+      "sha256": "3c60df1f9c6944022a6169dae79a7429268fad1bfc72ae4c69b0952feb111560",
+      "source_sha256": "2829f6910381f8ab295f06742e17c7e7399b178a4cb919662126d21d01804773",
+      "source_crop": [
+        502,
+        30,
+        847,
+        292
+      ],
+      "hair_mask_sha256": "ece12526376570113af928c48de3fd2d46e67e8dd9e11580b89621faccf7bab2"
+    },
+    {
+      "frame": 64,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\g03_hat_021\\anchor_064.png",
+      "sha256": "0db32bbcd8d8d98b96c32b216c897c52f95fc1a2b21d88e3c665565ae96906ac",
+      "source_sha256": "e300c93428d6d4802faa9acd2df93ecdb6b8c3b14f05825ad6ab4df4e81eeaba",
+      "source_crop": [
+        502,
+        30,
+        847,
+        292
+      ],
+      "hair_mask_sha256": "a2cefd93fbc4fddfee0da0e7d69008c0f46d0c39261f27aa24390077c27321b9"
+    },
+    {
+      "frame": 83,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\g03_hat_021\\anchor_083.png",
+      "sha256": "05542da8673ddb71ffe9bc5f8a014bf02230686380037ef1c59a5b9a4941b9c6",
+      "source_sha256": "7829b6b64af28d6f741af6a6ffe189a355f954aef87c88f6c2eb02351c7f90c3",
+      "source_crop": [
+        485,
+        31,
+        845,
+        292
+      ],
+      "hair_mask_sha256": "429cf51d15f44c051cb382c35210551fa20fe4c146968b521d2bf0a623082067"
+    },
+    {
+      "frame": 84,
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\g03_hat_021\\anchor_084.png",
+      "sha256": "ade90b4220558668af569636fdcb4c5d8cbc066bef8704961d0d05df6b57e9c8",
+      "source_sha256": "402c267db7ff0de17c30d2d1f8065f7db72cc6ae18c9bc6b9ae622c73401ab5f",
+      "source_crop": [
+        485,
+        31,
+        845,
+        292
+      ],
+      "hair_mask_sha256": "e0687869ad566f7d4a180eeaf9e71e2bd395bc44e872eaf8542d884743e7544f"
+    }
+  ],
+  "supersedes": "The earlier full_native_v2 Sourcehead review called these axillary regions original grey matte. Enlarged native-pixel inspection reveals dark blue-purple internal shading; that categorical background label is withdrawn. The source is insufficient to confidently distinguish back hair from distant sleeve/shadow.",
+  "recommendation": "Retain RGB independently in Source63/64 [682,219,701,255] and83/84 [669,217,688,252] until motion-connected material provenance confirms a smaller region. These rectangles are search bounds, not direct masks. Do not modify sourcealpha or geometry.",
+  "scope_note": "This reassessment does not apply to121 flat axillary grey which remains protected, nor to clearly visible lower hair curled tips at31 and121."
+}

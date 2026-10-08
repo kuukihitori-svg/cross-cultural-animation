@@ -1,0 +1,26 @@
+{
+  "clip_id": "LZ024",
+  "status": "actual_partial_RGB_review_corrections_required",
+  "reviewer": "group03_skirt",
+  "actual_pages": {
+    "upper": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "head": [
+      1,
+      2
+    ]
+  },
+  "findings": [
+    "已实际查看上部97帧、头部1-24。发现部分审阅裁剪不正常，检查材质缓存证实 face 候选有远离脸部的零散跟踪像素，需清除。",
+    "即便整身不明显也修掉离体小候选，不将当前RGB标为最终验收。"
+  ]
+}

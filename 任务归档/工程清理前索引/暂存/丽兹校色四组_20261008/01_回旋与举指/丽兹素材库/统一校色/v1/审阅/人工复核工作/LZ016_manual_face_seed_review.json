@@ -1,0 +1,253 @@
+{
+  "clip_id": "LZ016",
+  "status": "single_source_seed_checked_pending_tracks",
+  "fully_reviewed": false,
+  "source_frames_checked": [
+    1
+  ],
+  "source_trace": {
+    "status": "manual_true_source_face_candidate_pending_reinspection",
+    "frame": 1,
+    "source_sha256": "e868cde3d6b3100a436933fdf7c95a41511ca427877966d991bae16737622f40",
+    "polygons": [
+      [
+        [
+          251,
+          132
+        ],
+        [
+          258,
+          130
+        ],
+        [
+          261,
+          133
+        ],
+        [
+          263,
+          141
+        ],
+        [
+          264,
+          151
+        ],
+        [
+          272,
+          160
+        ],
+        [
+          274,
+          160
+        ],
+        [
+          274,
+          153
+        ],
+        [
+          283,
+          157
+        ],
+        [
+          295,
+          155
+        ],
+        [
+          299,
+          160
+        ],
+        [
+          298,
+          169
+        ],
+        [
+          294,
+          177
+        ],
+        [
+          288,
+          184
+        ],
+        [
+          282,
+          188
+        ],
+        [
+          280,
+          194
+        ],
+        [
+          280,
+          198
+        ],
+        [
+          276,
+          200
+        ],
+        [
+          274,
+          202
+        ],
+        [
+          273,
+          203
+        ],
+        [
+          272,
+          203
+        ],
+        [
+          269,
+          200
+        ],
+        [
+          265,
+          199
+        ],
+        [
+          260,
+          198
+        ],
+        [
+          259,
+          193
+        ],
+        [
+          253,
+          189
+        ],
+        [
+          247,
+          185
+        ],
+        [
+          243,
+          180
+        ],
+        [
+          240,
+          173
+        ],
+        [
+          237,
+          166
+        ],
+        [
+          237,
+          158
+        ],
+        [
+          241,
+          153
+        ],
+        [
+          246,
+          153
+        ],
+        [
+          246,
+          142
+        ],
+        [
+          249,
+          135
+        ]
+      ],
+      [
+        [
+          304,
+          155
+        ],
+        [
+          309,
+          155
+        ],
+        [
+          310,
+          160
+        ],
+        [
+          309,
+          165
+        ],
+        [
+          306,
+          168
+        ],
+        [
+          303,
+          168
+        ],
+        [
+          303,
+          162
+        ]
+      ],
+      [
+        [
+          260,
+          192
+        ],
+        [
+          283,
+          192
+        ],
+        [
+          285,
+          195
+        ],
+        [
+          283,
+          197
+        ],
+        [
+          281,
+          199
+        ],
+        [
+          275,
+          201
+        ],
+        [
+          273,
+          203
+        ],
+        [
+          272,
+          203
+        ],
+        [
+          268,
+          201
+        ],
+        [
+          262,
+          199
+        ],
+        [
+          260,
+          197
+        ]
+      ]
+    ],
+    "mask_sha256": "8d26b86004293d9329e413dfd96ae49c6f33283354f9aa1f025b7e00ebc840d4",
+    "notes": "Manual physical source hairline/cheek/neck/ear includes dark eyes, avoiding source warm-colour notches. No grading config changed.",
+    "corrections": [
+      "Neck taper follows actual source skin/white collar seam; white central collar excluded.",
+      "Separate true neck polygon retains all visible dark warm neck shadows adjacent to white collar."
+    ]
+  },
+  "prompt_manifest_sha256": "b3b1faf0858ceb6b24d39b995bd63cd193be5264e868a424cf0ded9393ca6edb",
+  "viewed_pages": [
+    {
+      "path": ".cache/sam_source_seeds/LZ016/manual_first_face/face_inspection.png",
+      "sha256": "8c8d0986e58192b44a0e94d1e1315c25a15121b77971122ad14bf29a1cc9383f"
+    }
+  ],
+  "issues": [
+    "Previous source warm-colour face proposals excluded dark eyelids/iris and portions of shaded neck."
+  ],
+  "corrections": [
+    "Manually traced actual visible forehead/cheek/neck/ear polygon; retained dark eyes and shaded neck; white collar seam observed in source RGB."
+  ],
+  "pending": "No GPU tracking run; not final grading or all frames acceptance."
+}

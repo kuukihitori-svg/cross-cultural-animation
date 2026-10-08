@@ -1,0 +1,84 @@
+{
+  "clip_id": "LZ021",
+  "status": "passed_independent_local_patch_review",
+  "reviewed_frames": [
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120
+  ],
+  "reviewed_at": "2026-10-08T06:07:11.942037+00:00",
+  "patch_manifest_path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_manifest.json",
+  "patch_manifest_sha256": "5ed66b4b38d4a8ca1c09b4cae696207583494588630dd08d06b634a1183cc8ac",
+  "actually_viewed_images": [
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000109.png",
+      "sha256": "5d8f38f16474ff4fc3cdde8f5d37b3445a17aa1b65fe73571e9741e8b30c74fe"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000110.png",
+      "sha256": "d74ad5836b1074b785daef4f9fc0d72dbf989623e26bf2889a0fbd0dc11a217d"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000111.png",
+      "sha256": "7270d7cb15c4c718d4666c851c31a0d85330a2e4c9f3760c7b30b4951b9dad2c"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000112.png",
+      "sha256": "70efe303703a2f6d2372db217a3d6e6122534b3445ae5f8ea1194da385dce11e"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000113.png",
+      "sha256": "088d26dc2e48d1911d259c32343837cfd91b440f1b46f052409d21e9ebbaa538"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000114.png",
+      "sha256": "275e05ee78dec071cfefa0281f97ec5834713d21c59601f2111af465905df4c4"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000115.png",
+      "sha256": "4389a2f56afe71607c4d7c680b97670eac25b9ef905eb63890853fbd2379cfc0"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000116.png",
+      "sha256": "8fac0b799cb3aaa9165413c182a36bbf59ae1c88f3d39ec9650a39fd9a281b8f"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000117.png",
+      "sha256": "038ec1392ed01c7098c4b3b7ef7d0b2ce3c0242c81970b19a32043c944a65d83"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000118.png",
+      "sha256": "5344e3848a8de521a3e118a04df362739528af2978999b185a915a136da2e66f"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000119.png",
+      "sha256": "a379e7bb6e5933f9c1c6dfca8ec4d079cdcb21f471dba773f9c3e383319a8d7b"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\cloth_review_000120.png",
+      "sha256": "9869d3deab44d03d01d8dc89db33230a4956f5035c01b600d73befdec1ffabcd"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\g03_hat_021\\late_repairs_v1\\supplement_review_000113.png",
+      "sha256": "0e88731c28d544e3f00f032ce1876dd75505242f55f1547f3f802912ebf4decf"
+    }
+  ],
+  "method": "Root independently actually viewed all12 Source/corrected hair/target material triptychs at4x native pixels plus frame113 trim supplement at8x. Local material patch review only, not approval of entire final clip.",
+  "observations": [
+    "Confirmed white bow cloth, cuff side and dark jacket-edge corrections remain on the relevant physical fabric. Front hair on opposite chest is retained. Gloves and skin are not repainted by these patches.",
+    "Light gray collar and folded-edge areas conservatively retain original RGB rather than being claimed as fully reclassified fabric. This source limitation belongs in final notes.",
+    "Frame113 supplementary12px removal lies on pale garment trim, not a real hair strand; originalRGB retention is appropriate.",
+    "Lower armpit pink in these intermediate triptychs is outside this patch scope and must use the separately reviewed30-frame original protection in final merge."
+  ],
+  "unresolved_issues_in_local_patch": [],
+  "remaining_acceptance": "Verify combined Source boundary pages and all121 final RGB frames with all patches merged."
+}

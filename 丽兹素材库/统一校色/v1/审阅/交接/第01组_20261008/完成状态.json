@@ -1,0 +1,98 @@
+{
+  "status": "group01_completed_strict_verified",
+  "generated_at": "2026-10-08T07:14:18.835183+00:00",
+  "scope": [
+    "LZ016",
+    "LZ025",
+    "LZ026",
+    "LZ027",
+    "LZ039"
+  ],
+  "clip_count": 5,
+  "frame_count": 605,
+  "clips": [
+    {
+      "id": "LZ016",
+      "short_name": "展臂回旋",
+      "frame_count": 121,
+      "status": "accepted_strict_passed",
+      "handoff": "LZ016_完成交接.json",
+      "handoff_sha256": "a811250347190bf2d9383bb28bda11c8272a2da293ab0ac24f29dfd086ef5d4b",
+      "metadata_sha256": "738a1e604adde4e80fefcac7e0d5b8bd564f597acdc04170214be288448c6e95",
+      "manual_review_sha256": "9511d2717bde9709de3e7a5065d740735297f75084a896eb2e4ce647af39ca69",
+      "source_limitations": [
+        "旋转期间原始裙褶、发丝几何漂移和压缩色边保留；无重新绘制或变形。"
+      ],
+      "unresolved_issues": []
+    },
+    {
+      "id": "LZ025",
+      "short_name": "举指转抱臂",
+      "frame_count": 121,
+      "status": "accepted_strict_passed",
+      "handoff": "LZ025_完成交接.json",
+      "handoff_sha256": "13950307631b790ec1ad8c663c8cbefc2ad3319f6fca139f9030125f7378acd6",
+      "metadata_sha256": "a0de4028276486f7106b6e2a2ae604e4f6467a357ac50d1d43b473c27853d314",
+      "manual_review_sha256": "b9282f52161728fc3c55bb1ccb7af5df5f7b2bc1bab095b0b90424dca0a79cf6",
+      "source_limitations": [
+        "原片第11/61/111帧周期色光、线稿和衣料几何变化保留；未重绘。",
+        "原alpha缺口、柔边与画面边缘浅色标记保留；透明PNG是精确alpha交付。"
+      ],
+      "unresolved_issues": []
+    },
+    {
+      "id": "LZ026",
+      "short_name": "背手左移",
+      "frame_count": 97,
+      "status": "accepted_strict_passed",
+      "handoff": "LZ026_完成交接.json",
+      "handoff_sha256": "c6b33ab14de71ad46f6e0196f00f49c3fdc6519643c2ab4b9ba0020aec5b6947",
+      "metadata_sha256": "0a7b009fcf5c8631166df9b330584e065f52cf55588419c7fa86e970d0affa18",
+      "manual_review_sha256": "6cf890b350bcfd4212e3958557f9678f2fc4e91d1644b100c6936f81d8978cb6",
+      "source_limitations": [
+        "Original enclosed alpha holes at F54/F82/F97 were verified to be entirely original alpha<=8 and retained.",
+        "Original compression edge fringe, linework, garment geometry and pose differences are retained; no repainting or missing-pixel reconstruction."
+      ],
+      "unresolved_issues": []
+    },
+    {
+      "id": "LZ027",
+      "short_name": "多色网帽展示",
+      "frame_count": 145,
+      "status": "accepted_strict_passed",
+      "handoff": "LZ027_完成交接.json",
+      "handoff_sha256": "8bbad69e8a74e7e9aa6dd14e9f5d77238a5196177429803fc81b91bda3956a64",
+      "metadata_sha256": "bf20cd61db24b1bd77a67fb9bffa956c6badcb5e5346a91de9931368ef6cc992",
+      "manual_review_sha256": "fa822e7b958c58b543f15267fa658250acbba1bf8d9cb6462939a7e340ecce80",
+      "source_limitations": [
+        "原片及原透明序列中后裙的小 alpha 缺口、运动模糊、压缩色边和既有发丝/衣料几何变化保留；不补画或改变 alpha。",
+        "视频为有损便捷预览，精确透明与像素交付以 PNG 序列为准。",
+        "四视图用于局部材质色彩参考；白裙保持淡紫阴影与原褶皱线，不把所有阴影刷成纯白。"
+      ],
+      "unresolved_issues": []
+    },
+    {
+      "id": "LZ039",
+      "short_name": "抬手迎风",
+      "frame_count": 121,
+      "status": "accepted_strict_passed",
+      "handoff": "LZ039_完成交接.json",
+      "handoff_sha256": "5754651744c03f56b0e9d2dec615bdb6a36dc43b443bd2d552b972f31f24f9ec",
+      "metadata_sha256": "2e9e0154283c14cce0b8922ed56299cf65f8ce21f8dd37b303c988d229d2bc3a",
+      "manual_review_sha256": "e0681212c2eda3638f9421dd99441a93a51e640022d104b3aa538b9bd367aa7f",
+      "source_limitations": [
+        "原片11/61/111帧压缩与色光变化保留。",
+        "原片线稿与衣料几何的生成变化保留；只校局部RGB，不重绘。"
+      ],
+      "unresolved_issues": []
+    }
+  ],
+  "review_scope": "All frames actually reviewed, source material boundaries checked, both encoded videos decoded and independently audited.",
+  "constraints": [
+    "Only local RGB corrected; source alpha, canvas, fixed transform, action and timing unchanged.",
+    "Other groups not included in this completion claim.",
+    "No GitHub upload or recurring task."
+  ],
+  "destination": "D:\\丽兹校色任务\\01_回旋与举指",
+  "destination_verification_record": "See destination 当前状态.json and 本轮回交记录.json for the separately verified copy."
+}

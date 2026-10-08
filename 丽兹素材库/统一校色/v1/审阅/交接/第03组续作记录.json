@@ -1,0 +1,83 @@
+{
+  "group": "03",
+  "status": "completed_and_delivered",
+  "scope": {
+    "LZ021": 121,
+    "LZ024": 97,
+    "LZ029": 121,
+    "LZ037": 121,
+    "LZ044": 121
+  },
+  "frames": 581,
+  "accepted_this_group": [
+    {
+      "id": "LZ021",
+      "frame_count": 121,
+      "metadata_sha256": "4b279d74a7e72a244db6bcc82aa0291dedcf412c4949114c93fa548bbe244ac1",
+      "manual_review_sha256": "35848c9aec399a703798723215ab941e97f750698a0c236268918c3f27e18b87",
+      "strict_audit_path": "审阅/人工复核工作/LZ021_strict_pixel_audit.json",
+      "strict_audit_sha256": "ad31a57b8c6527008195708ef4848a43d397da80a883b9ffca2b97e93ac2fc28"
+    },
+    {
+      "id": "LZ024",
+      "frame_count": 97,
+      "metadata_sha256": "c8e7aeae49d0ba8bafba97001de60199400a1d491c9234721235a31ffcbd5d50",
+      "manual_review_sha256": "43f19a752f42c6c503a61231c7ff8b4f2d2a2ce0c38e170a29c6d155fc6e793b",
+      "strict_audit_path": "审阅/人工复核工作/LZ024_strict_pixel_audit.json",
+      "strict_audit_sha256": "d0de36410306049a7009ab9941f830e3ab0abb3978632b5f49cbd4e1a80bd84f"
+    },
+    {
+      "id": "LZ029",
+      "frame_count": 121,
+      "metadata_sha256": "6780f8fd0223426e23835fdd8e2ec3f644f16d96bb447f6d4b2458e829da70b8",
+      "manual_review_sha256": "72887453bc3ffd08538fce01c28a228a31ad62702e061882a719b1c077236ee6",
+      "strict_audit_path": "审阅/人工复核工作/LZ029_strict_pixel_audit.json",
+      "strict_audit_sha256": "306a6c3e69e44422e8c39f209ac5f08bd589cd199a168150b27cbe5ba8a37dda"
+    },
+    {
+      "id": "LZ037",
+      "frame_count": 121,
+      "metadata_sha256": "8e49c5ea9b479b7f03673fad4d9523ade3cb1378c74f2e41a9fac29b0d7141c9",
+      "manual_review_sha256": "9bab7e22ce8bb192824984eec27074ae2888f00bd33591af7949297846070753",
+      "strict_audit_path": "审阅/人工复核工作/LZ037_strict_pixel_audit.json",
+      "strict_audit_sha256": "de01610a7bb7abaee85043821044fc7b7bdf1f7e1e3c614691f3dea7ca534cc0"
+    },
+    {
+      "id": "LZ044",
+      "frame_count": 121,
+      "metadata_sha256": "d48662681dc43e13ec2e56eb4eecfa8b4f4c91abfad3abd937eb61b3d2411314",
+      "manual_review_sha256": "1a3c493b0b4f8226074164fd35ad2bf809c2cf90da95a3105ac97bbc5bc0c319",
+      "strict_audit_path": "审阅/人工复核工作/LZ044_strict_pixel_audit.json",
+      "strict_audit_sha256": "b410b41159fd1838625310f3188d5932b835adf9c4249eed796fe06f723472a3"
+    }
+  ],
+  "baseline_accepted_clips": 24,
+  "baseline_accepted_frames": 2808,
+  "notes": [
+    "每段需实际全帧Source与四视图成品复查、视频及严格独立核验后才验收。",
+    "保留其他组并行工作，不作阶段上传。"
+  ],
+  "updated_at": "2026-10-08T07:21:27.489535+00:00",
+  "stage_by_clip": {
+    "LZ021": "全部Source及成品四区逐帧复查、视频全帧核对和严格独立核验通过",
+    "LZ024": "全部Source及成品四区逐帧复查、视频全帧核对和严格独立核验通过",
+    "LZ029": "全部Source及成品四区逐帧复查、视频全帧核对和严格独立核验通过",
+    "LZ037": "全部Source及成品四区逐帧复查、视频全帧核对和严格独立核验通过",
+    "LZ044": "全部Source及成品四区逐帧复查、视频全帧核对和严格独立核验通过"
+  },
+  "resource_policy": "本组重内存追踪与导出按段串行；审阅页每6帧写出，避免积存整片图像",
+  "accepted_frame_count": 581,
+  "delivery_preparation": "已完成独立复制及逐文件校验；原D盘交接快照保持不变，无阶段GitHub上传。",
+  "delivery": {
+    "path": "D:\\丽兹校色任务\\03_提裙与持帽\\完成结果_20261008",
+    "clip_count": 5,
+    "frame_count": 581,
+    "copy_status": "passed",
+    "copy_verification": "D:\\丽兹校色任务\\03_提裙与持帽\\完成结果_20261008\\交付核验.json",
+    "copy_verified_file_count": 4585,
+    "copy_verified_bytes": 1957608311,
+    "file_manifest_sha256": "684ee9ef52f640aac0b4d6d5f9303468ef71e95e4611dc8adb09301b3f7ff234",
+    "static_preview_link_status": "passed",
+    "interactive_preview_status": "blocked_by_browser_file_protocol_policy"
+  }
+}

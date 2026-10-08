@@ -1,0 +1,948 @@
+[
+  {
+    "id": "LZ001",
+    "short_name": "侧身托掌讲解",
+    "summary": "正面站立后朝画面左侧转为三分之二侧身，将画面左侧的一手托起作介绍，随后放手并回到正面。",
+    "start_pose": "居中正面并足站立，两臂自然下垂略外张；紫发落在肩后，白色裙摆垂落。",
+    "end_pose": "居中正面并足站立，两手再次垂至身侧；头发与裙摆基本收稳，手腕位置和首帧略有差别。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 42,
+        "description": "正面轻微待机，头部、口型和发梢有小幅变化；适合开口前的等待。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 43,
+        "end_frame": 56,
+        "description": "朝画面左转身并抬起左侧画面中的手掌。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 57,
+        "end_frame": 91,
+        "description": "保持朝画面左的侧身托掌介绍姿态，另一手垂在身侧；适合介绍左侧图文。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 92,
+        "end_frame": 106,
+        "description": "放下手掌、转回正面。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 107,
+        "end_frame": 121,
+        "description": "收回正面中性站姿，适合短收尾落姿。",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "正面等待",
+      "介绍左侧图文",
+      "讲解收尾"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾均为正面落手站姿，适合接中性站姿片；发丝、裙褶、手腕略有差别，需短过渡后再自循环。",
+    "quality_notes": [
+      "人物全身可见，无明显画外裁切。",
+      "源片右下角有即梦 AI 水印。",
+      "托掌手指原尺寸仍略软，适合全身或中景使用。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ001/page_001.jpg",
+      "审阅/全帧/LZ001/page_002.jpg",
+      "审阅/全帧/LZ001/page_003.jpg",
+      "审阅/全帧/LZ001/page_004.jpg",
+      "审阅/全帧/LZ001/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ002",
+    "short_name": "双手展开讲解",
+    "summary": "正面站立，一手向画面左托起、另一手横置腹前，再展开为双手托掌，最后双手落回身侧。",
+    "start_pose": "居中正面并足，两手下垂，紫发与白裙自然垂落；左上方另有一个白色界面图标。",
+    "end_pose": "居中正面并足，两手放下，裙发收稳；画面左上方的白色图标仍在。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 7,
+        "description": "短中性起姿。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 8,
+        "end_frame": 20,
+        "description": "一手托向画面左，另一手横于腹前。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 21,
+        "end_frame": 62,
+        "description": "保持左侧托掌、另一手腹前承接的介绍姿态；可作条目讲解。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 63,
+        "end_frame": 77,
+        "description": "腹前手也向外打开，形成双手展开。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 78,
+        "end_frame": 98,
+        "description": "双手掌心向上摊开，适合列举、比较两项内容。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 99,
+        "end_frame": 113,
+        "description": "双手逐渐放回身侧。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 114,
+        "end_frame": 121,
+        "description": "短中性落姿。",
+        "reuse_suitable": false
+      }
+    ],
+    "reusable_tags": [
+      "条目讲解",
+      "两项比较",
+      "双掌展开"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾落手站姿接近，但手位置、发梢及画面外的图标细节略变；抠出人物后仍宜以中性站姿短过渡。",
+    "quality_notes": [
+      "人物全身可见。",
+      "人物左侧有独立白色矩形界面图标，应排除在人物蒙版之外。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ002/page_001.jpg",
+      "审阅/全帧/LZ002/page_002.jpg",
+      "审阅/全帧/LZ002/page_003.jpg",
+      "审阅/全帧/LZ002/page_004.jpg",
+      "审阅/全帧/LZ002/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ003",
+    "short_name": "正面裙摆轻晃",
+    "summary": "保持正面并足站立，两臂逐渐略张开，身体轻微起伏，白色裙摆与长发缓缓摆动。没有明确大幅跳跃。",
+    "start_pose": "居中正面，两臂向下略外张，双脚并拢；白裙自然垂落。",
+    "end_pose": "居中正面，双脚并拢，两臂仍斜向下但比首帧稍外展；裙摆与发丝仍有轻微余动。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 16,
+        "description": "两臂由自然下垂略向外打开，裙摆开始晃动。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 17,
+        "end_frame": 97,
+        "description": "正面轻微起伏与裙发摆动，手臂持续斜向下，适合作温和待机、倾听或空档承接。",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "正面待机",
+      "倾听",
+      "温和空档承接"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾朝向与站位相近，但手臂外张程度、裙摆相位有差别；选择中间摆动相位或短叠化再循环。",
+    "quality_notes": [
+      "人物全身可见，没有明显画外裁切。",
+      "裙摆有持续形变，应保留每帧裙边，不能用静态躯干框截断。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ003/page_001.jpg",
+      "审阅/全帧/LZ003/page_002.jpg",
+      "审阅/全帧/LZ003/page_003.jpg",
+      "审阅/全帧/LZ003/page_004.jpg"
+    ],
+    "reviewed_frame_count": 97,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ004",
+    "short_name": "左右侧身讲解",
+    "summary": "先向画面左侧托掌介绍，再以胸前收手过渡到朝画面右的侧身托掌，最后放手回正面。",
+    "start_pose": "居中正面并足，两手垂下，紫发白裙收稳。",
+    "end_pose": "居中正面并足，两手回到身侧，裙发接近静止。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 14,
+        "description": "正面短待机。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 15,
+        "end_frame": 30,
+        "description": "画面左侧的手抬起，头胸略转向左。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 31,
+        "end_frame": 56,
+        "description": "朝左托掌说明，适合介绍左侧内容。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 57,
+        "end_frame": 75,
+        "description": "双手靠近胸前并转向画面右。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 76,
+        "end_frame": 99,
+        "description": "右侧三分之二侧身，一掌托向画面右，另一手横于胸腹前，适合介绍右侧内容。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 100,
+        "end_frame": 115,
+        "description": "放手、回正面，完成左右介绍的收尾。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 116,
+        "end_frame": 121,
+        "description": "短中性落姿。",
+        "reuse_suitable": false
+      }
+    ],
+    "reusable_tags": [
+      "介绍左侧图文",
+      "介绍右侧图文",
+      "左右内容比较"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾均回正面落手，可接同外观中性站姿片；手腕、裙发和头部角度略有差别，宜短过渡。",
+    "quality_notes": [
+      "人物全身可见。",
+      "侧身交替时手指有柔化，使用大特写前需再复核。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ004/page_001.jpg",
+      "审阅/全帧/LZ004/page_002.jpg",
+      "审阅/全帧/LZ004/page_003.jpg",
+      "审阅/全帧/LZ004/page_004.jpg",
+      "审阅/全帧/LZ004/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ005",
+    "short_name": "向右走停",
+    "summary": "从画面左侧正面起立，转向画面右行走，移动至画面右侧后回正面并停下。",
+    "start_pose": "画面左侧正面并足，两臂下垂，紫发白裙自然垂落。",
+    "end_pose": "画面右侧正面站定，双手下垂，双脚略分；头发和裙摆仍有小幅余动。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 12,
+        "description": "靠左正面起姿。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 13,
+        "end_frame": 23,
+        "description": "转向画面右并开始迈步。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 24,
+        "end_frame": 94,
+        "description": "三分之二右侧身向右行走；可作角色移位或走向右侧内容的动作卡。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 95,
+        "end_frame": 106,
+        "description": "脚步收稳，转回正面。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 107,
+        "end_frame": 121,
+        "description": "画面右侧短站定，可承接右侧位置的下一镜。",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "向右移位",
+      "走向右侧内容",
+      "右侧站定收尾"
+    ],
+    "reusable_rating": "有限",
+    "loop_rating": "不适合",
+    "loop_reason": "首尾人物从左侧移到右侧，站位差异很大；整段回接会瞬移。可以单独选取走路步态段重新配置位移。",
+    "quality_notes": [
+      "人物全身可见，鞋部接近画面下缘，导出时需保留脚部余量。",
+      "行走中裙发持续摆动，脚步交叠时需要逐帧确认两条腿都在蒙版内。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ005/page_001.jpg",
+      "审阅/全帧/LZ005/page_002.jpg",
+      "审阅/全帧/LZ005/page_003.jpg",
+      "审阅/全帧/LZ005/page_004.jpg",
+      "审阅/全帧/LZ005/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ006",
+    "short_name": "右侧托掌讲解",
+    "summary": "基本保持正面，一手向画面右侧展开，抬低几次作介绍，最后回到双手下垂。",
+    "start_pose": "居中正面并足，双手下垂，紫发白裙自然垂落。",
+    "end_pose": "居中正面并足，手重新放回身侧，白裙发梢小幅余动。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 5,
+        "description": "短中性起姿。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 6,
+        "end_frame": 24,
+        "description": "画面右侧的一手抬起展开。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 25,
+        "end_frame": 54,
+        "description": "向画面右侧伸手介绍，掌面斜向外；适合作右侧内容展示。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 55,
+        "end_frame": 70,
+        "description": "手再次抬高至肩旁，形成强调式介绍。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 71,
+        "end_frame": 99,
+        "description": "右側伸手渐低，保持讲解手势。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 100,
+        "end_frame": 113,
+        "description": "收回手臂、回中性站姿。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 114,
+        "end_frame": 121,
+        "description": "短中性落姿。",
+        "reuse_suitable": false
+      }
+    ],
+    "reusable_tags": [
+      "介绍右侧图文",
+      "要点强调",
+      "正面讲解"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾中性站姿相近，衣摆、手腕位置略变；可经短中性过渡接同外观站姿镜头。",
+    "quality_notes": [
+      "人物全身可见。",
+      "伸出的手指轮廓略柔化，宜作为全身讲解卡。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ006/page_001.jpg",
+      "审阅/全帧/LZ006/page_002.jpg",
+      "审阅/全帧/LZ006/page_003.jpg",
+      "审阅/全帧/LZ006/page_004.jpg",
+      "审阅/全帧/LZ006/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ007",
+    "short_name": "靠左抬掌提示",
+    "summary": "人物站在画面左侧，抬起画面右側的一手至肩旁，掌面朝外，保持后放下。",
+    "start_pose": "靠左正面并足站立，两臂下垂，紫发白裙收稳，右侧有大块空白。",
+    "end_pose": "仍靠左正面并足，两手放下；头发和裙摆小幅余动，右侧保留空白。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 3,
+        "description": "短中性起姿。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 4,
+        "end_frame": 21,
+        "description": "右侧画面中的手抬至肩旁、转为掌面朝外。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 22,
+        "end_frame": 70,
+        "description": "保持抬掌提示姿态，适合作提醒或要点说明；不能据模糊指尖认定为单指举起。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 71,
+        "end_frame": 99,
+        "description": "手掌逐渐转向外、下降。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 100,
+        "end_frame": 121,
+        "description": "靠左回到中性站姿，可承接右侧图文展示。",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "提醒",
+      "要点提示",
+      "左侧主持右侧留白"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾均靠左正面落手，但裙发相位与手腕有小差别；统一位置后宜短过渡，不直接重复整个五秒手势。",
+    "quality_notes": [
+      "人物全身可见。",
+      "抬掌时白色指尖轮廓含糊，原尺寸复核后仍不适合用作精确数指。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ007/page_001.jpg",
+      "审阅/全帧/LZ007/page_002.jpg",
+      "审阅/全帧/LZ007/page_003.jpg",
+      "审阅/全帧/LZ007/page_004.jpg",
+      "审阅/全帧/LZ007/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ008",
+    "short_name": "居中抬掌提示",
+    "summary": "人物居中正面，将画面右侧的一手抬到肩旁、掌面朝外保持，随后放下回到站姿。",
+    "start_pose": "居中正面并足，双手斜向下，紫发白裙自然垂落。",
+    "end_pose": "居中正面并足，双手下垂，裙摆与发梢接近收稳。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 4,
+        "description": "短中性起姿。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 5,
+        "end_frame": 21,
+        "description": "一手抬至肩旁，掌面逐渐朝外。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 22,
+        "end_frame": 69,
+        "description": "保持肩旁抬掌，适合简短提醒、重点说明或招呼；非清晰单指手势。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 70,
+        "end_frame": 87,
+        "description": "手臂下降、放回身侧。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 88,
+        "end_frame": 121,
+        "description": "正面中性待机，适合讲解间歇或收尾承接。",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "提醒",
+      "重点说明",
+      "正面待机"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾正面落手姿态接近，但头部高度、手腕和裙褶有小变化；待机区间宜选相位再循环。",
+    "quality_notes": [
+      "人物全身可见。",
+      "抬掌指尖柔化，不能将其当作清楚的数字或单指表达。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ008/page_001.jpg",
+      "审阅/全帧/LZ008/page_002.jpg",
+      "审阅/全帧/LZ008/page_003.jpg",
+      "审阅/全帧/LZ008/page_004.jpg",
+      "审阅/全帧/LZ008/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ009",
+    "short_name": "靠左托掌讲解",
+    "summary": "人物较小、站在画面左侧，先待机，后将一手托向右侧空白，再收手回站姿。",
+    "start_pose": "靠左正面站立，双脚小幅分开，两手下垂；紫发白裙，右侧大块留白。",
+    "end_pose": "靠左正面站立，双脚仍小幅分开，双手落下，裙发近乎收稳。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 58,
+        "description": "靠左中性待机，人物有很小的体态和尺寸变化；适合作右侧内容出现前的等待。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 59,
+        "end_frame": 66,
+        "description": "将一手抬向右侧留白。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 67,
+        "end_frame": 94,
+        "description": "掌心向上朝画面右介绍，另一手下垂；可作右侧图文说明。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 95,
+        "end_frame": 106,
+        "description": "收手下降。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 107,
+        "end_frame": 121,
+        "description": "靠左中性落姿，适合短收尾。",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "左侧主持右侧留白",
+      "介绍右侧图文",
+      "等待内容出现"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾均靠左中性站姿，但人物占幅与裙发细节有小幅变化；宜统一尺度、位置，再以短过渡循环。",
+    "quality_notes": [
+      "人物全身可见。",
+      "人物在源画面中的占幅较小，放大后脸部及手指细节有限。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ009/page_001.jpg",
+      "审阅/全帧/LZ009/page_002.jpg",
+      "审阅/全帧/LZ009/page_003.jpg",
+      "审阅/全帧/LZ009/page_004.jpg",
+      "审阅/全帧/LZ009/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ010",
+    "short_name": "向左走停",
+    "summary": "从画面右侧朝左行走，移动到中间位置后收步，转为正面站定。",
+    "start_pose": "画面右侧三分之二左侧身，双腿处于迈步姿态，双手下垂；发丝向后。",
+    "end_pose": "居中正面站定，双脚小幅分开，双手下垂，裙摆与头发逐步收稳。",
+    "facing_start": "画面左侧三分之二侧身",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 70,
+        "description": "由画面右向左连续迈步，手臂自然摆动；可作角色入场或移向中央的动作卡。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 71,
+        "end_frame": 85,
+        "description": "在中间收步站稳，仍略侧向画面左。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 86,
+        "end_frame": 95,
+        "description": "转回正面。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 96,
+        "end_frame": 121,
+        "description": "居中正面站定，适合后接居中讲解片。",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "向左移位",
+      "角色入场",
+      "居中站定收尾"
+    ],
+    "reusable_rating": "有限",
+    "loop_rating": "不适合",
+    "loop_reason": "起点在画面右、终点居中，起姿还处于侧身迈步而末帧已正面站定；整片回接会改变位置与姿态。",
+    "quality_notes": [
+      "人物全身可见，开头在右缘附近，但未见身体被截断。",
+      "裙发与鞋部在行走中持续变化，脚步交叠需逐帧保留。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ010/page_001.jpg",
+      "审阅/全帧/LZ010/page_002.jpg",
+      "审阅/全帧/LZ010/page_003.jpg",
+      "审阅/全帧/LZ010/page_004.jpg",
+      "审阅/全帧/LZ010/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 121,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶；LZ010首帧在迈步，改取已站稳的末帧。"
+  },
+  {
+    "id": "LZ011",
+    "short_name": "左侧抬掌讲解",
+    "summary": "居中正面抬起画面左侧的一手，手掌在肩旁与斜托之间小幅转动，配合讲解，最后放手。",
+    "start_pose": "居中正面并足，两手向下略外张，紫发白裙自然垂落。",
+    "end_pose": "居中正面并足，双手下垂，裙发逐步收稳。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 8,
+        "description": "短中性起姿。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 9,
+        "end_frame": 24,
+        "description": "画面左侧的一手抬至肩旁。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 25,
+        "end_frame": 82,
+        "description": "抬掌讲解，手腕与头部小幅转动；可作连续说明、招呼式开场或左侧要点提示。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 83,
+        "end_frame": 103,
+        "description": "放下手掌，回到中性站姿。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 104,
+        "end_frame": 121,
+        "description": "正面短待机，可作落姿承接。",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "连续讲解",
+      "招呼式开场",
+      "左侧要点提示"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾正面落手接近，但肩部、手腕和发丝相位有变化；建议接短待机，不将整段直接重复。",
+    "quality_notes": [
+      "人物全身可见。",
+      "手掌转动时指缘有柔化，适合全身或中景说明。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ011/page_001.jpg",
+      "审阅/全帧/LZ011/page_002.jpg",
+      "审阅/全帧/LZ011/page_003.jpg",
+      "审阅/全帧/LZ011/page_004.jpg",
+      "审阅/全帧/LZ011/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ012",
+    "short_name": "交替托掌讲解",
+    "summary": "基本正面，先向画面左侧托掌，再改为右侧托掌，最后双手落下并保留较长中性收尾。",
+    "start_pose": "居中正面并足，两手下垂，紫发白裙自然垂落。",
+    "end_pose": "居中正面并足，两手下垂，裙发收稳。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 8,
+        "description": "短中性起姿。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 9,
+        "end_frame": 21,
+        "description": "抬起画面左侧的一手。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 22,
+        "end_frame": 40,
+        "description": "左侧托掌说明，另一手下垂。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 41,
+        "end_frame": 50,
+        "description": "左手势收低，另一手抬向画面右。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 51,
+        "end_frame": 80,
+        "description": "右侧托掌说明，可配右侧第二项内容。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 81,
+        "end_frame": 91,
+        "description": "收手回正面。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 92,
+        "end_frame": 121,
+        "description": "正面中性待机，适合比较说明后的留白与收尾。",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "两项比较",
+      "左右图文说明",
+      "正面收尾待机"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾均正面落手，适合接同外观中性片；裙摆、手位和头部角度略变，宜短过渡或选收尾待机相位。",
+    "quality_notes": [
+      "人物全身可见。",
+      "两侧伸手时指尖轮廓略软。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ012/page_001.jpg",
+      "审阅/全帧/LZ012/page_002.jpg",
+      "审阅/全帧/LZ012/page_003.jpg",
+      "审阅/全帧/LZ012/page_004.jpg",
+      "审阅/全帧/LZ012/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ013",
+    "short_name": "抬掌转托掌",
+    "summary": "先将画面左侧的一手抬至肩旁、掌面朝外，再转为向左托掌介绍，随后放下回到站姿。",
+    "start_pose": "居中正面并足，两手下垂，紫发白裙收稳。",
+    "end_pose": "居中正面并足，两手下垂，白裙与发丝小幅余动。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 15,
+        "description": "正面短待机。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 16,
+        "end_frame": 26,
+        "description": "画面左侧的一手抬至肩旁。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 27,
+        "end_frame": 49,
+        "description": "掌面朝外保持提示姿态，适合提醒或简短招呼。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 50,
+        "end_frame": 60,
+        "description": "手掌转为掌心向上并往画面左展开。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 61,
+        "end_frame": 99,
+        "description": "左侧托掌讲解，适合介绍左侧内容。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 100,
+        "end_frame": 115,
+        "description": "收手落回身侧。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 116,
+        "end_frame": 121,
+        "description": "短中性落姿。",
+        "reuse_suitable": false
+      }
+    ],
+    "reusable_tags": [
+      "提醒",
+      "简短招呼",
+      "介绍左侧图文"
+    ],
+    "reusable_rating": "推荐",
+    "loop_rating": "需过渡",
+    "loop_reason": "首尾均正面落手，具备接中性姿态的条件；手臂角度与衣摆相位不完全相同，需短过渡。",
+    "quality_notes": [
+      "人物全身可见。",
+      "掌面朝外阶段可见张开的指尖，仍有轻微软化，不宜用作数字手势。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ013/page_001.jpg",
+      "审阅/全帧/LZ013/page_002.jpg",
+      "审阅/全帧/LZ013/page_003.jpg",
+      "审阅/全帧/LZ013/page_004.jpg",
+      "审阅/全帧/LZ013/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "紫发白裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  },
+  {
+    "id": "LZ014",
+    "short_name": "蓝金裙托掌",
+    "summary": "蓝灰发、蓝金色裙装版本居中站立，向画面左侧托掌说明，再收手回站姿。",
+    "start_pose": "居中正面站立，双脚小幅分开，两手下垂；蓝灰长发、蓝金色裙褶、深色长靴。",
+    "end_pose": "居中正面站立，双脚小幅分开，两手回身侧；蓝金裙和蓝灰发逐步收稳。",
+    "facing_start": "正面",
+    "facing_end": "正面",
+    "action_segments": [
+      {
+        "start_frame": 1,
+        "end_frame": 9,
+        "description": "短中性起姿。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 10,
+        "end_frame": 30,
+        "description": "向画面左缓缓抬手。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 31,
+        "end_frame": 80,
+        "description": "左侧托掌讲解，手腕小幅转动；适合蓝金裙版本的连续介绍。",
+        "reuse_suitable": true
+      },
+      {
+        "start_frame": 81,
+        "end_frame": 92,
+        "description": "手臂落回身侧。",
+        "reuse_suitable": false
+      },
+      {
+        "start_frame": 93,
+        "end_frame": 121,
+        "description": "正面中性待机，可作同外观版本收尾。",
+        "reuse_suitable": true
+      }
+    ],
+    "reusable_tags": [
+      "蓝金裙外观组",
+      "介绍左侧图文",
+      "正面收尾待机"
+    ],
+    "reusable_rating": "有限",
+    "loop_rating": "需过渡",
+    "loop_reason": "自身首尾正面落手接近，可短过渡循环；配色与前十三条紫发白裙片不同，不宜直接混接为同一外观连续动作。",
+    "quality_notes": [
+      "人物全身可见。",
+      "整个源片呈蓝灰发、蓝金裙配色，与 LZ001-LZ013 的紫发白裙存在明显外观差别。",
+      "手指轮廓较软，适合全身讲解使用。",
+      "源片右下角有即梦 AI 水印。"
+    ],
+    "reviewed_pages": [
+      "审阅/全帧/LZ014/page_001.jpg",
+      "审阅/全帧/LZ014/page_002.jpg",
+      "审阅/全帧/LZ014/page_003.jpg",
+      "审阅/全帧/LZ014/page_004.jpg",
+      "审阅/全帧/LZ014/page_005.jpg"
+    ],
+    "reviewed_frame_count": 121,
+    "appearance_group": "蓝灰发蓝金裙",
+    "reference_frame": 1,
+    "reference_frame_reason": "正面直立，头顶与双鞋完整可见，双手低于头顶。"
+  }
+]

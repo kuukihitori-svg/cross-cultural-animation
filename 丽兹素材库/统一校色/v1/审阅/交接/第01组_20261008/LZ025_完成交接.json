@@ -1,0 +1,140 @@
+{
+  "clip_id": "LZ025",
+  "status": "strict_passed_pending_root_integration",
+  "frame_count": 121,
+  "actual_four_view_page_count": 44,
+  "actual_source_pages": 31,
+  "native_detail_pair_count": 132,
+  "native_detail_image_count": 42,
+  "updated_frames": [
+    69,
+    70,
+    71,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88
+  ],
+  "unchanged_output_frames_from_v9": 107,
+  "config_version": "group01_source_semantic_v10",
+  "global_progress_modified": false,
+  "github_uploaded": false,
+  "unresolved_issues": [],
+  "source_limitations": [
+    "原片第11/61/111帧周期色光、线稿和衣料几何变化保留；未重绘。",
+    "原alpha缺口、柔边与画面边缘浅色标记保留；透明PNG是精确alpha交付。"
+  ],
+  "artifacts": [
+    {
+      "path": "材质标注/LZ025.json",
+      "sha256": "0646c7b51907abc40b9d4746b61ecef414b64c781a15eeb8b6c7ec64e16555c5"
+    },
+    {
+      "path": "人物透明序列/LZ025/metadata.json",
+      "sha256": "a0de4028276486f7106b6e2a2ae604e4f6467a357ac50d1d43b473c27853d314"
+    },
+    {
+      "path": "审阅/全帧/LZ025/manifest.json",
+      "sha256": "f4f2598b234c72a4561e3fa9b932286071c34805b7b2a4e39342fed350eeab55"
+    },
+    {
+      "path": "审阅/人工复核/LZ025.json",
+      "sha256": "b9282f52161728fc3c55bb1ccb7af5df5f7b2bc1bab095b0b90424dca0a79cf6"
+    },
+    {
+      "path": "审阅/人工复核工作/LZ025_formal_actual_review.json",
+      "sha256": "2d87984c0b4497bc074740ef2fe141260d240f1af2801af5d83d69c4bdb6bc39"
+    },
+    {
+      "path": "审阅/人工复核工作/LZ025_final_native_actual.json",
+      "sha256": "e061fd7d258f82004cd702937187cc05debdb11dfee446c4c3d457ef4fa6efad"
+    },
+    {
+      "path": "审阅/人工复核工作/LZ025_all_frame_video_check.json",
+      "sha256": "f0c4e9fccbd3e6e73982a3057152f5042245e1c692ecf48b649370bf3c9fdeb2"
+    },
+    {
+      "path": "审阅/人工复核工作/LZ025_v10_local_promotion.json",
+      "sha256": "57a837618f33fdfe4eb035a6110a1c0da833622449c64ab06d4bd9fff7788363"
+    },
+    {
+      "path": "审阅/LZ025/formal_native/manifest.json",
+      "sha256": "a8c27b273109221b190d4e05232f6f18bdcf3babb606ca11b3a751d5abc6aee7"
+    },
+    {
+      "path": "审阅/LZ025/group01_source_v2_actual_review.json",
+      "sha256": "d353070056a2bbf13c13039bacbec51e911cf521ecdac153d5f71e01d613ff94"
+    },
+    {
+      "path": "审阅/LZ025/source_evidence_mirror/manifest.json",
+      "sha256": "c7cfe468abd0037488a2e3229d5a4340bb1ec390a4e7241ee20162f419edaa9a"
+    },
+    {
+      "path": "审阅/LZ025/v10_rear_hem/repair_provenance.json",
+      "sha256": "d3e5e06f95c386d7d6e71110ae4f4bff73c94c5a8ccb5ed2d17b265978167a78"
+    },
+    {
+      "path": "视频/LZ025_校色.webm",
+      "sha256": "500f045801a5bdebc1cf8a224eee796c8bf877091959cca312cf3e925da8b2ed"
+    },
+    {
+      "path": "视频/LZ025_对照.mp4",
+      "sha256": "2ac389be5aefd3fc8191397448a626abc62159e997d109afabee11d17daec851"
+    },
+    {
+      "path": "审阅/交接/第01组_20261008/LZ025_strict.json",
+      "sha256": "8aa62a4584627bad4254cf0e2b4560d130db651d8f52006939306c6e9a009fc3"
+    }
+  ],
+  "strict_result": {
+    "id": "LZ025",
+    "status": "passed",
+    "frame_count": 121,
+    "metadata_path": "人物透明序列/LZ025/metadata.json",
+    "metadata_sha256": "a0de4028276486f7106b6e2a2ae604e4f6467a357ac50d1d43b473c27853d314",
+    "source_metadata_sha256": "4d305ee735aa6c6d41a0da350424dfc41dfa67d88c46cf8ab66b4ebaba8deebd",
+    "config_sha256": "0646c7b51907abc40b9d4746b61ecef414b64c781a15eeb8b6c7ec64e16555c5",
+    "generation": "explicit_material_palette_and_white_fold_grade",
+    "alpha_identical_frames": 121,
+    "transparent_rgb_identical_frames": 121,
+    "changed_rgb_pixels": 11870709,
+    "global_protected_changed_pixels": 0,
+    "residual_saturated_gold_pixels": 0,
+    "videos": {
+      "alpha_video": {
+        "path": "视频/LZ025_校色.webm",
+        "sha256": "500f045801a5bdebc1cf8a224eee796c8bf877091959cca312cf3e925da8b2ed",
+        "decoded_frame_count": 121,
+        "max_source_pts_error_sec": 0.0003333333333337407,
+        "alpha_sample": {
+          "decoder": "ffmpeg libvpx-vp9",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0
+        }
+      },
+      "comparison_video": {
+        "path": "视频/LZ025_对照.mp4",
+        "sha256": "2ac389be5aefd3fc8191397448a626abc62159e997d109afabee11d17daec851",
+        "decoded_frame_count": 121,
+        "max_source_pts_error_sec": 0.0003333333333337407
+      }
+    },
+    "manual_review_path": "审阅/人工复核/LZ025.json",
+    "manual_review_sha256": "b9282f52161728fc3c55bb1ccb7af5df5f7b2bc1bab095b0b90424dca0a79cf6",
+    "review_manifest_path": "审阅/全帧/LZ025/manifest.json",
+    "review_manifest_sha256": "f4f2598b234c72a4561e3fa9b932286071c34805b7b2a4e39342fed350eeab55",
+    "reviewed_frame_count": 121,
+    "review_page_count": 44,
+    "evidence_type": "current_full_frame_visual_review"
+  },
+  "generated_at": "2026-10-08T02:52:48.661922+00:00",
+  "review_truth": "All121 source pairs, whole/head/upper/lower and all121 lower native actually viewed, plus11 upper native. Final v10 reuses only byte-identical actual prior images; all6 changed formal pages and4 native pages re-viewed. Both previews fully decoded against121 reference frames; no claim of real-time browser playback.",
+  "correction_history": "v6 inner22-25 holes rejected. v7 broad y425 inner rejected. v9 native showed fourteen opaque rear-hem white spots; initial exterior-only alpha probe was inadequate. V10 source-local repair changes91-220 pixels per affected frame,107 frame/mask sets unchanged and all non-skirt protected RGB unchanged. Prior evidence archived."
+}

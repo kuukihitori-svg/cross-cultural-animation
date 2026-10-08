@@ -1,0 +1,70 @@
+{
+  "clip_id": "LZ043",
+  "status": "passed_actual_private_candidate_review_final_publication_pending",
+  "reviewer": "group02_lz017",
+  "reviewed_at": "2026-10-08T04:30:43.867855+00:00",
+  "reviewed_frames": [
+    104,
+    145
+  ],
+  "candidate_config_sha256": "ad7c3ef58ecf4576f2f9b6d9900d153a7c87764138de05ef513501fa5ec4ada7",
+  "candidate_patch_sha256": "fab2b3a62846c5f6210f6e51ddca0d53a02673c7d73fe1bc8f1a30f8ec636145",
+  "pages": [
+    {
+      "path": "审阅/人工复核图/LZ043/independent_fold_candidate/real_cloth_v2_compare_104.png",
+      "sha256": "5fbb413bd64681bb7d87f28bf047a332ab56aa81fe92d13e120aedf68492f84f",
+      "actually_viewed": true
+    },
+    {
+      "path": "审阅/人工复核图/LZ043/independent_fold_candidate/real_cloth_v2_compare_145.png",
+      "sha256": "2c1af43aa3bf3cea85e7c4d293f777f03e1be5eb41bc7da3dae15f0f4971bbc8",
+      "actually_viewed": true
+    },
+    {
+      "path": "审阅/人工复核图/LZ043/independent_fold_candidate/real_cloth_v2_lower_104.png",
+      "sha256": "666878a8e662190452a778fd880db1f7d4ea452dacc1d586450a42ab556aa246",
+      "actually_viewed": true
+    },
+    {
+      "path": "审阅/人工复核图/LZ043/independent_fold_candidate/real_cloth_v2_lower_145.png",
+      "sha256": "07b1e52111762a9c8c99c1a1d5e4f0491d7111190de75676452976a129bcbf3b",
+      "actually_viewed": true
+    }
+  ],
+  "frames": [
+    {
+      "frame": 104,
+      "source_rgba_sha256": "a9cdb7aed0160d401bbe6fe79128703a73fa570f2f4d07322ee0ea2bf1566265",
+      "candidate_rgba_sha256": "009daa11be7b956358ea439112c9b61c72dc55624b4cabecb1be0076006887da",
+      "old_formal_rgba_sha256": "6c26afbf32cbc04a6c9d1a987439ebd9a74ea573aa0d10e71765a40cccd243ca",
+      "changed_rgb_pixels_against_old_formal": 485,
+      "alpha_identical": true,
+      "transparent_rgba_identical": true
+    },
+    {
+      "frame": 145,
+      "source_rgba_sha256": "1c1d3177fe61b405ad519672e7f141a1435bad80ad94d05ad556b7b1f90f5196",
+      "candidate_rgba_sha256": "8ce76b61bba7b5978d3de23efec4ee89bb66cfb467d47bb6ca16b775f46688f7",
+      "old_formal_rgba_sha256": "b103035cb9edf284eaec34b576b4ea051ba8d2ae0d62582f9412f62f1864ee31",
+      "changed_rgb_pixels_against_old_formal": 324,
+      "alpha_identical": true,
+      "transparent_rgba_identical": true
+    }
+  ],
+  "findings": [
+    "Both full lower comparisons and both native Source/formal/candidate details actually opened and inspected.",
+    "104 complete real triangular skirt fold and145 narrow rear cloth now grade continuously to pale-violet white; fragmented blue-white marks are removed.",
+    "Warm skin adjacent to the repaired folds, glove/finger boundaries, navy and brown boot tops, and source fold/outline structure remain visually intact.",
+    "No new material-boundary spill observed in the inspected two frames."
+  ],
+  "earlier_experiments_rejected": [
+    "Pixel-centre knees with margin0.4 or0 alone retained visible blue-white fragments at104/145.",
+    "Concatenating existing same-material polygon lists before SDF also retained the visible defect.",
+    "These21-frame experimental configs are not accepted; only the two-frame Source-complete v2 fold candidate is endorsed for formal re-export."
+  ],
+  "limitations": [
+    "Candidate review only; the parent must bind regenerated formal pages and videos to final metadata before final manual acceptance.",
+    "No assertion that changed knees are pixel-identical everywhere to earlier row polygons; exact changed-pixel counts are recorded above."
+  ],
+  "unresolved_issues_in_reviewed_candidate": []
+}

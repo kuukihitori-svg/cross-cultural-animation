@@ -1,0 +1,121 @@
+{
+  "clip_id": "LZ043",
+  "reviewer": "group02_lz036",
+  "status": "source_followup_precise_patch_ready_for_merge",
+  "reviewed_at": "2026-10-08T02:51:29.712360+00:00",
+  "prior_all_79_145_actual_review": {
+    "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ043_peer_waist_v3_part2_actual.json",
+    "sha256": "2da725a03da99121968ce1c9a432b6e8ddbced7eae878749dd0e4901ed1ebda4"
+  },
+  "viewed_images": [
+    {
+      "path": "丽兹素材库\\.cache\\统一校色\\043_group02\\waist_refined_binaries_v4\\088_review.png",
+      "sha256": "6e4092d72c89e8a93d127204a6d6b5cb300d41984216317ef5d124391938623f"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\统一校色\\043_group02\\waist_refined_binaries_v4\\094_review.png",
+      "sha256": "37778bca231a213f989b3378814dbecd82f2ad398b062144e742f84d5f5255c7"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\统一校色\\043_group02\\waist_refined_binaries_v4\\096_review.png",
+      "sha256": "f69317d61a85d26f113c57c152ab2af59020f2c435621ffb90c1090832e003f9"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\统一校色\\043_group02\\waist_refined_binaries_v4\\109_review.png",
+      "sha256": "d634e9622aae379db6b861cc4d1c816e497f7eac895f594677982799a541412b"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\统一校色\\043_group02\\waist_refined_binaries_v4\\145_review.png",
+      "sha256": "0704c005b8b4ae584b16a564a8beb685ee1a7498aa98717af6611acbe2eb22ec"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\统一校色\\043_group02\\094_peer_native_grid.png",
+      "sha256": "53d0f4ec4258191595fa115243ca2d133004ecbab2d9686dfbf4d1aed5262305"
+    },
+    {
+      "path": "丽兹素材库\\.cache\\统一校色\\043_group02\\094_peer_jacket_precise_review.png",
+      "sha256": "052a4cb07abf765c16c435a662d34fa4fab0b5992b4ad0fe286b95e091021406"
+    }
+  ],
+  "observations": [
+    "88 and 96 v4 removed the previously confirmed grey-background additions.",
+    "109 and 145 larger additions are within actual pale skirt material at the front opening in the individually viewed Source comparisons.",
+    "94 v4 still left a rectangular false skirt strip covering dark material beside the real narrow opening. Independently inspected Source at 16x pixel scale and exact RGB rows 328-344; supplied 76-pixel jacket correction with per-row slit bounds. The precise Source/overlay image was then actually viewed and judged appropriate."
+  ],
+  "precise_94_patch": {
+    "path": "丽兹素材库\\.cache\\统一校色\\043_group02\\094_peer_jacket_precise.json",
+    "sha256": "6c2debf74513adafdcd6e3bfd570eec62510e9fc345929fc75828a67135f6b6e",
+    "contents": {
+      "frame": 94,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ043\\frame_000094.png",
+      "source_sha256": "6f5735030b08166d85c046384b10aefa0c5873607d92a2f9daba89df5dbbe993",
+      "base_jacket_path": "丽兹素材库\\.cache\\统一校色\\043_group02\\upper_refined_binaries\\jacket\\frame_000094.png",
+      "base_jacket_sha256": "8472fc788653beae8148aaa09acd1e52b72f2fef9a55c86d8ef982cb2d6c6048",
+      "output_path": "丽兹素材库\\.cache\\统一校色\\043_group02\\094_peer_jacket_precise.png",
+      "output_sha256": "00d2b33258587f46b844cfc2b3344a367d9b491e5f05035d0709b4b7d8a887f0",
+      "method": "Independently inspected Source pixel grid. Within x550..574,y329..343 protect coat except listed per-row opening. y329 remains coat; slit begins one pixel wide x562,y330 and widens downward. Does not modify canonical or source.",
+      "opening_inclusive_x_by_y": {
+        "330": [
+          562,
+          562
+        ],
+        "331": [
+          561,
+          563
+        ],
+        "332": [
+          561,
+          563
+        ],
+        "333": [
+          561,
+          564
+        ],
+        "334": [
+          561,
+          564
+        ],
+        "335": [
+          561,
+          565
+        ],
+        "336": [
+          561,
+          565
+        ],
+        "337": [
+          561,
+          565
+        ],
+        "338": [
+          561,
+          566
+        ],
+        "339": [
+          561,
+          566
+        ],
+        "340": [
+          561,
+          566
+        ],
+        "341": [
+          561,
+          567
+        ],
+        "342": [
+          561,
+          567
+        ],
+        "343": [
+          561,
+          568
+        ]
+      },
+      "changed_pixels": 76,
+      "preview_path": "丽兹素材库\\.cache\\统一校色\\043_group02\\094_peer_jacket_precise_review.png"
+    }
+  },
+  "required_followup": "Root must merge the supplied jacket94 patch and remove that added jacket support from the skirt mask, then perform current full-frame RGB review. This record does not accept any formal RGB output.",
+  "canonical_modified_by_reviewer": false
+}

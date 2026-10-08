@@ -1,0 +1,5840 @@
+{
+  "clip_id": "LZ040",
+  "status": "source_bare_fingers_all121_actual_review_completed_final_RGB_pending",
+  "scope": "Only full Source bare-finger protection, not formal RGB, videos, whole-clip completion or acceptance.",
+  "source_metadata_sha256": "0bcdfd4a0afa1d0ba7e9ace7c43371b7b55e3e9d869f5d6592be3aff6bf727f5",
+  "parent_material_track_sha256": "e86a8645a88d065a16286fd8468d4574fce301f132c065cec56ec3cb49bb8e84",
+  "source_fingers_manifest_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\manifest.json",
+  "source_fingers_manifest_sha256": "e7db06bd711bb7b21eeb6b19862b923ac1431ef882478a0f0098dada47e65afd",
+  "source_masks_directory": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks",
+  "integration": "Replace the old automatic bare-fingers support with these full 121 masks; remove these actual bare-finger pixels from cloth and inner. Do not OR with the old warm-cloth false positives. Preserve original alpha and fixed affine.",
+  "reviewed_frames": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121
+  ],
+  "viewed_pages": [
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_001.png",
+      "sha256": "1fd75032d2fd55acc3fb1597cc3cd3640b72a7f2b3f6ecde25451a49b4f5c0f5",
+      "frames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 1,
+      "actually_reviewed_by": "boundary",
+      "actual_viewed_version": 6,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_001.png",
+      "actual_viewed_sha256": "1fd75032d2fd55acc3fb1597cc3cd3640b72a7f2b3f6ecde25451a49b4f5c0f5",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Directly viewed final v6 page",
+      "independent_actual_record": null
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_002.png",
+      "sha256": "70071c5daaecec6a04e1e850d28c4709e3079eb7d00a7d25049f770e6c207af3",
+      "frames": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 2,
+      "actually_reviewed_by": "root",
+      "actual_viewed_version": 2,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v2\\review\\page_002.png",
+      "actual_viewed_sha256": "70071c5daaecec6a04e1e850d28c4709e3079eb7d00a7d25049f770e6c207af3",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_root_actual.json",
+        "sha256": "d03e4c3300732d3463dda890e12fe82e0c67ea59847353914048fcf78dabda0f"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_003.png",
+      "sha256": "c7b5b9092702374484a30bb9c70ca99a437c0ca21acd2878b8ae895535a55d82",
+      "frames": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 3,
+      "actually_reviewed_by": "boundary",
+      "actual_viewed_version": 4,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v4\\review\\page_003.png",
+      "actual_viewed_sha256": "c7b5b9092702374484a30bb9c70ca99a437c0ca21acd2878b8ae895535a55d82",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": null
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_004.png",
+      "sha256": "c019067656f81a8771124a83197c50d3de94291f36ecc67f837cb4d96edde06b",
+      "frames": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 4,
+      "actually_reviewed_by": "catalog",
+      "actual_viewed_version": 3,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v3\\review\\page_004.png",
+      "actual_viewed_sha256": "c019067656f81a8771124a83197c50d3de94291f36ecc67f837cb4d96edde06b",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_catalog_actual.json",
+        "sha256": "70b3352b46bff8eb0ba81903a664b1ad9407bbedf6b061597f98f6297780b050"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_005.png",
+      "sha256": "b481a6141e8817f6ffed2e5feb6a5e95ece712c103f35b5bb63ccbffcec4fd4a",
+      "frames": [
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 5,
+      "actually_reviewed_by": "boundary",
+      "actual_viewed_version": 6,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_005.png",
+      "actual_viewed_sha256": "b481a6141e8817f6ffed2e5feb6a5e95ece712c103f35b5bb63ccbffcec4fd4a",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Directly viewed final v6 page",
+      "independent_actual_record": null
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_006.png",
+      "sha256": "20bf65d600cdbca11a54c0d00c29b223353b15db851c4b75fb64ef5a3c9ae498",
+      "frames": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 6,
+      "actually_reviewed_by": "boundary",
+      "actual_viewed_version": 6,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_006.png",
+      "actual_viewed_sha256": "20bf65d600cdbca11a54c0d00c29b223353b15db851c4b75fb64ef5a3c9ae498",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Directly viewed final v6 page",
+      "independent_actual_record": null
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_007.png",
+      "sha256": "51809a50d8cbe75c70305b2fff374d007ea1341902915ca93e036cce9f8cc282",
+      "frames": [
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 7,
+      "actually_reviewed_by": "catalog",
+      "actual_viewed_version": 3,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v3\\review\\page_007.png",
+      "actual_viewed_sha256": "51809a50d8cbe75c70305b2fff374d007ea1341902915ca93e036cce9f8cc282",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_catalog_actual.json",
+        "sha256": "70b3352b46bff8eb0ba81903a664b1ad9407bbedf6b061597f98f6297780b050"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_008.png",
+      "sha256": "3e9fdaad05a295bc42b461c1902b341b2145de41ef41f2906d7be0c1b5d981e5",
+      "frames": [
+        43,
+        44,
+        45,
+        46,
+        47,
+        48
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 8,
+      "actually_reviewed_by": "catalog",
+      "actual_viewed_version": 3,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v3\\review\\page_008.png",
+      "actual_viewed_sha256": "3e9fdaad05a295bc42b461c1902b341b2145de41ef41f2906d7be0c1b5d981e5",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_catalog_actual.json",
+        "sha256": "70b3352b46bff8eb0ba81903a664b1ad9407bbedf6b061597f98f6297780b050"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_009.png",
+      "sha256": "43246cbe2ac12983d4209fe5b5daa3835c2cd357212742340ddfdcf0e8543cb6",
+      "frames": [
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 9,
+      "actually_reviewed_by": "catalog",
+      "actual_viewed_version": 3,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v3\\review\\page_009.png",
+      "actual_viewed_sha256": "43246cbe2ac12983d4209fe5b5daa3835c2cd357212742340ddfdcf0e8543cb6",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_catalog_actual.json",
+        "sha256": "70b3352b46bff8eb0ba81903a664b1ad9407bbedf6b061597f98f6297780b050"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_010.png",
+      "sha256": "d4ed41c6b5ecff31cc737f08bf806d4d76d769f10efb89917d0ddaee565072f8",
+      "frames": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 10,
+      "actually_reviewed_by": "palette",
+      "actual_viewed_version": 3,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v3\\review\\page_010.png",
+      "actual_viewed_sha256": "d4ed41c6b5ecff31cc737f08bf806d4d76d769f10efb89917d0ddaee565072f8",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_palette_actual.json",
+        "sha256": "c6f70e0b5ebb4eddd8420a3fee258de90d371a94a159d3b0b37bf72c5aa96d37"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_011.png",
+      "sha256": "37d0f7defb068012e2f3b3df006a7a934c04c3445263e2715d12cd8ff08dfb37",
+      "frames": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 11,
+      "actually_reviewed_by": "palette",
+      "actual_viewed_version": 3,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v3\\review\\page_011.png",
+      "actual_viewed_sha256": "37d0f7defb068012e2f3b3df006a7a934c04c3445263e2715d12cd8ff08dfb37",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_palette_actual.json",
+        "sha256": "c6f70e0b5ebb4eddd8420a3fee258de90d371a94a159d3b0b37bf72c5aa96d37"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_012.png",
+      "sha256": "e1efee70029d3ba7e0a6bee9384461338c2d8719cce22553a2288d5bd4812594",
+      "frames": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 12,
+      "actually_reviewed_by": "palette",
+      "actual_viewed_version": 3,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v3\\review\\page_012.png",
+      "actual_viewed_sha256": "e1efee70029d3ba7e0a6bee9384461338c2d8719cce22553a2288d5bd4812594",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_palette_actual.json",
+        "sha256": "c6f70e0b5ebb4eddd8420a3fee258de90d371a94a159d3b0b37bf72c5aa96d37"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_013.png",
+      "sha256": "5d56a79cc73cae003c4dbad706edd99f18592c737b984e4bbdd026b53af88ae2",
+      "frames": [
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 13,
+      "actually_reviewed_by": "boundary",
+      "actual_viewed_version": 4,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v4\\review\\page_013.png",
+      "actual_viewed_sha256": "5d56a79cc73cae003c4dbad706edd99f18592c737b984e4bbdd026b53af88ae2",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": null
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_014.png",
+      "sha256": "da25e2bd3f46a2fb0cfeb60668cb486ec1384ecb8bd5750a8316dacda934885b",
+      "frames": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 14,
+      "actually_reviewed_by": "boundary",
+      "actual_viewed_version": 4,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v4\\review\\page_014.png",
+      "actual_viewed_sha256": "da25e2bd3f46a2fb0cfeb60668cb486ec1384ecb8bd5750a8316dacda934885b",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": null
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_015.png",
+      "sha256": "cb46fa3c9120350530d18dbf1cc9b9c97613b9d66aaf8a4aea858a1a31af7b39",
+      "frames": [
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 15,
+      "actually_reviewed_by": "palette",
+      "actual_viewed_version": 3,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v3\\review\\page_015.png",
+      "actual_viewed_sha256": "cb46fa3c9120350530d18dbf1cc9b9c97613b9d66aaf8a4aea858a1a31af7b39",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_palette_actual.json",
+        "sha256": "c6f70e0b5ebb4eddd8420a3fee258de90d371a94a159d3b0b37bf72c5aa96d37"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_016.png",
+      "sha256": "f14df94e8ec1bcfefb009bd29e10b719888683af4caac23387f60a28b311c180",
+      "frames": [
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 16,
+      "actually_reviewed_by": "root",
+      "actual_viewed_version": 2,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v2\\review\\page_016.png",
+      "actual_viewed_sha256": "f14df94e8ec1bcfefb009bd29e10b719888683af4caac23387f60a28b311c180",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_root_actual.json",
+        "sha256": "d03e4c3300732d3463dda890e12fe82e0c67ea59847353914048fcf78dabda0f"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_017.png",
+      "sha256": "ce3eb9f5cf46c6a0339f6af080977ac4365e744d4b3985c53c1361c4e3b641b9",
+      "frames": [
+        97,
+        98,
+        99,
+        100,
+        101,
+        102
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 17,
+      "actually_reviewed_by": "root",
+      "actual_viewed_version": 2,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v2\\review\\page_017.png",
+      "actual_viewed_sha256": "ce3eb9f5cf46c6a0339f6af080977ac4365e744d4b3985c53c1361c4e3b641b9",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_root_actual.json",
+        "sha256": "d03e4c3300732d3463dda890e12fe82e0c67ea59847353914048fcf78dabda0f"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_018.png",
+      "sha256": "eb813d7fa0428fa958f40fb2dcda516583b173e5a75a31a520451f97ef2456ad",
+      "frames": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 18,
+      "actually_reviewed_by": "root",
+      "actual_viewed_version": 2,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v2\\review\\page_018.png",
+      "actual_viewed_sha256": "eb813d7fa0428fa958f40fb2dcda516583b173e5a75a31a520451f97ef2456ad",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_root_actual.json",
+        "sha256": "d03e4c3300732d3463dda890e12fe82e0c67ea59847353914048fcf78dabda0f"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_019.png",
+      "sha256": "937380f9e913bcb689ca93cf07e510501c9fdd053fd0a6de8375a8859f560a59",
+      "frames": [
+        109,
+        110,
+        111,
+        112,
+        113,
+        114
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 19,
+      "actually_reviewed_by": "root",
+      "actual_viewed_version": 2,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v2\\review\\page_019.png",
+      "actual_viewed_sha256": "937380f9e913bcb689ca93cf07e510501c9fdd053fd0a6de8375a8859f560a59",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_root_actual.json",
+        "sha256": "d03e4c3300732d3463dda890e12fe82e0c67ea59847353914048fcf78dabda0f"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_020.png",
+      "sha256": "1445849e98eeb3378b041c6f54119ae143cda1340d43ff3792eddc62569109f4",
+      "frames": [
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 20,
+      "actually_reviewed_by": "root",
+      "actual_viewed_version": 2,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v2\\review\\page_020.png",
+      "actual_viewed_sha256": "1445849e98eeb3378b041c6f54119ae143cda1340d43ff3792eddc62569109f4",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_root_actual.json",
+        "sha256": "d03e4c3300732d3463dda890e12fe82e0c67ea59847353914048fcf78dabda0f"
+      }
+    },
+    {
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\review\\page_021.png",
+      "sha256": "f154a401b7141dd32f32b4eb3971336588ac57297b1b98aa18363dd9d14d1fa5",
+      "frames": [
+        121
+      ],
+      "view": "source_hands_original_and_bare_finger_green",
+      "page": 21,
+      "actually_reviewed_by": "root",
+      "actual_viewed_version": 2,
+      "actual_viewed_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v2\\review\\page_021.png",
+      "actual_viewed_sha256": "f154a401b7141dd32f32b4eb3971336588ac57297b1b98aa18363dd9d14d1fa5",
+      "final_page_equal_to_actual_viewed_page": true,
+      "evidence_reuse": "Explicitly reused byte-identical actual viewed page and the same source/mask frame hashes",
+      "independent_actual_record": {
+        "path": "丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ040_source_fingers_root_actual.json",
+        "sha256": "d03e4c3300732d3463dda890e12fe82e0c67ea59847353914048fcf78dabda0f"
+      }
+    }
+  ],
+  "frame_source_and_mask_bindings": [
+    {
+      "frame": 1,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000001.png",
+      "source_sha256": "4ed2180163b74d23b581caf25cc5734df895c57682b41229e0f4be83ad79ffed",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000001.png",
+      "sha256": "1e13b8cbad04202dee41fd72e1cfec13322cc5c96d9b822beca5ad6e959eb863",
+      "source_pixels": 411,
+      "physical_hand_crops": [
+        [
+          835,
+          292,
+          913,
+          424
+        ],
+        [
+          989,
+          296,
+          1052,
+          409
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            1010,
+            374,
+            4,
+            12
+          ],
+          "pixels": 40,
+          "min_glove_distance": 2.0
+        },
+        {
+          "bbox": [
+            1022,
+            376,
+            14,
+            24
+          ],
+          "pixels": 255,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 2,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000002.png",
+      "source_sha256": "7c30f3d47edc346579d91dcd796ac6d6e96c03c86f3ac7ffdb7cc355f875dff0",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000002.png",
+      "sha256": "bee06b283c8a748b96b6e14bbff40087c6388c87f2a33b03a962e15c7c7cc1b0",
+      "source_pixels": 372,
+      "physical_hand_crops": [
+        [
+          833,
+          293,
+          914,
+          423
+        ],
+        [
+          987,
+          295,
+          1052,
+          409
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            1010,
+            376,
+            4,
+            10
+          ],
+          "pixels": 36,
+          "min_glove_distance": 2.2360680103302
+        },
+        {
+          "bbox": [
+            1022,
+            376,
+            14,
+            22
+          ],
+          "pixels": 228,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 3,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000003.png",
+      "source_sha256": "4121893af6be23705bbccc59457e18f104be177ed1dc2a84558be9b76307e8bf",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000003.png",
+      "sha256": "f1d75b3303f400bdc4a6818476010bc1e23f2f1e191eadb43dfdf0d1513f54e4",
+      "source_pixels": 388,
+      "physical_hand_crops": [
+        [
+          825,
+          291,
+          911,
+          422
+        ],
+        [
+          983,
+          292,
+          1050,
+          410
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            1008,
+            376,
+            4,
+            10
+          ],
+          "pixels": 40,
+          "min_glove_distance": 2.0
+        },
+        {
+          "bbox": [
+            1020,
+            376,
+            16,
+            22
+          ],
+          "pixels": 236,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 4,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000004.png",
+      "source_sha256": "0469cf84d28f4a7cf48d78bb6de60d6cca89327850f944f6188f83cccfa5ce33",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000004.png",
+      "sha256": "6b0e191e2b716a48af5400ba4cd602879c39a8b867c8e9e86090b457a95f223e",
+      "source_pixels": 364,
+      "physical_hand_crops": [
+        [
+          821,
+          293,
+          907,
+          423
+        ],
+        [
+          981,
+          292,
+          1048,
+          410
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            1006,
+            376,
+            4,
+            10
+          ],
+          "pixels": 36,
+          "min_glove_distance": 2.0
+        },
+        {
+          "bbox": [
+            1018,
+            376,
+            16,
+            22
+          ],
+          "pixels": 216,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 5,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000005.png",
+      "source_sha256": "30fec85650b695f6c96edf16de279b19bd0bb7fa56300f40dd3226f4c3d4fc38",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000005.png",
+      "sha256": "650998bf8b9c65151ba57389fa80ca64505d9141d573f34a05bfb719fb911e25",
+      "source_pixels": 390,
+      "physical_hand_crops": [
+        [
+          819,
+          294,
+          901,
+          423
+        ],
+        [
+          977,
+          292,
+          1046,
+          410
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            1004,
+            376,
+            4,
+            12
+          ],
+          "pixels": 40,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            1016,
+            376,
+            16,
+            24
+          ],
+          "pixels": 230,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 6,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000006.png",
+      "source_sha256": "2af035d0988ebabe1a35288c53f97d5600805708093e7827a782f70f9cc7ad34",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000006.png",
+      "sha256": "7ba5cbfbc110ba26a7a8c1867123570f6bd34f6bdfe27ae4fd5d5351233110e2",
+      "source_pixels": 368,
+      "physical_hand_crops": [
+        [
+          815,
+          294,
+          898,
+          423
+        ],
+        [
+          974,
+          294,
+          1043,
+          411
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            1002,
+            376,
+            4,
+            12
+          ],
+          "pixels": 44,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            1014,
+            378,
+            14,
+            22
+          ],
+          "pixels": 212,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 7,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000007.png",
+      "source_sha256": "f9ffa1f29f3b054c17af92cb91831ed32d189272da78c344307260d096aa022e",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000007.png",
+      "sha256": "f6d2d9708e871cc121d5b2e18a598a0c17a4c51142c743abc185052c0f1ccab6",
+      "source_pixels": 352,
+      "physical_hand_crops": [
+        [
+          809,
+          296,
+          892,
+          426
+        ],
+        [
+          968,
+          297,
+          1036,
+          413
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            996,
+            380,
+            4,
+            10
+          ],
+          "pixels": 36,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            1008,
+            380,
+            14,
+            22
+          ],
+          "pixels": 208,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 8,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000008.png",
+      "source_sha256": "46e8b97bb68bcb162281e5a8c423ecf0245c478df3a911e239261cc718d2c23e",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000008.png",
+      "sha256": "0da4b178cecd1026166e67a366bc7d18b95040a9f8ace25db9aa35f91183b5b4",
+      "source_pixels": 354,
+      "physical_hand_crops": [
+        [
+          806,
+          297,
+          891,
+          427
+        ],
+        [
+          964,
+          298,
+          1033,
+          415
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            1004,
+            380,
+            14,
+            22
+          ],
+          "pixels": 218,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            992,
+            382,
+            4,
+            8
+          ],
+          "pixels": 32,
+          "min_glove_distance": 2.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 9,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000009.png",
+      "source_sha256": "6319db815e0e8e121e22a0d4c216f6497c65e5b3cb31bd474d6ab74bad9ad7bb",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000009.png",
+      "sha256": "e45c25a04e86cb7983833f3e3db00dc201696b7bb451e3de3a52440a022ef8a9",
+      "source_pixels": 360,
+      "physical_hand_crops": [
+        [
+          804,
+          298,
+          890,
+          428
+        ],
+        [
+          961,
+          299,
+          1029,
+          417
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            988,
+            382,
+            4,
+            8
+          ],
+          "pixels": 28,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            1000,
+            382,
+            14,
+            22
+          ],
+          "pixels": 228,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 10,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000010.png",
+      "source_sha256": "9338ac3358b0488da3c88374fef925ef78e82333386f5a95005cc5e35588ad07",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000010.png",
+      "sha256": "9a40f6d98186362a6da578d3b014635c69f03de84b29baad0565378ef9fb83c2",
+      "source_pixels": 348,
+      "physical_hand_crops": [
+        [
+          802,
+          297,
+          886,
+          429
+        ],
+        [
+          956,
+          300,
+          1024,
+          417
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            984,
+            382,
+            4,
+            8
+          ],
+          "pixels": 28,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            996,
+            384,
+            14,
+            22
+          ],
+          "pixels": 216,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 11,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000011.png",
+      "source_sha256": "039b1d61a4279a1a24bdf949bb5bcbc03b36675da8851b2eda6fa970f8867d14",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000011.png",
+      "sha256": "6630041a5c6284e978f8be690ddad6b8bf081856028487edab0c4237b9a02982",
+      "source_pixels": 372,
+      "physical_hand_crops": [
+        [
+          799,
+          301,
+          881,
+          431
+        ],
+        [
+          946,
+          303,
+          1013,
+          419
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            972,
+            384,
+            4,
+            10
+          ],
+          "pixels": 36,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            984,
+            386,
+            14,
+            22
+          ],
+          "pixels": 228,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 12,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000012.png",
+      "source_sha256": "570c85960c10cae14bd8aa0fb4368f34866e17a0782df21d512d26e27d27cda0",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000012.png",
+      "sha256": "a7a6ea92318bdc7c176623b6f41fe16e4df4e25d7e27e0d37154d00b30af112b",
+      "source_pixels": 388,
+      "physical_hand_crops": [
+        [
+          797,
+          303,
+          879,
+          432
+        ],
+        [
+          941,
+          302,
+          1007,
+          420
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            964,
+            384,
+            6,
+            14
+          ],
+          "pixels": 56,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            980,
+            386,
+            12,
+            22
+          ],
+          "pixels": 212,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 13,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000013.png",
+      "source_sha256": "708d4892c20709d511969e22d166cc4565c9e2eb99a0efcfc348929d3f420c8f",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000013.png",
+      "sha256": "e3d23b3af1b6e3e9b3e9ff24cbbc84a090715b6651b56408399d3b202d9f67e1",
+      "source_pixels": 514,
+      "physical_hand_crops": [
+        [
+          796,
+          302,
+          875,
+          432
+        ],
+        [
+          936,
+          302,
+          1001,
+          420
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            960,
+            384,
+            2,
+            14
+          ],
+          "pixels": 28,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            972,
+            386,
+            14,
+            24
+          ],
+          "pixels": 211,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 14,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000014.png",
+      "source_sha256": "82e7635bac6683a875f3d820b696a413ab5b728a3d3a09804391d7223f99eecf",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000014.png",
+      "sha256": "4769c35455033b7cd283c6f9768ed9f98c4dc7633dd1a0d5967e531204ce5039",
+      "source_pixels": 513,
+      "physical_hand_crops": [
+        [
+          795,
+          301,
+          873,
+          432
+        ],
+        [
+          930,
+          303,
+          994,
+          420
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            952,
+            384,
+            4,
+            8
+          ],
+          "pixels": 32,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            966,
+            386,
+            14,
+            22
+          ],
+          "pixels": 208,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 15,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000015.png",
+      "source_sha256": "9ed22fa6afc26a0b1d81a00636b9ba028d9dee76e7a996ef161a2c6e6a3be4bf",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000015.png",
+      "sha256": "9bebf237d71857036744ce3a7e1f939ffe1ca62a115d92c8319f7e87c9ac5d9c",
+      "source_pixels": 588,
+      "physical_hand_crops": [
+        [
+          794,
+          301,
+          866,
+          432
+        ],
+        [
+          919,
+          302,
+          980,
+          420
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            936,
+            386,
+            6,
+            8
+          ],
+          "pixels": 32,
+          "min_glove_distance": 2.2360680103302
+        },
+        {
+          "bbox": [
+            950,
+            388,
+            12,
+            20
+          ],
+          "pixels": 180,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 16,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000016.png",
+      "source_sha256": "d5c7f0f359a7f2ade5349caf64b0f9f66b81e3a18116e7609e50dcea9b0b2fe8",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000016.png",
+      "sha256": "2c196726d7f544bf661e024652b437304d4afcd8f86f207206efe23939d59cb4",
+      "source_pixels": 537,
+      "physical_hand_crops": [
+        [
+          795,
+          300,
+          862,
+          433
+        ],
+        [
+          912,
+          303,
+          971,
+          421
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            928,
+            384,
+            6,
+            10
+          ],
+          "pixels": 44,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            940,
+            388,
+            14,
+            16
+          ],
+          "pixels": 155,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 17,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000017.png",
+      "source_sha256": "030f0ccc3aa10274d7c877a97baac7f95726abb8c758cd1afdaa22c72142e600",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000017.png",
+      "sha256": "ef5ee17e4c05618b7fc779d8b1bf83f4ec2472eab6ab159c9e51271747f72200",
+      "source_pixels": 529,
+      "physical_hand_crops": [
+        [
+          795,
+          302,
+          859,
+          434
+        ],
+        [
+          904,
+          304,
+          964,
+          421
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            920,
+            384,
+            6,
+            10
+          ],
+          "pixels": 56,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            932,
+            388,
+            14,
+            20
+          ],
+          "pixels": 216,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 18,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000018.png",
+      "source_sha256": "bdcb285930f8af1fe75a4b64a137a49ce294ba2e2b53bdc3805fd02c61eb0b86",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000018.png",
+      "sha256": "d92de1440422cf6c18beb641572591e76a806ae196a6fc56ceb63f1cfcaba739",
+      "source_pixels": 555,
+      "physical_hand_crops": [
+        [
+          796,
+          321,
+          853,
+          435
+        ],
+        [
+          896,
+          303,
+          956,
+          421
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            912,
+            384,
+            6,
+            12
+          ],
+          "pixels": 68,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            912,
+            388,
+            28,
+            29
+          ],
+          "pixels": 416,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 19,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000019.png",
+      "source_sha256": "b83f96a80e2c5ed6b9823cdf992b462b18714d4ea0e9e9a4626135cc99154704",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000019.png",
+      "sha256": "fa636087366bbdd18ffc5b73a67220f35e6e17347ec0bce9875e6e956caed06b",
+      "source_pixels": 368,
+      "physical_hand_crops": [
+        [
+          798,
+          351,
+          841,
+          434
+        ],
+        [
+          879,
+          303,
+          938,
+          421
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            896,
+            384,
+            4,
+            8
+          ],
+          "pixels": 32,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            904,
+            388,
+            16,
+            24
+          ],
+          "pixels": 212,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 20,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000020.png",
+      "source_sha256": "006f1a6b27560e62238a6aee3f2bcf40652527453e11aa0f339602ef9de2becd",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000020.png",
+      "sha256": "2d4a87894b0edbcbddcfa3d236c61a913f8f8a67539e75d9509a1a35c42d9a44",
+      "source_pixels": 384,
+      "physical_hand_crops": [
+        [
+          871,
+          303,
+          931,
+          421
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            886,
+            384,
+            6,
+            8
+          ],
+          "pixels": 48,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            896,
+            388,
+            16,
+            20
+          ],
+          "pixels": 225,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 21,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000021.png",
+      "source_sha256": "f4061e47c31dff0b13a4c03e9d4a10b25838336ed24578c4dbb90684017c6850",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000021.png",
+      "sha256": "b8f601fbe4d5ea5c25cff7a631f504f9cc83f93552dca4cfeff52dd995ba4a40",
+      "source_pixels": 364,
+      "physical_hand_crops": [
+        [
+          864,
+          303,
+          926,
+          420
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            880,
+            382,
+            4,
+            8
+          ],
+          "pixels": 28,
+          "min_glove_distance": 1.4142135381698608
+        },
+        {
+          "bbox": [
+            886,
+            388,
+            18,
+            20
+          ],
+          "pixels": 223,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 22,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000022.png",
+      "source_sha256": "e607cd8484878a68a3313c0f81a9cc88f6d38a5938767a29798afb17d9360caa",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000022.png",
+      "sha256": "8aa8291de7e8a7d98314d7b61d99bf064ae0a3555906c7247e54ad83054afc7f",
+      "source_pixels": 354,
+      "physical_hand_crops": [
+        [
+          856,
+          302,
+          921,
+          419
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            872,
+            384,
+            4,
+            4
+          ],
+          "pixels": 16,
+          "min_glove_distance": 2.2360680103302
+        },
+        {
+          "bbox": [
+            880,
+            386,
+            16,
+            20
+          ],
+          "pixels": 241,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 23,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000023.png",
+      "source_sha256": "891d1fef2005367adcbf72cd51e5dc7753c7d8748e81296b0413e1162daf0925",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000023.png",
+      "sha256": "a70431effb3cde662639b168f065c6c7f78c9e26680da9160edd34229f20f3a9",
+      "source_pixels": 376,
+      "physical_hand_crops": [
+        [
+          841,
+          300,
+          909,
+          418
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            854,
+            378,
+            26,
+            22
+          ],
+          "pixels": 272,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 24,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000024.png",
+      "source_sha256": "c0bfe36a64b2e7e2b7b784bdd8cd00d478bf47c611fcc89ae78cd6d046c404fe",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000024.png",
+      "sha256": "7486a3e2d1242bb000b214f20030dc95ad8902acc0cd1f2a6c28c0d7a17dcb10",
+      "source_pixels": 415,
+      "physical_hand_crops": [
+        [
+          835,
+          300,
+          905,
+          417
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            848,
+            376,
+            26,
+            24
+          ],
+          "pixels": 303,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 25,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000025.png",
+      "source_sha256": "436cc9134f41fb27cf47b6b8ab49c677ccceeced8979ed2082067b450702d81d",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000025.png",
+      "sha256": "fb7bc23a25817e18e70ef011f76a3e0d5724c7b058a951b6c2951168fbba8a13",
+      "source_pixels": 372,
+      "physical_hand_crops": [
+        [
+          829,
+          299,
+          899,
+          415
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            842,
+            376,
+            6,
+            6
+          ],
+          "pixels": 28,
+          "min_glove_distance": 2.2360680103302
+        },
+        {
+          "bbox": [
+            846,
+            382,
+            20,
+            16
+          ],
+          "pixels": 240,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 26,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000026.png",
+      "source_sha256": "4cfa4425e2603ddd68cd6f3c56c27c972e5974037fe53c5f05403d2005cc8762",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000026.png",
+      "sha256": "d18ff52b3fdf66be2eaf1a7620943e674361593b5a19fd243988e9af7197cac8",
+      "source_pixels": 376,
+      "physical_hand_crops": [
+        [
+          821,
+          298,
+          892,
+          414
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            836,
+            376,
+            22,
+            22
+          ],
+          "pixels": 262,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 27,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000027.png",
+      "source_sha256": "38cff59aa77eb98c9838f494f349dae722ad8aade55fb517b42f0f6f9cf5a5d2",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000027.png",
+      "sha256": "a8c6b83f902c747c62ff4ebf78b6ebdee50ab7c27e43430db75c09fefe434cea",
+      "source_pixels": 344,
+      "physical_hand_crops": [
+        [
+          806,
+          294,
+          882,
+          410
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            818,
+            356,
+            2,
+            6
+          ],
+          "pixels": 12,
+          "min_glove_distance": 4.123105525970459
+        },
+        {
+          "bbox": [
+            822,
+            368,
+            4,
+            8
+          ],
+          "pixels": 24,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            824,
+            376,
+            18,
+            18
+          ],
+          "pixels": 216,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 28,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000028.png",
+      "source_sha256": "5d45c95931a5a7e4e5abf97b7d5b35e296e0a44f8d75bb2198f4653d3018cee7",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000028.png",
+      "sha256": "b733e1dd13e1a411b117ed9d003ec83616101fffa0825ff1f179a6c06a5431ed",
+      "source_pixels": 332,
+      "physical_hand_crops": [
+        [
+          801,
+          293,
+          876,
+          409
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            816,
+            370,
+            22,
+            22
+          ],
+          "pixels": 232,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 29,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000029.png",
+      "source_sha256": "2ef61fc2b391ad7ebf55fee8a3fbbc03d49df382bf71f4406c9148fd09354f75",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000029.png",
+      "sha256": "7a5bf59759f5105dd99957bf069494dbf2fc870f5a47afa062a97a0046e5cc64",
+      "source_pixels": 300,
+      "physical_hand_crops": [
+        [
+          796,
+          292,
+          871,
+          408
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            810,
+            368,
+            6,
+            4
+          ],
+          "pixels": 16,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            810,
+            374,
+            20,
+            14
+          ],
+          "pixels": 188,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 30,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000030.png",
+      "source_sha256": "8ce23e02f01dd89a9218db9bf0ef6722eac63c3d64fb807a9e839b6d8fb209ce",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000030.png",
+      "sha256": "b38284805914fd3db9b699221c198766d009b2b48b830fbd61e8e2fa8b2d7dbc",
+      "source_pixels": 280,
+      "physical_hand_crops": [
+        [
+          791,
+          295,
+          865,
+          405
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            804,
+            368,
+            20,
+            18
+          ],
+          "pixels": 192,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 31,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000031.png",
+      "source_sha256": "0ba03b1cc987527ae15fe5d80569e0d8a6ca38e5c1ccd72dadad86f9a1a8a11e",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000031.png",
+      "sha256": "b59cb1132560afdf7d078bf9a6bec203d0895852354833b55b154c99b79bb4e5",
+      "source_pixels": 338,
+      "physical_hand_crops": [
+        [
+          779,
+          290,
+          859,
+          403
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            794,
+            362,
+            20,
+            22
+          ],
+          "pixels": 246,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 32,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000032.png",
+      "source_sha256": "aa669a74c935e6abbf9f4271d44341162e20b6f6a72049b191578e037f1cac4d",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000032.png",
+      "sha256": "3a8fec5ca7fa8f241251b907b9c2c2ccc243a7aca1cdf8cca93c924925ccbb14",
+      "source_pixels": 394,
+      "physical_hand_crops": [
+        [
+          776,
+          289,
+          854,
+          403
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            822,
+            358,
+            6,
+            8
+          ],
+          "pixels": 20,
+          "min_glove_distance": 5.830951690673828
+        },
+        {
+          "bbox": [
+            790,
+            364,
+            20,
+            18
+          ],
+          "pixels": 225,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 33,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000033.png",
+      "source_sha256": "2b084a888ed5307669550f82ed3db6c3b2c49adc479ef342a5579c7f3c797cb4",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000033.png",
+      "sha256": "35381b09c4bd839ee2ea9f919a3d7c05725026b0b5fd67a11012f6a4fdd31015",
+      "source_pixels": 327,
+      "physical_hand_crops": [
+        [
+          773,
+          289,
+          850,
+          402
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            786,
+            362,
+            20,
+            20
+          ],
+          "pixels": 238,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 34,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000034.png",
+      "source_sha256": "b0c7663d281a629f0b1ae7015f35cbdb2703d914e979961ce4a7adfe7a249ac2",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000034.png",
+      "sha256": "134696186b6dfa739c2caeaa9f0870564ad59fed1b9b90f7e5b8c830c3679bbc",
+      "source_pixels": 298,
+      "physical_hand_crops": [
+        [
+          769,
+          290,
+          848,
+          403
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            782,
+            362,
+            20,
+            20
+          ],
+          "pixels": 214,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 35,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000035.png",
+      "source_sha256": "cb2ec5d41027bae7238fd75dce0cdd0e5f200ec023862b892ea056440cdebbe6",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000035.png",
+      "sha256": "4131fb36574f86709be041eb1b5b5c141ee0e730f99db10b681dd2727939d720",
+      "source_pixels": 300,
+      "physical_hand_crops": [
+        [
+          763,
+          292,
+          844,
+          405
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            778,
+            364,
+            18,
+            20
+          ],
+          "pixels": 220,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 36,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000036.png",
+      "source_sha256": "00f40ba131c238d2033abb0e3ca836555117294140d24778f175837b808dc504",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000036.png",
+      "sha256": "649daf6b81169b54a4e633198275b7e24ce5678f3f0fc295775eec4aee2675b1",
+      "source_pixels": 277,
+      "physical_hand_crops": [
+        [
+          761,
+          293,
+          842,
+          405
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            776,
+            366,
+            16,
+            18
+          ],
+          "pixels": 205,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 37,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000037.png",
+      "source_sha256": "57bc3f4f91727904d50e7016fc8f1f86cf8b34af94d3f702886e23e6d6d6a0db",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000037.png",
+      "sha256": "8533aa3d73b7741ab1e2b3806ca6219f5936ffa1cdbc3445e42f8fee9b5f6c9e",
+      "source_pixels": 299,
+      "physical_hand_crops": [
+        [
+          758,
+          293,
+          839,
+          407
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            772,
+            368,
+            18,
+            18
+          ],
+          "pixels": 219,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 38,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000038.png",
+      "source_sha256": "633de4f0806d31b0edfefad1b2406de16420be8da9848dceb85b21efe47c2e5b",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000038.png",
+      "sha256": "7f39f46074e788742574246034f7c9e7f56a4031746ba52822eb4d8670576e58",
+      "source_pixels": 314,
+      "physical_hand_crops": [
+        [
+          756,
+          293,
+          836,
+          408
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            770,
+            368,
+            20,
+            20
+          ],
+          "pixels": 230,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 39,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000039.png",
+      "source_sha256": "93b2d6ba340cb6bd5f05ac52dcbe70f786b822ed28489aa899c4441a323d9979",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000039.png",
+      "sha256": "5b8ac4296596f52e8679d8ea92876c091e1fdebbd49540509e563bba43cbd811",
+      "source_pixels": 327,
+      "physical_hand_crops": [
+        [
+          754,
+          297,
+          831,
+          411
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            768,
+            372,
+            20,
+            20
+          ],
+          "pixels": 243,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 40,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000040.png",
+      "source_sha256": "3607240157e802c8f2d6ed2534bfa9ec911faeef2ea65454e4a9eee6fa03f061",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000040.png",
+      "sha256": "1c0d9eca325b45a98cfd732ce770b080e001c63483343a8d12f7333cb4025ff6",
+      "source_pixels": 341,
+      "physical_hand_crops": [
+        [
+          754,
+          298,
+          831,
+          413
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            768,
+            374,
+            20,
+            20
+          ],
+          "pixels": 257,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 41,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000041.png",
+      "source_sha256": "867f6d4f689fbedd7e37574114312ed3b5bd513307527c7db8ede8a0bc3c04fc",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000041.png",
+      "sha256": "970e2ae4b5c01c3444e462bd2b25a988a39947b2973250ca9cc10afa24feb6b5",
+      "source_pixels": 401,
+      "physical_hand_crops": [
+        [
+          754,
+          298,
+          830,
+          414
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            766,
+            372,
+            2,
+            8
+          ],
+          "pixels": 16,
+          "min_glove_distance": 3.0
+        },
+        {
+          "bbox": [
+            766,
+            374,
+            22,
+            22
+          ],
+          "pixels": 269,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 42,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000042.png",
+      "source_sha256": "94d74b8ecfc2efa4021b4216a3e2a368fa87040c2e0663f7782e1d08fd35774a",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000042.png",
+      "sha256": "c6a15ab177e1c2c11fc8312486e1de5bb8d4f3720c24e9519111b2054ba2fbd5",
+      "source_pixels": 339,
+      "physical_hand_crops": [
+        [
+          754,
+          299,
+          830,
+          415
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            770,
+            376,
+            20,
+            22
+          ],
+          "pixels": 247,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 43,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000043.png",
+      "source_sha256": "99dd917049ef4859bfd6ccb0d340b5c61a5feafce3a815655ce411391a6fc174",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000043.png",
+      "sha256": "7cf97033b20b431cf2a7711d0b1f3b5cc9ad1069df8c8eafb2464767fdd578f1",
+      "source_pixels": 413,
+      "physical_hand_crops": [
+        [
+          756,
+          300,
+          829,
+          417
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            770,
+            372,
+            22,
+            28
+          ],
+          "pixels": 293,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 44,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000044.png",
+      "source_sha256": "0613378725d68a8dec858d0180894571633e729ad4ff22dbb6aad5113d37ad53",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000044.png",
+      "sha256": "7e38b8b515b8bceb3eb8e233f6ad3e5008a6320e91782514e7526245f387f33b",
+      "source_pixels": 422,
+      "physical_hand_crops": [
+        [
+          756,
+          301,
+          829,
+          417
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            770,
+            374,
+            24,
+            26
+          ],
+          "pixels": 306,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 45,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000045.png",
+      "source_sha256": "dd1ad6b0d99a46b38b91cae8a32e20a7523c5b0330379ca8d6f1afd140a5f468",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000045.png",
+      "sha256": "89d5279b8edba3d39de4c6a3cd4e08992dfce8ba0d00ac4c5bd0721301472bda",
+      "source_pixels": 472,
+      "physical_hand_crops": [
+        [
+          758,
+          301,
+          828,
+          418
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            768,
+            374,
+            28,
+            28
+          ],
+          "pixels": 348,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 46,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000046.png",
+      "source_sha256": "01c8175acb759c5835d059269b1b97ec73671ab8837df638f5a1df1589dd48be",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000046.png",
+      "sha256": "ae681be98cfcde952fdae73899a4a1ad7440e04a0d74f521e856529699753a63",
+      "source_pixels": 395,
+      "physical_hand_crops": [
+        [
+          760,
+          301,
+          828,
+          419
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            774,
+            378,
+            2,
+            6
+          ],
+          "pixels": 12,
+          "min_glove_distance": 2.8284270763397217
+        },
+        {
+          "bbox": [
+            778,
+            384,
+            22,
+            20
+          ],
+          "pixels": 267,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 47,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000047.png",
+      "source_sha256": "d47db444b5d771b4a972f44e2b1af01379cc200573b612a5a5d5902a2143ef5c",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000047.png",
+      "sha256": "acb8218ca0f78b49fe4329b460b1ee7a82db34d530bef3c52d569e8248c8c684",
+      "source_pixels": 383,
+      "physical_hand_crops": [
+        [
+          761,
+          301,
+          826,
+          419
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            778,
+            380,
+            22,
+            24
+          ],
+          "pixels": 279,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 48,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000048.png",
+      "source_sha256": "9582d6ac2c96a243a8ad6aaafc49703876f7cb01eafde5989372d0ef9c6a67b0",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000048.png",
+      "sha256": "7cc90428f6c682daebf221c7db25fb12927ce61da8fc429bb4c0bcd6bbd19c42",
+      "source_pixels": 348,
+      "physical_hand_crops": [
+        [
+          763,
+          301,
+          826,
+          419
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            780,
+            382,
+            4,
+            4
+          ],
+          "pixels": 8,
+          "min_glove_distance": 2.2360680103302
+        },
+        {
+          "bbox": [
+            784,
+            385,
+            18,
+            21
+          ],
+          "pixels": 238,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 49,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000049.png",
+      "source_sha256": "ce81c3e51834a797bc54b5dabd34720235a930349d6d65bee5219b7a8f0372d4",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000049.png",
+      "sha256": "1f85e815bcc769fb97c912c8d4ee7691984c53f30d20860bbfc97188ec3a6f03",
+      "source_pixels": 356,
+      "physical_hand_crops": [
+        [
+          685,
+          351,
+          726,
+          433
+        ],
+        [
+          766,
+          302,
+          826,
+          420
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            782,
+            380,
+            4,
+            8
+          ],
+          "pixels": 24,
+          "min_glove_distance": 1.4142135381698608
+        },
+        {
+          "bbox": [
+            788,
+            385,
+            16,
+            21
+          ],
+          "pixels": 226,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 50,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000050.png",
+      "source_sha256": "d6b59af574b50867c3d0fc0f5497ec4972534263bff75b9fe837d2e6b2e461e2",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000050.png",
+      "sha256": "30fb60665bd2287b563df62b5b1e9df9c70b9ec3d47f4e28dcb0d42c439b5b6c",
+      "source_pixels": 388,
+      "physical_hand_crops": [
+        [
+          679,
+          345,
+          723,
+          432
+        ],
+        [
+          768,
+          302,
+          827,
+          418
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            784,
+            380,
+            4,
+            8
+          ],
+          "pixels": 16,
+          "min_glove_distance": 1.4142135381698608
+        },
+        {
+          "bbox": [
+            790,
+            384,
+            18,
+            22
+          ],
+          "pixels": 260,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 51,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000051.png",
+      "source_sha256": "204382b085e620e78229fb500ecaa1584ea23fb1d4a73f7c8e31b2a0ed0dcfa8",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000051.png",
+      "sha256": "d5764df093f13f118f2b4d10b1b2afb7d5a2d872f8b26e562dbf911146f28694",
+      "source_pixels": 408,
+      "physical_hand_crops": [
+        [
+          665,
+          299,
+          725,
+          432
+        ],
+        [
+          773,
+          300,
+          832,
+          417
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            788,
+            380,
+            6,
+            10
+          ],
+          "pixels": 32,
+          "min_glove_distance": 1.4142135381698608
+        },
+        {
+          "bbox": [
+            798,
+            384,
+            16,
+            24
+          ],
+          "pixels": 254,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 52,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000052.png",
+      "source_sha256": "ead28adc962c23c7e456cb2e8c8d1db490acf48ca575d50ed6d3bd73e9572c63",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000052.png",
+      "sha256": "e076213cf0e0ba89ca2d9a7bc2834923a7633e5d843780935d1e0c19f72ad2e6",
+      "source_pixels": 356,
+      "physical_hand_crops": [
+        [
+          657,
+          298,
+          724,
+          432
+        ],
+        [
+          776,
+          300,
+          834,
+          417
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            792,
+            380,
+            4,
+            10
+          ],
+          "pixels": 32,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            802,
+            384,
+            14,
+            20
+          ],
+          "pixels": 220,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 53,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000053.png",
+      "source_sha256": "a21b26d4079634573aaaa5a19248517e2cd98ccfb242af099f3b555bbbf7da00",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000053.png",
+      "sha256": "0b58a2fad69d9883891ae3b6e14dbdf7d43982f5f4b8ae8bb1789f823b5e3a60",
+      "source_pixels": 386,
+      "physical_hand_crops": [
+        [
+          651,
+          295,
+          722,
+          431
+        ],
+        [
+          779,
+          299,
+          837,
+          416
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            792,
+            380,
+            8,
+            10
+          ],
+          "pixels": 48,
+          "min_glove_distance": 1.4142135381698608
+        },
+        {
+          "bbox": [
+            806,
+            382,
+            14,
+            22
+          ],
+          "pixels": 222,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 54,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000054.png",
+      "source_sha256": "311ab3fd622d5e2a0250b4cf5d4c41cb10a24dc405bb0349c158c5ae26e5122c",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000054.png",
+      "sha256": "3c4005a345170c0a5f16b3450a13e45ef6026efed524ddc0a29aaf14d35a0f46",
+      "source_pixels": 284,
+      "physical_hand_crops": [
+        [
+          645,
+          296,
+          719,
+          429
+        ],
+        [
+          781,
+          299,
+          839,
+          415
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            798,
+            380,
+            4,
+            4
+          ],
+          "pixels": 16,
+          "min_glove_distance": 2.2360680103302
+        },
+        {
+          "bbox": [
+            810,
+            382,
+            12,
+            18
+          ],
+          "pixels": 184,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 55,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000055.png",
+      "source_sha256": "fc3f58d452d37163f8b80141c62a28ec271cbb5edea5a2ceb1401b6d130a5fa2",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000055.png",
+      "sha256": "6d94fa27bfad67c8b872dab458272ae9fdcec9022729dbbdfac5dff0f0212136",
+      "source_pixels": 399,
+      "physical_hand_crops": [
+        [
+          634,
+          296,
+          712,
+          426
+        ],
+        [
+          783,
+          298,
+          844,
+          413
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            802,
+            376,
+            4,
+            14
+          ],
+          "pixels": 51,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            814,
+            380,
+            14,
+            22
+          ],
+          "pixels": 232,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 56,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000056.png",
+      "source_sha256": "ed1fcdb044dd131bf498ccf4f936f9ce84cea204b14f5bbb050e90e8500647dd",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000056.png",
+      "sha256": "fbab7274de12aa1a896fc2766d32eb2a46e62bc6f97b8d690147cdabb8205b4f",
+      "source_pixels": 384,
+      "physical_hand_crops": [
+        [
+          628,
+          294,
+          710,
+          426
+        ],
+        [
+          782,
+          297,
+          846,
+          413
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            804,
+            378,
+            4,
+            10
+          ],
+          "pixels": 40,
+          "min_glove_distance": 1.4142135381698608
+        },
+        {
+          "bbox": [
+            816,
+            379,
+            14,
+            23
+          ],
+          "pixels": 234,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 57,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000057.png",
+      "source_sha256": "82f8a4040d76b481774bb479e8d6412cb30fbf960a3296b6c26f3fcae5123a19",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000057.png",
+      "sha256": "15ac6a556a57c978281d63a9330b1eb6dc75defe1044b16efe57326b472ea07a",
+      "source_pixels": 388,
+      "physical_hand_crops": [
+        [
+          624,
+          294,
+          706,
+          424
+        ],
+        [
+          782,
+          296,
+          847,
+          412
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            818,
+            378,
+            14,
+            24
+          ],
+          "pixels": 238,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            806,
+            380,
+            4,
+            10
+          ],
+          "pixels": 36,
+          "min_glove_distance": 3.1622776985168457
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 58,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000058.png",
+      "source_sha256": "f986bd46bc756424d31a4954e4cde36b62b64d6196338cd3961798bdb3610f3c",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000058.png",
+      "sha256": "fc7c006cb497077d82ab460c10f978a037fc9b421cc55c48081ea2dfb8ec47c2",
+      "source_pixels": 368,
+      "physical_hand_crops": [
+        [
+          619,
+          293,
+          701,
+          423
+        ],
+        [
+          782,
+          295,
+          848,
+          412
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            820,
+            378,
+            14,
+            22
+          ],
+          "pixels": 224,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            806,
+            380,
+            6,
+            8
+          ],
+          "pixels": 36,
+          "min_glove_distance": 3.605551242828369
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 59,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000059.png",
+      "source_sha256": "48bfa98c8fcf1f79c8f3644ac8a036250e7ff525881750fcb5a1bc1b14753a36",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000059.png",
+      "sha256": "00c1aa5e40554b8df91565503f9467cf1fb4d7e647d710b2effa240592c5a37f",
+      "source_pixels": 380,
+      "physical_hand_crops": [
+        [
+          611,
+          293,
+          694,
+          424
+        ],
+        [
+          781,
+          294,
+          849,
+          411
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            822,
+            377,
+            12,
+            23
+          ],
+          "pixels": 230,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            808,
+            378,
+            6,
+            10
+          ],
+          "pixels": 40,
+          "min_glove_distance": 2.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 60,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000060.png",
+      "source_sha256": "cd87248e1062bc8a8042ab83e598de24affcc76fa532bceb078ca5013582fce3",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000060.png",
+      "sha256": "28c53b12da6a33eb738e51b224379b977826180a920bd1abea8591fb3f8ec2ed",
+      "source_pixels": 387,
+      "physical_hand_crops": [
+        [
+          608,
+          294,
+          686,
+          423
+        ],
+        [
+          781,
+          296,
+          844,
+          409
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            820,
+            376,
+            14,
+            24
+          ],
+          "pixels": 229,
+          "min_glove_distance": 2.0
+        },
+        {
+          "bbox": [
+            808,
+            378,
+            6,
+            10
+          ],
+          "pixels": 40,
+          "min_glove_distance": 4.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 61,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000061.png",
+      "source_sha256": "e8dd5fab889803d382a5782fcc979f9c71001c8af0b4d4e295f4a9a9706ccdcd",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000061.png",
+      "sha256": "9540464b5681930ae5784f5263fe2a55e8cea6ef3878704833ee8ec2ff10d89b",
+      "source_pixels": 366,
+      "physical_hand_crops": [
+        [
+          605,
+          294,
+          689,
+          423
+        ],
+        [
+          779,
+          297,
+          848,
+          412
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            806,
+            378,
+            6,
+            10
+          ],
+          "pixels": 44,
+          "min_glove_distance": 2.0
+        },
+        {
+          "bbox": [
+            820,
+            378,
+            12,
+            22
+          ],
+          "pixels": 214,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 62,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000062.png",
+      "source_sha256": "bcde8e533651b23abcd0bb0dc60dd5235c864b83cbbade960a096005c2bb3431",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000062.png",
+      "sha256": "6fb4ce4277604575bb43ffd6e997c73c689d175c84430a70c809bf2068504378",
+      "source_pixels": 368,
+      "physical_hand_crops": [
+        [
+          602,
+          294,
+          686,
+          424
+        ],
+        [
+          775,
+          296,
+          846,
+          412
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            806,
+            378,
+            4,
+            10
+          ],
+          "pixels": 36,
+          "min_glove_distance": 1.4142135381698608
+        },
+        {
+          "bbox": [
+            820,
+            378,
+            12,
+            22
+          ],
+          "pixels": 228,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 63,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000063.png",
+      "source_sha256": "4ec562a3a52cecee94e54be2fcdbeeab6d960b88769105797d7d0c0b8a3c2025",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000063.png",
+      "sha256": "1857d44f785e48227fb1ae3115bb7dcc6ba776684997e0e508544270ec62f2fa",
+      "source_pixels": 368,
+      "physical_hand_crops": [
+        [
+          596,
+          295,
+          682,
+          426
+        ],
+        [
+          770,
+          298,
+          842,
+          414
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            802,
+            380,
+            4,
+            10
+          ],
+          "pixels": 36,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            816,
+            380,
+            12,
+            22
+          ],
+          "pixels": 228,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 64,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000064.png",
+      "source_sha256": "0ed9e30900766f6c119af493433bee8306d80cf67f118433e3d2b1a6eb5e3932",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000064.png",
+      "sha256": "5e164a05e722a2f6281e690bf34dcec1fed95ab9316eae1b3d1c49003affcac1",
+      "source_pixels": 377,
+      "physical_hand_crops": [
+        [
+          595,
+          296,
+          679,
+          427
+        ],
+        [
+          768,
+          298,
+          840,
+          414
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            812,
+            380,
+            14,
+            24
+          ],
+          "pixels": 241,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            800,
+            382,
+            4,
+            8
+          ],
+          "pixels": 28,
+          "min_glove_distance": 2.8284270763397217
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 65,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000065.png",
+      "source_sha256": "dc8e96289b2d162c43d015dd539cb15d75b51f0472b95b1f93560053ca48eed4",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000065.png",
+      "sha256": "fc9b5920ee56d37fead403d85c1aed27c77a4c2074537dd48c26cb452d0befe1",
+      "source_pixels": 364,
+      "physical_hand_crops": [
+        [
+          593,
+          296,
+          677,
+          427
+        ],
+        [
+          765,
+          299,
+          837,
+          416
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            810,
+            382,
+            14,
+            22
+          ],
+          "pixels": 224,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            796,
+            384,
+            6,
+            8
+          ],
+          "pixels": 32,
+          "min_glove_distance": 3.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 66,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000066.png",
+      "source_sha256": "563ff2c7f3502e39ac7f3a1224e6226495a880f7363117d9f7202a452b6706f1",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000066.png",
+      "sha256": "39b0a62263bdaec0d41511def5e456eeb00e357c35030b707df8ec23d34a2dd0",
+      "source_pixels": 363,
+      "physical_hand_crops": [
+        [
+          591,
+          297,
+          675,
+          429
+        ],
+        [
+          763,
+          299,
+          834,
+          417
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            806,
+            382,
+            14,
+            24
+          ],
+          "pixels": 223,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            794,
+            384,
+            4,
+            8
+          ],
+          "pixels": 28,
+          "min_glove_distance": 2.2360680103302
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 67,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000067.png",
+      "source_sha256": "28ce7eef428846539a02a8d7ebcc2ae042ba1776ae48d88d392082171abee9a5",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000067.png",
+      "sha256": "1a9f9973c60609808e09dbebd4339624f2c049fe0cec24c5db5b7944ad4786b4",
+      "source_pixels": 396,
+      "physical_hand_crops": [
+        [
+          586,
+          298,
+          670,
+          431
+        ],
+        [
+          756,
+          302,
+          826,
+          420
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            784,
+            384,
+            6,
+            12
+          ],
+          "pixels": 52,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            798,
+            385,
+            14,
+            23
+          ],
+          "pixels": 222,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 68,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000068.png",
+      "source_sha256": "9b11bbd39daecc5419c6551743e789f1a11edb5b7f529886a5de31618d8c8a31",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000068.png",
+      "sha256": "410b7adcfe7541d9c661792c7b7af8b002ef2a53ff36bf6347b7fbfaa90dd064",
+      "source_pixels": 416,
+      "physical_hand_crops": [
+        [
+          585,
+          299,
+          669,
+          432
+        ],
+        [
+          752,
+          303,
+          822,
+          421
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            780,
+            384,
+            6,
+            14
+          ],
+          "pixels": 56,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            794,
+            386,
+            14,
+            24
+          ],
+          "pixels": 232,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 69,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000069.png",
+      "source_sha256": "2bfa1ffd422ef7b6992216f796fcc57c0b12fddaa997b99959fd52c07965fefa",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000069.png",
+      "sha256": "af531cdc2fe976bcf17deb09dee6746a8cc50647cbf19999bf86ab27ee92089f",
+      "source_pixels": 403,
+      "physical_hand_crops": [
+        [
+          584,
+          298,
+          667,
+          432
+        ],
+        [
+          748,
+          304,
+          818,
+          421
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            776,
+            384,
+            6,
+            14
+          ],
+          "pixels": 55,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            790,
+            387,
+            12,
+            23
+          ],
+          "pixels": 230,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 70,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000070.png",
+      "source_sha256": "704e6d1bb4c3592b52928c6bf5d261ac3b8c053ae3ce38e4abb579a1538baf86",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000070.png",
+      "sha256": "02f70a2499cf5a76f1addce3642744a7aaecee7444656e31801709eb319db576",
+      "source_pixels": 402,
+      "physical_hand_crops": [
+        [
+          582,
+          300,
+          665,
+          433
+        ],
+        [
+          743,
+          304,
+          812,
+          422
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            772,
+            385,
+            4,
+            13
+          ],
+          "pixels": 51,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            784,
+            388,
+            12,
+            24
+          ],
+          "pixels": 236,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 71,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000071.png",
+      "source_sha256": "e51adf7f9c6d14238fc7c4052e00df70ba073890bec0c247117f504c0bff33cf",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000071.png",
+      "sha256": "ceb7724eb686fc5780b357da7897f08c7642df1fa2193f7d7854e9a6bcd97b7a",
+      "source_pixels": 374,
+      "physical_hand_crops": [
+        [
+          580,
+          302,
+          660,
+          434
+        ],
+        [
+          733,
+          305,
+          801,
+          423
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            758,
+            388,
+            6,
+            12
+          ],
+          "pixels": 52,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            772,
+            388,
+            12,
+            24
+          ],
+          "pixels": 202,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 72,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000072.png",
+      "source_sha256": "c0e4264d062687db59bbf06353a42f1e4ce4e9f470f44395ec4fff09708cc6e4",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000072.png",
+      "sha256": "cad39793a8705404947c44d34b9cc4b08cf4e74cd18bd731161e115bfe141c95",
+      "source_pixels": 328,
+      "physical_hand_crops": [
+        [
+          580,
+          302,
+          659,
+          435
+        ],
+        [
+          729,
+          306,
+          794,
+          423
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            752,
+            388,
+            6,
+            8
+          ],
+          "pixels": 40,
+          "min_glove_distance": 2.2360680103302
+        },
+        {
+          "bbox": [
+            766,
+            390,
+            12,
+            22
+          ],
+          "pixels": 184,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 73,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000073.png",
+      "source_sha256": "0176536a97d431576a1ab1503887aedc21d0f1c69e207188c9445f5c81100b0a",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000073.png",
+      "sha256": "5bf28e5a17ace1f2349f4da482d11477219404fe8f27103afacbc8f8de88d4ef",
+      "source_pixels": 433,
+      "physical_hand_crops": [
+        [
+          580,
+          301,
+          658,
+          435
+        ],
+        [
+          724,
+          305,
+          789,
+          423
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            746,
+            388,
+            4,
+            8
+          ],
+          "pixels": 28,
+          "min_glove_distance": 2.2360680103302
+        },
+        {
+          "bbox": [
+            760,
+            390,
+            12,
+            22
+          ],
+          "pixels": 192,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 74,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000074.png",
+      "source_sha256": "ae8341264b8dca4ea3fabcfd468f8fa0fe356cc569eeb12253a70d8115958f55",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000074.png",
+      "sha256": "892ed44cd1f3e0fc9bc42175732d8180a2eb2fc28205bdad7569932819186c1f",
+      "source_pixels": 348,
+      "physical_hand_crops": [
+        [
+          581,
+          301,
+          657,
+          435
+        ],
+        [
+          720,
+          305,
+          782,
+          423
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            738,
+            386,
+            6,
+            10
+          ],
+          "pixels": 40,
+          "min_glove_distance": 2.0
+        },
+        {
+          "bbox": [
+            752,
+            390,
+            14,
+            20
+          ],
+          "pixels": 195,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 75,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000075.png",
+      "source_sha256": "4ed364182e4effaf7a2993c89e23a72fcdbcdddd878f4e819907d76abffb2b43",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000075.png",
+      "sha256": "a4e8313016e8a84e4f5a60f86e5e0694c3a159dfdf14f09424a652cecb8abf0b",
+      "source_pixels": 459,
+      "physical_hand_crops": [
+        [
+          583,
+          303,
+          651,
+          437
+        ],
+        [
+          709,
+          305,
+          769,
+          423
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            724,
+            384,
+            6,
+            16
+          ],
+          "pixels": 60,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            724,
+            390,
+            28,
+            29
+          ],
+          "pixels": 361,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 76,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000076.png",
+      "source_sha256": "7c1c973be3d4574e3a06ec96eda78f3007ae1b6a7304bb4d7d5a97b9c23c2ee1",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000076.png",
+      "sha256": "39dd9542b872cab9fe1418b744d7772a416e72461b1acd15c52b7298793227ba",
+      "source_pixels": 459,
+      "physical_hand_crops": [
+        [
+          584,
+          303,
+          649,
+          437
+        ],
+        [
+          702,
+          305,
+          762,
+          423
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            720,
+            384,
+            4,
+            14
+          ],
+          "pixels": 44,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            720,
+            390,
+            24,
+            29
+          ],
+          "pixels": 309,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 77,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000077.png",
+      "source_sha256": "a775a103a76a3ad76f297a1a3555a4788c7bf19bbf672d9157aaf8bb1ab245f2",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000077.png",
+      "sha256": "82e98264dd14bcd4f27287b2f34a8f371dde7b90e4c1025e5f74489f6f3826e4",
+      "source_pixels": 459,
+      "physical_hand_crops": [
+        [
+          584,
+          303,
+          646,
+          439
+        ],
+        [
+          696,
+          305,
+          756,
+          423
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            624,
+            384,
+            8,
+            10
+          ],
+          "pixels": 52,
+          "min_glove_distance": 4.0
+        },
+        {
+          "bbox": [
+            712,
+            384,
+            4,
+            12
+          ],
+          "pixels": 40,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            718,
+            389,
+            20,
+            30
+          ],
+          "pixels": 300,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 78,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000078.png",
+      "source_sha256": "07139817126b5821197fb1f49f7a9f2a4fb7632d048d22c7b97fab7af135090e",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000078.png",
+      "sha256": "42af481817a7d95cf28c2bc7b24db4702072fd0990afc9323153d6f643e5cc45",
+      "source_pixels": 459,
+      "physical_hand_crops": [
+        [
+          585,
+          303,
+          644,
+          436
+        ],
+        [
+          690,
+          305,
+          749,
+          423
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            620,
+            384,
+            10,
+            8
+          ],
+          "pixels": 60,
+          "min_glove_distance": 3.0
+        },
+        {
+          "bbox": [
+            706,
+            384,
+            4,
+            10
+          ],
+          "pixels": 28,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            714,
+            389,
+            16,
+            30
+          ],
+          "pixels": 330,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 79,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000079.png",
+      "source_sha256": "44422383d8f1583ead4c32c4a99385c22d73131e4b4a412e55315c2ebd9be4d4",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000079.png",
+      "sha256": "acaa86312c8edb544256725eccf1cbfddaa50adfb604006589d34363cb1eb170",
+      "source_pixels": 463,
+      "physical_hand_crops": [
+        [
+          678,
+          304,
+          738,
+          423
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            702,
+            388,
+            18,
+            20
+          ],
+          "pixels": 219,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 80,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000080.png",
+      "source_sha256": "433e054489c3c096fbf444437f11fc2303e70303a66d38da3f4271d95be4d511",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000080.png",
+      "sha256": "52b28bccacec0da8df4823ff5f1179f30659c946ae7ce5ae372eab70ca00bd34",
+      "source_pixels": 431,
+      "physical_hand_crops": [
+        [
+          674,
+          303,
+          735,
+          422
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            696,
+            388,
+            16,
+            18
+          ],
+          "pixels": 204,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 81,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000081.png",
+      "source_sha256": "d42f58d575e286425e829cc5dceaa5b464c4504abb7a331cc948725ccc411ee9",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000081.png",
+      "sha256": "546a50cfa1d224416fb148defa64899113edaff78c37024eb488af9212f44bc7",
+      "source_pixels": 442,
+      "physical_hand_crops": [
+        [
+          669,
+          302,
+          731,
+          421
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            686,
+            382,
+            2,
+            2
+          ],
+          "pixels": 4,
+          "min_glove_distance": 2.2360680103302
+        },
+        {
+          "bbox": [
+            692,
+            386,
+            16,
+            20
+          ],
+          "pixels": 228,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 82,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000082.png",
+      "source_sha256": "f8a48a65130f5523df3c0377665bbd85bf4e80e1a1524bd87008c3c9a700a69a",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000082.png",
+      "sha256": "0d09b809eff253804fcb943ac8acca0af5f930f4738e4f5adc7672eb3eaedb69",
+      "source_pixels": 443,
+      "physical_hand_crops": [
+        [
+          664,
+          302,
+          728,
+          420
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            680,
+            382,
+            2,
+            2
+          ],
+          "pixels": 4,
+          "min_glove_distance": 4.242640495300293
+        },
+        {
+          "bbox": [
+            684,
+            384,
+            18,
+            20
+          ],
+          "pixels": 221,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 83,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000083.png",
+      "source_sha256": "f819371942b71f6e7cdc5971a816a3e068a4d5fd5f06b39e7c03f5549db3a3a4",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000083.png",
+      "sha256": "159f0c87f10a8f17dbddf3cb1ba8171a271a754ce4f48b3e3c897ce34fe2680b",
+      "source_pixels": 521,
+      "physical_hand_crops": [
+        [
+          656,
+          301,
+          723,
+          417
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            664,
+            366,
+            12,
+            24
+          ],
+          "pixels": 144,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            678,
+            382,
+            18,
+            18
+          ],
+          "pixels": 209,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 84,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000084.png",
+      "source_sha256": "a09293d089d6c55d53f8b34b1fc64a009ff80bb1d4f8e2453c98e3c50f015c1c",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000084.png",
+      "sha256": "9d1a976805867972298d2c677ea0c3b99454a493922b969d7dff94779b84bb2f",
+      "source_pixels": 527,
+      "physical_hand_crops": [
+        [
+          655,
+          300,
+          721,
+          417
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            664,
+            372,
+            10,
+            16
+          ],
+          "pixels": 76,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            676,
+            380,
+            16,
+            20
+          ],
+          "pixels": 225,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 85,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000085.png",
+      "source_sha256": "661a11b26d62c650d8fc8af2003eafa5d00c658fe319cb55d374580fc0b3475c",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000085.png",
+      "sha256": "ec7ea03e1bbdb31c39bf09284296ca50f6fba63bdbfe002d90e8dfbf6f3f44ad",
+      "source_pixels": 510,
+      "physical_hand_crops": [
+        [
+          654,
+          299,
+          719,
+          416
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            662,
+            370,
+            10,
+            18
+          ],
+          "pixels": 99,
+          "min_glove_distance": 1.4142135381698608
+        },
+        {
+          "bbox": [
+            674,
+            380,
+            16,
+            20
+          ],
+          "pixels": 220,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 86,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000086.png",
+      "source_sha256": "63d73ebb8475f6ca5e0a2da3f7c5c7edd9b458c94de3f708fcd7a1023cc6adf7",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000086.png",
+      "sha256": "2a3864db17b268ac0c2d8d1bc90f161a7bf017fc1b16aed0406a243bcb9476a6",
+      "source_pixels": 520,
+      "physical_hand_crops": [
+        [
+          651,
+          299,
+          718,
+          415
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            662,
+            372,
+            8,
+            14
+          ],
+          "pixels": 80,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            672,
+            380,
+            18,
+            18
+          ],
+          "pixels": 225,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 87,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000087.png",
+      "source_sha256": "146d1e8606df4719ebd8a6fbef12e16cf49f03fb234be69ea542db65eca6a9d7",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000087.png",
+      "sha256": "b2ab55b6fc2c7524e51a74bc156e9c5cb3a183d755018e385933f434c09bb00c",
+      "source_pixels": 515,
+      "physical_hand_crops": [
+        [
+          650,
+          299,
+          715,
+          415
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            658,
+            372,
+            10,
+            24
+          ],
+          "pixels": 104,
+          "min_glove_distance": 2.0
+        },
+        {
+          "bbox": [
+            670,
+            378,
+            18,
+            20
+          ],
+          "pixels": 245,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 88,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000088.png",
+      "source_sha256": "7f0bc0d79aa336efeb42d7f9826f07b98886fd9fa23fee517a61080027a26856",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000088.png",
+      "sha256": "b2ab55b6fc2c7524e51a74bc156e9c5cb3a183d755018e385933f434c09bb00c",
+      "source_pixels": 515,
+      "physical_hand_crops": [
+        [
+          650,
+          299,
+          714,
+          415
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            662,
+            372,
+            6,
+            10
+          ],
+          "pixels": 60,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            672,
+            380,
+            16,
+            18
+          ],
+          "pixels": 224,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 89,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000089.png",
+      "source_sha256": "d6583a3a5171f71d2aa8b7313e8f330b7e57e0023973ff8d691ffbc1e40d085e",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000089.png",
+      "sha256": "5d42ab01d95a9c92166b037864b4769933f6b37759fc44d142ae316327cf149c",
+      "source_pixels": 417,
+      "physical_hand_crops": [
+        [
+          651,
+          299,
+          714,
+          415
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            664,
+            370,
+            6,
+            16
+          ],
+          "pixels": 69,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            672,
+            380,
+            16,
+            18
+          ],
+          "pixels": 223,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 90,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000090.png",
+      "source_sha256": "a00596d68f414aea8a2298af2e8565a60de0279b6da5044d27488515ef999fdb",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000090.png",
+      "sha256": "2dd3953abe3ecfddfe232ecebf0a2337bd7b07b889239e51e2bdfdb8df86b82d",
+      "source_pixels": 399,
+      "physical_hand_crops": [
+        [
+          653,
+          299,
+          713,
+          414
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            666,
+            372,
+            6,
+            14
+          ],
+          "pixels": 68,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            676,
+            380,
+            14,
+            20
+          ],
+          "pixels": 215,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 91,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000091.png",
+      "source_sha256": "22a6bc375f58c20433f4cf46d1128264c68f4b4c7af70dc1972da924bddb8e85",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000091.png",
+      "sha256": "29fb55ba75625a3b6a1bacb5a7b2559ae1f164a10301592da33c353754b1f53a",
+      "source_pixels": 327,
+      "physical_hand_crops": [
+        [
+          527,
+          300,
+          592,
+          436
+        ],
+        [
+          657,
+          298,
+          715,
+          413
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            674,
+            376,
+            4,
+            8
+          ],
+          "pixels": 32,
+          "min_glove_distance": 2.8284270763397217
+        },
+        {
+          "bbox": [
+            684,
+            382,
+            14,
+            22
+          ],
+          "pixels": 187,
+          "min_glove_distance": 2.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 92,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000092.png",
+      "source_sha256": "7d0f9c10f0f87fb1f31229d8901a94d5a6136cf5c7a4fbd152cc28bb433f4239",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000092.png",
+      "sha256": "fda092201292dd537d4b2f4a1b67db8bc3ab611744cb63a2114992b94fb744d6",
+      "source_pixels": 300,
+      "physical_hand_crops": [
+        [
+          514,
+          299,
+          590,
+          432
+        ],
+        [
+          661,
+          299,
+          720,
+          414
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            678,
+            376,
+            6,
+            12
+          ],
+          "pixels": 56,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            692,
+            382,
+            10,
+            18
+          ],
+          "pixels": 144,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 93,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000093.png",
+      "source_sha256": "dc8b8ffe91b3eb50401db7687fc84308b6567fa7896d8b23aa36c00eb63bf8af",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000093.png",
+      "sha256": "04a8728050322c4e689dc9b2f71c3966bc27772a66139059c24ecadcec5a4d77",
+      "source_pixels": 284,
+      "physical_hand_crops": [
+        [
+          501,
+          295,
+          582,
+          429
+        ],
+        [
+          663,
+          299,
+          724,
+          414
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            682,
+            376,
+            6,
+            12
+          ],
+          "pixels": 48,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            698,
+            382,
+            10,
+            20
+          ],
+          "pixels": 128,
+          "min_glove_distance": 2.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 94,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000094.png",
+      "source_sha256": "663716c23bf293e2cdf3840e0d056c150afae1fde921f290ea70fffca468416d",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000094.png",
+      "sha256": "8a472f3eb548d6d274c07a3e9613a490ffe949b60eae4170231b56a88e59465f",
+      "source_pixels": 235,
+      "physical_hand_crops": [
+        [
+          486,
+          291,
+          575,
+          424
+        ],
+        [
+          664,
+          298,
+          729,
+          413
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            690,
+            378,
+            6,
+            10
+          ],
+          "pixels": 36,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            704,
+            382,
+            8,
+            18
+          ],
+          "pixels": 107,
+          "min_glove_distance": 2.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 95,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000095.png",
+      "source_sha256": "b990501424da1cf75f8db19295e2e6fe52577ce7d15d3a6b151d3a90995cbc18",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000095.png",
+      "sha256": "a8595090a684bb5f52771e73d2b50edceaea49e7df23cc483408934a286e3091",
+      "source_pixels": 252,
+      "physical_hand_crops": [
+        [
+          460,
+          282,
+          559,
+          406
+        ],
+        [
+          668,
+          298,
+          739,
+          414
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            702,
+            380,
+            2,
+            8
+          ],
+          "pixels": 16,
+          "min_glove_distance": 2.0
+        },
+        {
+          "bbox": [
+            716,
+            380,
+            12,
+            20
+          ],
+          "pixels": 140,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 96,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000096.png",
+      "source_sha256": "2035aeca8197ff4196c2f8f8c7fb02575075084285aa40142231b7eec95e6ebe",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000096.png",
+      "sha256": "9bea483bc52f4c69a4349ff1b8f60651aa808bd37cf44254b970bc56ccd2134c",
+      "source_pixels": 229,
+      "physical_hand_crops": [
+        [
+          449,
+          277,
+          552,
+          394
+        ],
+        [
+          669,
+          297,
+          743,
+          414
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            706,
+            380,
+            4,
+            8
+          ],
+          "pixels": 20,
+          "min_glove_distance": 2.8284270763397217
+        },
+        {
+          "bbox": [
+            722,
+            380,
+            10,
+            18
+          ],
+          "pixels": 121,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 97,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000097.png",
+      "source_sha256": "13124b1a3bc9c7633e79454e1a028b5b4e7e9ad524e3f2d5480d7eda45c31308",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000097.png",
+      "sha256": "1a4c1cf418068115e6bea86887fdcb4d0baf5142064603ece9db9773706e68ee",
+      "source_pixels": 362,
+      "physical_hand_crops": [
+        [
+          443,
+          271,
+          548,
+          380
+        ],
+        [
+          669,
+          296,
+          745,
+          413
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            456,
+            328,
+            12,
+            8
+          ],
+          "pixels": 63,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            708,
+            380,
+            4,
+            10
+          ],
+          "pixels": 32,
+          "min_glove_distance": 2.0
+        },
+        {
+          "bbox": [
+            724,
+            380,
+            10,
+            18
+          ],
+          "pixels": 127,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 98,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000098.png",
+      "source_sha256": "c9584330194200f56006a1039cf8f848d6be430e38d3ad8873cf187f6a53dea9",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000098.png",
+      "sha256": "ee1882d02da063c735b60e5e7ced5b2446f6366e49b88ae2b1b2daa6ad957d00",
+      "source_pixels": 328,
+      "physical_hand_crops": [
+        [
+          437,
+          266,
+          543,
+          366
+        ],
+        [
+          670,
+          296,
+          746,
+          413
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            450,
+            314,
+            12,
+            8
+          ],
+          "pixels": 64,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            726,
+            380,
+            10,
+            16
+          ],
+          "pixels": 120,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            710,
+            382,
+            4,
+            6
+          ],
+          "pixels": 20,
+          "min_glove_distance": 4.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 99,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000099.png",
+      "source_sha256": "db79e47cba35f0f88cbf601530ae0035952b1b927f176cf211a9a33effe679ac",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000099.png",
+      "sha256": "4fd13ef3df87b2e669a467bd88b448087be07090e978bd90236918fa73050db1",
+      "source_pixels": 542,
+      "physical_hand_crops": [
+        [
+          438,
+          252,
+          536,
+          337
+        ],
+        [
+          669,
+          298,
+          744,
+          413
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            450,
+            282,
+            6,
+            6
+          ],
+          "pixels": 24,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            442,
+            286,
+            18,
+            18
+          ],
+          "pixels": 167,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            708,
+            382,
+            4,
+            8
+          ],
+          "pixels": 24,
+          "min_glove_distance": 3.0
+        },
+        {
+          "bbox": [
+            722,
+            382,
+            12,
+            16
+          ],
+          "pixels": 123,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 100,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000100.png",
+      "source_sha256": "0227010680aeefcd81cad4a505dd6277caf6d3396fce94820367e56905011bf8",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000100.png",
+      "sha256": "23c8ec009ea9e6f9730174c4875a3d0a32dacab5a1f54611d1311b16e019b6a1",
+      "source_pixels": 578,
+      "physical_hand_crops": [
+        [
+          437,
+          245,
+          534,
+          323
+        ],
+        [
+          667,
+          299,
+          742,
+          415
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            440,
+            266,
+            20,
+            22
+          ],
+          "pixels": 251,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            704,
+            382,
+            4,
+            6
+          ],
+          "pixels": 16,
+          "min_glove_distance": 3.0
+        },
+        {
+          "bbox": [
+            720,
+            382,
+            10,
+            16
+          ],
+          "pixels": 107,
+          "min_glove_distance": 2.2360680103302
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 101,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000101.png",
+      "source_sha256": "826160f22b747094ddd969e891a0373f67870d4526a55070f9a50e6a98d3cda6",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000101.png",
+      "sha256": "8c600e049fcc7cba31830f143f61219b57f43103e9d9db875c7a5fc73d684a31",
+      "source_pixels": 584,
+      "physical_hand_crops": [
+        [
+          440,
+          234,
+          536,
+          318
+        ],
+        [
+          666,
+          299,
+          739,
+          415
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            442,
+            252,
+            18,
+            22
+          ],
+          "pixels": 228,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            702,
+            382,
+            2,
+            10
+          ],
+          "pixels": 20,
+          "min_glove_distance": 2.0
+        },
+        {
+          "bbox": [
+            716,
+            384,
+            10,
+            16
+          ],
+          "pixels": 132,
+          "min_glove_distance": 2.2360680103302
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 102,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000102.png",
+      "source_sha256": "1ea8e113f923316a3b823d59f1b6153e0a711c9f029fd8e57ecad911fa369751",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000102.png",
+      "sha256": "f38bd515f6f468cd59d8ea674c8440e23e2a687b16222c6b946c69e130f68588",
+      "source_pixels": 641,
+      "physical_hand_crops": [
+        [
+          443,
+          222,
+          537,
+          313
+        ],
+        [
+          664,
+          301,
+          734,
+          416
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            444,
+            240,
+            20,
+            24
+          ],
+          "pixels": 314,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            698,
+            384,
+            2,
+            8
+          ],
+          "pixels": 16,
+          "min_glove_distance": 2.2360680103302
+        },
+        {
+          "bbox": [
+            710,
+            384,
+            10,
+            18
+          ],
+          "pixels": 120,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 103,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000103.png",
+      "source_sha256": "177c54f2ba9a8e64b0240ebe9709fe65cadf9439f21fa7e68d4cbeb142f0dd56",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000103.png",
+      "sha256": "17bcb4e8e6d4c9e08177ac199cd6ca5a0ae8f9cc683eab0703478d78eca93085",
+      "source_pixels": 764,
+      "physical_hand_crops": [
+        [
+          454,
+          205,
+          541,
+          306
+        ],
+        [
+          657,
+          303,
+          722,
+          420
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            456,
+            222,
+            18,
+            22
+          ],
+          "pixels": 201,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            466,
+            222,
+            4,
+            4
+          ],
+          "pixels": 8,
+          "min_glove_distance": 5.0
+        },
+        {
+          "bbox": [
+            698,
+            388,
+            6,
+            20
+          ],
+          "pixels": 100,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 104,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000104.png",
+      "source_sha256": "cbe813c1848c2e895301bd2ed9c1d4a1dbd4fa45b0d748e45671f2caecd4e230",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000104.png",
+      "sha256": "8f912f4dfa5e30305852c07add3966e463026dc6beb6d0942661cabbfc761bf5",
+      "source_pixels": 727,
+      "physical_hand_crops": [
+        [
+          458,
+          197,
+          543,
+          302
+        ],
+        [
+          654,
+          304,
+          714,
+          422
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            462,
+            212,
+            18,
+            26
+          ],
+          "pixels": 244,
+          "min_glove_distance": 0.0
+        },
+        {
+          "bbox": [
+            680,
+            386,
+            4,
+            4
+          ],
+          "pixels": 8,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            690,
+            390,
+            6,
+            20
+          ],
+          "pixels": 92,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 105,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000105.png",
+      "source_sha256": "510fb95833316ad5f81f1e6135aadc3ee5985bcaa981521641f84fd45424a6ac",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000105.png",
+      "sha256": "ca2e49a2f90716be5c85cc9ed87abb3016021f980dfbcb82c05a54b21eb4aecb",
+      "source_pixels": 416,
+      "physical_hand_crops": [
+        [
+          463,
+          193,
+          545,
+          300
+        ],
+        [
+          651,
+          305,
+          707,
+          423
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            468,
+            206,
+            14,
+            26
+          ],
+          "pixels": 219,
+          "min_glove_distance": 1.0
+        },
+        {
+          "bbox": [
+            684,
+            390,
+            4,
+            10
+          ],
+          "pixels": 36,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 106,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000106.png",
+      "source_sha256": "e216f06002a0f3b2a5001c2957d66ff56a815595d43b57a55d48df8e3c9e0f46",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000106.png",
+      "sha256": "d2d210f2aa572ac0acbb311bc9912cb8f4285f7c8f727c6c1cb567fd9189732b",
+      "source_pixels": 340,
+      "physical_hand_crops": [
+        [
+          465,
+          188,
+          547,
+          298
+        ],
+        [
+          649,
+          305,
+          701,
+          419
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            472,
+            202,
+            14,
+            24
+          ],
+          "pixels": 236,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 107,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000107.png",
+      "source_sha256": "d0f1e5855564aac174a6fbbca279dd46add9d066d4fda8fe9973f932351d3324",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000107.png",
+      "sha256": "c06556d86fc0a0c044c09516fe559492b25d21f6707409cf3720136fcebcb4bb",
+      "source_pixels": 336,
+      "physical_hand_crops": [
+        [
+          475,
+          182,
+          551,
+          296
+        ],
+        [
+          648,
+          305,
+          693,
+          377
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            480,
+            196,
+            16,
+            22
+          ],
+          "pixels": 246,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 108,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000108.png",
+      "source_sha256": "1fc483bdff172fd54c014271867220c8045e951f1d4e063658339ef98fc5b2eb",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000108.png",
+      "sha256": "8a6dc4262d84d4399cef813259f986cb7dfb7565f1baef77d197ab456f11112c",
+      "source_pixels": 333,
+      "physical_hand_crops": [
+        [
+          476,
+          181,
+          553,
+          295
+        ],
+        [
+          648,
+          304,
+          690,
+          369
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            484,
+            194,
+            16,
+            22
+          ],
+          "pixels": 243,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 109,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000109.png",
+      "source_sha256": "4a6586c3a89f5f9308d8fa8f0c0b9b44a2f1f8129c8648b570f7e94d4b107a04",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000109.png",
+      "sha256": "e5d37dd4711eb3dfb72a220c294d858b44f8f64c3eef6d2e698bbe96fda3eb00",
+      "source_pixels": 375,
+      "physical_hand_crops": [
+        [
+          478,
+          181,
+          554,
+          295
+        ],
+        [
+          648,
+          304,
+          688,
+          367
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            486,
+            190,
+            16,
+            26
+          ],
+          "pixels": 275,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 110,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000110.png",
+      "source_sha256": "e52fb5b856dab7c900afa7deb68a6ba9b9f4e3ded0dcc6fe5fff66965c6a440a",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000110.png",
+      "sha256": "330b981b025c7105b0ea237624007ef270fe22873ccef14380a8dbd698d58766",
+      "source_pixels": 355,
+      "physical_hand_crops": [
+        [
+          480,
+          179,
+          555,
+          294
+        ],
+        [
+          647,
+          303,
+          688,
+          367
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 257,
+          "min_glove_distance": 1.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 111,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000111.png",
+      "source_sha256": "6c7fbfcb699135f97f506df33d44890471dbc372dc389ae10c856f7f3461c518",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000111.png",
+      "sha256": "26e410e6e1d098b0e66782ced812de86fb154ad700207154c2b872a4cd447c3f",
+      "source_pixels": 354,
+      "physical_hand_crops": [
+        [
+          480,
+          180,
+          555,
+          295
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 258,
+          "min_glove_distance": 0.0
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 112,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000112.png",
+      "source_sha256": "6e502e620e0cff78ea82ca7c63265686404d615111c9ddc4856b24a16dffb5aa",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000112.png",
+      "sha256": "5ceb4f2cf25bbb9cf3cd23968642bb5ca696cff83a97e19b45be31398df8f644",
+      "source_pixels": 358,
+      "physical_hand_crops": [
+        [
+          480,
+          180,
+          555,
+          294
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 260,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 113,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000113.png",
+      "source_sha256": "b6ef64257063b8e6be1c9fdf996df86e346ba5e47de3dd4093b5ba9af9acf557",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000113.png",
+      "sha256": "0a159fbd914ea74f44819a7086d7a4dc78842ae1c3ba9906e131d202ab4e7ed4",
+      "source_pixels": 362,
+      "physical_hand_crops": [
+        [
+          481,
+          180,
+          555,
+          294
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 264,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 114,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000114.png",
+      "source_sha256": "c0709f76cf2f58a7a567a4d4caf1dac728ae0807657a6982d0a3713b8487ab22",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000114.png",
+      "sha256": "d45ef0828f22a31b16534a5c8a245c9b6704cbb75b36e0ed11251933f86d4f58",
+      "source_pixels": 354,
+      "physical_hand_crops": [
+        [
+          481,
+          180,
+          555,
+          294
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 260,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 115,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000115.png",
+      "source_sha256": "8565ad8a3fb92392f8972fe99daf7a33f0344347204c5a8a46851264fa6ec53b",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000115.png",
+      "sha256": "d45ef0828f22a31b16534a5c8a245c9b6704cbb75b36e0ed11251933f86d4f58",
+      "source_pixels": 354,
+      "physical_hand_crops": [
+        [
+          481,
+          180,
+          555,
+          294
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 260,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 116,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000116.png",
+      "source_sha256": "2dc0ef91b7c074b9c4d96d5fe7b7a0eab559bac78f99f08fd9b829402bc5a106",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000116.png",
+      "sha256": "43ec267bcece69541286f95962fb7b6e17449cfd08d2d642fecbc92c71937723",
+      "source_pixels": 358,
+      "physical_hand_crops": [
+        [
+          481,
+          180,
+          555,
+          294
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 264,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 117,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000117.png",
+      "source_sha256": "6f735be18d35e45206c1627d35299739d4aad96106411d6e8ddcc80cca7e456c",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000117.png",
+      "sha256": "d45ef0828f22a31b16534a5c8a245c9b6704cbb75b36e0ed11251933f86d4f58",
+      "source_pixels": 354,
+      "physical_hand_crops": [
+        [
+          481,
+          180,
+          555,
+          294
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 260,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 118,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000118.png",
+      "source_sha256": "787f9b1247ef3d5450db7acd85d4c434b379708d944e59e933babdfd688e5fe1",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000118.png",
+      "sha256": "d45ef0828f22a31b16534a5c8a245c9b6704cbb75b36e0ed11251933f86d4f58",
+      "source_pixels": 354,
+      "physical_hand_crops": [
+        [
+          481,
+          180,
+          555,
+          294
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 260,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 119,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000119.png",
+      "source_sha256": "53d0de6e15b815542f8fdaa70f618e141a2d585ca2a26a141d742b96fc0fc1e0",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000119.png",
+      "sha256": "d45ef0828f22a31b16534a5c8a245c9b6704cbb75b36e0ed11251933f86d4f58",
+      "source_pixels": 354,
+      "physical_hand_crops": [
+        [
+          481,
+          180,
+          555,
+          294
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 260,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 120,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000120.png",
+      "source_sha256": "e567abf153cdc952a292c1be970085a7d4d7727a6118603cbbe9616401f311d4",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000120.png",
+      "sha256": "0a159fbd914ea74f44819a7086d7a4dc78842ae1c3ba9906e131d202ab4e7ed4",
+      "source_pixels": 362,
+      "physical_hand_crops": [
+        [
+          481,
+          180,
+          555,
+          294
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 264,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    },
+    {
+      "frame": 121,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000121.png",
+      "source_sha256": "44840db93b1eb734654f9e9b4f467357691156fff30795073eabb69d7080a5df",
+      "mask_path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v6\\masks\\frame_000121.png",
+      "sha256": "58fc6d04e1069f8ea925d1f64c38a69547b01745b83bea81430b3d045bf3dca1",
+      "source_pixels": 366,
+      "physical_hand_crops": [
+        [
+          481,
+          179,
+          555,
+          293
+        ]
+      ],
+      "warm_components": [
+        {
+          "bbox": [
+            488,
+            190,
+            16,
+            24
+          ],
+          "pixels": 268,
+          "min_glove_distance": 1.4142135381698608
+        }
+      ],
+      "actual_review": "pending"
+    }
+  ],
+  "actual_viewed_native_grids": [
+    {
+      "frame": 13,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\013.png",
+      "sha256": "204fa6f5153dc0ad99f20552c3cccfe77fc63b2eab6da0c2809e1c02d0005bb5",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000013.png",
+      "source_sha256": "708d4892c20709d511969e22d166cc4565c9e2eb99a0efcfc348929d3f420c8f"
+    },
+    {
+      "frame": 14,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\014.png",
+      "sha256": "28927562daca2e6aa49e82103b493fee84a59e4afd90657564c4fbc288c688cd",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000014.png",
+      "source_sha256": "82e7635bac6683a875f3d820b696a413ab5b728a3d3a09804391d7223f99eecf"
+    },
+    {
+      "frame": 15,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\015.png",
+      "sha256": "3e9da2b9d606e141968bfe2dedfbc07f3d30660860d41a50e81bc3965796c696",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000015.png",
+      "source_sha256": "9ed22fa6afc26a0b1d81a00636b9ba028d9dee76e7a996ef161a2c6e6a3be4bf"
+    },
+    {
+      "frame": 16,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\016.png",
+      "sha256": "d7af483eef420148b31e41cc84d7113e440fff6542a9de2fe2743c275e12e69b",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000016.png",
+      "source_sha256": "d5c7f0f359a7f2ade5349caf64b0f9f66b81e3a18116e7609e50dcea9b0b2fe8"
+    },
+    {
+      "frame": 17,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\017.png",
+      "sha256": "e831f27c1bfd11204a3005f35a6683491befd985ff3c3c16991f8f52a2fb6981",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000017.png",
+      "source_sha256": "030f0ccc3aa10274d7c877a97baac7f95726abb8c758cd1afdaa22c72142e600"
+    },
+    {
+      "frame": 18,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\018.png",
+      "sha256": "d2cca32011cf4f3c022dedfd48ef8d11278d89d926d90c8f63a9afef2d05c1b7",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000018.png",
+      "source_sha256": "bdcb285930f8af1fe75a4b64a137a49ce294ba2e2b53bdc3805fd02c61eb0b86"
+    },
+    {
+      "frame": 27,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\027.png",
+      "sha256": "5c99b60297b8862a60da9a913d6c5a576374827b13fdbdfd905fdec9a090bd71",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000027.png",
+      "source_sha256": "38cff59aa77eb98c9838f494f349dae722ad8aade55fb517b42f0f6f9cf5a5d2"
+    },
+    {
+      "frame": 32,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\032.png",
+      "sha256": "0f676ac100927a755f0eabc0b3a5c157897e25a065952373ae5c0d2887cce2e2",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000032.png",
+      "source_sha256": "aa669a74c935e6abbf9f4271d44341162e20b6f6a72049b191578e037f1cac4d"
+    },
+    {
+      "frame": 73,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\073.png",
+      "sha256": "a50a15f041ce610a24dd4f4a520089a1c2ba9e4108e6e975c8c8555cbeaa7d9a",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000073.png",
+      "source_sha256": "0176536a97d431576a1ab1503887aedc21d0f1c69e207188c9445f5c81100b0a"
+    },
+    {
+      "frame": 75,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\075.png",
+      "sha256": "37590e0077a60e32905b0d92d5fea2597b2b86fa6d44f65077eeef7ef174708e",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000075.png",
+      "source_sha256": "4ed364182e4effaf7a2993c89e23a72fcdbcdddd878f4e819907d76abffb2b43"
+    },
+    {
+      "frame": 76,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\076.png",
+      "sha256": "8b75930583d29b3da88f4636b5e03edef66f76a960ac3fde48db0c0b2a759b2e",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000076.png",
+      "source_sha256": "7c1c973be3d4574e3a06ec96eda78f3007ae1b6a7304bb4d7d5a97b9c23c2ee1"
+    },
+    {
+      "frame": 77,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\077.png",
+      "sha256": "ebb856fb04f04cc5bab92d749a6ea1f8f727a39ee6a05473135fa446285d2de2",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000077.png",
+      "source_sha256": "a775a103a76a3ad76f297a1a3555a4788c7bf19bbf672d9157aaf8bb1ab245f2"
+    },
+    {
+      "frame": 78,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\078.png",
+      "sha256": "e49e626461f0ff43095bfd7df612224a3c49217087a64a8941c3b3c8f4cbd4fb",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000078.png",
+      "source_sha256": "07139817126b5821197fb1f49f7a9f2a4fb7632d048d22c7b97fab7af135090e"
+    },
+    {
+      "frame": 79,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\079.png",
+      "sha256": "4f95a858778c95e351178f5ccea82fd7b1aa2f2c23ab015e037f4c23011f59cd",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000079.png",
+      "source_sha256": "44422383d8f1583ead4c32c4a99385c22d73131e4b4a412e55315c2ebd9be4d4"
+    },
+    {
+      "frame": 80,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\080.png",
+      "sha256": "64358f5819c808cb2fbe5dfebbc4218f9ea796db080c1a13ea9a7fc1f7af3d27",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000080.png",
+      "source_sha256": "433e054489c3c096fbf444437f11fc2303e70303a66d38da3f4271d95be4d511"
+    },
+    {
+      "frame": 81,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\081.png",
+      "sha256": "0ac10aef165250015aac3a02d168ab3d560296dfa5cf991c1563a23567d6b353",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000081.png",
+      "source_sha256": "d42f58d575e286425e829cc5dceaa5b464c4504abb7a331cc948725ccc411ee9"
+    },
+    {
+      "frame": 82,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\082.png",
+      "sha256": "a69ce154ac1986f7e5dec7a762b693e84aee7f5fe8c20cbf7e5f9a3a52de424d",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000082.png",
+      "source_sha256": "f8a48a65130f5523df3c0377665bbd85bf4e80e1a1524bd87008c3c9a700a69a"
+    },
+    {
+      "frame": 83,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\083.png",
+      "sha256": "7bf3f866405085c80f542cca7b0855405e6b823c541271708a83df64a9b3454a",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000083.png",
+      "source_sha256": "f819371942b71f6e7cdc5971a816a3e068a4d5fd5f06b39e7c03f5549db3a3a4"
+    },
+    {
+      "frame": 84,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\084.png",
+      "sha256": "adfcb9e67943bfb0cedb96e8f7cd90582e5c709e067fafdfdab55c1227f1f66d",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000084.png",
+      "source_sha256": "a09293d089d6c55d53f8b34b1fc64a009ff80bb1d4f8e2453c98e3c50f015c1c"
+    },
+    {
+      "frame": 85,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\085.png",
+      "sha256": "3c5cd718b01e33e9f083633a15b17425c8865eb94b25492eae27032e16b4bb8a",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000085.png",
+      "source_sha256": "661a11b26d62c650d8fc8af2003eafa5d00c658fe319cb55d374580fc0b3475c"
+    },
+    {
+      "frame": 86,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\086.png",
+      "sha256": "196812ef182a762ac88fc7f5d4f907f18e735f15c6c230950680044389c2b46a",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000086.png",
+      "source_sha256": "63d73ebb8475f6ca5e0a2da3f7c5c7edd9b458c94de3f708fcd7a1023cc6adf7"
+    },
+    {
+      "frame": 87,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\087.png",
+      "sha256": "898edfa92d9c94cd464ca47ac14a60a2e7961ca63632f5299d04a52e0eb30fe4",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000087.png",
+      "source_sha256": "146d1e8606df4719ebd8a6fbef12e16cf49f03fb234be69ea542db65eca6a9d7"
+    },
+    {
+      "frame": 88,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\088.png",
+      "sha256": "f4eef5b8ede9f02607526b7cd89e3592be8931892a4befff9700f0f5e1322a95",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000088.png",
+      "source_sha256": "7f0bc0d79aa336efeb42d7f9826f07b98886fd9fa23fee517a61080027a26856"
+    },
+    {
+      "frame": 95,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\095.png",
+      "sha256": "fa226bcb055146c358ed39ccbb2ed710f6866edcb44bc71b8a5b8da4cf3c0538",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000095.png",
+      "source_sha256": "b990501424da1cf75f8db19295e2e6fe52577ce7d15d3a6b151d3a90995cbc18"
+    },
+    {
+      "frame": 96,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\096.png",
+      "sha256": "c79528e19450b521c429689cd39703bb4445f846fb4d9c9a7012c27bd19e7fe0",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000096.png",
+      "source_sha256": "2035aeca8197ff4196c2f8f8c7fb02575075084285aa40142231b7eec95e6ebe"
+    },
+    {
+      "frame": 103,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\103.png",
+      "sha256": "21d9987f73a67016ab19fb74296c3ca2b0d9f11cc3fc750efe5fc83f35d3fc26",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000103.png",
+      "source_sha256": "177c54f2ba9a8e64b0240ebe9709fe65cadf9439f21fa7e68d4cbeb142f0dd56"
+    },
+    {
+      "frame": 104,
+      "view": "actual_source_pixel_grid_8x",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_native_grids\\104.png",
+      "sha256": "d2d1234a10fcddff88913ea0c1fc1825a663e2c20e0028e73de8398b213254ff",
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000104.png",
+      "source_sha256": "cbe813c1848c2e895301bd2ed9c1d4a1dbd4fa45b0d748e45671f2caecd4e230"
+    }
+  ],
+  "actual_viewed_alpha_details": [
+    {
+      "frame": 103,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000103.png",
+      "source_sha256": "177c54f2ba9a8e64b0240ebe9709fe65cadf9439f21fa7e68d4cbeb142f0dd56",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v4\\native_details\\103.png",
+      "sha256": "a4fdbc0b81aed2faaf1af347a04e105bab7d4986a90db0694d9388d409d57a22",
+      "box": [
+        670,
+        370,
+        714,
+        420
+      ],
+      "masked_alpha0_source_pixels": 6,
+      "actual_review": "Actually viewed original Source, green mask, and inverse fixed alpha side by side. Limited alpha0 support cannot alter alpha; final RGB still checked separately."
+    },
+    {
+      "frame": 104,
+      "source_path": "丽兹素材库\\.cache\\frames\\LZ040\\frame_000104.png",
+      "source_sha256": "cbe813c1848c2e895301bd2ed9c1d4a1dbd4fa45b0d748e45671f2caecd4e230",
+      "path": "丽兹素材库\\.cache\\sam2-local\\prompts\\LZ040\\boundary_fingers_source_v4\\native_details\\104.png",
+      "sha256": "fce13afbc4ac84ccf0304ea7431c5f000ac42058f1050ac628d1933daa0e544c",
+      "box": [
+        666,
+        370,
+        708,
+        420
+      ],
+      "masked_alpha0_source_pixels": 14,
+      "actual_review": "Actually viewed original Source, green mask, and inverse fixed alpha side by side. Limited alpha0 support cannot alter alpha; final RGB still checked separately."
+    }
+  ],
+  "issues_and_corrections": [
+    {
+      "frames": [
+        12
+      ],
+      "issue": "Original automatic fingers omitted the bottom half of actual bare thumb where old cloth overlapped it.",
+      "correction": "No old-cloth subtraction during localized source finger proposal; full thumb appears in actual Source7-12 page, checked independently by root."
+    },
+    {
+      "frames": [
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        73,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        103,
+        104
+      ],
+      "issue": "Grey skin shadows or adjacent warm cloth were not separable by colour alone.",
+      "correction": "Actual source-native physical skin boundaries manually traced; local replacements retain real thumb and grey/dark fingertip structure, excluding confirmed cloth."
+    },
+    {
+      "frames": [
+        27,
+        32
+      ],
+      "issue": "Separated pale-gold skirt folds were incorrectly identified as bare-finger islands.",
+      "correction": "Removed only exact false connected islands [817,355,4,8] (32px) and [821,357,8,10] (52px); actual final pages005/006 re-viewed."
+    },
+    {
+      "frames": [
+        32
+      ],
+      "issue": "The pale-grey diagonal bare thumb upper section had been omitted while a nearby cloth island was kept.",
+      "correction": "Native6x and8x actual source confirmed bare-thumb contour; manually added [789,356]..[782,368] region and re-viewed final006."
+    },
+    {
+      "frames": [
+        95,
+        96
+      ],
+      "issue": "Root questioned faint-grey tip of the opposite moving gloved hand.",
+      "correction": "Native8x original examined; no confirmed bare flesh in the grey glove highlights/motion blur. No invented skin patch. Final rendered native comparison remains a separate check."
+    },
+    {
+      "frames": [
+        103,
+        104
+      ],
+      "issue": "Root questioned apparently broad dark fingertip support.",
+      "correction": "Actual Source/green/inverse-fixed-alpha comparison examined; true grey skin shadows retained. In local detailed crop,6 and14 selected source pixels project to alpha0 respectively and cannot alter alpha. Formal RGB native review still required."
+    }
+  ],
+  "final_RGB_checks_pending": [
+    12,
+    13,
+    17,
+    27,
+    32,
+    73,
+    75,
+    78,
+    83,
+    88,
+    95,
+    96,
+    103,
+    104
+  ],
+  "generator": "丽兹素材库\\.cache\\boundary040_fingers_source_refine_v6.py",
+  "generator_sha256": "546f3ef33668c08e32c6a8994d2ea105236bb4b511bddee5792ee55959bd6941",
+  "notes": "The generation manifest remains immutable and labels proposals pending; this separate actual-review record supplies the Source-only visual evidence. No canonical recipe or finished output was modified by this helper."
+}

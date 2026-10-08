@@ -1,0 +1,126 @@
+{
+  "clip_id": "LZ027",
+  "status": "strict_passed_pending_root_integration",
+  "frame_count": 145,
+  "actual_four_view_page_count": 52,
+  "source_material_frame_count": 145,
+  "source_material_page_count": 100,
+  "upper_native_actual_frame_count": 145,
+  "upper_native_evidence_breakdown": {
+    "current_native_pairs": 97,
+    "prior_actual_native_pairs_reused_after_exact_full_decoded_RGBA_identity": 48
+  },
+  "lower_fixed_native_supplement_count": 55,
+  "lower_additional_native_pair_count": 12,
+  "all_video_decoded_frames": {
+    "alpha": 145,
+    "comparison": 145
+  },
+  "global_progress_modified": false,
+  "github_uploaded": false,
+  "D_drive_snapshot_modified": false,
+  "frozen_engines_modified": false,
+  "unresolved_issues": [],
+  "source_limitations": [
+    "原片及原透明序列中后裙的小 alpha 缺口、运动模糊、压缩色边和既有发丝/衣料几何变化保留；不补画或改变 alpha。",
+    "视频为有损便捷预览，精确透明与像素交付以 PNG 序列为准。",
+    "四视图用于局部材质色彩参考；白裙保持淡紫阴影与原褶皱线，不把所有阴影刷成纯白。"
+  ],
+  "artifacts": [
+    {
+      "path": "材质标注/LZ027.json",
+      "sha256": "ce744b804e2d02e829ae1c6665d67d387b9939bdc2b49f271235748b38bde80d"
+    },
+    {
+      "path": "人物透明序列/LZ027/metadata.json",
+      "sha256": "bf20cd61db24b1bd77a67fb9bffa956c6badcb5e5346a91de9931368ef6cc992"
+    },
+    {
+      "path": "审阅/全帧/LZ027/manifest.json",
+      "sha256": "9a150bd7d765f72898cae816c6f91a678a395c932e80c7675347e43efd6cbde1"
+    },
+    {
+      "path": "审阅/人工复核/LZ027.json",
+      "sha256": "fa822e7b958c58b543f15267fa658250acbba1bf8d9cb6462939a7e340ecce80"
+    },
+    {
+      "path": "审阅/LZ027/最终逐帧复核.json",
+      "sha256": "ffc9b1677389c758533bed2ba00f96908046f8578c9a611e05b51b2b624ed65b"
+    },
+    {
+      "path": "审阅/LZ027/上部高清全145帧覆盖.json",
+      "sha256": "e1f9c271a85aeeb9d4829d5e722751d32587729e4a37066673443ee25951870e"
+    },
+    {
+      "path": "审阅/LZ027/Source过程/portable_manifest.json",
+      "sha256": "6e338b3d275904fbdbc72a72c24924e43d207050e0271a940f0b73450df4e713"
+    },
+    {
+      "path": "审阅/LZ027/完工工具/manifest.json",
+      "sha256": "a97df85dd5cd49910d962798485729b44ad5023c02a6021d1be4bd80a713a2e1"
+    },
+    {
+      "path": "审阅/人工复核工作/LZ027_all_frame_video_check.json",
+      "sha256": "9d715486be048f4f06d78657e6769f10cc5985742d3e40fd0bb33b95759bb155"
+    },
+    {
+      "path": "视频/LZ027_校色.webm",
+      "sha256": "c7397d9b451b404e8c145a2a52a2ff5c8f39a59e9d20b4b0ae069aa9d3349793"
+    },
+    {
+      "path": "视频/LZ027_对照.mp4",
+      "sha256": "ff35bca582ca87b53d53b2a2faf3481c96b77ef7b722e2b0fe423fe03da74a5b"
+    },
+    {
+      "path": "审阅/交接/第01组_20261008/LZ027_strict.json",
+      "sha256": "5299fe5888158d39cf05ebe58baae8c3a143480b055d2f36dc9bd367e83b4823"
+    }
+  ],
+  "strict_result": {
+    "id": "LZ027",
+    "status": "passed",
+    "frame_count": 145,
+    "metadata_path": "人物透明序列/LZ027/metadata.json",
+    "metadata_sha256": "bf20cd61db24b1bd77a67fb9bffa956c6badcb5e5346a91de9931368ef6cc992",
+    "source_metadata_sha256": "b34229ec1828d5e949f364ab9dd044b98bc1ce2cf70941f3580d89c69724566a",
+    "config_sha256": "ce744b804e2d02e829ae1c6665d67d387b9939bdc2b49f271235748b38bde80d",
+    "generation": "explicit_material_palette_and_white_fold_grade",
+    "alpha_identical_frames": 145,
+    "transparent_rgb_identical_frames": 145,
+    "changed_rgb_pixels": 15334001,
+    "global_protected_changed_pixels": 0,
+    "residual_saturated_gold_pixels": 0,
+    "videos": {
+      "alpha_video": {
+        "path": "视频/LZ027_校色.webm",
+        "sha256": "c7397d9b451b404e8c145a2a52a2ff5c8f39a59e9d20b4b0ae069aa9d3349793",
+        "decoded_frame_count": 145,
+        "max_source_pts_error_sec": 0.0003333333333337407,
+        "alpha_sample": {
+          "decoder": "ffmpeg libvpx-vp9",
+          "transparent_exterior_median": 0.0,
+          "opaque_interior_median": 255.0
+        }
+      },
+      "comparison_video": {
+        "path": "视频/LZ027_对照.mp4",
+        "sha256": "ff35bca582ca87b53d53b2a2faf3481c96b77ef7b722e2b0fe423fe03da74a5b",
+        "decoded_frame_count": 145,
+        "max_source_pts_error_sec": 0.0003333333333337407
+      }
+    },
+    "manual_review_path": "审阅/人工复核/LZ027.json",
+    "manual_review_sha256": "fa822e7b958c58b543f15267fa658250acbba1bf8d9cb6462939a7e340ecce80",
+    "review_manifest_path": "审阅/全帧/LZ027/manifest.json",
+    "review_manifest_sha256": "9a150bd7d765f72898cae816c6f91a678a395c932e80c7675347e43efd6cbde1",
+    "reviewed_frame_count": 145,
+    "review_page_count": 52,
+    "evidence_type": "current_full_frame_visual_review"
+  },
+  "generated_at": "2026-10-08T07:11:52.566688+00:00",
+  "integration_notes": [
+    "由主任务统一更新验收数、入口和D盘01交接目录；本代理未修改这些共享文件。",
+    "Source过程保留旧失败候选及真实失败证据，portable_manifest标明历史范围；最终材质为canonical LZ027.json及归档direct_source_v16。",
+    "canonical的formal_RGB_pending说明是渲染前Source审阅阶段快照；最终验收以当前SHA绑定的人工复核和strict为准，不修改已绑定metadata。"
+  ]
+}

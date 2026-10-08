@@ -1,0 +1,30 @@
+{
+  "clip_id": "LZ041",
+  "status": "source_candidate_seed_review_complete_not_RGB_approval",
+  "prompt_sha256": "99138217879243aec06c93c2e4ae3a4e55ade4b8140c19e8af3e9436f7a6d548",
+  "reviewed_source_frames": [
+    1,
+    12,
+    18,
+    24,
+    31,
+    45,
+    61,
+    75,
+    91,
+    121
+  ],
+  "source_review": "LZ041_group04_source_actual.json",
+  "actual_findings": [
+    "SAM hair largely omitted side locks; reconstructed inside Source physical hair supports, excluded underarm background gaps and coat rim.",
+    "Both cuff sides redrawn on actual Source grids; glove seam priority retained.",
+    "Bare leg masks constrained by Source front hem curves to reject warm skirt pigment.",
+    "Whole cloth restored original Source silhouette below actual coat hem, subtracting independently protected legs/boots/gloves."
+  ],
+  "remaining_checks": [
+    "All121 propagated native Source views required.",
+    "Exact source anchor restoration required.",
+    "Hair/bow thin boundaries and whole-cloth maximum hem need full frame review.",
+    "No formal RGB has passed."
+  ]
+}

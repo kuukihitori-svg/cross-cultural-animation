@@ -1,0 +1,49 @@
+{
+  "status": "Source_candidate_85_89_passed_pending_actual_RGB",
+  "reviewer": "group01_lz016",
+  "reviewed_at": "2026-10-08T13:47:32.070677+08:00",
+  "actual_views": [
+    {
+      "frame": 85,
+      "mask_sha256": "3c93f266651384514cd0d6e7b46b19414d2568875b95a8d27ac0024f46fe3554",
+      "view_path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\group01_lz027\\direct_owner_gloves_80_89_v5\\view_085.png",
+      "view_sha256": "31372dcea46372fb0dc7e5ae659d4a017f85b4febe666347e79b614f77373e24",
+      "source_sha256": "a16888abfe7e3eeafe5e2cdea2f85cee0ff09a634ad2641e4b2fe7c6e70baac9"
+    },
+    {
+      "frame": 86,
+      "mask_sha256": "91da1b7d622bbbc518d466f6db14f6ff479b0b055fbac23bb16436ff15d122b2",
+      "view_path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\group01_lz027\\direct_owner_gloves_80_89_v5\\view_086.png",
+      "view_sha256": "62fb1bf22bef55a0941370e52b6b165a3e7e2711ac8139a74a25975a6453f6c9",
+      "source_sha256": "bac3a9a52d3e91e5aa86119f9cf23ca2bb246a6e0285902882bad60b867a9588"
+    },
+    {
+      "frame": 87,
+      "mask_sha256": "19040c4276d42f98c312821de5880efd352d4b90b6a3ad5f10f0fa0c6582936f",
+      "view_path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\group01_lz027\\direct_owner_gloves_80_89_v5\\view_087.png",
+      "view_sha256": "f140ee25c8021d31a3b69d5dd19cb1fa368980c0a4a92b060c8dee4ebe2bbad2",
+      "source_sha256": "a790167a5ae315aa983f4ed84ed833c0306edf1a064ef647bdd10327bf6c294f"
+    },
+    {
+      "frame": 88,
+      "mask_sha256": "633098aa4bf3ad6ea55349b633849b386587ce9fa7dd3257b7735c8ba9d57a77",
+      "view_path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\group01_lz027\\direct_owner_gloves_80_89_v5\\view_088.png",
+      "view_sha256": "b8fa15fdde87a706167618ae861dc2261d8a11e498ac363f6499d7cd55402551",
+      "source_sha256": "134c8d625daa638c2140769e3e929d0eb8fdaa1de12e5364aa4ca49ffbfb01df"
+    },
+    {
+      "frame": 89,
+      "mask_sha256": "670a5975d7f7584de390408c456f2fda9e630a691d0cb28f52e5fe8f02fc1e52",
+      "view_path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\.cache\\group01_lz027\\direct_owner_gloves_80_89_v5\\view_089.png",
+      "view_sha256": "b60e8ca6a45e31d3989ebd03b511e52caab815d65a39d1fc66c784c208fd5487",
+      "source_sha256": "33a71d13d3f15fa44fcd0419636ac907b8f333c234ffc8726b0acff152793b75"
+    }
+  ],
+  "findings": [
+    "85–89 actual source/overlay native seen after v3/v4 were rejected",
+    "True brown glove boundaries close by Source within bounded geometry; accurate peer fingers and cuffs veto; 89 right glove top edge explicitly excludes gold button and purple coat",
+    "Native RGB required, especially cuff-gray side boundary and fast hand edges"
+  ],
+  "peer_80_84_record": "../peer026_gloves_v5_80_84_actual_review.json",
+  "peer_80_84_sha256": "0a9e6ab17d8dec8fa5383c3100e4486a1b63cec46ea27cb6d3cfbfcccec1950e"
+}

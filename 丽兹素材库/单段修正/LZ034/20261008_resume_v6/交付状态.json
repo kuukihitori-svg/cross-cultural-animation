@@ -1,0 +1,78 @@
+{
+  "clip_id": "LZ034",
+  "status": "completed_standalone_transparent_video",
+  "completed_at": "2026-10-08T11:50:18.972858+00:00",
+  "user_request": "034从上次我确认时的断点继续，做好后单独发给我透明单独的视频即可",
+  "video": {
+    "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\单段修正\\LZ034\\20261008_resume_v6\\LZ034_透明.webm",
+    "sha256": "02efda3d69cd92c998e256411db6a5f7d24042de07d5e427f36cf77d9d849368",
+    "bytes": 2893524,
+    "codec": "VP9",
+    "alpha_mode": 1,
+    "width": 1792,
+    "height": 1216,
+    "frames": 121,
+    "duration_seconds": 5.017
+  },
+  "candidate_metadata_path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\单段修正\\LZ034\\20261008_resume_v6\\.cache\\candidates\\pass05_final\\人物透明序列\\LZ034\\metadata.json",
+  "candidate_metadata_sha256": "fdd5d711b28011871c9b8438557080dc7b180154dc245ad70e4cda66d3901a09",
+  "changes": [
+    "修正16帧中的裙布漏盖、裙腰紫带和上衣/袖子误白，并补第29帧白襟下紫衣细条",
+    "在实际Source小区域恢复可见金属纽扣原色，保留高光和暗缘",
+    "保留白裙及淡紫阴影、真实褶皱、固定位置/大小/动作和逐帧alpha"
+  ],
+  "actual_review_evidence": [
+    {
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ034_resume_20261008\\root\\actual_review_v5.json",
+      "sha256": "66ca1ca9ddd55fd7ec41d7b9bb6149221570fe6690c8404255fd871942653ea3",
+      "status": "needs_fix",
+      "scope": null
+    },
+    {
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ034_resume_20261008\\upper\\actual_review_v5.json",
+      "sha256": "04ab85076a53c58029141c6c7054fee6843b0415ac138dbc410a424ad1da42a5",
+      "status": "needs_fix_v5_upper_actual_review_completed",
+      "scope": "actual Source/result upper comparison all121, plus native details and actual Source mask-polygon intersection overlays; no final-v6 acceptance"
+    },
+    {
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ034_resume_20261008\\lower\\actual_review_v5.json",
+      "sha256": "7fde395faffcd02bc5e2393cbf91927392762302dfb7dce1298236f8a3a07f53",
+      "status": "needs_fix",
+      "scope": "Actual visual review of all 121 lower comparative frames, plus seven native Source/current PNG comparisons; no pixel/video strict audit performed."
+    },
+    {
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ034_resume_20261008\\root\\actual_review_pass05_final.json",
+      "sha256": "ab30e5971d138aadd3dc18799cc4a10c41e44cf1a085586f4604875d0bd40546",
+      "status": "passed_actual_targeted_final_review",
+      "scope": "29 early metal-protection frame crops and all 16 garment-repair frame crops. Remaining metal-frame RGB reviewed by lower, immutable baseline whole/head all121 previously actually reviewed by root; no retroactive old-v5 acceptance claimed."
+    },
+    {
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ034_resume_20261008\\lower\\gold_rgb_pass03\\actual_review.json",
+      "sha256": "7e6ce4bd9a6c53078d15dd1a325fd59d7906635499541401f3dd5e8f05b52472",
+      "status": "passed_targeted_body_gold_rgb_review",
+      "scope": "Frames 61–121, six body buttons and immediately adjacent coat only. This does not certify unviewed sleeve/brooch gold or the complete final video."
+    },
+    {
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ034_resume_20261008\\lower\\gold_rgb_pass04\\actual_review.json",
+      "sha256": "8a3fbdfe4dc360afdf9a2fcc54feff55fb2be68547c45271110b701bc694c1ab",
+      "status": "passed_targeted_visible_gold_rgb_review",
+      "scope": "Frames 30–60, 265 selected visible body/sleeve/cuff metal ROIs and immediate neighbors only. This is not an extra whole-body or final-video re-review."
+    },
+    {
+      "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\统一校色\\v1\\审阅\\人工复核工作\\LZ034_resume_20261008\\lower\\final_gold_visual_scope_inheritance.json",
+      "sha256": "7c89e35c72498d1441b64002292cf446b372e1f2194dc73f7a212734f8639506",
+      "status": "visual_gold_scope_inherited_by_exact_png_sha",
+      "scope": "Only the reviewed gold neighborhoods: 30–60 visible body/sleeve/cuff metals and 61–121 six body buttons. No claim to re-view final metadata or complete video."
+    }
+  ],
+  "all_frame_video_check": {
+    "path": "D:\\文嗡嗡嗡\\跨文化动画\\丽兹素材库\\单段修正\\LZ034\\20261008_resume_v6\\transparent_video_all_frame_check.json",
+    "sha256": "0bb64987a0c6f4f625b3f152d96fd2c3c816862651b350c4a95fe2881dc7f9db",
+    "status": "passed_transparent_video_all_frames"
+  },
+  "old_v5_metadata_recipe_and_video_sha_unchanged": true,
+  "historical_user_confirmation_retained": true,
+  "global_strict_progress_modified": false,
+  "github_uploaded": false,
+  "scope_note": "仅本次LZ034单独续做成果；此前第04组交付及其用户确认依据继续保留。此记录不冒称旧v5已strict通过，也未新增全库strict验收数。"
+}
