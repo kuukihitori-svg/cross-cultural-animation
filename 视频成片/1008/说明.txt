@@ -1,0 +1,14 @@
+1008 成片与封面
+
+1008.mp4 为用户提供的原始导出文件，使用 Git LFS 保存；1008-封面.jpg 使用普通 Git 保存。
+原文件来自 C:\Users\24985\Videos\1008，未重新编码或修改。
+文件大小、SHA-256 和媒体文件头信息见 文件清单.json。本次只查看封面与文件头，未逐帧审阅。
+
+下载视频：
+先安装 Git LFS（https://git-lfs.com/），在仓库目录执行：
+  git lfs install
+  git lfs pull --include="视频成片/1008/1008.mp4"
+命令执行成功后，视频成片/1008/1008.mp4 应为 473230523 字节，SHA-256 应为 a258b8045240272bdcf4306f50c28c8497ad3c1e5ec2215b3533f9fbbbb13c24。
+若下载得到仅约百字节的文本文件，则是 LFS 指针，需执行上述拉取命令。
+
+仓库： https://github.com/kuukihitori-svg/cross-cultural-animation

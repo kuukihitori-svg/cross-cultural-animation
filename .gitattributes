@@ -42,4 +42,7 @@ tools/restore_handoff_payloads.py -text
 
 tools/render_colour_handoff.py -text
 
+# Keep the original 1008 export in Git LFS; existing media rules are unchanged.
+视频成片/1008/1008.mp4 filter=lfs diff=lfs merge=lfs -text
+
 tools/verify_colour_handoff.py -text
