@@ -1,0 +1,13 @@
+1012 剪映工程包
+
+10月8日 (1).jypack 为用户提供的原始剪映工程包，使用 Git LFS 保存，未重新打包或修改。
+文件大小与 SHA-256 见 文件清单.json。
+
+下载工程包：
+先安装 Git LFS（https://git-lfs.com/），在仓库目录执行：
+  git lfs install
+  git lfs pull --include="视频成片/1012/*.jypack"
+执行成功后，10月8日 (1).jypack 应为 1220675438 字节，可按 文件清单.json 核对 SHA-256。
+若下载得到仅约百字节的文本文件，则是 LFS 指针，需执行上述拉取命令。
+
+仓库：https://github.com/kuukihitori-svg/cross-cultural-animation

@@ -46,3 +46,6 @@ tools/render_colour_handoff.py -text
 视频成片/1008/1008.mp4 filter=lfs diff=lfs merge=lfs -text
 
 tools/verify_colour_handoff.py -text
+
+# Keep the original 1012 Jianying package in Git LFS.
+视频成片/1012/*.jypack filter=lfs diff=lfs merge=lfs -text
