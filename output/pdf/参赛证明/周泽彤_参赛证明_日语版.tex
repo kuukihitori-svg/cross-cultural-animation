@@ -1,0 +1,61 @@
+% 中国語版に基づく日本語案。大学の確認・押印を受けるための文書。
+% 氏名・所属機関・大会名・作品の原題は原表記を保持。
+\documentclass[12pt,a4paper]{article}
+\usepackage[left=27mm,right=27mm,top=28mm,bottom=27mm]{geometry}
+\usepackage{fontspec,xeCJK,array,tabularx}
+\setmainfont{Times New Roman}
+\setCJKmainfont{HaranoAjiMincho-Regular.otf}
+\setCJKsansfont{HaranoAjiGothic-Medium.otf}
+\newCJKfontfamily\cnfont{FandolSong-Regular.otf}
+\newcommand{\CN}[1]{{\cnfont #1}}
+\pagestyle{empty}
+\setlength{\parindent}{1em}
+\setlength{\parskip}{7pt}
+\setlength{\tabcolsep}{8pt}
+\renewcommand{\arraystretch}{1.35}
+\begin{document}
+\begin{center}
+{\sffamily\fontsize{25pt}{33pt}\selectfont 参加証明書}
+\end{center}
+\vspace{8mm}
+\fontsize{13pt}{23pt}\selectfont
+
+\CN{周泽彤}が\CN{安徽理工大学}の学生であり、下記の作品により、下記の大会に応募する予定であることを証明します。
+
+\vspace{3mm}
+\noindent\textsf{大会名（中国語正式名称）}\par
+\noindent\CN{第九届“外教社杯”·“讲述中国\quad 传播中国”短视频大赛}
+
+\vspace{2mm}
+\noindent\textsf{応募作品名（原題）}\par
+\noindent\CN{《脑海同频：中日神经科学的探索与对话》}\par
+\noindent{\fontsize{11pt}{19pt}\selectfont
+日本語訳：『響き合う脳科学：日中の探究と対話』}
+
+\vspace{5mm}
+\begin{center}
+\fontsize{13pt}{22pt}\selectfont
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}p{28mm}|>{\centering\arraybackslash}p{34mm}|>{\centering\arraybackslash}X|}
+\hline
+\textsf{区分} & \textsf{氏名} & \textsf{所属} \\
+\hline
+参加者 & \CN{周泽彤} & \CN{安徽理工大学} \\
+\hline
+指導教員 & \CN{汪南雁} & \CN{安徽理工大学} \\
+\hline
+\end{tabularx}
+\end{center}
+
+\vspace{5mm}
+\begin{flushright}
+以上
+\end{flushright}
+
+\vspace{14mm}
+\begin{flushright}
+\CN{安徽理工大学\quad 外国语学院}\par
+（公印）\par
+\vspace{8mm}
+\makebox[18mm][c]{}年\makebox[10mm][c]{}月\makebox[10mm][c]{}日
+\end{flushright}
+\end{document}
