@@ -1,0 +1,47 @@
+% 待学院审核盖章；指导教师及其所属单位、落款日期留待补充。
+% 使用 XeLaTeX 编译。
+\documentclass[UTF8,a4paper,fontset=fandol]{ctexart}
+\usepackage[left=27mm,right=27mm,top=34mm,bottom=28mm]{geometry}
+\usepackage{array,tabularx}
+\pagestyle{empty}
+\linespread{1}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{9pt}
+\setlength{\tabcolsep}{9pt}
+\renewcommand{\arraystretch}{1.5}
+\begin{document}
+\begin{center}
+  {\heiti\fontsize{26pt}{36pt}\selectfont 参赛证明}
+\end{center}
+\vspace{10mm}
+\fontsize{16pt}{29pt}\selectfont
+
+兹证明，周泽彤为安徽理工大学学生，拟以作品《脑海同频：中日神经科学的探索与对话》参加第九届“外教社杯”·\mbox{“讲述中国\quad 传播中国”}短视频大赛。
+
+本次报名参赛信息如下：
+
+\vspace{3mm}
+\begin{center}
+\fontsize{14pt}{23pt}\selectfont
+\begin{tabularx}{\linewidth}{|>{\centering\arraybackslash}p{27mm}|>{\centering\arraybackslash}p{33mm}|>{\centering\arraybackslash}X|}
+\hline
+\heiti 人员类别 & \heiti 姓名 & \heiti 所属单位 \\
+\hline
+参赛选手 & 周泽彤 & 安徽理工大学 \\
+\hline
+指导教师 & \rule[-5mm]{0pt}{15mm} & \\
+\hline
+\end{tabularx}
+\end{center}
+\vspace{6mm}
+
+特此证明。
+
+\vspace{18mm}
+\begin{flushright}
+安徽理工大学\quad 外国语学院\par
+（盖章）\par
+\vspace{9mm}
+\makebox[18mm][c]{}年\makebox[10mm][c]{}月\makebox[10mm][c]{}日
+\end{flushright}
+\end{document}
