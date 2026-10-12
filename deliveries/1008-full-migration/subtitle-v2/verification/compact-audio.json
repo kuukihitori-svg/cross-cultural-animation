@@ -1,0 +1,111 @@
+{
+  "validation_passed": true,
+  "hd_source": "/workspace/video-edit-1008/subtitle-fix/render/final/1008-subtitles-v2-full-hd.mp4",
+  "hd_sha256": "d9ab39168101143519cc70576d2b9e65b91211803a2e7337a13b8c02cf6970f7",
+  "final_light": "/workspace/video-edit-1008/subtitle-fix/previews/full-720p.mp4",
+  "final_light_bytes": 43022840,
+  "final_light_sha256": "1dbb8a89738fb7e0794e9bd952d6b0224e165f23e83012e95a1c18923cb7fe39",
+  "hd_audio_stream": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "44100",
+    "channels": 2,
+    "time_base": "1/44100",
+    "duration_ts": 18673704,
+    "duration": "423.440000",
+    "nb_frames": "18237"
+  },
+  "light_audio_stream": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "44100",
+    "channels": 2,
+    "time_base": "1/44100",
+    "duration_ts": 18673704,
+    "duration": "423.440000",
+    "nb_frames": "18237"
+  },
+  "HD_and_light_audio_timebase_match": true,
+  "HD_and_light_audio_duration_ts_both": 18673704,
+  "HD_and_light_audio_duration_seconds_both": "423.440000",
+  "light_audio_decode_samples_per_channel": 18673664,
+  "light_audio_codec_target": {
+    "codec": "AAC",
+    "bitrate": "64k",
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  "light_audio_is_transcoded_not_payload_identical_to_HD": true,
+  "initial_short_light_audio_duration_ts": 18672646,
+  "restored_timeline_samples": 1058,
+  "repair_method": "Encode complete HD audio separately to AAC 64k, then combine finished 720p video and AAC using stream copy without -frames:v, -t or -shortest.",
+  "video_reencoded_during_audio_completion": false,
+  "video_copy_verified_from_actual_ffmpeg_stream_mapping": true,
+  "audio_copy_verified_from_actual_ffmpeg_stream_mapping": true,
+  "actual_copy_remux_log": "/workspace/video-edit-1008/subtitle-fix/preview-tools/logs/light-full-mux.log",
+  "actual_copy_remux_log_sha256": "f794e20d1799b1ca3bf6a5587f2d5706b5ee289f533bd9e3922dde45205b5720",
+  "actual_stream_mapping_evidence": [
+    "Stream #0:0 -> #0:0 (copy)",
+    "Stream #1:0 -> #0:1 (copy)"
+  ],
+  "executed_repair_helper": "/workspace/video-edit-1008/subtitle-fix/preview-tools/complete_audio_tail.sh",
+  "executed_repair_helper_sha256": "0a9fcc47d860e402feac58838415afe68f1594881b60590b1db953dd3bca1914",
+  "final_light_video_frames": 12703,
+  "final_light_video_duration_seconds": 423.43333333333334,
+  "final_light_validator": "/workspace/video-edit-1008/subtitle-fix/previews/validation.json",
+  "final_light_validator_sha256": "2d36e041a99af9b495da8a3285a75abd2033e18973a4e1830bb595cb0e8057cc",
+  "final_part_frame_counts": [
+    1800,
+    1800,
+    1800,
+    1800,
+    1800,
+    1800,
+    1800,
+    103
+  ],
+  "final_maximum_part_bytes": 6642140,
+  "final_part_sha256": [
+    {
+      "name": "part-01.mp4",
+      "bytes": 6565842,
+      "sha256": "12c57844f44e24e9510d6998ec7b6910367a46e33814eb2a2c9f0c2c6a629e43"
+    },
+    {
+      "name": "part-02.mp4",
+      "bytes": 6221423,
+      "sha256": "b0f09322b35488c15264d00f89b793bdb7abfd7004b0625b5ca1315674774d9a"
+    },
+    {
+      "name": "part-03.mp4",
+      "bytes": 6554744,
+      "sha256": "3decd7ba8282baaa683fac58824cc05475d54437b61862d5180bfcf4cf3750c5"
+    },
+    {
+      "name": "part-04.mp4",
+      "bytes": 6607195,
+      "sha256": "2cf7f0d7db2c8550da4e246c27f2a3045b3390863d01243a3285cb6fa8398219"
+    },
+    {
+      "name": "part-05.mp4",
+      "bytes": 6642140,
+      "sha256": "134ac7b367b017fe817f6258927003dd00bf91626cf34c5031943adf0c04cac1"
+    },
+    {
+      "name": "part-06.mp4",
+      "bytes": 4263109,
+      "sha256": "cbaa1fda6638754cdc869ca69b05ee0cb98eafd6e634f48d9d4faac26875e2a5"
+    },
+    {
+      "name": "part-07.mp4",
+      "bytes": 6140702,
+      "sha256": "74127cfc54aafd29cbb9d3d9f164accca19b46104708c076a70f6da9721b0de7"
+    },
+    {
+      "name": "part-08.mp4",
+      "bytes": 37733,
+      "sha256": "f5422dc84e11d9b5e7459855dad90943cdde15a14ffed7c8f3e9d14010432cc6"
+    }
+  ],
+  "proof_scope": "Audio timeline end independently checked from actual HD and light stream metadata; no further 1080p video decode performed. Stream-copy proof is actual FFmpeg mapping plus executed helper, rather than a before/after elementary-video hash."
+}
