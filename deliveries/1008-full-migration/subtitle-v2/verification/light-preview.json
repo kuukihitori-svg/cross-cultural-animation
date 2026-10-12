@@ -12,9 +12,9 @@
   "note": "Video and audio fully decoded. Segment first PTS may be offset by B-frame reordering; adjacent decoded video frames must remain exactly 1/30 second apart. No manual listening is claimed.",
   "full_preview": {
     "path": "/workspace/video-edit-1008/subtitle-fix/previews/full-720p.mp4",
-    "bytes": 43022607,
-    "sha256": "abe58951d9b6f2b219d9310342aa74195fd131cbb72e37ee2f1c9dd37f2ad671",
-    "container_duration_seconds": 423.433333,
+    "bytes": 43022840,
+    "sha256": "1dbb8a89738fb7e0794e9bd952d6b0224e165f23e83012e95a1c18923cb7fe39",
+    "container_duration_seconds": 423.44,
     "video_codec": "h264",
     "width": 1280,
     "height": 720,
@@ -32,17 +32,17 @@
       {
         "type": "moov",
         "offset": 32,
-        "bytes": 459612
+        "bytes": 459624
       },
       {
         "type": "free",
-        "offset": 459644,
+        "offset": 459656,
         "bytes": 8
       },
       {
         "type": "mdat",
-        "offset": 459652,
-        "bytes": 42562955
+        "offset": 459664,
+        "bytes": 42563176
       }
     ],
     "moov_before_mdat": true,
@@ -54,12 +54,12 @@
     "full_video_pts_equals_n_over_30": true,
     "missing_or_invalid_pts_count": 0,
     "wrong_interval_count": 0,
-    "decoded_audio_frames": 18235,
-    "decoded_audio_samples_per_channel": 18672610,
-    "decoded_audio_duration_seconds": 423.4151927437642,
+    "decoded_audio_frames": 18236,
+    "decoded_audio_samples_per_channel": 18673664,
+    "decoded_audio_duration_seconds": 423.43909297052153,
     "decoded_audio_finite": true,
     "decoded_audio_peak_absolute_sample": 0.5420829057693481,
-    "decoded_audio_rms": 0.03507566681373848,
+    "decoded_audio_rms": 0.03507467691017615,
     "under_8_MB": false,
     "errors": [],
     "passed": true
@@ -445,9 +445,9 @@
     },
     {
       "path": "/workspace/video-edit-1008/subtitle-fix/previews/parts/part-08.mp4",
-      "bytes": 37508,
-      "sha256": "be00b260a4f3d512568fbbe022e0c3231b34ad1a4fde1c15b5ceb15e15bccc85",
-      "container_duration_seconds": 3.433333,
+      "bytes": 37733,
+      "sha256": "f5422dc84e11d9b5e7459855dad90943cdde15a14ffed7c8f3e9d14010432cc6",
+      "container_duration_seconds": 3.44,
       "video_codec": "h264",
       "width": 1280,
       "height": 720,
@@ -465,17 +465,17 @@
         {
           "type": "moov",
           "offset": 32,
-          "bytes": 5132
+          "bytes": 5136
         },
         {
           "type": "free",
-          "offset": 5164,
+          "offset": 5168,
           "bytes": 8
         },
         {
           "type": "mdat",
-          "offset": 5172,
-          "bytes": 32336
+          "offset": 5176,
+          "bytes": 32557
         }
       ],
       "moov_before_mdat": true,
@@ -487,12 +487,12 @@
       "full_video_pts_equals_n_over_30": null,
       "missing_or_invalid_pts_count": 0,
       "wrong_interval_count": 0,
-      "decoded_audio_frames": 148,
-      "decoded_audio_samples_per_channel": 150646,
-      "decoded_audio_duration_seconds": 3.4160090702947845,
+      "decoded_audio_frames": 149,
+      "decoded_audio_samples_per_channel": 151700,
+      "decoded_audio_duration_seconds": 3.439909297052154,
       "decoded_audio_finite": true,
       "decoded_audio_peak_absolute_sample": 0.052018117159605026,
-      "decoded_audio_rms": 0.007871990801813236,
+      "decoded_audio_rms": 0.007844596456309789,
       "under_8_MB": true,
       "errors": [],
       "passed": true
