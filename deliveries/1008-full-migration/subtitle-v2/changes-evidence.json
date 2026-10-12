@@ -1,0 +1,302 @@
+{
+  "baseline": "/workspace/video-edit-1008/full-migration/1008-full-verified-pcm.kdenlive",
+  "items": [
+    {
+      "segment_id": "002BE3EB-C460-48ae-BC36-7066B4260F30",
+      "old": "シェア·フロントです",
+      "new": "シャア・フロンタルです",
+      "start_frame": 2341,
+      "end_frame": 2388,
+      "kind": "dialogue",
+      "cue": 20,
+      "evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/片尾字幕/片尾字幕_日文.txt",
+          "quote": "シャア.フロンタル 役"
+        },
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 1,
+          "quote": "who: 夏亚"
+        },
+        {
+          "path": "articles/ten-minute-neuroscience/十分钟讲述与对白.md",
+          "quote": "夏亚／シャア｜日文配音"
+        }
+      ],
+      "reason": "片尾正式角色名为シャア.フロンタル，现シェア·フロント与两个词均不一致。按作品自身角色表修正，不按其他作品名字推定。"
+    },
+    {
+      "segment_id": "61BFBFE6-6048-4fe4-942B-1D2E7DB36C86",
+      "old": "分类モデルの",
+      "new": "分類モデルの",
+      "start_frame": 2953,
+      "end_frame": 2982,
+      "kind": "dialogue",
+      "cue": 31,
+      "evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 10,
+          "quote": "分類の正確さと、生活の中での役立ち方も"
+        }
+      ],
+      "reason": "日语分類误用了中文简体类。只改字形，保留演员的词序。"
+    },
+    {
+      "segment_id": "ABB5948D-9604-428a-A884-6B28C7089512",
+      "old": "うん四つの分类があります",
+      "new": "うん四つの分類があります",
+      "start_frame": 3065,
+      "end_frame": 3125,
+      "kind": "dialogue",
+      "cue": 35,
+      "evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 10,
+          "quote": "分類の正確さと、生活の中での役立ち方も"
+        }
+      ],
+      "reason": "日语分類误用了中文简体类。保留うん和四つ等演员口语。"
+    },
+    {
+      "segment_id": "30735297-BBFF-4efe-8C3E-2870CDADACBE",
+      "old": "実際にあなたのドウツを",
+      "new": "実際にあなたのdotsを",
+      "start_frame": 3562,
+      "end_frame": 3619,
+      "kind": "dialogue",
+      "cue": 43,
+      "evidence": [
+        {
+          "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+          "quote": "dots 是电脑里的 AI 小助手"
+        },
+        {
+          "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+          "quote": "こんにちは、dotsです。記録の整理と解析を手伝います。"
+        },
+        {
+          "source": "original_srt",
+          "cue": 39,
+          "quote": "dots をアップロードしました"
+        }
+      ],
+      "reason": "作品前期脚本明确命名助手dots；用既定拉丁拼写统一ドウツ，不猜测日文发音。"
+    },
+    {
+      "segment_id": "425093F1-A30B-4348-AF92-D205D11E3B59",
+      "old": "DotsのRIZUです",
+      "new": "dotsのRIZUです",
+      "start_frame": 3792,
+      "end_frame": 3836,
+      "kind": "dialogue",
+      "cue": 47,
+      "evidence": [
+        {
+          "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+          "quote": "こんにちは、dotsです。記録の整理と解析を手伝います。"
+        }
+      ],
+      "reason": "统一正式助手名dots的大小写；RIZU缺少完整名字表，保持原样。"
+    },
+    {
+      "segment_id": "ACA66CB1-1C73-4bdd-B211-B9711DC178BB",
+      "old": "ベイさん",
+      "new": "レイさん",
+      "start_frame": 3907,
+      "end_frame": 3925,
+      "kind": "dialogue",
+      "cue": 51,
+      "evidence": [
+        "Latest original film credits: ララ.レイ 役",
+        "Original source voice file 九州そら_丽兹自己紹介_rara_reisan.wav"
+      ],
+      "reason": "正式角色名及原独立语音文件名均为レイ/reisan，统一人物称呼。",
+      "audio_revision_pending": false
+    },
+    {
+      "segment_id": "44C01C27-0F6F-4fc5-8E30-A505C5AA79BC",
+      "old": "じゃあドッツに",
+      "new": "じゃあdotsに",
+      "start_frame": 4212,
+      "end_frame": 4254,
+      "kind": "dialogue",
+      "cue": 59,
+      "evidence": [
+        {
+          "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+          "quote": "dots 是电脑里的 AI 小助手"
+        },
+        {
+          "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+          "quote": "こんにちは、dotsです。記録の整理と解析を手伝います。"
+        }
+      ],
+      "reason": "作品前期脚本明确命名助手dots；统一ドッツ为既定拉丁拼写。"
+    },
+    {
+      "segment_id": "2042D2F0-6B86-4f5e-8E45-0EA6B6DD290E",
+      "old": "はいシャーさん",
+      "new": "はいシャアさん",
+      "start_frame": 4443,
+      "end_frame": 4477,
+      "kind": "dialogue",
+      "cue": 64,
+      "evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/片尾字幕/片尾字幕_日文.txt",
+          "quote": "シャア.フロンタル 役"
+        },
+        {
+          "source": "imported_audio_filename",
+          "quote": "九州そら_はい_シャアさん_清晰加速版_14590118551224045995.wav"
+        }
+      ],
+      "reason": "正式名字シャア；原配音素材名也明确为はい_シャアさん。シャー虽近似发音，但不是本片名字写法。"
+    },
+    {
+      "segment_id": "86C141FD-83E5-4510-B917-AF4CB54A0A5F",
+      "old": "协力について紹介するね",
+      "new": "協力について紹介するね",
+      "start_frame": 4623,
+      "end_frame": 4664,
+      "kind": "dialogue",
+      "cue": 67,
+      "evidence": [
+        {
+          "source": "original_srt",
+          "cue": 61,
+          "quote": "協力について"
+        },
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 6,
+          "quote": "研究者同士の協力でも育ってきました"
+        }
+      ],
+      "reason": "日语協力误用了中文简体协；前一段61已用協力。"
+    },
+    {
+      "segment_id": "E103E720-562F-434c-A6F6-67962AF02AC4",
+      "old": "問い国境を超えて",
+      "new": "問いは国境を越えて",
+      "start_frame": 5018,
+      "end_frame": 5067,
+      "kind": "dialogue",
+      "cue": 76,
+      "evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 1,
+          "quote": "問いは国境を越えて共有されています。"
+        }
+      ],
+      "reason": "正文同一句明确为問いは国境を越えて共有されています；补齐原字幕遗漏的は，并沿用GitHub原稿的越えて写法。"
+    },
+    {
+      "segment_id": "3950DC46-F510-4a7f-8E6C-A9470CBC0F23",
+      "old": "臼井切片を連続して撮影し",
+      "new": "薄い切片を連続して撮影し",
+      "start_frame": 5610,
+      "end_frame": 5683,
+      "kind": "dialogue",
+      "cue": 87,
+      "evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 2,
+          "quote": "中国では2010年、薄い切片を連続して撮影し、マウスの脳を細かく再構成する技術が報告されました。"
+        }
+      ],
+      "reason": "正文技术说明是薄い切片；臼井是同音人名，放在切片前与科学原文不符。"
+    },
+    {
+      "segment_id": "AE8F4E78-A0C7-438f-A461-D65E3EBD2D24",
+      "old": "a.脳領域どうしのつながり",
+      "new": "a.つながりから区分したヒトの脳地図",
+      "start_frame": 5889,
+      "end_frame": 6053,
+      "kind": "title_or_figure_label",
+      "evidence": [
+        "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+      ],
+      "reason": "图注语义与左右图像对应修正，保留a/b位置字母。"
+    },
+    {
+      "segment_id": "52C7552A-D7AB-4aa5-8C6C-FCFB0EAB8C39",
+      "old": "b.つながりから区分したヒトの脳地図",
+      "new": "b.脳領域どうしのつながり",
+      "start_frame": 5889,
+      "end_frame": 6053,
+      "kind": "title_or_figure_label",
+      "evidence": [
+        "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+      ],
+      "reason": "图注语义与左右图像对应修正，保留a/b位置字母。"
+    },
+    {
+      "segment_id": "57367AA9-FEC6-470e-8523-62719888EF32",
+      "old": "a.脳領域の尺度で見るヒトの前頭葉",
+      "new": "a.細胞の尺度で見るラットの脳",
+      "start_frame": 6541,
+      "end_frame": 6654,
+      "kind": "title_or_figure_label",
+      "evidence": [
+        "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+      ],
+      "reason": "图注语义与左右图像对应修正，保留a/b位置字母。"
+    },
+    {
+      "segment_id": "CEECF26E-4D35-4bce-974C-BE872D6BF64A",
+      "old": "b.細胞の尺度で見るラットの脳",
+      "new": "b.脳領域の尺度で見るヒトの前頭葉",
+      "start_frame": 6541,
+      "end_frame": 6654,
+      "kind": "title_or_figure_label",
+      "evidence": [
+        "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+      ],
+      "reason": "图注语义与左右图像对应修正，保留a/b位置字母。"
+    },
+    {
+      "segment_id": "C24DE085-31D7-4170-9309-DAC7745F7FB0",
+      "old": "中国と日本の研究者は",
+      "new": "中国とアメリカの研究者は",
+      "start_frame": 7100,
+      "end_frame": 7164,
+      "kind": "dialogue",
+      "cue": 120,
+      "evidence": [
+        "Latest dialogue.json section5",
+        "2015 FBCCA C04 affiliations confirm China and USA",
+        "Machine ASR on original mix int8 and fp32 both say 日本"
+      ],
+      "reason": "科学事实按GitHub正式脚本纠正为中美合作；原配音仍说日本，需后续改配音。本条是内容纠正而非ASR错字。",
+      "audio_revision_pending": true
+    },
+    {
+      "segment_id": "0BE407A8-B23C-4665-867E-2A58FCAE2916",
+      "old": "反応の近いから",
+      "new": "反応の違いから",
+      "start_frame": 7465,
+      "end_frame": 7503,
+      "kind": "dialogue",
+      "cue": 128,
+      "evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 5,
+          "quote": "見ている選択肢を、反応の違いから推定するのですね。"
+        }
+      ],
+      "reason": "正文说明通过不同反应推定选项，明确为反応の違いから。原近いから语法及意思都不符。只改词，不把整句改成正文原词序。",
+      "audio_check_status": "机器核对原独立MP3识别出近い，口播可能也需复核；字幕按GitHub意图/科学语境采用違い。",
+      "audio_review_pending": true
+    }
+  ],
+  "source": "cf07899bea0186ff8f9d6c215a01b84182a2f5cd",
+  "audio_pending": true,
+  "scope": "17项字幕与图注纠错；其余保持，另做必要图注排版修正"
+}
