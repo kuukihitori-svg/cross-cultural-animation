@@ -1,0 +1,48 @@
+{
+  "method": "ffmpeg ebur128 full mixed AAC decoding; objective levels only, no subjective listening or voice separation",
+  "integrated_lufs": -25.8,
+  "loudness_range_lu": 10.0,
+  "true_peak_dbfs": -4.9,
+  "regions": [
+    {
+      "name": "opening",
+      "start": 0,
+      "end": 69,
+      "active_momentary_lufs_median": -29.4,
+      "active_momentary_lufs_p10": -39.2,
+      "active_momentary_lufs_p90": -23.3
+    },
+    {
+      "name": "meeting_and_discussion",
+      "start": 69,
+      "end": 134,
+      "active_momentary_lufs_median": -26.2,
+      "active_momentary_lufs_p10": -34.9,
+      "active_momentary_lufs_p90": -20.4
+    },
+    {
+      "name": "science_dialogue",
+      "start": 134,
+      "end": 267,
+      "active_momentary_lufs_median": -25.7,
+      "active_momentary_lufs_p10": -33.3,
+      "active_momentary_lufs_p90": -22.6
+    },
+    {
+      "name": "ending_dialogue",
+      "start": 267,
+      "end": 294,
+      "active_momentary_lufs_median": -26.6,
+      "active_momentary_lufs_p10": -37.6,
+      "active_momentary_lufs_p90": -20.6
+    },
+    {
+      "name": "credits_and_music",
+      "start": 294,
+      "end": 423.44,
+      "active_momentary_lufs_median": -29.5,
+      "active_momentary_lufs_p10": -34.8,
+      "active_momentary_lufs_p90": -26.6
+    }
+  ]
+}
