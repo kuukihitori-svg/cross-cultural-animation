@@ -1,0 +1,820 @@
+{
+  "full_media_obtained": false,
+  "full_movie_viewed": false,
+  "full_movie_audio_reviewed": false,
+  "full_movie_decode_performed": false,
+  "stopped": true,
+  "stop_time_UTC": "2026-10-13T12:16:08.293849+00:00",
+  "target": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/ncu-2023-live-360p.mp4",
+  "target_file_exists": false,
+  "declared_source_bytes": 128855861,
+  "source_metadata": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/ncu-preferred-public-backup.json",
+  "source_metadata_sha256": "2e3f7d69280bf880eab00938f63d5d1a35445d542e1157a012ce20dd7b9a2d36",
+  "source_pointer": "/preferred_api_provided_backup",
+  "verified_independent_chunk_count": 72,
+  "verified_independent_bytes": 37748736,
+  "verified_independent_percentage": 29.2953,
+  "independent_chunks_are_not_a_continuous_prefix": true,
+  "continuous_prefix_within_this_new_attempt_bytes": 3145728,
+  "verified_byte_intervals": [
+    {
+      "start_byte": 0,
+      "end_byte_inclusive": 3145727,
+      "bytes": 3145728
+    },
+    {
+      "start_byte": 4194304,
+      "end_byte_inclusive": 33554431,
+      "bytes": 29360128
+    },
+    {
+      "start_byte": 34603008,
+      "end_byte_inclusive": 39845887,
+      "bytes": 5242880
+    }
+  ],
+  "verified_chunks": [
+    {
+      "index": 0,
+      "start_byte": 0,
+      "end_byte_inclusive": 524287,
+      "bytes": 524288,
+      "sha256": "8b8ba9e206ac0e5a1891953d301ea228e130705d95221a8519a0a427c47e58ca",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00000.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00000.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 1,
+      "start_byte": 524288,
+      "end_byte_inclusive": 1048575,
+      "bytes": 524288,
+      "sha256": "f7e04836cee740ff9a391404ff5beaab26d98df1bddd9d364a3926e2290b3745",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00001.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00001.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 2,
+      "start_byte": 1048576,
+      "end_byte_inclusive": 1572863,
+      "bytes": 524288,
+      "sha256": "9033cc7e84f22e989d91fbc152fc67466f17a0facfc38ff1eb2d124cb49fb26b",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00002.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00002.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 3,
+      "start_byte": 1572864,
+      "end_byte_inclusive": 2097151,
+      "bytes": 524288,
+      "sha256": "8082215679bfc2d5413f23821f6aee69d18d6319fcc9af684ea7ec534322e066",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00003.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00003.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 4,
+      "start_byte": 2097152,
+      "end_byte_inclusive": 2621439,
+      "bytes": 524288,
+      "sha256": "9e56208d51e46853da1e274e91dbad95ea084c8601c248b7289b4dddb99acfd7",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00004.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00004.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 5,
+      "start_byte": 2621440,
+      "end_byte_inclusive": 3145727,
+      "bytes": 524288,
+      "sha256": "ad6939f072377245cda5b9ea78dc66690a5ced460124fa80b56603e0caa6771d",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00005.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00005.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 8,
+      "start_byte": 4194304,
+      "end_byte_inclusive": 4718591,
+      "bytes": 524288,
+      "sha256": "a5588f5c5bb3b375a5620c3c95d09a751b31b80af5ed5e9bb7419a0997769cea",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00008.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00008.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 9,
+      "start_byte": 4718592,
+      "end_byte_inclusive": 5242879,
+      "bytes": 524288,
+      "sha256": "8a35b833761e33b8ebbd56b59930c8bce436ef0db79b3259bed88b0ec9e6cc90",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00009.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00009.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 10,
+      "start_byte": 5242880,
+      "end_byte_inclusive": 5767167,
+      "bytes": 524288,
+      "sha256": "731d5711c7e6fcdbc896b234d8c91cacaab02787e6eadbebd4e47c4d0efcbbc5",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00010.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00010.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 11,
+      "start_byte": 5767168,
+      "end_byte_inclusive": 6291455,
+      "bytes": 524288,
+      "sha256": "df03d0c0c41760ea140fb009521cb5b145a49605824acfcf6aa354aa4c62110d",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00011.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00011.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 12,
+      "start_byte": 6291456,
+      "end_byte_inclusive": 6815743,
+      "bytes": 524288,
+      "sha256": "621bd1c1ff3af2e2494f6a93cc855287ab88827e2d79d9bbd7c862880d781217",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00012.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00012.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 13,
+      "start_byte": 6815744,
+      "end_byte_inclusive": 7340031,
+      "bytes": 524288,
+      "sha256": "fad8aa8c75dd896fddcb6ca1df3801468a01c9999fb07a69b56358db21acd95e",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00013.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00013.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 14,
+      "start_byte": 7340032,
+      "end_byte_inclusive": 7864319,
+      "bytes": 524288,
+      "sha256": "9391ae4436cd88f60cad4740fbe7dafdb022cef366aaa5f7efe6e357c2901468",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00014.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00014.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 15,
+      "start_byte": 7864320,
+      "end_byte_inclusive": 8388607,
+      "bytes": 524288,
+      "sha256": "aa9338d6de27110d925fee557153ff2a8abe28a17ead8742d518b7deea4675b7",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00015.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00015.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 16,
+      "start_byte": 8388608,
+      "end_byte_inclusive": 8912895,
+      "bytes": 524288,
+      "sha256": "9ee89e02c18f87f74d21abaf6c16f52e85e25436b0fcf0dc19f5b803b4fe25fd",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00016.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00016.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 17,
+      "start_byte": 8912896,
+      "end_byte_inclusive": 9437183,
+      "bytes": 524288,
+      "sha256": "68529af79ffe9b6f7398e0cc758c39c951f1ac34b7a2dc3a0a0d722e568e1bde",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00017.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00017.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 18,
+      "start_byte": 9437184,
+      "end_byte_inclusive": 9961471,
+      "bytes": 524288,
+      "sha256": "a0112658cecb3fdb19109b435dad62b71059753a6eacc5472e4b5201a33f5050",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00018.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00018.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 19,
+      "start_byte": 9961472,
+      "end_byte_inclusive": 10485759,
+      "bytes": 524288,
+      "sha256": "d8d19afff315070ba9b2f0eb7b56dba2aebf64abc6e14dcffe56f07dcf635e2b",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00019.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00019.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 20,
+      "start_byte": 10485760,
+      "end_byte_inclusive": 11010047,
+      "bytes": 524288,
+      "sha256": "6006dd1f547799d69b3df8680cbc9c402b476552ec26b2dd128344b3d684f92d",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00020.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00020.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 21,
+      "start_byte": 11010048,
+      "end_byte_inclusive": 11534335,
+      "bytes": 524288,
+      "sha256": "4204ed3a81c00926523fff5d3340b22f79b82a1a88140808ef58bf18fcabe07d",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00021.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00021.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 22,
+      "start_byte": 11534336,
+      "end_byte_inclusive": 12058623,
+      "bytes": 524288,
+      "sha256": "2d82ea28594cbd7e651f9b010d1d23bff8d9d08cc0c449b2e235367305e9941a",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00022.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00022.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 23,
+      "start_byte": 12058624,
+      "end_byte_inclusive": 12582911,
+      "bytes": 524288,
+      "sha256": "6abe6a40fe3c419e5d9efe9c7e5f9ad860c026adc5836c6d9c593d03f802eba2",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00023.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00023.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 24,
+      "start_byte": 12582912,
+      "end_byte_inclusive": 13107199,
+      "bytes": 524288,
+      "sha256": "aed4cade0cddc8f65b22b07a4a849af43f2010cc2603f7f4eaf7c01bb1b7a12a",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00024.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00024.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 25,
+      "start_byte": 13107200,
+      "end_byte_inclusive": 13631487,
+      "bytes": 524288,
+      "sha256": "b7ed7f5b660ac7d2fed5ee3e7c6a90771beeb24c895fbbdb294f16937611169a",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00025.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00025.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 26,
+      "start_byte": 13631488,
+      "end_byte_inclusive": 14155775,
+      "bytes": 524288,
+      "sha256": "25698329af69b2d711ff506be5fd61cf817b91a7589d6ff3fc6567a530f64c3d",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00026.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00026.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 27,
+      "start_byte": 14155776,
+      "end_byte_inclusive": 14680063,
+      "bytes": 524288,
+      "sha256": "ed17e461874004a93c80939191f30fd0d11b7466d0f609c32cc5b0933d6fcd60",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00027.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00027.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 28,
+      "start_byte": 14680064,
+      "end_byte_inclusive": 15204351,
+      "bytes": 524288,
+      "sha256": "e36aa51bd125e7e5dd443d2d93ca637e4967665f6d103c7947c547ab098cc92b",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00028.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00028.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 29,
+      "start_byte": 15204352,
+      "end_byte_inclusive": 15728639,
+      "bytes": 524288,
+      "sha256": "91cb86669889b4fb3750e69643c9f4c1abfa539b1a8d9ce753ba24754e8dd3a9",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00029.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00029.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 30,
+      "start_byte": 15728640,
+      "end_byte_inclusive": 16252927,
+      "bytes": 524288,
+      "sha256": "5744d70f858f2118d97e25089ce57c0d17dec9bfa89c8714594bb92620114a1e",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00030.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00030.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 31,
+      "start_byte": 16252928,
+      "end_byte_inclusive": 16777215,
+      "bytes": 524288,
+      "sha256": "f179cdbd7dddee8974c77669b27fa6f19a27884b6cc3345017b395429e421196",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00031.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00031.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 32,
+      "start_byte": 16777216,
+      "end_byte_inclusive": 17301503,
+      "bytes": 524288,
+      "sha256": "67fce57343a67d3395ee7e451d89ace326ce8f714e4ef68eea0f5f0ca85be3a9",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00032.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00032.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 33,
+      "start_byte": 17301504,
+      "end_byte_inclusive": 17825791,
+      "bytes": 524288,
+      "sha256": "9fdf68aa042bea693746ff3e4545fcc50c4b43fb04c8028f2c7e3c9d4fa5ebe9",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00033.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00033.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 34,
+      "start_byte": 17825792,
+      "end_byte_inclusive": 18350079,
+      "bytes": 524288,
+      "sha256": "c2daea5ea0b57b0a38894e61c13e50b411308d97f72cf06a8993237f9022cc23",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00034.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00034.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 35,
+      "start_byte": 18350080,
+      "end_byte_inclusive": 18874367,
+      "bytes": 524288,
+      "sha256": "3f851650bef56f5655f19b4ba100e5252882b7f0b9ae452db2601a9af11c14ae",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00035.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00035.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 36,
+      "start_byte": 18874368,
+      "end_byte_inclusive": 19398655,
+      "bytes": 524288,
+      "sha256": "3d42283804c32d09cde627c31d421813749f648129992ec25c9fdb2bfb778a1b",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00036.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00036.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 37,
+      "start_byte": 19398656,
+      "end_byte_inclusive": 19922943,
+      "bytes": 524288,
+      "sha256": "735383065c92564a109098c906d52646600c65f95c43f804002f0d834e8de91b",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00037.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00037.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 38,
+      "start_byte": 19922944,
+      "end_byte_inclusive": 20447231,
+      "bytes": 524288,
+      "sha256": "d87f7145d5167fbb3ceacba41668602620abba194e6d2c97e5c173b556c328bd",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00038.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00038.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 39,
+      "start_byte": 20447232,
+      "end_byte_inclusive": 20971519,
+      "bytes": 524288,
+      "sha256": "99f639bd8129cd2a957672c76db5a0d219a915e1529f86f68ddfd7ecb65ae809",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00039.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00039.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 40,
+      "start_byte": 20971520,
+      "end_byte_inclusive": 21495807,
+      "bytes": 524288,
+      "sha256": "c8cdd9b0623cfda9164783d1c98023b9ef0c47541c341e3aa6071e4d8ce574e1",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00040.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00040.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 41,
+      "start_byte": 21495808,
+      "end_byte_inclusive": 22020095,
+      "bytes": 524288,
+      "sha256": "04c280cb2194aaf420a9722795543067ede750b9bec9798ff53829e435a3a12b",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00041.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00041.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 42,
+      "start_byte": 22020096,
+      "end_byte_inclusive": 22544383,
+      "bytes": 524288,
+      "sha256": "3cede1e2198588c49315f2f16aa48298e2b9115a5498904a16358c717359eafd",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00042.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00042.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 43,
+      "start_byte": 22544384,
+      "end_byte_inclusive": 23068671,
+      "bytes": 524288,
+      "sha256": "7096c6af1244d30d53ee4f7ed9b5d4601d2c8695be3033aaad7dd8f005b4b671",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00043.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00043.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 44,
+      "start_byte": 23068672,
+      "end_byte_inclusive": 23592959,
+      "bytes": 524288,
+      "sha256": "d0f93ed6cf10766af92c40fb6bcce1a7d186e4b0ae15bfdf2d94bd73a8466f2c",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00044.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00044.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 45,
+      "start_byte": 23592960,
+      "end_byte_inclusive": 24117247,
+      "bytes": 524288,
+      "sha256": "af4a0460dd3b3a72365b754b5795e01545527aa96f34dc9ec21ed09fddf757e3",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00045.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00045.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 46,
+      "start_byte": 24117248,
+      "end_byte_inclusive": 24641535,
+      "bytes": 524288,
+      "sha256": "d20c37cdbbe6c61d01e70bb89af23302e5d4dfc80fa15f4f528ca2092c8a1232",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00046.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00046.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 47,
+      "start_byte": 24641536,
+      "end_byte_inclusive": 25165823,
+      "bytes": 524288,
+      "sha256": "a696a3fc70202519977d4a6718807f5f4c8f7c7bace06e513defb11a4b5c8295",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00047.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00047.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 48,
+      "start_byte": 25165824,
+      "end_byte_inclusive": 25690111,
+      "bytes": 524288,
+      "sha256": "5729a9c2cb5420f8a534339385b79520eb3cade6c7857b8d92073cc70fb69f11",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00048.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00048.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 49,
+      "start_byte": 25690112,
+      "end_byte_inclusive": 26214399,
+      "bytes": 524288,
+      "sha256": "afe91ea82603aba97be10ff31a87522968f3f5c7bbf3354777691562db56f7d2",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00049.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00049.json",
+      "smaller_public_subrange_fallback_used": true
+    },
+    {
+      "index": 50,
+      "start_byte": 26214400,
+      "end_byte_inclusive": 26738687,
+      "bytes": 524288,
+      "sha256": "803e129e2d9e87bc20fb783515863f1368ba72c49d595e227f2dd4fc2010fac6",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00050.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00050.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 51,
+      "start_byte": 26738688,
+      "end_byte_inclusive": 27262975,
+      "bytes": 524288,
+      "sha256": "6e34993a81fed65d64f7117d6bcf6a9070cb257ea6d8bf42caa2e048e452541e",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00051.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00051.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 52,
+      "start_byte": 27262976,
+      "end_byte_inclusive": 27787263,
+      "bytes": 524288,
+      "sha256": "bbec6651f2b17b31959fd0b602bccf62097b601651181fac50bfd0c89eb74772",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00052.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00052.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 53,
+      "start_byte": 27787264,
+      "end_byte_inclusive": 28311551,
+      "bytes": 524288,
+      "sha256": "d625134cad3b27d4c211e0c92c2f3784a4e2a091653ff908fd7f2373d91a56a6",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00053.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00053.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 54,
+      "start_byte": 28311552,
+      "end_byte_inclusive": 28835839,
+      "bytes": 524288,
+      "sha256": "0a7d3cb9635330dcae2492aa705f40e53b017ec95bea19ae9c62e3010aced6b4",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00054.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00054.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 55,
+      "start_byte": 28835840,
+      "end_byte_inclusive": 29360127,
+      "bytes": 524288,
+      "sha256": "e19754bcd0a12f33557adcac6ed1db13dee2ac4b37af438a995f7a7519dd8e4a",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00055.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00055.json",
+      "smaller_public_subrange_fallback_used": true
+    },
+    {
+      "index": 56,
+      "start_byte": 29360128,
+      "end_byte_inclusive": 29884415,
+      "bytes": 524288,
+      "sha256": "a2effbe8336fde061c761948a03da67ed16530bae7cec4c9c5f3122b1f085f83",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00056.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00056.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 57,
+      "start_byte": 29884416,
+      "end_byte_inclusive": 30408703,
+      "bytes": 524288,
+      "sha256": "54c2bdc6b7dfc3a3f297d161f0ad88f478b6c6d71937105f69dd29e58e35b386",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00057.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00057.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 58,
+      "start_byte": 30408704,
+      "end_byte_inclusive": 30932991,
+      "bytes": 524288,
+      "sha256": "49ed187c99eb90f3be06af5cef673c4f038869e22a78d24a64ab051643bcf195",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00058.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00058.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 59,
+      "start_byte": 30932992,
+      "end_byte_inclusive": 31457279,
+      "bytes": 524288,
+      "sha256": "dc018faafe70145e0b83c2ff0c8b5c8914b0b6d288aa5781057ca56cd6a9ad82",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00059.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00059.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 60,
+      "start_byte": 31457280,
+      "end_byte_inclusive": 31981567,
+      "bytes": 524288,
+      "sha256": "018123f1bb005862929a57f7a93b7835b27e67bf9ef0f1beaf349a708dc94410",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00060.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00060.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 61,
+      "start_byte": 31981568,
+      "end_byte_inclusive": 32505855,
+      "bytes": 524288,
+      "sha256": "cdb547d19f55f0cb1dca0cc36bb88bf3786bbfe605c9f76be05bbd506555befe",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00061.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00061.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 62,
+      "start_byte": 32505856,
+      "end_byte_inclusive": 33030143,
+      "bytes": 524288,
+      "sha256": "e559b7c4ee2196b64c3e9778ad5fa1f356ec3182d21d46ff272ee46bd581fd26",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00062.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00062.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 63,
+      "start_byte": 33030144,
+      "end_byte_inclusive": 33554431,
+      "bytes": 524288,
+      "sha256": "9b55aa77cc090a296bd3d3bbe1158f8a30618c40293c2b3d11dfbb2c4749e024",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00063.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00063.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 66,
+      "start_byte": 34603008,
+      "end_byte_inclusive": 35127295,
+      "bytes": 524288,
+      "sha256": "45957910af8f7cabe8b4f5e6eee34c4f9d64cc8afa95088a4d811c7615b5ba7d",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00066.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00066.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 67,
+      "start_byte": 35127296,
+      "end_byte_inclusive": 35651583,
+      "bytes": 524288,
+      "sha256": "210f7e60aa7465554b5b9616b32aef1f3e235d7cbc78bca4dcff437d5bc24d7c",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00067.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00067.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 68,
+      "start_byte": 35651584,
+      "end_byte_inclusive": 36175871,
+      "bytes": 524288,
+      "sha256": "a6f354a2cf35a09513960154be2ddffa0e5b9acd96a61d0cd50133ac285fb74b",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00068.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00068.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 69,
+      "start_byte": 36175872,
+      "end_byte_inclusive": 36700159,
+      "bytes": 524288,
+      "sha256": "3077be5e312a8e5eb479f19a9aeb076bd770c7926882667ed4a3ea88dcf69698",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00069.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00069.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 70,
+      "start_byte": 36700160,
+      "end_byte_inclusive": 37224447,
+      "bytes": 524288,
+      "sha256": "d626b8e9ddf7c1a966725d5bc827b1de2f498ab428fb89d73d5da7695425cbf1",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00070.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00070.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 71,
+      "start_byte": 37224448,
+      "end_byte_inclusive": 37748735,
+      "bytes": 524288,
+      "sha256": "7b5d03d4ecb770d0fdfd4178385b25061a29e9aaacd603680794e5f4026b4897",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00071.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00071.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 72,
+      "start_byte": 37748736,
+      "end_byte_inclusive": 38273023,
+      "bytes": 524288,
+      "sha256": "42bd5b961d4b7b18b070f9226ff2f6a6884a3add4ad0cdef47deaf2895d94de7",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00072.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00072.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 73,
+      "start_byte": 38273024,
+      "end_byte_inclusive": 38797311,
+      "bytes": 524288,
+      "sha256": "c6b2aaa0eb60841baf78ddecdf72df3a75c93a8e0f50e546f7d9cb758403b45f",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00073.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00073.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 74,
+      "start_byte": 38797312,
+      "end_byte_inclusive": 39321599,
+      "bytes": 524288,
+      "sha256": "2a8492890fca50400491af1de55fe27ea47f35bde9121f79385209abea7c8371",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00074.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00074.json",
+      "smaller_public_subrange_fallback_used": false
+    },
+    {
+      "index": 75,
+      "start_byte": 39321600,
+      "end_byte_inclusive": 39845887,
+      "bytes": 524288,
+      "sha256": "f3959f482c9fbe5c547d340f4d90df998ee9a9a28ef4029f62558fd54017b341",
+      "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00075.bin",
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00075.json",
+      "smaller_public_subrange_fallback_used": false
+    }
+  ],
+  "incomplete_chunk_proofs": [
+    {
+      "start_byte": 3145728,
+      "end_byte_inclusive": 3670015,
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00006.json",
+      "last_error": "ChunkedEncodingError"
+    },
+    {
+      "start_byte": 3670016,
+      "end_byte_inclusive": 4194303,
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00007.json",
+      "last_error": "Server did not supply the requested HTTP 206 range"
+    },
+    {
+      "start_byte": 33554432,
+      "end_byte_inclusive": 34078719,
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00064.json",
+      "last_error": "ChunkedEncodingError"
+    },
+    {
+      "start_byte": 34078720,
+      "end_byte_inclusive": 34603007,
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00065.json",
+      "last_error": "Server did not supply the requested HTTP 206 range"
+    },
+    {
+      "start_byte": 40370176,
+      "end_byte_inclusive": 40894463,
+      "proof_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.ncu-2023-live-360p.mp4.range-chunks/block-00077.json",
+      "last_error": "Server did not supply the requested HTTP 206 range"
+    }
+  ],
+  "failed_request_error_counts": {
+    "ChunkedEncodingError": 25,
+    "Server did not supply the requested HTTP 206 range": 27
+  },
+  "failed_request_status_counts": {
+    "206": 25,
+    "503": 19,
+    "504": 8
+  },
+  "error_summary": "Two persistent ranges near 3–4 MB returned correct HTTP206 Content-Range headers but Requests raised ChunkedEncodingError while reading the body; some attempts also returned503. Those ranges were never accepted. Verified chunks are independent and contain byte gaps.",
+  "stop_reason": "Optional full backup download was stopped after repeated incomplete HTTP 206 bodies and intermittent HTTP 503 errors. The existing verified prefix covers the studied excerpts; no complete-media or whole-event viewing claim is made.",
+  "terminated_owned_download_PID": 14207,
+  "all_chunk_proofs_and_verified_files_retained": true,
+  "normal_public_requests_only": true,
+  "proxy_TLS_and_provided_media_domain_unchanged": true,
+  "source_URLs_not_logged": true,
+  "old_verified_prefix_preserved": {
+    "path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/.BV1J14y1D777-360p.mp4.part",
+    "bytes": 34603008,
+    "sha256": "00323af7ddae0d9f05e49c3294d7e6ed6a2f5c256591e6455dc3faa40e21b52f",
+    "ledger_path": "/workspace/video-edit-1008/deep-study-20261013/japanese-live/BV1J14y1D777-360p.mp4.download-state.json",
+    "ledger_sha256": "2702b288f1d27085ab36c23e2416078b3aafff805a9333e2bd8bce93a808eecc",
+    "verified_prefix_bytes_from_existing_ledger": 34603008,
+    "not_modified_or_reused_in_new_assembly": true
+  },
+  "notes": [
+    "The pre-existing34,603,008-byte source prefix is a separate asset and remains usable for already inspected excerpts.",
+    "The new independent verified chunks were not assembled into a partial media file or labeled a complete video.",
+    "No additional download pass will be started without a new task."
+  ]
+}

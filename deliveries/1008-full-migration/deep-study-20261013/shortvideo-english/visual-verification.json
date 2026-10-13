@@ -1,0 +1,499 @@
+{
+  "assessment_date": "2026-10-13",
+  "timezone": "Australia/Perth",
+  "scope": "Dense still-frame inspection, not realtime audio listening or every-frame watching.",
+  "dense_segments": [
+    {
+      "source": "fudan",
+      "slug": "01_opening",
+      "start_seconds": 0,
+      "end_seconds_exclusive": 24,
+      "step_source_frames": 15,
+      "sampled_frames": 48,
+      "pages": 4,
+      "all_contact_pages_directly_viewed": true
+    },
+    {
+      "source": "fudan",
+      "slug": "02_table_trigger",
+      "start_seconds": 30,
+      "end_seconds_exclusive": 64,
+      "step_source_frames": 30,
+      "sampled_frames": 34,
+      "pages": 3,
+      "all_contact_pages_directly_viewed": true
+    },
+    {
+      "source": "fudan",
+      "slug": "03_linear_circle",
+      "start_seconds": 62,
+      "end_seconds_exclusive": 94,
+      "step_source_frames": 30,
+      "sampled_frames": 32,
+      "pages": 3,
+      "all_contact_pages_directly_viewed": true
+    },
+    {
+      "source": "fudan",
+      "slug": "04_values_montage",
+      "start_seconds": 124,
+      "end_seconds_exclusive": 148,
+      "step_source_frames": 15,
+      "sampled_frames": 48,
+      "pages": 4,
+      "all_contact_pages_directly_viewed": true
+    },
+    {
+      "source": "fudan",
+      "slug": "05_behavior_change",
+      "start_seconds": 186,
+      "end_seconds_exclusive": 210,
+      "step_source_frames": 15,
+      "sampled_frames": 48,
+      "pages": 4,
+      "all_contact_pages_directly_viewed": true
+    },
+    {
+      "source": "fudan",
+      "slug": "06_ending",
+      "start_seconds": 278,
+      "end_seconds_exclusive": 292.69,
+      "step_source_frames": 15,
+      "sampled_frames": 30,
+      "pages": 3,
+      "all_contact_pages_directly_viewed": true
+    },
+    {
+      "source": "copper",
+      "slug": "07_object_opening",
+      "start_seconds": 0,
+      "end_seconds_exclusive": 16,
+      "step_source_frames": 15,
+      "sampled_frames": 32,
+      "pages": 3,
+      "all_contact_pages_directly_viewed": true
+    },
+    {
+      "source": "copper",
+      "slug": "08_painting_emotion",
+      "start_seconds": 136,
+      "end_seconds_exclusive": 164,
+      "step_source_frames": 30,
+      "sampled_frames": 28,
+      "pages": 3,
+      "all_contact_pages_directly_viewed": true
+    }
+  ],
+  "segment_sample_count": 300,
+  "distinct_dense_source_frames": 298,
+  "dense_pages_viewed": 27,
+  "adjacent_pair_pages_viewed": [
+    "exact-cut-pairs/page-01.jpg",
+    "exact-cut-pairs/page-02.jpg",
+    "exact-cut-pairs/page-03.jpg",
+    "exact-cut-pairs/page-04.jpg",
+    "exact-cut-pairs/page-05.jpg",
+    "exact-cut-pairs/page-06.jpg",
+    "exact-cut-pairs/page-07.jpg",
+    "exact-cut-pairs/page-08.jpg",
+    "exact-cut-pairs/page-09.jpg"
+  ],
+  "verified_candidates": [
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 110,
+      "previous_time_seconds": 3.633313,
+      "new_time_seconds": 3.666688,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-001.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-002.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 294,
+      "previous_time_seconds": 9.766687,
+      "new_time_seconds": 9.8,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-003.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-004.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 495,
+      "previous_time_seconds": 16.466687,
+      "new_time_seconds": 16.5,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-005.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-006.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 689,
+      "previous_time_seconds": 22.933312,
+      "new_time_seconds": 22.966687,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-007.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-008.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 915,
+      "previous_time_seconds": 30.466687,
+      "new_time_seconds": 30.5,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-009.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-010.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 1315,
+      "previous_time_seconds": 43.8,
+      "new_time_seconds": 43.833312,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-011.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-012.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "entry_after_fade",
+      "note": "Preceding table shot fades dark; new presenter angle begins."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 1471,
+      "previous_time_seconds": 49.0,
+      "new_time_seconds": 49.033313,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-013.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-014.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 1689,
+      "previous_time_seconds": 56.266688,
+      "new_time_seconds": 56.3,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-015.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-016.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 1854,
+      "previous_time_seconds": 61.766688,
+      "new_time_seconds": 61.8,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-017.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-018.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 2033,
+      "previous_time_seconds": 67.733312,
+      "new_time_seconds": 67.766688,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-019.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-020.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 2219,
+      "previous_time_seconds": 73.933312,
+      "new_time_seconds": 73.966688,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-021.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-022.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 2593,
+      "previous_time_seconds": 86.4,
+      "new_time_seconds": 86.433312,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-023.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-024.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "dark_transition_start",
+      "note": "Previous meal view gives way to black; sauce-bar shot gradually appears and scales up."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 2731,
+      "previous_time_seconds": 91.0,
+      "new_time_seconds": 91.033313,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-025.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-026.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "dark_transition_start",
+      "note": "Sauce-bar image gives way to black before shared-table image appears."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 3724,
+      "previous_time_seconds": 124.1,
+      "new_time_seconds": 124.133313,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-027.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-028.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 5582,
+      "previous_time_seconds": 186.033312,
+      "new_time_seconds": 186.066688,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-029.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-030.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 5714,
+      "previous_time_seconds": 190.433312,
+      "new_time_seconds": 190.466688,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-031.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-032.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 5895,
+      "previous_time_seconds": 196.466688,
+      "new_time_seconds": 196.5,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-033.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-034.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 6128,
+      "previous_time_seconds": 204.233313,
+      "new_time_seconds": 204.266688,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-035.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-036.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 8485,
+      "previous_time_seconds": 282.8,
+      "new_time_seconds": 282.833313,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-037.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-038.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "fudan",
+      "candidate_new_ordinal": 8638,
+      "previous_time_seconds": 287.9,
+      "new_time_seconds": 287.933312,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-039.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/fudan/frame-040.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "copper",
+      "candidate_new_ordinal": 57,
+      "previous_time_seconds": 1.867,
+      "new_time_seconds": 1.9,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-001.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-002.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "dark_transition_start",
+      "note": "Kettle gives way to black; preparation image appears after this boundary."
+    },
+    {
+      "source": "copper",
+      "candidate_new_ordinal": 196,
+      "previous_time_seconds": 6.5,
+      "new_time_seconds": 6.533,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-003.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-004.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "copper",
+      "candidate_new_ordinal": 4081,
+      "previous_time_seconds": 136.0,
+      "new_time_seconds": 136.033,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-005.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-006.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "graphic_transition_start",
+      "note": "Interview shot changes to blank paper before painting unfolds; not yet a full readable painting."
+    },
+    {
+      "source": "copper",
+      "candidate_new_ordinal": 4231,
+      "previous_time_seconds": 141.0,
+      "new_time_seconds": 141.033,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-007.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-008.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "copper",
+      "candidate_new_ordinal": 4581,
+      "previous_time_seconds": 152.667,
+      "new_time_seconds": 152.7,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-009.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-010.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "copper",
+      "candidate_new_ordinal": 4701,
+      "previous_time_seconds": 156.667,
+      "new_time_seconds": 156.7,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-011.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-012.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    },
+    {
+      "source": "copper",
+      "candidate_new_ordinal": 4761,
+      "previous_time_seconds": 158.667,
+      "new_time_seconds": 158.7,
+      "files": [
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-013.jpg",
+        "/workspace/video-edit-1008/deep-study-20261013/shortvideo-english/exact-cut-pairs/copper/frame-014.jpg"
+      ],
+      "visual_review": "confirmed_by_direct_inspection_of_previous_and_new_frame",
+      "classification": "visually_confirmed_shot_change",
+      "note": "Adjacent original frames show a new subject or framing; dense sequence reviewed for narrative function."
+    }
+  ],
+  "opening_contiguous_12_frames_viewed": true,
+  "fudan_cover": {
+    "source_frame_ordinals": [
+      0,
+      1,
+      2
+    ],
+    "pts_ticks": [
+      0,
+      533,
+      1067
+    ],
+    "time_base": "1/16000",
+    "visible_interval_seconds": [
+      0,
+      0.1
+    ],
+    "next_source_frame": {
+      "ordinal": 3,
+      "pts_ticks": 1600,
+      "time_seconds": 0.1,
+      "visible_content": "Dark frame and first subtitle before subway shot appears"
+    },
+    "conclusion": "Cover is only 100 milliseconds; it is not a readable title hold."
+  },
+  "limitations": [
+    "No audio input was available; no pronunciation, voice eligibility, audio transition or music claims.",
+    "0.5-1 second sampling describes subtitle appearance and gradual transitions approximately.",
+    "Machine scene score alone is not a shot count."
+  ],
+  "sources": {
+    "fudan": {
+      "video": "/workspace/video-edit-1008/benchmark-20261013/tools/downloads/english-2025-fudan-public.mp4",
+      "sha256": "8e999ec994ca0bdd2d96b3e3cf6dc360faaf10b392c01f87bb5fa9e13c2144f1",
+      "total_frames": 8780,
+      "selected_count": 238
+    },
+    "copper": {
+      "video": "/workspace/video-edit-1008/benchmark-20261013/tools/downloads/english-2025-second-public.mp4",
+      "sha256": "4319b3b705f84f63e10ab12e2b31c6ad45cb494f9990396cac810c3ffd027b1c",
+      "total_frames": 5860,
+      "selected_count": 60
+    }
+  },
+  "result_report": "deep-study.md"
+}
