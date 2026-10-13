@@ -1,0 +1,90 @@
+{
+  "date": "2026-10-13",
+  "scope": "正式规则原文、已交付字幕索引、先前合规报告及最终影片六个关键抽帧；不代表本轮全片逐帧或音频听审",
+  "rules": {
+    "local_text": "/workspace/video-edit-1008/benchmark-20261013/rules/2026-official-national-charter.txt",
+    "public_pdf": "https://ictvd.oss-cn-beijing.aliyuncs.com/uploadfile/2026/0401/20260401041236519.pdf",
+    "content_physical_page": 33,
+    "specification_physical_pages": [
+      34,
+      35
+    ],
+    "text_sha256": "d5509634bbdf7704b6e1b123697d7513e631865b1029118424bc6b99cb7ea4b0"
+  },
+  "current_video": {
+    "file": "/workspace/video-edit-1008/bilingual-v5/render/final/1008-bilingual-v5-full-hd.mp4",
+    "ffprobe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "display_aspect_ratio": "16:9",
+          "r_frame_rate": "30/1"
+        },
+        {
+          "index": 1,
+          "codec_type": "audio",
+          "r_frame_rate": "0/0"
+        }
+      ],
+      "format": {
+        "duration": "423.440000",
+        "size": "257776360"
+      }
+    },
+    "duration_seconds": 423.44,
+    "excess_over_5_minutes_seconds": 123.44,
+    "size_bytes": 257776360,
+    "decimal_MB": 257.77636,
+    "binary_MiB": 245.8346939086914
+  },
+  "actually_viewed_frames": [
+    {
+      "requested_time_seconds": 0,
+      "file": "/workspace/video-edit-1008/teacher-review-20261013/rules-frames/opening.jpg"
+    },
+    {
+      "requested_time_seconds": 69.7,
+      "file": "/workspace/video-edit-1008/teacher-review-20261013/rules-frames/station.jpg"
+    },
+    {
+      "requested_time_seconds": 89.4,
+      "file": "/workspace/video-edit-1008/teacher-review-20261013/rules-frames/title.jpg"
+    },
+    {
+      "requested_time_seconds": 98.8,
+      "file": "/workspace/video-edit-1008/teacher-review-20261013/rules-frames/dialogue.jpg"
+    },
+    {
+      "requested_time_seconds": 160,
+      "file": "/workspace/video-edit-1008/teacher-review-20261013/rules-frames/science.jpg"
+    },
+    {
+      "requested_time_seconds": 313.333,
+      "file": "/workspace/video-edit-1008/teacher-review-20261013/rules-frames/credits.jpg"
+    }
+  ],
+  "observations": {
+    "opening": "00:00无片名地球",
+    "station": "01:09.700实际站名淮南南站且字幕中国·淮南",
+    "title": "01:29.400已有日语大标题及下方中文标题；仍需开头清晰封面",
+    "dialogue": "01:38.800上日下中底部对白",
+    "science": "02:40.000科研图注及底部对白已有中文",
+    "credits": "05:13.333演员实名及别名可见"
+  },
+  "distinctions": {
+    "teacher_version": "未确定老师实际观看哪个版本，不能断言老师看旧版",
+    "filename_format": "明文仅外文标题+中文标题，无报名号/下划线附加格式；不强制日文改罗马字",
+    "station_anonymity": "地点并非逐字禁项，删除属采纳教师保守匿名处理，不能声称地标唯一证明学校",
+    "narration": "用户已明确参赛者本人录音，接受此事实；文件名不推翻",
+    "ai_disclosure": "技术与素材来源按实际台账，不猜模型",
+    "passed_technical": "MP4/1080p/16:9/大小满足；新输出须复验"
+  },
+  "prior_audit": "/workspace/video-edit-1008/benchmark-20261013/current-compliance-audit.md",
+  "subtitle_index": "/workspace/video-edit-1008/bilingual-v5/github-published-files/subtitles/text-index.csv",
+  "mutations": "本轮只新增研读文档与本地真实抽帧；未修改影片、字幕、配音或工程。"
+}
