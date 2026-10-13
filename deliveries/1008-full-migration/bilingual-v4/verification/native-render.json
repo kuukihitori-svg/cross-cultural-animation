@@ -1,0 +1,398 @@
+{
+  "revision": "v4-bilingual",
+  "output": "/workspace/video-edit-1008/bilingual-v4/render/final/1008-bilingual-v4-full-hd.mp4",
+  "output_sha256": "527f69793bb6ff87ec01210f5ffb8b3edcbc05ef38cfca251d845b860882a8af",
+  "output_bytes": 257831860,
+  "output_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 1080,
+        "pix_fmt": "yuv420p",
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "nb_frames": "12703",
+        "nb_read_frames": "12703"
+      }
+    ],
+    "format": {
+      "duration": "423.440000"
+    },
+    "every_video_frame_PTS_equals_n_over_30": true
+  },
+  "saved_project_sha256": "888795bbca92a0fa63008cd6e446202455a42ad470fcf4f1ad9d393b266af8ce",
+  "saved_active_sequence_id": "tractor26",
+  "saved_active_sequence_uuid": "{952bc84f-a22b-44f1-ba1f-33ca39f2e00b}",
+  "native_full_render": {
+    "saved_project_sha256": "888795bbca92a0fa63008cd6e446202455a42ad470fcf4f1ad9d393b266af8ce",
+    "active_sequence_mlt_sha256": "726318d5d81de90303bd0160499c0ffed830186c9a20a7b70a59050d9fbcc63c",
+    "start_frame": 0,
+    "end_frame_exclusive": 12703,
+    "frames": 12703,
+    "path": "/workspace/video-edit-1008/bilingual-v4/render/final/1008-v4-native-video-only.mp4",
+    "sha256": "63372c228f16fa5ba2c5027ab17f65051b9898f09fc9a984a61570c45342f456",
+    "bytes": 247218320,
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "index": 0,
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "avg_frame_rate": "30/1",
+          "time_base": "1/15360",
+          "nb_frames": "12703"
+        }
+      ],
+      "format": {
+        "duration": "423.433333"
+      }
+    },
+    "native_shards": [
+      {
+        "saved_project_sha256": "888795bbca92a0fa63008cd6e446202455a42ad470fcf4f1ad9d393b266af8ce",
+        "active_sequence_mlt_sha256": "726318d5d81de90303bd0160499c0ffed830186c9a20a7b70a59050d9fbcc63c",
+        "start_frame": 0,
+        "end_frame_exclusive": 6300,
+        "crf": 17,
+        "preset": "veryfast",
+        "encoder_threads": 2,
+        "path": "/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/full-native-left-00000-06300-video-only.mp4",
+        "sha256": "11f7950505734676172d16ef15154060bdf52c3619e4f5c9af4d6a24f1fc8806",
+        "bytes": 169806682,
+        "frames": 6300,
+        "elapsed_seconds": 735.796,
+        "native_fps": 8.562,
+        "resources": {
+          "elapsed_seconds": 735.796,
+          "child_user_seconds": 1400.303,
+          "child_system_seconds": 16.182,
+          "child_CPU_seconds": 1416.485,
+          "mean_CPU_cores": 1.925,
+          "children_peak_RSS_KiB": 5994624
+        },
+        "probe": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1920,
+              "height": 1080,
+              "pix_fmt": "yuv420p",
+              "color_range": "tv",
+              "color_space": "bt709",
+              "color_transfer": "bt709",
+              "color_primaries": "bt709",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/15360",
+              "nb_frames": "6300"
+            }
+          ],
+          "format": {
+            "duration": "210.000000"
+          }
+        },
+        "command": [
+          "melt",
+          "-profile",
+          "atsc_1080p_30",
+          "/workspace/video-edit-1008/bilingual-v4/render/final/frozen-active-sequence.mlt",
+          "in=0",
+          "out=6299",
+          "-consumer",
+          "avformat:/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/full-native-left-00000-06300-video-only.partial.mp4",
+          "f=mp4",
+          "vcodec=libx264",
+          "crf=17",
+          "preset=veryfast",
+          "threads=2",
+          "pix_fmt=yuv420p",
+          "an=1",
+          "real_time=-1",
+          "r=30",
+          "colorspace=709",
+          "color_primaries=bt709",
+          "color_trc=bt709",
+          "color_range=tv",
+          "video_track_timescale=15360",
+          "movflags=+faststart"
+        ],
+        "actual_native_DISPLAY": ":141"
+      },
+      {
+        "saved_project_sha256": "888795bbca92a0fa63008cd6e446202455a42ad470fcf4f1ad9d393b266af8ce",
+        "active_sequence_mlt_sha256": "726318d5d81de90303bd0160499c0ffed830186c9a20a7b70a59050d9fbcc63c",
+        "start_frame": 6300,
+        "end_frame_exclusive": 12703,
+        "crf": 17,
+        "preset": "veryfast",
+        "encoder_threads": 2,
+        "path": "/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/full-native-right-06300-12703-video-only.mp4",
+        "sha256": "3ff646413962ba5ab024b209f5422909bb3df822caeae84798260966c32599bc",
+        "bytes": 77409674,
+        "frames": 6403,
+        "elapsed_seconds": 654.79,
+        "native_fps": 9.779,
+        "resources": {
+          "elapsed_seconds": 654.79,
+          "child_user_seconds": 1078.922,
+          "child_system_seconds": 8.394,
+          "child_CPU_seconds": 1087.316,
+          "mean_CPU_cores": 1.661,
+          "children_peak_RSS_KiB": 3462984
+        },
+        "probe": {
+          "programs": [],
+          "stream_groups": [],
+          "streams": [
+            {
+              "index": 0,
+              "codec_name": "h264",
+              "codec_type": "video",
+              "width": 1920,
+              "height": 1080,
+              "pix_fmt": "yuv420p",
+              "color_range": "tv",
+              "color_space": "bt709",
+              "color_transfer": "bt709",
+              "color_primaries": "bt709",
+              "avg_frame_rate": "30/1",
+              "time_base": "1/15360",
+              "nb_frames": "6403"
+            }
+          ],
+          "format": {
+            "duration": "213.433333"
+          }
+        },
+        "command": [
+          "melt",
+          "-profile",
+          "atsc_1080p_30",
+          "/workspace/video-edit-1008/bilingual-v4/render/final/frozen-active-sequence.mlt",
+          "in=6300",
+          "out=12702",
+          "-consumer",
+          "avformat:/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/full-native-right-06300-12703-video-only.partial.mp4",
+          "f=mp4",
+          "vcodec=libx264",
+          "crf=17",
+          "preset=veryfast",
+          "threads=2",
+          "pix_fmt=yuv420p",
+          "an=1",
+          "real_time=-1",
+          "r=30",
+          "colorspace=709",
+          "color_primaries=bt709",
+          "color_trc=bt709",
+          "color_range=tv",
+          "video_track_timescale=15360",
+          "movflags=+faststart"
+        ],
+        "actual_native_DISPLAY": ":141"
+      }
+    ],
+    "native_shard_codec_signatures": [
+      {
+        "codec_name": "h264",
+        "profile": "High",
+        "width": 1920,
+        "height": 1080,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "duration_ts": 3225600,
+        "nb_frames": "6300",
+        "extradata_hash": "SHA256:1494eaec7be6725fa909cbdb39038c6636767e1b8626dc6861ba3378c120702f",
+        "first_packet": {
+          "pts": 0,
+          "dts": -1024,
+          "duration": 512,
+          "flags": "K__"
+        }
+      },
+      {
+        "codec_name": "h264",
+        "profile": "High",
+        "width": 1920,
+        "height": 1080,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "pix_fmt": "yuv420p",
+        "level": 40,
+        "color_range": "tv",
+        "color_space": "bt709",
+        "color_transfer": "bt709",
+        "color_primaries": "bt709",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "duration_ts": 3278336,
+        "nb_frames": "6403",
+        "extradata_hash": "SHA256:1494eaec7be6725fa909cbdb39038c6636767e1b8626dc6861ba3378c120702f",
+        "first_packet": {
+          "pts": 0,
+          "dts": -1024,
+          "duration": 512,
+          "flags": "K__"
+        }
+      }
+    ],
+    "native_shards_concatenated_by_video_stream_copy": true,
+    "native_shard_packet_DTS_every_step_512_ticks": true,
+    "native_shard_concat_command": [
+      "ffmpeg",
+      "-v",
+      "warning",
+      "-y",
+      "-f",
+      "concat",
+      "-safe",
+      "0",
+      "-i",
+      "/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/native-shards-concat.txt",
+      "-map",
+      "0:v:0",
+      "-c:v",
+      "copy",
+      "-an",
+      "-video_track_timescale",
+      "15360",
+      "-movflags",
+      "+faststart",
+      "/workspace/video-edit-1008/bilingual-v4/render/final/1008-v4-native-video-only.partial.mp4"
+    ],
+    "concat_elapsed_seconds": 1.001,
+    "native_parallel_render_wall_seconds": 738.906
+  },
+  "whole_MLT_film_rerendered": true,
+  "MLT_rendered_frames": 12703,
+  "cached_frames_reused": 0,
+  "full_output_frames": 12703,
+  "native_title_cuts": 173,
+  "native_shard_boundary_checks": {
+    "saved_project_sha256": "888795bbca92a0fa63008cd6e446202455a42ad470fcf4f1ad9d393b266af8ce",
+    "native_all_frames_range_end_exclusive": [
+      0,
+      12703
+    ],
+    "native_shard_ranges_end_exclusive": [
+      [
+        0,
+        6300
+      ],
+      [
+        6300,
+        12703
+      ]
+    ],
+    "native_shard_boundary_at_frame": 6300,
+    "every_boundary_frame_matches_its_exact_native_source": true,
+    "checks": [
+      {
+        "global_frame": 6299,
+        "native_shard": "/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/full-native-left-00000-06300-video-only.mp4",
+        "native_shard_local_frame": 6299,
+        "native_shard_and_final_decoded_YUV420p_sha256": "294010dafa082357bf5cee8346d49354606c47d86197003fe998cb910d3d4883",
+        "pixel_identical_after_concat_and_audio_copy": true
+      },
+      {
+        "global_frame": 6300,
+        "native_shard": "/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/full-native-right-06300-12703-video-only.mp4",
+        "native_shard_local_frame": 0,
+        "native_shard_and_final_decoded_YUV420p_sha256": "4a217c430d06701cdb24cf3a93131896234f88b317fe97917c66028d7b5479b1",
+        "pixel_identical_after_concat_and_audio_copy": true
+      },
+      {
+        "global_frame": 6301,
+        "native_shard": "/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/full-native-right-06300-12703-video-only.mp4",
+        "native_shard_local_frame": 1,
+        "native_shard_and_final_decoded_YUV420p_sha256": "fd8530c26be46a144a878bea24b9769118ac1eb52b5a1a589cc4c33b9844dc95",
+        "pixel_identical_after_concat_and_audio_copy": true
+      }
+    ]
+  },
+  "performance_estimate_minutes_before_v4_execution": [
+    18,
+    25
+  ],
+  "original_AAC_stream_copied": true,
+  "original_AAC_payload_identical": true,
+  "original_AAC_packet_count": 18237,
+  "original_and_final_AAC_ADTS_sha256": "9bc0d3903b5dd7ec351a6f98194b01ea96af99c0353db5e3233b26de076e46e8",
+  "original_audio_codec": "aac",
+  "original_audio_bytes": 10382901,
+  "original_audio_probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "aac",
+        "profile": "LC",
+        "sample_rate": "44100",
+        "channels": 2,
+        "start_time": "0.000000",
+        "duration": "423.440000",
+        "nb_read_packets": "18237"
+      }
+    ]
+  },
+  "independent_original_audio_copy_remux": true,
+  "video_reencoded_during_audio_remux": false,
+  "audio_remux_command": [
+    "ffmpeg",
+    "-v",
+    "warning",
+    "-y",
+    "-i",
+    "/workspace/video-edit-1008/bilingual-v4/render/final/1008-v4-native-video-only.mp4",
+    "-i",
+    "/workspace/video-edit-1008/full-migration/media/1008-original-mix.m4a",
+    "-map",
+    "0:v:0",
+    "-map",
+    "1:a:0",
+    "-c:v",
+    "copy",
+    "-c:a",
+    "copy",
+    "-video_track_timescale",
+    "15360",
+    "-movflags",
+    "+faststart",
+    "/workspace/video-edit-1008/bilingual-v4/render/final/1008-bilingual-v4-full-hd.av.partial.mp4"
+  ],
+  "full_video_decode_passes": 1,
+  "provenance": "Every v4 film frame is newly composed by native MLT from the real frozen GUI-saved active sequence and its editable source layers. No prior-film visual cache is used. Native shards, when enabled, are joined by video stream copy. Original AAC is copied independently, without time, frame or shortest truncation."
+}

@@ -1,0 +1,42 @@
+{
+  "saved_project_sha256": "888795bbca92a0fa63008cd6e446202455a42ad470fcf4f1ad9d393b266af8ce",
+  "native_all_frames_range_end_exclusive": [
+    0,
+    12703
+  ],
+  "native_shard_ranges_end_exclusive": [
+    [
+      0,
+      6300
+    ],
+    [
+      6300,
+      12703
+    ]
+  ],
+  "native_shard_boundary_at_frame": 6300,
+  "every_boundary_frame_matches_its_exact_native_source": true,
+  "checks": [
+    {
+      "global_frame": 6299,
+      "native_shard": "/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/full-native-left-00000-06300-video-only.mp4",
+      "native_shard_local_frame": 6299,
+      "native_shard_and_final_decoded_YUV420p_sha256": "294010dafa082357bf5cee8346d49354606c47d86197003fe998cb910d3d4883",
+      "pixel_identical_after_concat_and_audio_copy": true
+    },
+    {
+      "global_frame": 6300,
+      "native_shard": "/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/full-native-right-06300-12703-video-only.mp4",
+      "native_shard_local_frame": 0,
+      "native_shard_and_final_decoded_YUV420p_sha256": "4a217c430d06701cdb24cf3a93131896234f88b317fe97917c66028d7b5479b1",
+      "pixel_identical_after_concat_and_audio_copy": true
+    },
+    {
+      "global_frame": 6301,
+      "native_shard": "/workspace/video-edit-1008/bilingual-v4/render/final/native-shards/full-native-right-06300-12703-video-only.mp4",
+      "native_shard_local_frame": 1,
+      "native_shard_and_final_decoded_YUV420p_sha256": "fd8530c26be46a144a878bea24b9769118ac1eb52b5a1a589cc4c33b9844dc95",
+      "pixel_identical_after_concat_and_audio_copy": true
+    }
+  ]
+}
