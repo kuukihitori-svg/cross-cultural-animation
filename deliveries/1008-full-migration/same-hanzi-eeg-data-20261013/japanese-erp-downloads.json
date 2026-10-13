@@ -1,0 +1,64 @@
+{
+  "dataset_doi": "10.17632/ky7d44ck47.3",
+  "catalogue_url": "https://data.mendeley.com/datasets/ky7d44ck47/3",
+  "downloads": [
+    {
+      "source": "Japanese Hino V3",
+      "file": "EXP1_ERPs.xlsx",
+      "bytes": 1108662974,
+      "url": "https://data.mendeley.com/public-files/datasets/ky7d44ck47/files/8f025104-2cf3-4fe6-9715-4dc9021a81fa/file_downloaded",
+      "type": "cleaned single-trial event-locked EEG waveforms"
+    },
+    {
+      "source": "Japanese Hino V3",
+      "file": "EXP2_ERPs.xlsx",
+      "bytes": 1109125239,
+      "url": "https://data.mendeley.com/public-files/datasets/ky7d44ck47/files/0a0651e3-a246-487b-9ff3-9d638c78402f/file_downloaded",
+      "type": "cleaned single-trial event-locked EEG waveforms"
+    }
+  ],
+  "http_range_download_verified": true,
+  "exp1_actual_zip_and_waveform_xml_read": true,
+  "signal_type": "cleaned, epoched EEG waveforms; not acquisition-device continuous raw data",
+  "time_window_ms": [
+    -100,
+    599
+  ],
+  "time_step_ms": 1,
+  "electrode_count": 19,
+  "columns": [
+    "Subject",
+    "Trial",
+    "Condition",
+    "Target",
+    "Error",
+    "Time",
+    "Fp1",
+    "Fp2",
+    "F3",
+    "F4",
+    "C3",
+    "C4",
+    "P3",
+    "P4",
+    "O1",
+    "O2",
+    "F7",
+    "F8",
+    "T3",
+    "T4",
+    "T5",
+    "T6",
+    "Fz",
+    "Cz",
+    "Pz"
+  ],
+  "shared_words_confirmed_in_actual_erp_shared_strings": [
+    "利息",
+    "提出",
+    "金融"
+  ],
+  "specific_shared_word_full_waveforms_extracted": false,
+  "preprocessing_note": "dataset says trials exceeding +/-100 microvolts removed",
+  "independent_journal_paper_doi_not_verified": true
+}

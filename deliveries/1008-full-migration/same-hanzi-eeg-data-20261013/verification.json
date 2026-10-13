@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-13",
+  "status": "two_downloadable_waveform_sources_and_exact_shared_materials_verified",
+  "chinese_paper": "https://doi.org/10.1038/s41597-024-04114-1",
+  "chinese_dataset": "https://openneuro.org/datasets/ds005170",
+  "chinese_paper_original_subject_count": 3,
+  "repository_readme_now_lists_subjects": 5,
+  "japanese_research_dataset": "https://doi.org/10.17632/ky7d44ck47.3",
+  "japanese_experiments": [
+    "lexical decision",
+    "relatedness judgment"
+  ],
+  "shared_words": [
+    {
+      "shared_word": "利息",
+      "ja_reading": "りそく",
+      "ja_stimulus_number": "34",
+      "ja_excel_row": "35",
+      "ja_condition": "2",
+      "chisco_match_count": 3,
+      "chisco_examples": [
+        [
+          1176,
+          "给您现金和利息单"
+        ],
+        [
+          1182,
+          "提前取款会损失利息"
+        ],
+        [
+          1190,
+          "您的存款利息更高"
+        ]
+      ]
+    },
+    {
+      "shared_word": "提出",
+      "ja_reading": "ていしゅつ",
+      "ja_stimulus_number": "44",
+      "ja_excel_row": "45",
+      "ja_condition": "2",
+      "chisco_match_count": 4,
+      "chisco_examples": [
+        [
+          614,
+          "发现货物短缺应提出索赔"
+        ],
+        [
+          893,
+          "提出建议和想法的机会"
+        ],
+        [
+          1157,
+          "我需要提出投诉"
+        ]
+      ]
+    },
+    {
+      "shared_word": "金融",
+      "ja_reading": "きんゆう",
+      "ja_stimulus_number": "101",
+      "ja_excel_row": "102",
+      "ja_condition": "1",
+      "chisco_match_count": 2,
+      "chisco_examples": [
+        [
+          373,
+          "我正在学习金融课程"
+        ],
+        [
+          707,
+          "金融危机后行业困难"
+        ]
+      ]
+    }
+  ],
+  "stimulus_matching_rule": "exact Unicode; verify in actual stimulus cells and Japanese ERP string table",
+  "excluded_substring_match": "完了: Chinese examples may be 完 + 了 rather than the same lexical item; not included",
+  "not_a_controlled_chinese_japanese_comparison": true,
+  "both_are_inner_speech_experiments": false,
+  "chinese_sentence_word_level_onset_not_provided": true,
+  "specific_word_waveforms_not_extracted": true,
+  "whole_gigabyte_files_not_downloaded_or_republished": true,
+  "download_checks": "real HTTP 206 range bytes, EDF header and sample payload, XLSX ZIP/XML waveform rows",
+  "film_and_project_modified": false
+}
