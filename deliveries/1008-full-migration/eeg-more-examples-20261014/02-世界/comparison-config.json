@@ -1,0 +1,28 @@
+{
+  "id": "02",
+  "shared_word": "世界",
+  "font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+  "sources": [
+    {
+      "csv": "chinese-raw.csv",
+      "time_column": "imagery_relative_ms",
+      "time_to_seconds": 0.001,
+      "channel_column": "Cz_uV",
+      "sample_count": 3000,
+      "sampling_frequency_hz": 1000,
+      "color": "#087d83",
+      "display_title": "中文｜整句想象：世界地图展示了各国位置",
+      "display_metadata": "Chisco · sub-01 / ses-02 / run-015 / trial 21 · Cz · 1000 Hz · 起点 = 228.695 秒 · 原始 μV"
+    },
+    {
+      "csv": "japanese-raw.csv",
+      "time_column": "time_from_imagery_onset_s",
+      "channel_column": "EEG001_uV",
+      "sample_count": 3600,
+      "sampling_frequency_hz": 1200,
+      "color": "#b86316",
+      "display_title": "日语｜听后默念：まだコッシュのような向こう側の世界の人間にはなっていないということだ",
+      "display_metadata": "NEMAR on007808 · sub-01 / ses-20240328_run-02 · EEG001（自定义电极）· 1200 Hz · 起点 = 288.430000 秒"
+    }
+  ]
+}

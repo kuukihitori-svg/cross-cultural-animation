@@ -1,0 +1,57 @@
+{
+  "window_definition": "[0, 3) seconds from whole imagined-speech task onset",
+  "word_specific_onset_known": false,
+  "identical_electrode_locations_verified": false,
+  "independent_y_axis_scales": true,
+  "sources": [
+    {
+      "csv": "chinese-raw.csv",
+      "csv_sha256": "25e9195fa5e845cc62ef5c949cf14e269aa6c6e5ebcf682903d34d76f4cf21a8",
+      "samples": 3000,
+      "channel": "Cz_uV",
+      "first_time_s": 0.0,
+      "last_time_s": 2.999,
+      "sampling_frequency_hz": 1000,
+      "minimum_uV": -14.86035207,
+      "maximum_uV": 2.750415863,
+      "finite_values": true,
+      "uniform_time_grid": true,
+      "filtering": false,
+      "baseline_removal": false,
+      "normalization": false,
+      "waveform_interpolation": false
+    },
+    {
+      "csv": "japanese-raw.csv",
+      "csv_sha256": "8959d698b6406e17aa4f4e08861f1fde1c8fe31a3cae03f06ba609f454832ef5",
+      "samples": 3600,
+      "channel": "EEG001_uV",
+      "first_time_s": 0.0,
+      "last_time_s": 2.999166667,
+      "sampling_frequency_hz": 1200,
+      "minimum_uV": -2220.3248558,
+      "maximum_uV": 318.731798761,
+      "finite_values": true,
+      "uniform_time_grid": true,
+      "filtering": false,
+      "baseline_removal": false,
+      "normalization": false,
+      "waveform_interpolation": false
+    }
+  ],
+  "video": {
+    "fps": 30,
+    "width": 1280,
+    "height": 720,
+    "duration_s": 12,
+    "scan_duration_s": 9,
+    "display_playback_rate": "1/3",
+    "source_record_duration_s": 3,
+    "holds_s": [
+      1,
+      2
+    ],
+    "audio": false,
+    "background": "Entire unfiltered trace in gray; colored part follows the cursor"
+  }
+}

@@ -1,0 +1,622 @@
+{
+  "result": "PASS",
+  "dataset": "Chisco ds005170",
+  "example_count": 5,
+  "all_actual_stimulus_and_metadata_texts_contain_shared_hanzi_string": true,
+  "all_csv_points_match_source_bytes_after_only_edf_physical_calibration": true,
+  "all_onsets_verified_by_raw_trigger_edge_plus_author_epoch_offset": true,
+  "source_files_modified_or_downloaded_by_auditor": false,
+  "examples": [
+    {
+      "id": "01",
+      "shared_word": "日本",
+      "actual_stimulus_text": "我非常想念日本",
+      "run": 14,
+      "actual_xlsx_row": 75,
+      "original_trial_index_zero_based": 73,
+      "actual_fif_retained_index": 61,
+      "actual_fif_metadata_and_selection_equal_xlsx": true,
+      "raw_trigger_event_sample": 767549,
+      "raw_trigger_previous_value": 65280.0,
+      "raw_trigger_at_onset_value": 65380.0,
+      "fif_first_sample_at500hz": 2500,
+      "imagery_offset_from_trial_seconds": 5,
+      "reference": "not explicitly stated in checked paper or EDF header; not inferred",
+      "word_specific_time_known": false,
+      "csv_numeric_audit": {
+        "numeric_result": "PASS",
+        "sampling_hz": 1000,
+        "sample_count": 3000,
+        "start_sample": 772549,
+        "start_time_s": 772.549,
+        "half_open_interval_relative_s": [
+          0,
+          3.0
+        ],
+        "last_native_sample_relative_s": 2.999,
+        "maximum_relative_time_error_in_csv_units": 0.0,
+        "channels": {
+          "Fz_uV": {
+            "original_edf_label": "Fz",
+            "edf_index_zero_based": 59,
+            "calibration": {
+              "physical_min": -386.646,
+              "physical_max": 216.0747,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.009196928358892196,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.998788050158964e-10,
+            "first_original_int16": 10827,
+            "first_physical_uV": 14.294091805905225,
+            "range_uV": [
+              -22.07056292515449,
+              46.382174850080105
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "Cz_uV": {
+            "original_edf_label": "Cz",
+            "edf_index_zero_based": 62,
+            "calibration": {
+              "physical_min": -284.394,
+              "physical_max": 134.5883,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.006393260090028229,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.996065783302583e-10,
+            "first_original_int16": 10419,
+            "first_physical_uV": -8.288276491950853,
+            "range_uV": [
+              -15.397581712062276,
+              17.252797567711923
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "C3_uV": {
+            "original_edf_label": "C3",
+            "edf_index_zero_based": 25,
+            "calibration": {
+              "physical_min": -374.311,
+              "physical_max": 515.3391,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.013575190356298162,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.99782437657359e-10,
+            "first_original_int16": -4791,
+            "first_physical_uV": 5.482100598153693,
+            "range_uV": [
+              -22.523517106889415,
+              26.062089178301733
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "C4_uV": {
+            "original_edf_label": "C4",
+            "edf_index_zero_based": 104,
+            "calibration": {
+              "physical_min": -473.922,
+              "physical_max": 682.2564,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.017642151522087434,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.996785207822541e-10,
+            "first_original_int16": -5224,
+            "first_physical_uV": 12.01342152437627,
+            "range_uV": [
+              -10.72731178759443,
+              46.433259143968826
+            ],
+            "only_edf_calibration_detected": true
+          }
+        },
+        "source_header_sha256": "0c36e7a6852ddd41db1486e03bc610f0bb20b18a0e0a77df8ec679affdbf6acf",
+        "source_range_sha256": "0136958f3405ac5dfe3584941398e067d8fb61e22394d57821db7902d34e2ff1",
+        "csv_sha256": "8770a776a20c020a023faef1e2d030fd71f0016fab978af7aedcb639f0f34502",
+        "source_range_byte_start": 207037760,
+        "source_range_byte_end": 207895359
+      }
+    },
+    {
+      "id": "02",
+      "shared_word": "世界",
+      "actual_stimulus_text": "世界地图展示了各国位置",
+      "run": 15,
+      "actual_xlsx_row": 22,
+      "original_trial_index_zero_based": 20,
+      "actual_fif_retained_index": 19,
+      "actual_fif_metadata_and_selection_equal_xlsx": true,
+      "raw_trigger_event_sample": 223695,
+      "raw_trigger_previous_value": 65280.0,
+      "raw_trigger_at_onset_value": 65380.0,
+      "fif_first_sample_at500hz": 2500,
+      "imagery_offset_from_trial_seconds": 5,
+      "reference": "not explicitly stated in checked paper or EDF header; not inferred",
+      "word_specific_time_known": false,
+      "csv_numeric_audit": {
+        "numeric_result": "PASS",
+        "sampling_hz": 1000,
+        "sample_count": 3000,
+        "start_sample": 228695,
+        "start_time_s": 228.695,
+        "half_open_interval_relative_s": [
+          0,
+          3.0
+        ],
+        "last_native_sample_relative_s": 2.999,
+        "maximum_relative_time_error_in_csv_units": 0.0,
+        "channels": {
+          "Fz_uV": {
+            "original_edf_label": "Fz",
+            "edf_index_zero_based": 59,
+            "calibration": {
+              "physical_min": -75.1463,
+              "physical_max": 91.23436,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.0025388061341268023,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.99651875429663e-10,
+            "first_original_int16": -3249,
+            "first_physical_uV": -0.20328172671091238,
+            "range_uV": [
+              -23.48667278278782,
+              39.298002914167995
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "Cz_uV": {
+            "original_edf_label": "Cz",
+            "edf_index_zero_based": 62,
+            "calibration": {
+              "physical_min": -65.7058,
+              "physical_max": 125.2159,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.002913278400854505,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.999640701441876e-10,
+            "first_original_int16": -11712,
+            "first_physical_uV": -4.363809991607539,
+            "range_uV": [
+              -14.860352069886318,
+              2.7504158632791587
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "C3_uV": {
+            "original_edf_label": "C3",
+            "edf_index_zero_based": 25,
+            "calibration": {
+              "physical_min": -142.984,
+              "physical_max": 179.4163,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.004919513237201496,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.995845959143708e-10,
+            "first_original_int16": -6657,
+            "first_physical_uV": -14.530589863431743,
+            "range_uV": [
+              -16.87719767757686,
+              36.58807218432898
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "C4_uV": {
+            "original_edf_label": "C4",
+            "edf_index_zero_based": 104,
+            "calibration": {
+              "physical_min": -601.676,
+              "physical_max": 462.9776,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.016245572594796674,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.998170766157273e-10,
+            "first_original_int16": 4560,
+            "first_physical_uV": 4.738733818570154,
+            "range_uV": [
+              -19.207240186160107,
+              102.69953656519408
+            ],
+            "only_edf_calibration_detected": true
+          }
+        },
+        "source_header_sha256": "de6c07aadd8ea598a6a4f8de113bdd8591b8077fe8dff70d7b926797da292ede",
+        "source_range_sha256": "3e6a10fc343e2c279516c3f737416128023fffc5d1d56dd2a8291393426f77e6",
+        "csv_sha256": "25e9195fa5e845cc62ef5c949cf14e269aa6c6e5ebcf682903d34d76f4cf21a8",
+        "source_range_byte_start": 61299360,
+        "source_range_byte_end": 62156959
+      }
+    },
+    {
+      "id": "03",
+      "shared_word": "研究",
+      "actual_stimulus_text": "我正在研究罗马文明",
+      "run": 14,
+      "actual_xlsx_row": 124,
+      "original_trial_index_zero_based": 122,
+      "actual_fif_retained_index": 101,
+      "actual_fif_metadata_and_selection_equal_xlsx": true,
+      "raw_trigger_event_sample": 1261322,
+      "raw_trigger_previous_value": 65280.0,
+      "raw_trigger_at_onset_value": 65380.0,
+      "fif_first_sample_at500hz": 2500,
+      "imagery_offset_from_trial_seconds": 5,
+      "reference": "not explicitly stated in checked paper or EDF header; not inferred",
+      "word_specific_time_known": false,
+      "csv_numeric_audit": {
+        "numeric_result": "PASS",
+        "sampling_hz": 1000,
+        "sample_count": 3000,
+        "start_sample": 1266322,
+        "start_time_s": 1266.322,
+        "half_open_interval_relative_s": [
+          0,
+          3.0
+        ],
+        "last_native_sample_relative_s": 2.999,
+        "maximum_relative_time_error_in_csv_units": 0.0,
+        "channels": {
+          "Fz_uV": {
+            "original_edf_label": "Fz",
+            "edf_index_zero_based": 59,
+            "calibration": {
+              "physical_min": -386.646,
+              "physical_max": 216.0747,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.009196928358892196,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.998881308893033e-10,
+            "first_original_int16": 10342,
+            "first_physical_uV": 9.833581551842542,
+            "range_uV": [
+              -77.84993342183566,
+              27.031837582970923
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "Cz_uV": {
+            "original_edf_label": "Cz",
+            "edf_index_zero_based": 62,
+            "calibration": {
+              "physical_min": -284.394,
+              "physical_max": 134.5883,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.006393260090028229,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.999861635823777e-10,
+            "first_original_int16": 11376,
+            "first_physical_uV": -2.16992658579386,
+            "range_uV": [
+              -24.718954923323395,
+              2.439613939116498
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "C3_uV": {
+            "original_edf_label": "C3",
+            "edf_index_zero_based": 25,
+            "calibration": {
+              "physical_min": -374.311,
+              "physical_max": 515.3391,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.013575190356298162,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.998348401841213e-10,
+            "first_original_int16": -2289,
+            "first_physical_uV": 39.44722686961171,
+            "range_uV": [
+              4.599713224994332,
+              52.58801113450835
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "C4_uV": {
+            "original_edf_label": "C4",
+            "edf_index_zero_based": 104,
+            "calibration": {
+              "physical_min": -473.922,
+              "physical_max": 682.2564,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.017642151522087434,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.996394409317872e-10,
+            "first_original_int16": -7942,
+            "first_physical_uV": -35.9379463126574,
+            "range_uV": [
+              -54.1975731380179,
+              21.204982467383786
+            ],
+            "only_edf_calibration_detected": true
+          }
+        },
+        "source_header_sha256": "0c36e7a6852ddd41db1486e03bc610f0bb20b18a0e0a77df8ec679affdbf6acf",
+        "source_range_sha256": "465739cc7e11a2d7202e73bb7134f3d4f9cc550ccbaf6bbaab38db765bcf7786",
+        "csv_sha256": "98341a79185b97a02300a8c853345320cdf91a07c127aca2808b3c3b48fdf380",
+        "source_range_byte_start": 339376160,
+        "source_range_byte_end": 340233759
+      }
+    },
+    {
+      "id": "04",
+      "shared_word": "生命",
+      "actual_stimulus_text": "生命在于运动",
+      "run": 29,
+      "actual_xlsx_row": 91,
+      "original_trial_index_zero_based": 89,
+      "actual_fif_retained_index": 89,
+      "actual_fif_metadata_and_selection_equal_xlsx": true,
+      "raw_trigger_event_sample": 914217,
+      "raw_trigger_previous_value": 65280.0,
+      "raw_trigger_at_onset_value": 65380.0,
+      "fif_first_sample_at500hz": 2500,
+      "imagery_offset_from_trial_seconds": 5,
+      "reference": "not explicitly stated in checked paper or EDF header; not inferred",
+      "word_specific_time_known": false,
+      "csv_numeric_audit": {
+        "numeric_result": "PASS",
+        "sampling_hz": 1000,
+        "sample_count": 3000,
+        "start_sample": 919217,
+        "start_time_s": 919.217,
+        "half_open_interval_relative_s": [
+          0,
+          3.0
+        ],
+        "last_native_sample_relative_s": 2.999,
+        "maximum_relative_time_error_in_csv_units": 0.0,
+        "channels": {
+          "Fz_uV": {
+            "original_edf_label": "Fz",
+            "edf_index_zero_based": 59,
+            "calibration": {
+              "physical_min": -127.927,
+              "physical_max": 147.7589,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.00420669718471046,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.998845781756245e-10,
+            "first_original_int16": -1219,
+            "first_physical_uV": 4.7900894804302965,
+            "range_uV": [
+              -52.059216273746856,
+              40.416607937743194
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "Cz_uV": {
+            "original_edf_label": "Cz",
+            "edf_index_zero_based": 62,
+            "calibration": {
+              "physical_min": -61.2694,
+              "physical_max": 175.2097,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.0036084397650110625,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.998064184746909e-10,
+            "first_original_int16": -16762,
+            "first_physical_uV": -3.5127131212329346,
+            "range_uV": [
+              -26.754673647669186,
+              7.327039932860295
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "C3_uV": {
+            "original_edf_label": "C3",
+            "edf_index_zero_based": 25,
+            "calibration": {
+              "physical_min": -213.4,
+              "physical_max": 206.3798,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.006405429159990845,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.98058483344721e-10,
+            "first_original_int16": -7,
+            "first_physical_uV": -3.55173528953992,
+            "range_uV": [
+              -28.93004562142366,
+              11.757240402838192
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "C4_uV": {
+            "original_edf_label": "C4",
+            "edf_index_zero_based": 104,
+            "calibration": {
+              "physical_min": -250.326,
+              "physical_max": 282.1572,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.00812517280842298,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.998987890303397e-10,
+            "first_original_int16": -5144,
+            "first_physical_uV": -25.876226340123594,
+            "range_uV": [
+              -71.2715668207828,
+              11.003933037308315
+            ],
+            "only_edf_calibration_detected": true
+          }
+        },
+        "source_header_sha256": "3f8216ea94d245425760a6027f3f06a969b87fe677de7b8f6ff7f917dfee70c1",
+        "source_range_sha256": "b174f7e307d3fb5873bad569c0746ae9d8f9d33301bfff919c1239c8c248db24",
+        "csv_sha256": "f587c2405da7c72ae5bb251f3aeb9eaadd5fa76aa9a3447251e692430b6bfd0c",
+        "source_range_byte_start": 246380160,
+        "source_range_byte_end": 247237759
+      }
+    },
+    {
+      "id": "05",
+      "shared_word": "科学",
+      "actual_stimulus_text": "他是个杰出的科学家",
+      "run": 10,
+      "actual_xlsx_row": 66,
+      "original_trial_index_zero_based": 64,
+      "actual_fif_retained_index": 53,
+      "actual_fif_metadata_and_selection_equal_xlsx": true,
+      "raw_trigger_event_sample": 712917,
+      "raw_trigger_previous_value": 65280.0,
+      "raw_trigger_at_onset_value": 65380.0,
+      "fif_first_sample_at500hz": 2500,
+      "imagery_offset_from_trial_seconds": 5,
+      "reference": "not explicitly stated in checked paper or EDF header; not inferred",
+      "word_specific_time_known": false,
+      "csv_numeric_audit": {
+        "numeric_result": "PASS",
+        "sampling_hz": 1000,
+        "sample_count": 3000,
+        "start_sample": 717917,
+        "start_time_s": 717.917,
+        "half_open_interval_relative_s": [
+          0,
+          3.0
+        ],
+        "last_native_sample_relative_s": 2.999,
+        "maximum_relative_time_error_in_csv_units": 0.0,
+        "channels": {
+          "Fz_uV": {
+            "original_edf_label": "Fz",
+            "edf_index_zero_based": 59,
+            "calibration": {
+              "physical_min": -293.831,
+              "physical_max": 206.941,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.007641290913252461,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.996749680685753e-10,
+            "first_original_int16": 5410,
+            "first_physical_uV": -2.1017955138475486,
+            "range_uV": [
+              -31.772928130006846,
+              41.820344655527606
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "Cz_uV": {
+            "original_edf_label": "Cz",
+            "edf_index_zero_based": 62,
+            "calibration": {
+              "physical_min": -230.07,
+              "physical_max": 104.2362,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.005101185626001373,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.998614855367123e-10,
+            "first_original_int16": 9154,
+            "first_physical_uV": -16.218096186770424,
+            "range_uV": [
+              -22.691500746166156,
+              -5.051600851453401
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "C3_uV": {
+            "original_edf_label": "C3",
+            "edf_index_zero_based": 25,
+            "calibration": {
+              "physical_min": -959.197,
+              "physical_max": 1238.011,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.033527244983596556,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 5.000675429300827e-10,
+            "first_original_int16": -4976,
+            "first_physical_uV": -27.407807415884463,
+            "range_uV": [
+              -34.314419882505376,
+              10.10917972076004
+            ],
+            "only_edf_calibration_detected": true
+          },
+          "C4_uV": {
+            "original_edf_label": "C4",
+            "edf_index_zero_based": 104,
+            "calibration": {
+              "physical_min": -1067.45,
+              "physical_max": 1282.658,
+              "digital_min": -32768.0,
+              "digital_max": 32767.0,
+              "gain_uV_per_count": 0.035860349431601435,
+              "unit": "uV"
+            },
+            "points_checked": 3000,
+            "maximum_csv_rounding_error_uV": 4.998597091798729e-10,
+            "first_original_int16": -3767,
+            "first_physical_uV": -27.46400613412675,
+            "range_uV": [
+              -45.57348259708556,
+              50.854997024490785
+            ],
+            "only_edf_calibration_detected": true
+          }
+        },
+        "source_header_sha256": "cdfd7c125b0e76d41ab25a7b989fd039dd2d20c4467919b42be8840a4a0e8d79",
+        "source_range_sha256": "c67d6f01ed08c301c4bbfb0339ae11e36389e4d30b854275058e47b4e2186f50",
+        "csv_sha256": "e6ad4a237b0c1839aee6525d92d9f46aedbf22b860ea8a158c2e8f6424e4a3a2",
+        "source_range_byte_start": 192404960,
+        "source_range_byte_end": 193262559
+      }
+    }
+  ],
+  "limitations": [
+    "Whole-sentence task start, not individual shared word onset, is aligned.",
+    "Original acquisition reference remains unspecified in checked material; no claim of common reference or electrode correspondence.",
+    "Raw unfiltered excerpts can contain drift and artifacts; native calibration does not isolate neural language processing.",
+    "Partial source hashes checked; no full EDF checksum computed."
+  ]
+}

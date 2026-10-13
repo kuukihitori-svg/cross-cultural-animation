@@ -1,0 +1,99 @@
+{
+  "id": "05",
+  "shared_word": "科学",
+  "dataset": "NEMAR on007808",
+  "version": "v1.0.0",
+  "doi": "10.82901/nemar.on007808.v1.0.0",
+  "recording_key": "ses-20240329_run-01",
+  "source_eeg_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+  "source_events_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+  "trial": {
+    "onset": "2056.7933",
+    "duration": "5.0000",
+    "trial_type": "covert",
+    "wav_onset": "n/a",
+    "sample": "2468152",
+    "value": "科学者ね"
+  },
+  "label_provenance": "Author-provided ASR text of auditory-prompted inner-speech trial; visual presentation of these Kanji not verified; no human listening claim",
+  "word_specific_time_unknown": true,
+  "sampling_frequency_hz": 1200,
+  "exact_start_seconds": 2056.7933333333335,
+  "onset_rounding_error_seconds": 3.333333370392211e-05,
+  "window_seconds": [
+    0,
+    3
+  ],
+  "samples": 3600,
+  "last_sample_relative_seconds": 2.9991666666666665,
+  "native_physical_unit": "microvolts",
+  "reference": "FCz",
+  "fixed_display_channel": "EEG001",
+  "csv_channels": [
+    "EEG001",
+    "EEG064",
+    "EEG128"
+  ],
+  "channel_anatomical_mapping": "Not claimed equal to Cz/Fz or Chinese electrode location",
+  "filtering_applied": false,
+  "baseline_subtraction_applied": false,
+  "normalization_applied": false,
+  "EDF_type": "EDF+C",
+  "continuity_verified_record_tal_times": [
+    {
+      "record_index": 2056,
+      "tal_time_seconds": 2056.0,
+      "tal_ascii_repr": "'+2056\\x14\\x14\\x00'"
+    },
+    {
+      "record_index": 2057,
+      "tal_time_seconds": 2057.0,
+      "tal_ascii_repr": "'+2057\\x14\\x14\\x00'"
+    },
+    {
+      "record_index": 2058,
+      "tal_time_seconds": 2058.0,
+      "tal_ascii_repr": "'+2058\\x14\\x14\\x00'"
+    },
+    {
+      "record_index": 2059,
+      "tal_time_seconds": 2059.0,
+      "tal_ascii_repr": "'+2059\\x14\\x14\\x00'"
+    }
+  ],
+  "first_record": 2056,
+  "last_record": 2059,
+  "byte_range": [
+    690868800,
+    692212831
+  ],
+  "calibration_formula": "physical=(digital-digital_min)*(physical_max-physical_min)/(digital_max-digital_min)+physical_min",
+  "gain_microvolts_per_count": 12.066064943388165,
+  "whole_recording_downloaded": false,
+  "source_record_files": {
+    "header": "source-records/ses-20240329_run-01/header.response",
+    "header_parsed": "source-records/ses-20240329_run-01/header-parsed.json",
+    "channels": "source-records/ses-20240329_run-01/channels.tsv",
+    "eeg_json": "source-records/ses-20240329_run-01/eeg.json",
+    "events": "source-records/ses-20240329_run-01/events.tsv"
+  },
+  "files": {
+    "japanese-raw-0-3sec.npz": "247e673eb557a98eb3f69a811ff16d2718e52753e2af2902e90ab4080005478d",
+    "japanese-raw-0-3sec.csv": "58ad11a4979280efcb86947e1cc6a1bde4463d8e143fa16261339bb23f097ed1",
+    "raw-data-records.response": "6b53b8b50c012a7a43a1206d9f592a0138dc286bace9380f06bf8c6d7439fd34"
+  },
+  "csv_channel_ranges_microvolts": {
+    "EEG001": [
+      -928.1534928434412,
+      169.85841700492892
+    ],
+    "EEG064": [
+      -1097.078402050829,
+      471.51004058960825
+    ],
+    "EEG128": [
+      -795.4267784661497,
+      604.2367549668998
+    ]
+  }
+}

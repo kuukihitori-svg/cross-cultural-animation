@@ -1,0 +1,28 @@
+{
+  "id": "05",
+  "shared_word": "科学",
+  "font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+  "sources": [
+    {
+      "csv": "chinese-raw.csv",
+      "time_column": "imagery_relative_ms",
+      "time_to_seconds": 0.001,
+      "channel_column": "Cz_uV",
+      "sample_count": 3000,
+      "sampling_frequency_hz": 1000,
+      "color": "#087d83",
+      "display_title": "中文｜整句想象：他是个杰出的科学家",
+      "display_metadata": "Chisco · sub-01 / ses-02 / run-010 / trial 65 · Cz · 1000 Hz · 起点 = 717.917 秒 · 原始 μV"
+    },
+    {
+      "csv": "japanese-raw.csv",
+      "time_column": "time_from_imagery_onset_s",
+      "channel_column": "EEG001_uV",
+      "sample_count": 3600,
+      "sampling_frequency_hz": 1200,
+      "color": "#b86316",
+      "display_title": "日语｜听后默念：科学者ね",
+      "display_metadata": "NEMAR on007808 · sub-01 / ses-20240329_run-01 · EEG001（自定义电极）· 1200 Hz · 起点 = 2056.793333 秒"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "01",
+  "shared_word": "日本",
+  "run": 14,
+  "original_trial_index_zero_based": 73,
+  "fif_retained_epoch_index_zero_based": 61,
+  "text": "我非常想念日本",
+  "fif_trial_start_sample": 383775,
+  "fif_task_imagery_onset_s": 772.55,
+  "excel_row": 75,
+  "subject": "sub-01",
+  "session": "ses-02",
+  "trial_number_one_based": 74,
+  "task": "imagined speech of the entire Chinese sentence after its visual presentation disappears",
+  "shared_word_is_part_of_the_sentence": true,
+  "individual_word_onset_available": false,
+  "native_sampling_hz": 1000,
+  "native_points": 3000,
+  "native_trial_start_marker": 65380,
+  "native_trial_start_sample": 767549,
+  "native_trial_start_s": 767.549,
+  "native_imagery_onset_sample": 772549,
+  "native_imagery_onset_s": 772.549,
+  "imagery_onset_definition": "trial start + 5 seconds; paper, author preprocessing and actual FIF first sample tag agree; not a separately measured word onset",
+  "full_task_imagery_duration_s": 3.3,
+  "selected_window_relative_s_half_open": [
+    0,
+    3
+  ],
+  "selected_window_absolute_s_half_open": [
+    772.549,
+    775.549
+  ],
+  "raw_to_author_fif_trial_onset_difference_ms": 0.9999999999763531,
+  "channels": {
+    "Fz": {
+      "edf_channel_index_zero_based": 59,
+      "physical_unit": "uV",
+      "physical_min": -386.646,
+      "physical_max": 216.0747,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "Cz": {
+      "edf_channel_index_zero_based": 62,
+      "physical_unit": "uV",
+      "physical_min": -284.394,
+      "physical_max": 134.5883,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "C3": {
+      "edf_channel_index_zero_based": 25,
+      "physical_unit": "uV",
+      "physical_min": -374.311,
+      "physical_max": 515.3391,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "C4": {
+      "edf_channel_index_zero_based": 104,
+      "physical_unit": "uV",
+      "physical_min": -473.922,
+      "physical_max": 682.2564,
+      "digital_min": -32768,
+      "digital_max": 32767
+    }
+  },
+  "csv": "example-01-chisco-日本-raw-imagery-0-2999ms.csv",
+  "csv_sha256": "8770a776a20c020a023faef1e2d030fd71f0016fab978af7aedcb639f0f34502",
+  "edf_header_file": "sources/run14/edf-header.bin",
+  "edf_header_json": "sources/run14/edf-header.json",
+  "fif_metadata_file": "sources/run14/fif-metadata.json",
+  "fif_events_file": "sources/run14/fif-events.json",
+  "fif_selection_file": "sources/run14/fif-selection.json",
+  "stimulus_xlsx_file": "sources/run14/stimuli.xlsx",
+  "stimulus_rows_file": "sources/run14/stimuli.rows.json",
+  "event_range": {
+    "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-014_eeg.edf",
+    "source_file": "sources/example01/trial-start-range.bin",
+    "requested_first_byte": 205644160,
+    "requested_last_byte": 205858559,
+    "range_header": "bytes=205644160-205858559",
+    "response_status": 206,
+    "content_range": "bytes 205644160-205858559/454133760",
+    "bytes": 214400,
+    "sha256": "e47e6d1510fbdad205fd8a92bb8c3d97b8a4a6ee266beb5fab1223fc1dc573f1",
+    "first_record": 3836,
+    "last_record": 3839
+  },
+  "imagery_range": {
+    "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-014_eeg.edf",
+    "source_file": "sources/example01/imagery-range.bin",
+    "requested_first_byte": 207037760,
+    "requested_last_byte": 207895359,
+    "range_header": "bytes=207037760-207895359",
+    "response_status": 206,
+    "content_range": "bytes 207037760-207895359/454133760",
+    "bytes": 857600,
+    "sha256": "0136958f3405ac5dfe3584941398e067d8fb61e22394d57821db7902d34e2ff1",
+    "first_record": 3862,
+    "last_record": 3877,
+    "first_native_sample": 772400,
+    "native_sample_offset_to_selected_window": 149
+  },
+  "source_edf_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-014_eeg.edf",
+  "source_fif_url": "https://s3.amazonaws.com/openneuro.org/ds005170/derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-014_eeg.fif",
+  "source_stimulus_url": "https://s3.amazonaws.com/openneuro.org/ds005170/textdataset/split_data_14.xlsx",
+  "transformations": "EDF digital-to-physical calibration only; no added filtering, baseline subtraction, re-reference, normalization or averaging"
+}

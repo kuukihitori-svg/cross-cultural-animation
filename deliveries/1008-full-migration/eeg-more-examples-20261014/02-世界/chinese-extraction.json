@@ -1,0 +1,110 @@
+{
+  "id": "02",
+  "shared_word": "世界",
+  "run": 15,
+  "original_trial_index_zero_based": 20,
+  "fif_retained_epoch_index_zero_based": 19,
+  "text": "世界地图展示了各国位置",
+  "fif_trial_start_sample": 111848,
+  "fif_task_imagery_onset_s": 228.696,
+  "excel_row": 22,
+  "subject": "sub-01",
+  "session": "ses-02",
+  "trial_number_one_based": 21,
+  "task": "imagined speech of the entire Chinese sentence after its visual presentation disappears",
+  "shared_word_is_part_of_the_sentence": true,
+  "individual_word_onset_available": false,
+  "native_sampling_hz": 1000,
+  "native_points": 3000,
+  "native_trial_start_marker": 65380,
+  "native_trial_start_sample": 223695,
+  "native_trial_start_s": 223.695,
+  "native_imagery_onset_sample": 228695,
+  "native_imagery_onset_s": 228.695,
+  "imagery_onset_definition": "trial start + 5 seconds; paper, author preprocessing and actual FIF first sample tag agree; not a separately measured word onset",
+  "full_task_imagery_duration_s": 3.3,
+  "selected_window_relative_s_half_open": [
+    0,
+    3
+  ],
+  "selected_window_absolute_s_half_open": [
+    228.695,
+    231.695
+  ],
+  "raw_to_author_fif_trial_onset_difference_ms": 1.0000000000047748,
+  "channels": {
+    "Fz": {
+      "edf_channel_index_zero_based": 59,
+      "physical_unit": "uV",
+      "physical_min": -75.1463,
+      "physical_max": 91.23436,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "Cz": {
+      "edf_channel_index_zero_based": 62,
+      "physical_unit": "uV",
+      "physical_min": -65.7058,
+      "physical_max": 125.2159,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "C3": {
+      "edf_channel_index_zero_based": 25,
+      "physical_unit": "uV",
+      "physical_min": -142.984,
+      "physical_max": 179.4163,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "C4": {
+      "edf_channel_index_zero_based": 104,
+      "physical_unit": "uV",
+      "physical_min": -601.676,
+      "physical_max": 462.9776,
+      "digital_min": -32768,
+      "digital_max": 32767
+    }
+  },
+  "csv": "example-02-chisco-世界-raw-imagery-0-2999ms.csv",
+  "csv_sha256": "25e9195fa5e845cc62ef5c949cf14e269aa6c6e5ebcf682903d34d76f4cf21a8",
+  "edf_header_file": "sources/run15/edf-header.bin",
+  "edf_header_json": "sources/run15/edf-header.json",
+  "fif_metadata_file": "sources/run15/fif-metadata.json",
+  "fif_events_file": "sources/run15/fif-events.json",
+  "fif_selection_file": "sources/run15/fif-selection.json",
+  "stimulus_xlsx_file": "sources/run15/stimuli.xlsx",
+  "stimulus_rows_file": "sources/run15/stimuli.rows.json",
+  "event_range": {
+    "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-015_eeg.edf",
+    "source_file": "sources/example02/trial-start-range.bin",
+    "requested_first_byte": 59905760,
+    "requested_last_byte": 60120159,
+    "range_header": "bytes=59905760-60120159",
+    "response_status": 206,
+    "content_range": "bytes 59905760-60120159/419990560",
+    "bytes": 214400,
+    "sha256": "55243336e9566015eac984064d916b5463a749969fd2ac65a24de5bf867e5daa",
+    "first_record": 1117,
+    "last_record": 1120
+  },
+  "imagery_range": {
+    "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-015_eeg.edf",
+    "source_file": "sources/example02/imagery-range.bin",
+    "requested_first_byte": 61299360,
+    "requested_last_byte": 62156959,
+    "range_header": "bytes=61299360-62156959",
+    "response_status": 206,
+    "content_range": "bytes 61299360-62156959/419990560",
+    "bytes": 857600,
+    "sha256": "3e6a10fc343e2c279516c3f737416128023fffc5d1d56dd2a8291393426f77e6",
+    "first_record": 1143,
+    "last_record": 1158,
+    "first_native_sample": 228600,
+    "native_sample_offset_to_selected_window": 95
+  },
+  "source_edf_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-015_eeg.edf",
+  "source_fif_url": "https://s3.amazonaws.com/openneuro.org/ds005170/derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-015_eeg.fif",
+  "source_stimulus_url": "https://s3.amazonaws.com/openneuro.org/ds005170/textdataset/split_data_15.xlsx",
+  "transformations": "EDF digital-to-physical calibration only; no added filtering, baseline subtraction, re-reference, normalization or averaging"
+}

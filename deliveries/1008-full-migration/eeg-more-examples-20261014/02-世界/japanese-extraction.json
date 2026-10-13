@@ -1,0 +1,99 @@
+{
+  "id": "02",
+  "shared_word": "世界",
+  "dataset": "NEMAR on007808",
+  "version": "v1.0.0",
+  "doi": "10.82901/nemar.on007808.v1.0.0",
+  "recording_key": "ses-20240328_run-02",
+  "source_eeg_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_eeg.edf",
+  "source_events_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+  "trial": {
+    "onset": "288.4300",
+    "duration": "5.0000",
+    "trial_type": "covert",
+    "wav_onset": "n/a",
+    "sample": "346116",
+    "value": "まだコッシュのような向こう側の世界の人間にはなっていないということだ"
+  },
+  "label_provenance": "Author-provided ASR text of auditory-prompted inner-speech trial; visual presentation of these Kanji not verified; no human listening claim",
+  "word_specific_time_unknown": true,
+  "sampling_frequency_hz": 1200,
+  "exact_start_seconds": 288.43,
+  "onset_rounding_error_seconds": 0.0,
+  "window_seconds": [
+    0,
+    3
+  ],
+  "samples": 3600,
+  "last_sample_relative_seconds": 2.9991666666666665,
+  "native_physical_unit": "microvolts",
+  "reference": "FCz",
+  "fixed_display_channel": "EEG001",
+  "csv_channels": [
+    "EEG001",
+    "EEG064",
+    "EEG128"
+  ],
+  "channel_anatomical_mapping": "Not claimed equal to Cz/Fz or Chinese electrode location",
+  "filtering_applied": false,
+  "baseline_subtraction_applied": false,
+  "normalization_applied": false,
+  "EDF_type": "EDF+C",
+  "continuity_verified_record_tal_times": [
+    {
+      "record_index": 288,
+      "tal_time_seconds": 288.0,
+      "tal_ascii_repr": "'+288\\x14\\x14\\x00\\x00'"
+    },
+    {
+      "record_index": 289,
+      "tal_time_seconds": 289.0,
+      "tal_ascii_repr": "'+289\\x14\\x14\\x00\\x00'"
+    },
+    {
+      "record_index": 290,
+      "tal_time_seconds": 290.0,
+      "tal_ascii_repr": "'+290\\x14\\x14\\x00\\x00'"
+    },
+    {
+      "record_index": 291,
+      "tal_time_seconds": 291.0,
+      "tal_ascii_repr": "'+291\\x14\\x14\\x00\\x00'"
+    }
+  ],
+  "first_record": 288,
+  "last_record": 291,
+  "byte_range": [
+    96806656,
+    98150687
+  ],
+  "calibration_formula": "physical=(digital-digital_min)*(physical_max-physical_min)/(digital_max-digital_min)+physical_min",
+  "gain_microvolts_per_count": 11.976682332834864,
+  "whole_recording_downloaded": false,
+  "source_record_files": {
+    "header": "source-records/ses-20240328_run-02/header.response",
+    "header_parsed": "source-records/ses-20240328_run-02/header-parsed.json",
+    "channels": "source-records/ses-20240328_run-02/channels.tsv",
+    "eeg_json": "source-records/ses-20240328_run-02/eeg.json",
+    "events": "source-records/ses-20240328_run-02/events.tsv"
+  },
+  "files": {
+    "japanese-raw-0-3sec.npz": "8c503a550a006ee16d8c086196db931c2f70f7e35047bdd2e3c17c5b9e8c43d1",
+    "japanese-raw-0-3sec.csv": "8959d698b6406e17aa4f4e08861f1fde1c8fe31a3cae03f06ba609f454832ef5",
+    "raw-data-records.response": "8fc3c080489138c262b12f3e100093b1e981438295e5109fb30e5dd541072222"
+  },
+  "csv_channel_ranges_microvolts": {
+    "EEG001": [
+      -2220.324855800078,
+      318.7317987609422
+    ],
+    "EEG064": [
+      -2483.811867122422,
+      666.0555864131311
+    ],
+    "EEG128": [
+      -2603.578690450755,
+      821.7524567400105
+    ]
+  }
+}

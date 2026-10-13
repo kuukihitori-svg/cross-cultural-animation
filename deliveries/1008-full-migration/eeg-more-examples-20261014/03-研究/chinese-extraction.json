@@ -1,0 +1,110 @@
+{
+  "id": "03",
+  "shared_word": "研究",
+  "run": 14,
+  "original_trial_index_zero_based": 122,
+  "fif_retained_epoch_index_zero_based": 101,
+  "text": "我正在研究罗马文明",
+  "fif_trial_start_sample": 630661,
+  "fif_task_imagery_onset_s": 1266.322,
+  "excel_row": 124,
+  "subject": "sub-01",
+  "session": "ses-02",
+  "trial_number_one_based": 123,
+  "task": "imagined speech of the entire Chinese sentence after its visual presentation disappears",
+  "shared_word_is_part_of_the_sentence": true,
+  "individual_word_onset_available": false,
+  "native_sampling_hz": 1000,
+  "native_points": 3000,
+  "native_trial_start_marker": 65380,
+  "native_trial_start_sample": 1261322,
+  "native_trial_start_s": 1261.322,
+  "native_imagery_onset_sample": 1266322,
+  "native_imagery_onset_s": 1266.322,
+  "imagery_onset_definition": "trial start + 5 seconds; paper, author preprocessing and actual FIF first sample tag agree; not a separately measured word onset",
+  "full_task_imagery_duration_s": 3.3,
+  "selected_window_relative_s_half_open": [
+    0,
+    3
+  ],
+  "selected_window_absolute_s_half_open": [
+    1266.322,
+    1269.322
+  ],
+  "raw_to_author_fif_trial_onset_difference_ms": 0.0,
+  "channels": {
+    "Fz": {
+      "edf_channel_index_zero_based": 59,
+      "physical_unit": "uV",
+      "physical_min": -386.646,
+      "physical_max": 216.0747,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "Cz": {
+      "edf_channel_index_zero_based": 62,
+      "physical_unit": "uV",
+      "physical_min": -284.394,
+      "physical_max": 134.5883,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "C3": {
+      "edf_channel_index_zero_based": 25,
+      "physical_unit": "uV",
+      "physical_min": -374.311,
+      "physical_max": 515.3391,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "C4": {
+      "edf_channel_index_zero_based": 104,
+      "physical_unit": "uV",
+      "physical_min": -473.922,
+      "physical_max": 682.2564,
+      "digital_min": -32768,
+      "digital_max": 32767
+    }
+  },
+  "csv": "example-03-chisco-研究-raw-imagery-0-2999ms.csv",
+  "csv_sha256": "98341a79185b97a02300a8c853345320cdf91a07c127aca2808b3c3b48fdf380",
+  "edf_header_file": "sources/run14/edf-header.bin",
+  "edf_header_json": "sources/run14/edf-header.json",
+  "fif_metadata_file": "sources/run14/fif-metadata.json",
+  "fif_events_file": "sources/run14/fif-events.json",
+  "fif_selection_file": "sources/run14/fif-selection.json",
+  "stimulus_xlsx_file": "sources/run14/stimuli.xlsx",
+  "stimulus_rows_file": "sources/run14/stimuli.rows.json",
+  "event_range": {
+    "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-014_eeg.edf",
+    "source_file": "sources/example03/trial-start-range.bin",
+    "requested_first_byte": 337982560,
+    "requested_last_byte": 338196959,
+    "range_header": "bytes=337982560-338196959",
+    "response_status": 206,
+    "content_range": "bytes 337982560-338196959/454133760",
+    "bytes": 214400,
+    "sha256": "83115bc3b8735be2d11bfa58008d3fbb26f21f2906c57a111af23f6746ab96e1",
+    "first_record": 6305,
+    "last_record": 6308
+  },
+  "imagery_range": {
+    "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-014_eeg.edf",
+    "source_file": "sources/example03/imagery-range.bin",
+    "requested_first_byte": 339376160,
+    "requested_last_byte": 340233759,
+    "range_header": "bytes=339376160-340233759",
+    "response_status": 206,
+    "content_range": "bytes 339376160-340233759/454133760",
+    "bytes": 857600,
+    "sha256": "465739cc7e11a2d7202e73bb7134f3d4f9cc550ccbaf6bbaab38db765bcf7786",
+    "first_record": 6331,
+    "last_record": 6346,
+    "first_native_sample": 1266200,
+    "native_sample_offset_to_selected_window": 122
+  },
+  "source_edf_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-014_eeg.edf",
+  "source_fif_url": "https://s3.amazonaws.com/openneuro.org/ds005170/derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-014_eeg.fif",
+  "source_stimulus_url": "https://s3.amazonaws.com/openneuro.org/ds005170/textdataset/split_data_14.xlsx",
+  "transformations": "EDF digital-to-physical calibration only; no added filtering, baseline subtraction, re-reference, normalization or averaging"
+}

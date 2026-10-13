@@ -1,0 +1,246 @@
+{
+  "dataset": "NEMAR on007808",
+  "version": "v1.0.0",
+  "doi": "10.82901/nemar.on007808.v1.0.0",
+  "examples": [
+    {
+      "id": "01",
+      "shared_word": "日本",
+      "manifest": "01-日本/manifest.json",
+      "csv": "01-日本/japanese-raw-0-3sec.csv",
+      "npz": "01-日本/japanese-raw-0-3sec.npz",
+      "japanese_label": "少年の母親は日本人で、",
+      "sample": 2156085,
+      "onset": 1796.7375,
+      "recording_key": "ses-20240329_run-01"
+    },
+    {
+      "id": "02",
+      "shared_word": "世界",
+      "manifest": "02-世界/manifest.json",
+      "csv": "02-世界/japanese-raw-0-3sec.csv",
+      "npz": "02-世界/japanese-raw-0-3sec.npz",
+      "japanese_label": "まだコッシュのような向こう側の世界の人間にはなっていないということだ",
+      "sample": 346116,
+      "onset": 288.43,
+      "recording_key": "ses-20240328_run-02"
+    },
+    {
+      "id": "03",
+      "shared_word": "研究",
+      "manifest": "03-研究/manifest.json",
+      "csv": "03-研究/japanese-raw-0-3sec.csv",
+      "npz": "03-研究/japanese-raw-0-3sec.npz",
+      "japanese_label": "本来は研究時などの特別な用途で使われることを想定した。",
+      "sample": 2501582,
+      "onset": 2084.6517,
+      "recording_key": "ses-20240327_run-04"
+    },
+    {
+      "id": "04",
+      "shared_word": "生命",
+      "manifest": "04-生命/manifest.json",
+      "csv": "04-生命/japanese-raw-0-3sec.csv",
+      "npz": "04-生命/japanese-raw-0-3sec.npz",
+      "japanese_label": "体を動かしているこれが生命でないとすれば他の何なのであろう",
+      "sample": 622922,
+      "onset": 519.1017,
+      "recording_key": "ses-20240329_run-01"
+    },
+    {
+      "id": "05",
+      "shared_word": "科学",
+      "manifest": "05-科学/manifest.json",
+      "csv": "05-科学/japanese-raw-0-3sec.csv",
+      "npz": "05-科学/japanese-raw-0-3sec.npz",
+      "japanese_label": "科学者ね",
+      "sample": 2468152,
+      "onset": 2056.7933,
+      "recording_key": "ses-20240329_run-01"
+    }
+  ],
+  "count": 5,
+  "selection_basis": "Five preselected lexical shared Kanji strings, all in actual provided covert labels; no waveform-based trial/channel selection",
+  "samples_each": 3600,
+  "sampling_frequency_hz": 1200,
+  "window_seconds": [
+    0,
+    3
+  ],
+  "native_display_channel": "EEG001",
+  "all128_channels_in_npz": true,
+  "not_isolated_word_experiment": true,
+  "not_same_electrode_comparison": true,
+  "not_word_specific_onset_alignment": true,
+  "source_events_label_provenance": "ASR",
+  "source_metadata_sha256": {
+    "source-records/ses-20240329_run-01/header.response": "0470aa86f3b256f818b421a1756eee2edf58af63e2fc8f403e4e7e3021924f69",
+    "source-records/ses-20240329_run-01/channels.tsv": "78a674e8f073981a85a75875185488f6390a869c22ecfdc28637a25d6b3ea895",
+    "source-records/ses-20240329_run-01/eeg.json": "63019cf12f65251837f3d163cdce71696ca297985b4cbf6f90b89c7e8ecbd0bd",
+    "source-records/ses-20240329_run-01/events.tsv": "6a058f732a1e7276989f06373cf9191cc19e9e079d4566ac6d1d8a81116cae44",
+    "source-records/ses-20240328_run-02/header.response": "2928db6fd53f497630a2e31fa8061fb8f9bafe5cda9433fbe421d1bd6c8848c4",
+    "source-records/ses-20240328_run-02/channels.tsv": "78a674e8f073981a85a75875185488f6390a869c22ecfdc28637a25d6b3ea895",
+    "source-records/ses-20240328_run-02/eeg.json": "63019cf12f65251837f3d163cdce71696ca297985b4cbf6f90b89c7e8ecbd0bd",
+    "source-records/ses-20240328_run-02/events.tsv": "725f176b7a8b408f7c69087a3cbc669e9940bd9441b16471398442bb6983336e",
+    "source-records/ses-20240327_run-04/header.response": "00bdab325d22f64b1ee1a89f02997c5a86bac4ead6cd0ba418f73b9c41cf41cc",
+    "source-records/ses-20240327_run-04/channels.tsv": "78a674e8f073981a85a75875185488f6390a869c22ecfdc28637a25d6b3ea895",
+    "source-records/ses-20240327_run-04/eeg.json": "63019cf12f65251837f3d163cdce71696ca297985b4cbf6f90b89c7e8ecbd0bd",
+    "source-records/ses-20240327_run-04/events.tsv": "258a3bbb8a370188e84502e4e0f53bd43efea244757c103bf0d1ef85fba568d8"
+  },
+  "http_requests": [
+    {
+      "name": "ses-20240329_run-01 header",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "final_url_without_query": "https://nemar.s3.us-east-2.amazonaws.com/on007808/objects/SHA256E-s901881824--7a5d8b5d7ff128e906d1378d56d8689ae6e2735fb193fa43ce893cf3e168fb54.edf",
+      "status": 206,
+      "range_requested": "bytes=0-65535",
+      "content_range": "bytes 0-65535/901881824",
+      "bytes_read": 65536,
+      "sha256": "0470aa86f3b256f818b421a1756eee2edf58af63e2fc8f403e4e7e3021924f69",
+      "utc_checked": "2026-10-13T21:50:08.942930+00:00"
+    },
+    {
+      "name": "ses-20240329_run-01 channels",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_channels.tsv",
+      "final_url_without_query": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_channels.tsv",
+      "status": 200,
+      "range_requested": null,
+      "content_range": null,
+      "bytes_read": 6759,
+      "sha256": "78a674e8f073981a85a75875185488f6390a869c22ecfdc28637a25d6b3ea895",
+      "utc_checked": "2026-10-13T21:50:08.324484+00:00"
+    },
+    {
+      "name": "ses-20240329_run-01 eeg metadata",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_eeg.json",
+      "final_url_without_query": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_eeg.json",
+      "status": 200,
+      "range_requested": null,
+      "content_range": null,
+      "bytes_read": 1175,
+      "sha256": "63019cf12f65251837f3d163cdce71696ca297985b4cbf6f90b89c7e8ecbd0bd",
+      "utc_checked": "2026-10-13T21:50:07.765788+00:00"
+    },
+    {
+      "name": "ses-20240328_run-02 header",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_eeg.edf",
+      "final_url_without_query": "https://nemar.s3.us-east-2.amazonaws.com/on007808/objects/SHA256E-s1245618008--5dc53200259f5dfe08497eded09e6ca3b99d37642dc0c0ef36790651e127ffa6.edf",
+      "status": 206,
+      "range_requested": "bytes=0-65535",
+      "content_range": "bytes 0-65535/1245618008",
+      "bytes_read": 65536,
+      "sha256": "2928db6fd53f497630a2e31fa8061fb8f9bafe5cda9433fbe421d1bd6c8848c4",
+      "utc_checked": "2026-10-13T21:50:08.430141+00:00"
+    },
+    {
+      "name": "ses-20240328_run-02 channels",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_channels.tsv",
+      "final_url_without_query": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_channels.tsv",
+      "status": 200,
+      "range_requested": null,
+      "content_range": null,
+      "bytes_read": 6759,
+      "sha256": "78a674e8f073981a85a75875185488f6390a869c22ecfdc28637a25d6b3ea895",
+      "utc_checked": "2026-10-13T21:50:08.328271+00:00"
+    },
+    {
+      "name": "ses-20240328_run-02 eeg metadata",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_eeg.json",
+      "final_url_without_query": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_eeg.json",
+      "status": 200,
+      "range_requested": null,
+      "content_range": null,
+      "bytes_read": 1175,
+      "sha256": "63019cf12f65251837f3d163cdce71696ca297985b4cbf6f90b89c7e8ecbd0bd",
+      "utc_checked": "2026-10-13T21:50:08.301088+00:00"
+    },
+    {
+      "name": "ses-20240327_run-04 header",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_eeg.edf",
+      "final_url_without_query": "https://nemar.s3.us-east-2.amazonaws.com/on007808/objects/SHA256E-s755046328--1e8862067bc79bcb5cd227c07e67ab74b40d8e6106405198b064bcdbb42ff189.edf",
+      "status": 206,
+      "range_requested": "bytes=0-65535",
+      "content_range": "bytes 0-65535/755046328",
+      "bytes_read": 65536,
+      "sha256": "00bdab325d22f64b1ee1a89f02997c5a86bac4ead6cd0ba418f73b9c41cf41cc",
+      "utc_checked": "2026-10-13T21:50:09.680770+00:00"
+    },
+    {
+      "name": "ses-20240327_run-04 channels",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_channels.tsv",
+      "final_url_without_query": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_channels.tsv",
+      "status": 200,
+      "range_requested": null,
+      "content_range": null,
+      "bytes_read": 6759,
+      "sha256": "78a674e8f073981a85a75875185488f6390a869c22ecfdc28637a25d6b3ea895",
+      "utc_checked": "2026-10-13T21:50:09.023813+00:00"
+    },
+    {
+      "name": "ses-20240327_run-04 eeg metadata",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_eeg.json",
+      "final_url_without_query": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_eeg.json",
+      "status": 200,
+      "range_requested": null,
+      "content_range": null,
+      "bytes_read": 1175,
+      "sha256": "63019cf12f65251837f3d163cdce71696ca297985b4cbf6f90b89c7e8ecbd0bd",
+      "utc_checked": "2026-10-13T21:50:09.111189+00:00"
+    },
+    {
+      "name": "01 日本 EEG records",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "final_url_without_query": "https://nemar.s3.us-east-2.amazonaws.com/on007808/objects/SHA256E-s901881824--7a5d8b5d7ff128e906d1378d56d8689ae6e2735fb193fa43ce893cf3e168fb54.edf",
+      "status": 206,
+      "range_requested": "bytes=603506720-604850751",
+      "content_range": "bytes 603506720-604850751/901881824",
+      "bytes_read": 1344032,
+      "sha256": "faf03b94ac3a4af638c13026a0809e402ccdfdc53f50e0c7e829816f862f927b",
+      "utc_checked": "2026-10-13T21:50:10.398421+00:00"
+    },
+    {
+      "name": "02 世界 EEG records",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_eeg.edf",
+      "final_url_without_query": "https://nemar.s3.us-east-2.amazonaws.com/on007808/objects/SHA256E-s1245618008--5dc53200259f5dfe08497eded09e6ca3b99d37642dc0c0ef36790651e127ffa6.edf",
+      "status": 206,
+      "range_requested": "bytes=96806656-98150687",
+      "content_range": "bytes 96806656-98150687/1245618008",
+      "bytes_read": 1344032,
+      "sha256": "8fc3c080489138c262b12f3e100093b1e981438295e5109fb30e5dd541072222",
+      "utc_checked": "2026-10-13T21:50:10.429340+00:00"
+    },
+    {
+      "name": "03 研究 EEG records",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_eeg.edf",
+      "final_url_without_query": "https://nemar.s3.us-east-2.amazonaws.com/on007808/objects/SHA256E-s755046328--1e8862067bc79bcb5cd227c07e67ab74b40d8e6106405198b064bcdbb42ff189.edf",
+      "status": 206,
+      "range_requested": "bytes=700277024-701621055",
+      "content_range": "bytes 700277024-701621055/755046328",
+      "bytes_read": 1344032,
+      "sha256": "ea82b65ff1b8a965b3683e22f13c202eb9bb9d6df743c33805b3be4676de9494",
+      "utc_checked": "2026-10-13T21:50:10.551963+00:00"
+    },
+    {
+      "name": "04 生命 EEG records",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "final_url_without_query": "https://nemar.s3.us-east-2.amazonaws.com/on007808/objects/SHA256E-s901881824--7a5d8b5d7ff128e906d1378d56d8689ae6e2735fb193fa43ce893cf3e168fb54.edf",
+      "status": 206,
+      "range_requested": "bytes=174424504-175768535",
+      "content_range": "bytes 174424504-175768535/901881824",
+      "bytes_read": 1344032,
+      "sha256": "f165c31d880e42e942d0a6c953f8093a892606886cefe2b79211ba7afff9a4de",
+      "utc_checked": "2026-10-13T21:50:10.537530+00:00"
+    },
+    {
+      "name": "05 科学 EEG records",
+      "url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "final_url_without_query": "https://nemar.s3.us-east-2.amazonaws.com/on007808/objects/SHA256E-s901881824--7a5d8b5d7ff128e906d1378d56d8689ae6e2735fb193fa43ce893cf3e168fb54.edf",
+      "status": 206,
+      "range_requested": "bytes=690868800-692212831",
+      "content_range": "bytes 690868800-692212831/901881824",
+      "bytes_read": 1344032,
+      "sha256": "6b53b8b50c012a7a43a1206d9f592a0138dc286bace9380f06bf8c6d7439fd34",
+      "utc_checked": "2026-10-13T21:50:11.591329+00:00"
+    }
+  ]
+}
