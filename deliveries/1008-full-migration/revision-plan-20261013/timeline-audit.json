@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "audited_proposal_version": 3,
+  "audit_scope": "Independent arithmetic, coverage, source boundaries and specified existing-content preservation; no edits to proposal/media/project and no audio listening.",
+  "proposal_path": "/workspace/video-edit-1008/revision-plan-20261013/timeline-proposal.json",
+  "proposal_sha256": "7e94428ba9601996a7e60e32073d9c3a15e28649b428db0bb96bb081464d68d6",
+  "checks": [
+    {
+      "name": "segment_counts",
+      "passed": true,
+      "details": {
+        "target": 18,
+        "source": 20
+      }
+    },
+    {
+      "name": "target_continuous_coverage",
+      "passed": true,
+      "details": {
+        "start_ms": 0,
+        "end_ms_exclusive": 290000,
+        "sum_ms": 290000,
+        "adjacent_gaps_or_overlaps_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "source_continuous_coverage",
+      "passed": true,
+      "details": {
+        "start_ms": 0,
+        "end_ms_exclusive": 423440,
+        "sum_ms": 423440,
+        "adjacent_gaps_or_overlaps_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "target_exact_8700_integer_frames",
+      "passed": true,
+      "details": {
+        "frames": 8700,
+        "invalid_segments": []
+      }
+    },
+    {
+      "name": "all_source_ranges_within_source",
+      "passed": true,
+      "details": {
+        "range_count": 23,
+        "invalid": []
+      }
+    },
+    {
+      "name": "source_native_credit_span_122_seconds",
+      "passed": true,
+      "details": {
+        "exact_entry_seconds": "9043/30",
+        "exact_video_end_seconds": "12703/30",
+        "container_beyond_video_end_seconds_exact": "1/150"
+      }
+    },
+    {
+      "name": "target_credits_18_seconds_and_three_pages",
+      "passed": true,
+      "details": {
+        "credit_start_ms": 272000,
+        "credit_end_ms": 290000,
+        "pages": 3
+      }
+    },
+    {
+      "name": "budget_arithmetic",
+      "passed": true,
+      "details": {
+        "source_total_minus_video_credits_ms": 301440,
+        "source_video_credit_block_to_container_end_ms": 122007,
+        "target_credit_block_ms": 18000,
+        "net_credits_reduction_in_container_accounting_ms": 104007,
+        "net_story_reduction_with_rounded_source_boundary_ms": 29433,
+        "net_total_reduction_ms": 133440
+      }
+    },
+    {
+      "name": "story_changes_needed_beyond_credits",
+      "passed": true,
+      "details": {
+        "merely_replace_122s_credits_with_18s_seconds": 319.44,
+        "target_seconds": 290,
+        "net_story_reduction_using_rounded_credit_entry_seconds": 29.433
+      }
+    },
+    {
+      "name": "restatement_preserved_in_M",
+      "passed": true,
+      "details": {
+        "target_id": "M",
+        "target_range_ms": [
+          181000,
+          193000
+        ],
+        "preserved_source_range_ms": [
+          248100,
+          253833
+        ],
+        "source_text_verified": true
+      }
+    },
+    {
+      "name": "existing_shared_computer_distinguished_from_new_actions",
+      "passed": true,
+      "details": {
+        "actual_reviewed_source_frame": 7446,
+        "actual_seconds": 248.2,
+        "evidence": "/workspace/video-edit-1008/revision-plan-20261013/audit-evidence/shared-computer-frame.json",
+        "observed": "Two actors around one visible laptop, one gesturing toward it; this proves shared context, not already-completed joint recording/label checks.",
+        "candidate_note": "明确回到运动想象MI及上下左右标签；复用已有共同电脑/资料，补核对实际任务、对应标签、明确答复、记录与分工。图仅用真实资料或标明示意，无伪造准确率、未证明脑控或MI迁移结果。"
+      }
+    },
+    {
+      "name": "MI_user_confirmation_and_separate_SSVEP_budget",
+      "passed": true,
+      "details": {
+        "E_ms": 34000,
+        "M_ms": 12000,
+        "N_ms": 15000,
+        "O_ms": 42000,
+        "SSVEP_total_ms": 27000,
+        "preserved_restatement_is_current_MI_confirmation": false
+      }
+    },
+    {
+      "name": "credits_fallback_matches_current_O_duration",
+      "passed": true,
+      "details": {
+        "actual_O_seconds": 42.0,
+        "fallback_text": "If verified used references and AI/material attribution cannot stay legible in 18 seconds, expand to 20 seconds and reduce sequence O from 42 to 40 seconds. Total remains 290 seconds; omit only sources genuinely removed from the final film, never required attribution.",
+        "required_O_seconds_if_credits_20_seconds": 40.0,
+        "boundary_recomputation_required_if_fallback_selected": true
+      }
+    },
+    {
+      "name": "markdown_target_table_matches_JSON",
+      "passed": true,
+      "details": {
+        "rows": 18,
+        "conflicting_ids": [],
+        "sum_table_seconds": 290
+      }
+    },
+    {
+      "name": "markdown_source_table_matches_JSON",
+      "passed": true,
+      "details": {
+        "rows": 20,
+        "conflicting_ids": []
+      }
+    },
+    {
+      "name": "markdown_O_internal_budget_matches_42_seconds",
+      "passed": true,
+      "details": {
+        "O_component_seconds": [
+          6,
+          8,
+          8,
+          10,
+          6,
+          4
+        ],
+        "sum_seconds": 42
+      }
+    },
+    {
+      "name": "markdown_overall_budget_and_fallback_match_JSON",
+      "passed": true,
+      "details": {
+        "overall_seconds": 290,
+        "story_seconds": 272,
+        "credits_seconds": 18,
+        "fallback_O_seconds": 40,
+        "fallback_credits_seconds": 20
+      }
+    },
+    {
+      "name": "optional_replacement_is_inactive_equal_duration",
+      "passed": true,
+      "details": {
+        "optional_ids": [
+          "ALT-J-MI-12"
+        ],
+        "invalid": [],
+        "extra_segments_added_to_active_timeline": false
+      }
+    }
+  ],
+  "errors": [],
+  "notes": [
+    {
+      "severity": "implementation_limit",
+      "detail": "Source milliseconds are content windows, not selected production cuts. Rounded source boundaries must be refined to actual frame positions during editing; the last container-only6.666667ms has no extra video frame."
+    },
+    {
+      "severity": "implementation_limit",
+      "detail": "The12s SSVEP case keeps5.733s original restatement, leaving6.267s for simplified context and identifying this as a separate paradigm. Natural recording speed, readable labels and any changed participant speech require later recording/editing verification; no voice speedup is inferred."
+    },
+    {
+      "severity": "implementation_limit",
+      "detail": "Same-participant70s visible original voice is a planning target only; no audio listening or production compliance has been verified."
+    },
+    {
+      "severity": "wording_clarity",
+      "detail": "Actual retained source country cue is 中国と日本の研究者は／中国和日本的研究者. The plan globally references the user-approved country version using 中国/ameirika shorthand; no source country change was performed."
+    }
+  ],
+  "edit_structure_md_audited": true,
+  "edit_structure_md_path": "/workspace/video-edit-1008/revision-plan-20261013/edit-structure.md",
+  "edit_structure_md_sha256": "8b1097f933a3779329a9f0ce68ebd03dd961757329797751603280698fac6dd3",
+  "two_file_budget_conflicts": [],
+  "target_duration_seconds": 290,
+  "target_frames_at_30fps": 8700,
+  "target_story_duration_seconds": 272,
+  "target_credit_duration_seconds": 18,
+  "existing_restatement_preserved_by_target_sequence": "M",
+  "existing_restatement_only_separate_SSVEP_case": true
+}

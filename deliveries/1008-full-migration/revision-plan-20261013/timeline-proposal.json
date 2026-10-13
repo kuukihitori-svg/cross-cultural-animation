@@ -1,0 +1,732 @@
+{
+  "version": 3,
+  "assessment_date": "2026-10-13",
+  "timezone": "Australia/Perth",
+  "status": "candidate_structure_only_no_media_or_project_edit",
+  "source_video": "/workspace/video-edit-1008/bilingual-v5/render/final/1008-bilingual-v5-full-hd.mp4",
+  "source_subtitles": "/workspace/video-edit-1008/bilingual-v5/github-published-files/subtitles/bilingual.srt",
+  "evidence_scope": "Existing visual assessments plus actual bilingual.srt; no fresh audio listening. Source ranges are reusable content windows, not selected production cuts.",
+  "time_unit": "integer_milliseconds",
+  "end_boundaries": "exclusive",
+  "source_container_duration_ms": 423440,
+  "source_video_frame_count": 12703,
+  "source_video_end_seconds_rational": {
+    "numerator": 12703,
+    "denominator": 30
+  },
+  "source_credit_entry_frame": 9043,
+  "source_credit_entry_ms_rounded": 301433,
+  "source_credit_duration_video_frames": 3660,
+  "source_credit_duration_video_ms": 122000,
+  "rounded_container_tail_accounting_ms": 7,
+  "target_duration_ms": 290000,
+  "target_duration_seconds": 290,
+  "target_duration_frames_at_30fps": 8700,
+  "target_story_duration_ms": 272000,
+  "target_credits_duration_ms": 18000,
+  "arithmetic": {
+    "source_total_minus_video_credits_ms": 301440,
+    "source_video_credit_block_to_container_end_ms": 122007,
+    "target_credit_block_ms": 18000,
+    "net_credits_reduction_in_container_accounting_ms": 104007,
+    "net_story_reduction_with_rounded_source_boundary_ms": 29433,
+    "net_total_reduction_ms": 133440,
+    "verification_equation": "423440 - 104007 - 29433 = 290000"
+  },
+  "spoken_content_policy": "Reuse complete semantic units; any changed or new spoken words require participant original voice recording and matching subtitles. No assumed voice speedup.",
+  "live_original_voice_compliance": {
+    "target_for_one_confirmed_competitor_seconds": 70,
+    "status": "planning_target_not_yet_verified",
+    "candidate_sequence_ids": [
+      "A",
+      "C",
+      "D",
+      "E",
+      "G",
+      "L",
+      "M",
+      "O",
+      "P"
+    ],
+    "verification_needed": "After casts and production cuts are fixed, count one enrolled participant actually on screen with their own original voice; picture-only cutaways, virtual characters and offscreen narration do not prove this target."
+  },
+  "preserved_existing_features": [
+    "Original 中国/ameirika items remain at their user-approved version.",
+    "Female researcher name remains 拉拉·蕾; dots character RIZU/丽兹 is a separate character.",
+    "Japanese above smaller Simplified Chinese at screen bottom; independently dynamic black/white contrast and opposing outline preserved.",
+    "Existing 04:08.100–04:13.833 restatement retained in sequence M only as the separate SSVEP example.",
+    "Existing shared computer/material context reused rather than claimed absent."
+  ],
+  "sequences": [
+    {
+      "id": "A",
+      "title": "MI四方向设备与共同问题",
+      "start_ms": 0,
+      "end_ms_exclusive": 12000,
+      "duration_ms": 12000,
+      "start_frame_at_30fps": 0,
+      "end_frame_exclusive_at_30fps": 360,
+      "source_ranges": [
+        {
+          "start_ms": 10933,
+          "end_ms_exclusive": 27000,
+          "purpose": "复用真实设备操作、需要数据与独自难以完成的原对白",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "priority_reuse_with_optional_pickup",
+      "candidate_note": "开场明确运动想象脑电分类与上/下/左/右任务标签；已有设备动作可复用，未验证实时脑控不得暗示。"
+    },
+    {
+      "id": "B",
+      "title": "提前片名与两地线索",
+      "start_ms": 12000,
+      "end_ms_exclusive": 18000,
+      "duration_ms": 6000,
+      "start_frame_at_30fps": 360,
+      "end_frame_exclusive_at_30fps": 540,
+      "source_ranges": [
+        {
+          "start_ms": 0,
+          "end_ms_exclusive": 10933,
+          "purpose": "压缩全球/东京建立镜头",
+          "exact_trim_not_yet_selected": true
+        },
+        {
+          "start_ms": 65000,
+          "end_ms_exclusive": 76033,
+          "purpose": "压缩到中国淮南的地理线索",
+          "exact_trim_not_yet_selected": true
+        },
+        {
+          "start_ms": 88833,
+          "end_ms_exclusive": 91833,
+          "purpose": "前移原中文片名并制作日文上行",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "graphics_rebuild",
+      "candidate_note": "日文标题待语言校对；完整两行标题须有可读停留。"
+    },
+    {
+      "id": "C",
+      "title": "寻找伙伴与发出联络",
+      "start_ms": 18000,
+      "end_ms_exclusive": 36000,
+      "duration_ms": 18000,
+      "start_frame_at_30fps": 540,
+      "end_frame_exclusive_at_30fps": 1080,
+      "source_ranges": [
+        {
+          "start_ms": 17933,
+          "end_ms_exclusive": 38000,
+          "purpose": "保留需要数据、寻找研究者的动机",
+          "exact_trim_not_yet_selected": true
+        },
+        {
+          "start_ms": 38000,
+          "end_ms_exclusive": 65000,
+          "purpose": "用原网页/邮件资料重制干净局部并保留发送动作",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "screen_rebuild_or_recording",
+      "candidate_note": "用真实资料重制或录屏；正文仅留与研究任务有关信息。"
+    },
+    {
+      "id": "D",
+      "title": "初次会面和双方身份",
+      "start_ms": 36000,
+      "end_ms_exclusive": 47000,
+      "duration_ms": 11000,
+      "start_frame_at_30fps": 1080,
+      "end_frame_exclusive_at_30fps": 1410,
+      "source_ranges": [
+        {
+          "start_ms": 76033,
+          "end_ms_exclusive": 95400,
+          "purpose": "保留夏亚·弗朗托、拉拉·蕾的问候与身份，压缩重复客套",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "reuse_with_optional_live_pickup",
+      "candidate_note": "若原声裁切影响自然句意或同一参赛者出镜预算，补录完整问候。"
+    },
+    {
+      "id": "E",
+      "title": "MI四方向分类任务与两人各自需求",
+      "start_ms": 47000,
+      "end_ms_exclusive": 81000,
+      "duration_ms": 34000,
+      "start_frame_at_30fps": 1410,
+      "end_frame_exclusive_at_30fps": 2430,
+      "source_ranges": [
+        {
+          "start_ms": 95400,
+          "end_ms_exclusive": 125267,
+          "purpose": "保留分类模型与提问，减少赞叹和反复请求",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "live_pickup_recommended",
+      "candidate_note": "四类已确认是上/下/左/右。使用真实MI资料或标明示意的四方向任务标签图，核对实验任务与标签；新增内容须参与者原声补录。"
+    },
+    {
+      "id": "F",
+      "title": "dots与丽兹短登场",
+      "start_ms": 81000,
+      "end_ms_exclusive": 92000,
+      "duration_ms": 11000,
+      "start_frame_at_30fps": 2430,
+      "end_frame_exclusive_at_30fps": 2760,
+      "source_ranges": [
+        {
+          "start_ms": 125267,
+          "end_ms_exclusive": 135600,
+          "purpose": "保留dots丽兹介绍、称呼拉拉·蕾与人物接收反应",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "reuse_animation_with_spatial_reedit",
+      "candidate_note": "先由共享电脑引出全屏讲解；姓名与问候按完整意群。"
+    },
+    {
+      "id": "G",
+      "title": "由眼前任务引出资料讲解",
+      "start_ms": 92000,
+      "end_ms_exclusive": 105000,
+      "duration_ms": 13000,
+      "start_frame_at_30fps": 2760,
+      "end_frame_exclusive_at_30fps": 3150,
+      "source_ranges": [
+        {
+          "start_ms": 135600,
+          "end_ms_exclusive": 150667,
+          "purpose": "保留请求讲中日合作的目的，压缩重复介绍与无关舞姿",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "reuse_dialogue_and_animation",
+      "candidate_note": "明确dots负责整理证据，研究判断和决定由两人完成。"
+    },
+    {
+      "id": "H",
+      "title": "从脑电记录理解MI四方向任务",
+      "start_ms": 105000,
+      "end_ms_exclusive": 125000,
+      "duration_ms": 20000,
+      "start_frame_at_30fps": 3150,
+      "end_frame_exclusive_at_30fps": 3750,
+      "source_ranges": [
+        {
+          "start_ms": 150667,
+          "end_ms_exclusive": 171900,
+          "purpose": "保留细胞/连接、记录信号和帮助使用者的共同问题，重排EEG三个面板",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "figure_layout_rebuild",
+      "candidate_note": "保留共同问题和EEG入门；当前任务画面只表示MI记录→模型→四个任务标签，不把注视闪烁/基频谐波当当前模型机制。实际输入/特征方法仍待原资料核对。"
+    },
+    {
+      "id": "I",
+      "title": "中国2010年小鼠结构重建",
+      "start_ms": 125000,
+      "end_ms_exclusive": 139000,
+      "duration_ms": 14000,
+      "start_frame_at_30fps": 3750,
+      "end_frame_exclusive_at_30fps": 4170,
+      "source_ranges": [
+        {
+          "start_ms": 171900,
+          "end_ms_exclusive": 183300,
+          "purpose": "复用进入结构问题的短回应",
+          "exact_trim_not_yet_selected": true
+        },
+        {
+          "start_ms": 183300,
+          "end_ms_exclusive": 196300,
+          "purpose": "复用2010年MOST小鼠原对白，替换不匹配狨猴图",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "source_figure_replacement_required",
+      "candidate_note": "小鼠方法对应真正MOST来源；原狨猴图只在准确资源段考虑复用。"
+    },
+    {
+      "id": "J",
+      "title": "2016年人脑连接图谱",
+      "start_ms": 139000,
+      "end_ms_exclusive": 151000,
+      "duration_ms": 12000,
+      "start_frame_at_30fps": 4170,
+      "end_frame_exclusive_at_30fps": 4530,
+      "source_ranges": [
+        {
+          "start_ms": 196300,
+          "end_ms_exclusive": 202633,
+          "purpose": "保留2016连接特征分区的讲解，扩展图的阅读时间",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "figure_layout_rebuild",
+      "candidate_note": "先简单全图，再放大一个区域/连接；必要参数可读。"
+    },
+    {
+      "id": "K",
+      "title": "日本透明化与共享狨猴资源",
+      "start_ms": 151000,
+      "end_ms_exclusive": 170000,
+      "duration_ms": 19000,
+      "start_frame_at_30fps": 4530,
+      "end_frame_exclusive_at_30fps": 5100,
+      "source_ranges": [
+        {
+          "start_ms": 202633,
+          "end_ms_exclusive": 217667,
+          "purpose": "保留2014CUBIC及后来狨猴共享资源，分别配准确图像",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "figure_layout_rebuild",
+      "candidate_note": "区分技术发表年份与后来资源；资源不是直接日中合作的证明。"
+    },
+    {
+      "id": "L",
+      "title": "不同对象和范式需要分别核对",
+      "start_ms": 170000,
+      "end_ms_exclusive": 181000,
+      "duration_ms": 11000,
+      "start_frame_at_30fps": 5100,
+      "end_frame_exclusive_at_30fps": 5430,
+      "source_ranges": [
+        {
+          "start_ms": 217667,
+          "end_ms_exclusive": 235467,
+          "purpose": "保留不同尺度/对象、单实验难看全景、弄清信号对象的关键意思",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "reuse_with_optional_reply_pickup",
+      "candidate_note": "保留尺度/对象不同的原意思，补短语或标签说明下一段是另一脑机接口范式SSVEP案例；原声若改必须补录。"
+    },
+    {
+      "id": "M",
+      "title": "独立SSVEP合作案例与原有复述",
+      "start_ms": 181000,
+      "end_ms_exclusive": 193000,
+      "duration_ms": 12000,
+      "start_frame_at_30fps": 5430,
+      "end_frame_exclusive_at_30fps": 5790,
+      "source_ranges": [
+        {
+          "start_ms": 235467,
+          "end_ms_exclusive": 253833,
+          "purpose": "只保留另一个SSVEP范式合作案例所需内容及04:08.100–04:13.833完整复述；2015详细谐波史压缩/删除，补范式介绍原声",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "figure_rebuild_plus_short_reply_pickup",
+      "candidate_note": "压缩2015历史说明，以一条新的参与者原声说明这是点滅刺激SSVEP；原04:08.100–04:13.833复述只在该案例保留。不能用它解释MI四方向分类；如改成MI确认，须重录并替换字幕。"
+    },
+    {
+      "id": "N",
+      "title": "2023SSVEP合作案例及方法边界",
+      "start_ms": 193000,
+      "end_ms_exclusive": 208000,
+      "duration_ms": 15000,
+      "start_frame_at_30fps": 5790,
+      "end_frame_exclusive_at_30fps": 6240,
+      "source_ranges": [
+        {
+          "start_ms": 253833,
+          "end_ms_exclusive": 265200,
+          "purpose": "复用2023SSVEP/TransRCA日中合作实证，明确与当前MI模型不同",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "figure_layout_rebuild",
+      "candidate_note": "原2023结合数据减少校准的合作实证可保留；明确TransRCA是SSVEP背景，本片当前MI模型不能据此声称适用或改善。读原论文和参与机构后定最终说法。"
+    },
+    {
+      "id": "O",
+      "title": "回到MI共同核对、答复和下一步",
+      "start_ms": 208000,
+      "end_ms_exclusive": 250000,
+      "duration_ms": 42000,
+      "start_frame_at_30fps": 6240,
+      "end_frame_exclusive_at_30fps": 7500,
+      "source_ranges": [
+        {
+          "start_ms": 265200,
+          "end_ms_exclusive": 278933,
+          "purpose": "复用关于承接数据、共同研究与联系的意义句，插入新的MI真实条件核对",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "live_pickup_priority",
+      "candidate_note": "明确回到运动想象MI及上下左右标签；复用已有共同电脑/资料，补核对实际任务、对应标签、明确答复、记录与分工。图仅用真实资料或标明示意，无伪造准确率、未证明脑控或MI迁移结果。"
+    },
+    {
+      "id": "P",
+      "title": "合作邀约与完整总结句",
+      "start_ms": 250000,
+      "end_ms_exclusive": 266000,
+      "duration_ms": 16000,
+      "start_frame_at_30fps": 7500,
+      "end_frame_exclusive_at_30fps": 7980,
+      "source_ranges": [
+        {
+          "start_ms": 278933,
+          "end_ms_exclusive": 287233,
+          "purpose": "保留今后共同研究与请多关照",
+          "exact_trim_not_yet_selected": true
+        },
+        {
+          "start_ms": 289933,
+          "end_ms_exclusive": 293433,
+          "purpose": "保留日中总结标语",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "reuse_with_optional_live_pickup",
+      "candidate_note": "让邀约回扣刚确认的下一步；终句完整静稳可读。"
+    },
+    {
+      "id": "Q",
+      "title": "短机甲风格呼应",
+      "start_ms": 266000,
+      "end_ms_exclusive": 272000,
+      "duration_ms": 6000,
+      "start_frame_at_30fps": 7980,
+      "end_frame_exclusive_at_30fps": 8160,
+      "source_ranges": [
+        {
+          "start_ms": 287233,
+          "end_ms_exclusive": 301433,
+          "purpose": "选择片尾机甲/门外风格镜头，减少飞行和等候",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "conditional_reuse_or_original_replacement",
+      "candidate_note": "保留风格的候选；使用已获授权或原创版本，配乐只使用可追溯合规素材。"
+    },
+    {
+      "id": "R",
+      "title": "来源、AI技术和匿名贡献页",
+      "start_ms": 272000,
+      "end_ms_exclusive": 290000,
+      "duration_ms": 18000,
+      "start_frame_at_30fps": 8160,
+      "end_frame_exclusive_at_30fps": 8700,
+      "source_ranges": [
+        {
+          "start_ms": 301433,
+          "end_ms_exclusive": 423440,
+          "purpose": "提取原演职员、26条文献与素材来源内容，全部重新排版",
+          "exact_trim_not_yet_selected": true
+        }
+      ],
+      "work_mode": "credits_rebuild",
+      "candidate_note": "三页各6秒；必要引用压缩而不丢失归属，标AI技术与素材来源；按匿名规则处理身份信息。"
+    }
+  ],
+  "source_coverage": [
+    {
+      "id": "S01",
+      "start_ms": 0,
+      "end_ms_exclusive": 10933,
+      "duration_ms": 10933,
+      "title": "地球与东京建立",
+      "candidate_target_ids": [
+        "B"
+      ],
+      "decision": "保留简短地理线索，片名提前"
+    },
+    {
+      "id": "S02",
+      "start_ms": 10933,
+      "end_ms_exclusive": 38000,
+      "duration_ms": 27067,
+      "title": "实验进展、需要数据与寻找伙伴",
+      "candidate_target_ids": [
+        "A",
+        "C"
+      ],
+      "decision": "保留真实需求，压缩独白与嗯等间隙"
+    },
+    {
+      "id": "S03",
+      "start_ms": 38000,
+      "end_ms_exclusive": 65000,
+      "duration_ms": 27000,
+      "title": "网页与长邮件拍屏",
+      "candidate_target_ids": [
+        "C"
+      ],
+      "decision": "保留联络行为，换干净局部，不让读全文承担剧情"
+    },
+    {
+      "id": "S04",
+      "start_ms": 65000,
+      "end_ms_exclusive": 76033,
+      "duration_ms": 11033,
+      "title": "旅行与中国淮南建立",
+      "candidate_target_ids": [
+        "B",
+        "D"
+      ],
+      "decision": "两地差异作简短桥接，减少旅行时长"
+    },
+    {
+      "id": "S05",
+      "start_ms": 76033,
+      "end_ms_exclusive": 95400,
+      "duration_ms": 19367,
+      "title": "问候与01:28.833片名",
+      "candidate_target_ids": [
+        "B",
+        "D"
+      ],
+      "decision": "保留双方身份和问候，片名前移，压缩重复客套"
+    },
+    {
+      "id": "S06",
+      "start_ms": 95400,
+      "end_ms_exclusive": 125267,
+      "duration_ms": 29867,
+      "title": "分类模型、赞叹、Owwai/dots请求",
+      "candidate_target_ids": [
+        "E"
+      ],
+      "decision": "四类确认为MI上/下/左/右；保留分类研究提问，补真实任务与标签，不能解释成SSVEP"
+    },
+    {
+      "id": "S07",
+      "start_ms": 125267,
+      "end_ms_exclusive": 135600,
+      "duration_ms": 10333,
+      "title": "dots丽兹介绍与人物反应",
+      "candidate_target_ids": [
+        "F"
+      ],
+      "decision": "保留角色风格与拉拉·蕾称呼，明确电脑到全屏的关系"
+    },
+    {
+      "id": "S08",
+      "start_ms": 135600,
+      "end_ms_exclusive": 150667,
+      "duration_ms": 15067,
+      "title": "合作讲解请求、转场舞姿与介绍",
+      "candidate_target_ids": [
+        "G"
+      ],
+      "decision": "保留任务目的，压缩重复与不指向当前问题的舞姿"
+    },
+    {
+      "id": "S09",
+      "start_ms": 150667,
+      "end_ms_exclusive": 171900,
+      "duration_ms": 21233,
+      "title": "共同神经科学问题与EEG图",
+      "candidate_target_ids": [
+        "H"
+      ],
+      "decision": "保留共同问题与EEG入门，把当前MI四方向任务说明与另一个SSVEP例分开"
+    },
+    {
+      "id": "S10",
+      "start_ms": 171900,
+      "end_ms_exclusive": 183300,
+      "duration_ms": 11400,
+      "title": "人物回应与结构入口",
+      "candidate_target_ids": [
+        "I",
+        "L"
+      ],
+      "decision": "只保留能引向结构问题或信号核对的一句，压缩赞叹"
+    },
+    {
+      "id": "S11",
+      "start_ms": 183300,
+      "end_ms_exclusive": 196300,
+      "duration_ms": 13000,
+      "title": "2010小鼠对白与狨猴图不匹配",
+      "candidate_target_ids": [
+        "I",
+        "K"
+      ],
+      "decision": "换准确小鼠图；如保留狨猴图，放到正确资源例"
+    },
+    {
+      "id": "S12",
+      "start_ms": 196300,
+      "end_ms_exclusive": 202633,
+      "duration_ms": 6333,
+      "title": "2016人脑连接图谱",
+      "candidate_target_ids": [
+        "J"
+      ],
+      "decision": "保留并加阅读时间，聚焦一个结论"
+    },
+    {
+      "id": "S13",
+      "start_ms": 202633,
+      "end_ms_exclusive": 217667,
+      "duration_ms": 15034,
+      "title": "2014CUBIC与后来的共享狨猴资源",
+      "candidate_target_ids": [
+        "K"
+      ],
+      "decision": "保留并区分技术与资源，重新分图"
+    },
+    {
+      "id": "S14",
+      "start_ms": 217667,
+      "end_ms_exclusive": 235467,
+      "duration_ms": 17800,
+      "title": "尺度/对象比较及弄清信号",
+      "candidate_target_ids": [
+        "L"
+      ],
+      "decision": "保留对象/尺度差异并明确范式边界，下一段作为SSVEP独立案例"
+    },
+    {
+      "id": "S15",
+      "start_ms": 235467,
+      "end_ms_exclusive": 253833,
+      "duration_ms": 18366,
+      "title": "2015基频谐波和复述确认",
+      "candidate_target_ids": [
+        "M"
+      ],
+      "decision": "SSVEP详细谐波史大幅压缩/可删除；04:08.100–04:13.833复述只留在独立SSVEP案例，不能当MI理解"
+    },
+    {
+      "id": "S16",
+      "start_ms": 253833,
+      "end_ms_exclusive": 265200,
+      "duration_ms": 11367,
+      "title": "2023结合数据减少校准研究",
+      "candidate_target_ids": [
+        "N"
+      ],
+      "decision": "保留2023SSVEP/TransRCA合作实证，非当前MI模型机制/效果，加入明确边界"
+    },
+    {
+      "id": "S17",
+      "start_ms": 265200,
+      "end_ms_exclusive": 278933,
+      "duration_ms": 13733,
+      "title": "数据传承、共同研究和关系",
+      "candidate_target_ids": [
+        "O"
+      ],
+      "decision": "沿用已有共同电脑与原意义句，回到MI真实任务/标签，新增答复、记录与下一步"
+    },
+    {
+      "id": "S18",
+      "start_ms": 278933,
+      "end_ms_exclusive": 287233,
+      "duration_ms": 8300,
+      "title": "未来合作邀约与问候",
+      "candidate_target_ids": [
+        "P"
+      ],
+      "decision": "保留温和收束，指向具体下一步"
+    },
+    {
+      "id": "S19",
+      "start_ms": 287233,
+      "end_ms_exclusive": 301433,
+      "duration_ms": 14200,
+      "title": "机甲、总结标语与升空",
+      "candidate_target_ids": [
+        "P",
+        "Q"
+      ],
+      "decision": "标语保留完整阅读，风格镜头集中为6秒"
+    },
+    {
+      "id": "S20",
+      "start_ms": 301433,
+      "end_ms_exclusive": 423440,
+      "duration_ms": 122007,
+      "title": "滚动片尾、文献与容器尾点",
+      "candidate_target_ids": [
+        "R"
+      ],
+      "decision": "全部重新组织为18秒来源/AI/贡献页"
+    }
+  ],
+  "credits_pages": [
+    {
+      "target_start_ms": 272000,
+      "target_end_ms_exclusive": 278000,
+      "purpose": "匿名贡献与与剧情直接有关的主要科研出处"
+    },
+    {
+      "target_start_ms": 278000,
+      "target_end_ms_exclusive": 284000,
+      "purpose": "其余实际使用科学图/论文的紧凑出处和素材归属"
+    },
+    {
+      "target_start_ms": 284000,
+      "target_end_ms_exclusive": 290000,
+      "purpose": "实际使用的AI技术与素材来源、音视频授权归属"
+    }
+  ],
+  "credits_fallback": "If verified used references and AI/material attribution cannot stay legible in 18 seconds, expand to 20 seconds and reduce sequence O from 42 to 40 seconds. Total remains 290 seconds; omit only sources genuinely removed from the final film, never required attribution.",
+  "confirmed_current_task": {
+    "input_paradigm": "motor_imagery_EEG_MI",
+    "output_class_labels": [
+      "上",
+      "下",
+      "左",
+      "右"
+    ],
+    "provenance": "User clarification relayed by root on 2026-10-13",
+    "limits": "No verified accuracy, feature pipeline, task body parts or live brain control inferred."
+  },
+  "method_case_policy": {
+    "current_MI_sequence_ids": [
+      "A",
+      "E",
+      "H",
+      "O"
+    ],
+    "separate_SSVEP_case_sequence_ids": [
+      "M",
+      "N"
+    ],
+    "separate_SSVEP_case_total_ms": 27000,
+    "preserved_restatement_source_ms": [
+      248100,
+      253833
+    ],
+    "preserved_restatement_applies_to": "SSVEP example only",
+    "current_MI_reply": "New candidate participant original-voice pickup; not substituted by changing only subtitles."
+  },
+  "optional_replacements": [
+    {
+      "id": "ALT-J-MI-12",
+      "recommended": true,
+      "activated": false,
+      "replace_sequence_id": "J",
+      "duration_ms": 12000,
+      "net_duration_change_ms": 0,
+      "replace_content": "2016 human connectivity atlas background",
+      "candidate_new_content": "EEG Conformer as a China-based MI method background example, not the current model",
+      "primary_source_local": "science-sources/eeg-conformer-song-2023.pdf",
+      "publication_year_note": "Published online 2022; volume 31, 2023",
+      "primary_source_doi": "10.1109/TNSRE.2022.3230250",
+      "affiliations": "Song, Liu and Gao: Tsinghua; Zheng: Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences",
+      "conditions": [
+        "New explanation requires participant original-voice recording and matching subtitles.",
+        "The paper evaluates MI and emotion public datasets. Its MI four-class task is left hand/right hand/both feet/tongue, not this project up/down/left/right output labels.",
+        "Do not claim the current project uses Conformer, replicates its performance, transfers across subjects, or gains a verified improvement.",
+        "If activated, remove unused 2016 source from final-film attribution and add the actually used Conformer attribution."
+      ]
+    }
+  ]
+}

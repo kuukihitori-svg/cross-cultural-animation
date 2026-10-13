@@ -1,0 +1,95 @@
+{
+  "scope": "MI方法背景备选，未确认本片模型/方向映射/性能",
+  "verification_date": "2026-10-13",
+  "timezone": "Australia/Perth",
+  "user_confirmed_current_paradigm": "motor imagery (MI)",
+  "local_script_used": {
+    "path": "/workspace/video-edit-1008/subtitle-fix/source/十分钟讲述与对白.md",
+    "sha256": "a80f7a71a901cd61206144aa62395c51b69591d8acbe64cfd364ade7181feee1",
+    "selected_lines": [
+      229,
+      255,
+      259,
+      293,
+      441,
+      443
+    ]
+  },
+  "local_reference_index": {
+    "path": "/workspace/video-edit-1008/subtitle-fix/review/science-sources/references.json",
+    "sha256": "8a65d4f7861124abf31769ab0b017beeb454e12694789b96e3ae7d42584577be",
+    "records": [
+      "C12",
+      "X05"
+    ]
+  },
+  "primary_pdfs": [
+    {
+      "name": "eeg-conformer-song-2023.pdf",
+      "url": "https://bingchuanliu.github.io/assets/pdf/song_tnsre.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "size": 2493509,
+      "sha256": "1dab774f33da0db68f4f1ba3d7754da16f6df00f6494077a1a7dc34b511cea85",
+      "text_file": "/workspace/video-edit-1008/revision-plan-20261013/science-sources/eeg-conformer-song-2023.txt",
+      "read_status": "primary_pdf_read",
+      "local_pdf": "/workspace/video-edit-1008/revision-plan-20261013/science-sources/eeg-conformer-song-2023.pdf"
+    },
+    {
+      "name": "transrca-lan-2023.pdf",
+      "url": "https://catalog.lib.kyushu-u.ac.jp/opac_download_md/7330776/7330776.pdf",
+      "status": 200,
+      "content_type": "application/pdf",
+      "size": 7607730,
+      "sha256": "4d696e77ce8aba586798001f57f85b6a5c052b4c637d97e4364b00457c187713",
+      "text_file": "/workspace/video-edit-1008/revision-plan-20261013/science-sources/transrca-lan-2023.txt",
+      "read_status": "primary_pdf_read",
+      "local_pdf": "/workspace/video-edit-1008/revision-plan-20261013/science-sources/transrca-lan-2023.pdf"
+    }
+  ],
+  "conformer": {
+    "doi": "10.1109/TNSRE.2022.3230250",
+    "first_online": "2022-12-16",
+    "current_version": "2023-02-02",
+    "volume_year": 2023,
+    "pages": "710–719",
+    "affiliations_verified_printed_page": 710,
+    "chinese_institutions": [
+      "Department of Biomedical Engineering, School of Medicine, Tsinghua University, Beijing 100084, China",
+      "Shenzhen Institute of Advanced Technology, Chinese Academy of Sciences, Shenzhen 518055, China"
+    ],
+    "tasks_verified_printed_page": 713,
+    "motor_imagery_datasets": {
+      "BCI Competition IV 2a": [
+        "left hand",
+        "right hand",
+        "both feet",
+        "tongue"
+      ],
+      "BCI Competition IV 2b": [
+        "left hand",
+        "right hand"
+      ]
+    },
+    "non_MI_dataset": "SEED: positive/neutral/negative emotion classification",
+    "evaluation": "subject-dependent, explicitly stated at printed p.714; subject-independent listed as future work p.718",
+    "actual_current_film_model_confirmed": false,
+    "actual_current_film_direction_mapping_confirmed": false,
+    "actual_current_film_accuracy_confirmed": false
+  },
+  "transrca": {
+    "doi": "10.1109/TNSRE.2023.3309543",
+    "verified_printed_page": 3545,
+    "paradigm": "SSVEP",
+    "validation_datasets": [
+      "SSVEP public Benchmark",
+      "BETA"
+    ],
+    "supports_current_MI_demo_algorithm": false,
+    "intro_mentions_MI_as_other_paradigm_only": true
+  },
+  "quoted_excerpts_path": "/workspace/video-edit-1008/revision-plan-20261013/science-sources/verified-primary-excerpts.json",
+  "mutated_video_or_project": false,
+  "downloaded_video": false,
+  "git_uploaded_at_source_review_creation": false
+}
