@@ -1,0 +1,195 @@
+{
+  "revision": "v5-bilingual-dynamic",
+  "validation_passed": true,
+  "source_hd": "/workspace/video-edit-1008/bilingual-v5/render/final/1008-bilingual-v5-full-hd.mp4",
+  "source_hd_sha256": "524a50a3dbcbac2421fde54c32f582a7cac67f36f9be69c295c968a9c23613a7",
+  "accepted_saved_project_sha256": "ef123d9d52ae1b066539b2e68cecb7e4f86b2d494b9a8e06495246f8bd37108f",
+  "windows_spec": "/workspace/video-edit-1008/bilingual-v5/preview-tools/focus-windows.json",
+  "windows_spec_sha256": "e40d681180ba9ed76bba15fc180367f7d944fe769c60b952a49d1ccfa015cf55",
+  "focus_clips": [
+    {
+      "path": "/workspace/video-edit-1008/bilingual-v5/previews/focus/name-introduction.mp4",
+      "bytes": 725973,
+      "sha256": "ecbae974f5f6168b5df01a457760a65457633838c739706e471f2f585053b525",
+      "container_duration_seconds": 6.833333,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 8800
+        },
+        {
+          "type": "free",
+          "offset": 8832,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 8840,
+          "bytes": 717133
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 205,
+      "decoded_video_duration_seconds": 6.833333333333333,
+      "first_video_pts_seconds": 0.0,
+      "last_video_pts_seconds": 6.8,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": true,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 295,
+      "decoded_audio_samples_per_channel": 301335,
+      "decoded_audio_duration_seconds": 6.8329931972789115,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.4178466200828552,
+      "decoded_audio_rms": 0.0551555998932407,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true,
+      "id": "name-introduction",
+      "label": "问候换色与拉拉·蕾自我介绍",
+      "source_start_frame": 2340,
+      "source_end_frame_exclusive": 2545,
+      "source_start_seconds": 78.0,
+      "source_end_seconds": 84.83333333333333,
+      "source_hd_sha256": "524a50a3dbcbac2421fde54c32f582a7cac67f36f9be69c295c968a9c23613a7"
+    },
+    {
+      "path": "/workspace/video-edit-1008/bilingual-v5/previews/focus/name-and-cut.mp4",
+      "bytes": 637080,
+      "sha256": "fc2e67b27fe36f9add7be8e34563679160b0ff90284a55cd35efc4ce897b1e11",
+      "container_duration_seconds": 5.533333,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 7400
+        },
+        {
+          "type": "free",
+          "offset": 7432,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 7440,
+          "bytes": 629640
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 166,
+      "decoded_video_duration_seconds": 5.533333333333333,
+      "first_video_pts_seconds": 0.0,
+      "last_video_pts_seconds": 5.5,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": true,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 239,
+      "decoded_audio_samples_per_channel": 244004,
+      "decoded_audio_duration_seconds": 5.53297052154195,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.4434918165206909,
+      "decoded_audio_rms": 0.08518254580457565,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true,
+      "id": "name-and-cut",
+      "label": "动画切真人时换色与蕾女士称呼",
+      "source_start_frame": 3860,
+      "source_end_frame_exclusive": 4026,
+      "source_start_seconds": 128.66666666666666,
+      "source_end_seconds": 134.2,
+      "source_hd_sha256": "524a50a3dbcbac2421fde54c32f582a7cac67f36f9be69c295c968a9c23613a7"
+    },
+    {
+      "path": "/workspace/video-edit-1008/bilingual-v5/previews/focus/door-colors.mp4",
+      "bytes": 497928,
+      "sha256": "e8ccab1fdba5ed8498ecafdd576a12ba19a84c7b2cfc022ecae567136805ad36",
+      "container_duration_seconds": 4.666667,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 6456
+        },
+        {
+          "type": "free",
+          "offset": 6488,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 6496,
+          "bytes": 491432
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 140,
+      "decoded_video_duration_seconds": 4.666666666666667,
+      "first_video_pts_seconds": 0.0,
+      "last_video_pts_seconds": 4.633333333333334,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": true,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 201,
+      "decoded_audio_samples_per_channel": 205771,
+      "decoded_audio_duration_seconds": 4.666009070294785,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.42086780071258545,
+      "decoded_audio_rms": 0.030617604702358074,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true,
+      "id": "door-colors",
+      "label": "开门时中文字幕黑白切换",
+      "source_start_frame": 8680,
+      "source_end_frame_exclusive": 8820,
+      "source_start_seconds": 289.3333333333333,
+      "source_end_seconds": 294.0,
+      "source_hd_sha256": "524a50a3dbcbac2421fde54c32f582a7cac67f36f9be69c295c968a9c23613a7"
+    }
+  ],
+  "note": "Actual new v5 HD excerpts. All video/audio streams fully decoded; exact requested video frame counts and 30 fps PTS, faststart and sizes under 8 MB verified. Existing frozen full preview/parts and source hashes rechecked; no manual listening claim."
+}

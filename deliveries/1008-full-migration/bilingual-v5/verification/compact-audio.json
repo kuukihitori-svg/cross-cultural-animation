@@ -1,0 +1,116 @@
+{
+  "validation_passed": true,
+  "revision": "1008 bilingual subtitles v5",
+  "accepted_saved_project_sha256": "ef123d9d52ae1b066539b2e68cecb7e4f86b2d494b9a8e06495246f8bd37108f",
+  "hd_source": "/workspace/video-edit-1008/bilingual-v5/render/final/1008-bilingual-v5-full-hd.mp4",
+  "hd_sha256": "524a50a3dbcbac2421fde54c32f582a7cac67f36f9be69c295c968a9c23613a7",
+  "hd_original_AAC_payload_identical": true,
+  "hd_original_AAC_ADTS_sha256": "9bc0d3903b5dd7ec351a6f98194b01ea96af99c0353db5e3233b26de076e46e8",
+  "final_light": "/workspace/video-edit-1008/bilingual-v5/previews/1008-bilingual-v5-light-720p.mp4",
+  "final_light_bytes": 42629340,
+  "final_light_sha256": "2657da8488d2b3c9867cec1d681a989a3c7c7e47a007dcf4e463b589791c9a14",
+  "hd_audio_stream": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "44100",
+    "channels": 2,
+    "time_base": "1/44100",
+    "duration_ts": 18673704,
+    "duration": "423.440000",
+    "nb_frames": "18237"
+  },
+  "light_audio_stream": {
+    "codec_name": "aac",
+    "codec_type": "audio",
+    "sample_rate": "44100",
+    "channels": 2,
+    "time_base": "1/44100",
+    "duration_ts": 18673704,
+    "duration": "423.440000",
+    "nb_frames": "18237"
+  },
+  "HD_and_light_audio_timebase_match": true,
+  "HD_and_light_audio_duration_ts_both": 18673704,
+  "HD_and_light_audio_duration_seconds_both": "423.440000",
+  "light_audio_decode_samples_per_channel": 18673664,
+  "light_audio_codec_target": {
+    "codec": "AAC",
+    "bitrate": "64k",
+    "sample_rate": 44100,
+    "channels": 2
+  },
+  "light_audio_is_transcoded_not_payload_identical_to_HD": true,
+  "independent_full_audio_encode_before_mux": true,
+  "method": "Encode complete HD audio independently to AAC 64k, then c:v copy/c:a copy remux it with independently encoded 720p video; no -frames:v, -t or -shortest in audio encode or remux.",
+  "video_reencoded_during_audio_completion": false,
+  "video_copy_verified_from_actual_ffmpeg_stream_mapping": true,
+  "audio_copy_verified_from_actual_ffmpeg_stream_mapping": true,
+  "actual_copy_remux_log": "/workspace/video-edit-1008/bilingual-v5/preview-tools/logs/light-full-mux.log",
+  "actual_copy_remux_log_sha256": "ca553989a217325b0e5243f7d24527282c5d036abe4c14de1017d070f59a13bb",
+  "actual_stream_mapping_evidence": [
+    "Stream #0:0 -> #0:0 (copy)",
+    "Stream #1:0 -> #0:1 (copy)"
+  ],
+  "executed_build_helper": "/workspace/video-edit-1008/bilingual-v5/preview-tools/build_light_preview.sh",
+  "executed_build_helper_sha256": "657ab6a0c23bd4624eccf5f5c8b3e421fdd41d01550aa629740cfaf37bb88285",
+  "executed_audio_helper": "/workspace/video-edit-1008/bilingual-v5/preview-tools/encode_complete_audio.sh",
+  "executed_audio_helper_sha256": "52f1ae286f7e05e442ba80f9c54240b18886039e7c9a88fa3ad66c84355cf69a",
+  "final_light_video_frames": 12703,
+  "final_light_video_duration_seconds": 423.43333333333334,
+  "final_light_validator": "/workspace/video-edit-1008/bilingual-v5/previews/validation.json",
+  "final_part_frame_counts": [
+    1800,
+    1800,
+    1800,
+    1800,
+    1800,
+    1800,
+    1800,
+    103
+  ],
+  "final_maximum_part_bytes": 6647332,
+  "final_part_sha256": [
+    {
+      "name": "part01.mp4",
+      "bytes": 6556643,
+      "sha256": "168d6b6cc5af72abe6ac5b92fac75d00e6d613025b5eedd4a912b7c0915b865d"
+    },
+    {
+      "name": "part02.mp4",
+      "bytes": 6222732,
+      "sha256": "1314e76ed2081cc87b429b48c04244b461f2fb1d6310dc1cf5c8ee2b6cd16fc6"
+    },
+    {
+      "name": "part03.mp4",
+      "bytes": 6564554,
+      "sha256": "e1267f24ebeaf960f62fdf92879f13b3e6fe3f139d01041f2add624407cd7dc2"
+    },
+    {
+      "name": "part04.mp4",
+      "bytes": 6647332,
+      "sha256": "527f86b0d81b83378972f9b95c83b74a1a7225cfb2c93f3644776acaec0371f4"
+    },
+    {
+      "name": "part05.mp4",
+      "bytes": 6608748,
+      "sha256": "987aae682d519dc131106c96045fca9fbdf0d909c05bca903b08b2c6d1789e1e"
+    },
+    {
+      "name": "part06.mp4",
+      "bytes": 4108681,
+      "sha256": "39d450f472061435286dfe79a34111bf579fabf136736808efa87ac83c13a111"
+    },
+    {
+      "name": "part07.mp4",
+      "bytes": 5892973,
+      "sha256": "9ad880ec988905f8dbf3a71d42508e8fd8277d0f5612ff8628ef814fbc625179"
+    },
+    {
+      "name": "part08.mp4",
+      "bytes": 37733,
+      "sha256": "13b84f2e3175258b9b18c6b9ae2c12b30300ec507dcde9673c9e49957660026f"
+    }
+  ],
+  "proof_scope": "One complete decode validation pass of the final light full film and all eight parts. HD validated separately by Root; here its frozen hash, metadata and original AAC payload are checked without another HD video decode. No manual listening claim.",
+  "final_light_validator_sha256": "21e74de11d17d0db68b91507e7b6dfbad2a2e4af3fe0f2a1d526988cab0ffdb2"
+}

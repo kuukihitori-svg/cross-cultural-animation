@@ -1,0 +1,468 @@
+{
+  "actual_GUI_Saved_and_fresh_reopen": true,
+  "normal_exit_in_both_sessions": 0,
+  "final_project": "/workspace/video-edit-1008/bilingual-v5/1008-bilingual-v5-final-verified.kdenlive",
+  "final_project_sha256": "ef123d9d52ae1b066539b2e68cecb7e4f86b2d494b9a8e06495246f8bd37108f",
+  "source_original_Saved_unchanged": true,
+  "effective_task_configuration": {
+    "display": ":170",
+    "XDG_CONFIG_HOME": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/config",
+    "XDG_CACHE_HOME": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/cache",
+    "XDG_STATE_HOME": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/state",
+    "XDG_DATA_HOME": "/workspace/video-edit-1008/kdenlive-check/data",
+    "timeline.videothumbnails": false,
+    "timeline.audiothumbnails": false,
+    "env.processingthreads": 1,
+    "sdl.gpu_accel": false,
+    "SDL_AUDIODRIVER": "dummy",
+    "LIBGL_ALWAYS_SOFTWARE": "1",
+    "QT_X11_NO_MITSHM": "1",
+    "QSG_RENDER_LOOP": "unset",
+    "QT_QUICK_BACKEND": "unset"
+  },
+  "diagnosis": "Previously corrupt heap on project startup or close. Successful mitigation uses task-local fresh cache/state, disables timeline audio/video thumbnails, sets processingthreads=1, and uses the default OpenGL scenegraph. The unique failing subsystem was not isolated; no project/media semantic edits were made for this mitigation.",
+  "coordinates_verified_on_actual_layout": {
+    "project_monitor_tab": [
+      1222,
+      620
+    ],
+    "project_monitor_timecode": [
+      1711,
+      583
+    ]
+  },
+  "visually_reviewed": {
+    "female_name_frame2458": "ララ・レイです / 我是拉拉·蕾",
+    "surname_frame3915": "レイさん / 蕾女士",
+    "dynamic_palettes_frames2393_2394": "Same cue across hard cut, Japanese white to black; Chinese black",
+    "dynamic_palettes_frames3904_3905": "Same short name cue, Japanese and Chinese black to white at actual hard cut",
+    "dynamic_palettes_frames8743_8744_8758_8759": "Chinese black to white to black while Japanese stays black; exact switch frames displayed",
+    "scientific_frame4800": "Scientific plot labels and Chinese shown",
+    "picture_frame5780": "Scaled picture and subtitle clear",
+    "restored_country_frame7140": "中国と日本の研究者は / 中国和日本的研究者",
+    "lyrics_frame12567": "青空を / 蓝天啊 once"
+  },
+  "known_GUI_only_limitations": [
+    "Qt6 GUI monitor still displays upper Keyboard WebP area as white at frame7140, the same previously known GUI limitation; native Qt5 render is the source of truth for this image. No source media was changed."
+  ],
+  "save_as_result": {
+    "project": "/workspace/video-edit-1008/bilingual-v5/1008-bilingual-v5-verified.kdenlive",
+    "source_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+    "save_as": "/workspace/video-edit-1008/bilingual-v5/1008-bilingual-v5-final-verified.kdenlive",
+    "target": "/workspace/video-edit-1008/bilingual-v5/1008-bilingual-v5-final-verified.kdenlive",
+    "target_sha256": "ef123d9d52ae1b066539b2e68cecb7e4f86b2d494b9a8e06495246f8bd37108f",
+    "normal_exit": 0,
+    "no_missing_media_dialog": true,
+    "source_project_unchanged": true,
+    "screenshots": [
+      {
+        "frame": 2393,
+        "requested_timecode": "00:01:19:23",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-02393.png",
+        "sha256": "3598b173036e29797bf729e7fd92ff29ac23a958638b0cf1e976e7960063f223"
+      },
+      {
+        "frame": 2394,
+        "requested_timecode": "00:01:19:24",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-02394.png",
+        "sha256": "a056b9ab8d5daacd782d26847c0ba2bb733018774ee1c1e18b1d489e89d2f715"
+      },
+      {
+        "frame": 2458,
+        "requested_timecode": "00:01:21:28",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-02458.png",
+        "sha256": "7a335755edb850be4b3ba70e6b7069ab5bd36ac2bb6c35c80e4d9079e03cc577"
+      },
+      {
+        "frame": 3904,
+        "requested_timecode": "00:02:10:04",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-03904.png",
+        "sha256": "4dba9340b1fac9fe5f0893a40d83a0113a57102a3e304d6ad2f8d883c1821cd9"
+      },
+      {
+        "frame": 3905,
+        "requested_timecode": "00:02:10:05",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-03905.png",
+        "sha256": "de6ebe5b24910eae749892f3c8782b971af48a4660c2ac1f260a86b6c7766157"
+      },
+      {
+        "frame": 3915,
+        "requested_timecode": "00:02:10:15",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-03915.png",
+        "sha256": "54625509cdc567ccef3b1a9dbd9609b79af151af435c683026c565f3f069c6e2"
+      },
+      {
+        "frame": 4800,
+        "requested_timecode": "00:02:40:00",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-04800.png",
+        "sha256": "7cef8f77986942e45513c68b3bc750cca4581f83986932b6f6a9b4a937e75aa8"
+      },
+      {
+        "frame": 5780,
+        "requested_timecode": "00:03:12:20",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-05780.png",
+        "sha256": "c83f11d5a4e110335a00f85d8c4cecd5e46d39e64fb19bdd62dad6ae9177b356"
+      },
+      {
+        "frame": 7140,
+        "requested_timecode": "00:03:58:00",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-07140.png",
+        "sha256": "e33b0d25e7b6e1526ae89e92c405b77b21263736034274971b2b7e74d7c3bd35"
+      },
+      {
+        "frame": 8743,
+        "requested_timecode": "00:04:51:13",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-08743.png",
+        "sha256": "409658da1c45e52aa90caf8db8fb76e53ecf288b1ee03866c41ad6e5bb80977d"
+      },
+      {
+        "frame": 8744,
+        "requested_timecode": "00:04:51:14",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-08744.png",
+        "sha256": "d48c83c43c91be1a47a370f52428ea1b9c2cb21735f2e24283802c532c6f1b87"
+      },
+      {
+        "frame": 8758,
+        "requested_timecode": "00:04:51:28",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-08758.png",
+        "sha256": "b7a9c150f870fc6ba45decf80c6483dce6c7ca08363d378e0ec94c70c02ac3af"
+      },
+      {
+        "frame": 8759,
+        "requested_timecode": "00:04:51:29",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-08759.png",
+        "sha256": "f6db0bd5f65ca12779878050c32bbf7cf0de72395a58251b6c805ad49c7cfb16"
+      },
+      {
+        "frame": 12567,
+        "requested_timecode": "00:06:58:27",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-12567.png",
+        "sha256": "2d316493ee012bb9f37a5cc1a193cad2b534567c659a2da077bec68afd60e984"
+      }
+    ]
+  },
+  "fresh_reopen_result": {
+    "project": "/workspace/video-edit-1008/bilingual-v5/1008-bilingual-v5-final-verified.kdenlive",
+    "source_sha256": "ef123d9d52ae1b066539b2e68cecb7e4f86b2d494b9a8e06495246f8bd37108f",
+    "save_as": null,
+    "target": "/workspace/video-edit-1008/bilingual-v5/1008-bilingual-v5-final-verified.kdenlive",
+    "target_sha256": "ef123d9d52ae1b066539b2e68cecb7e4f86b2d494b9a8e06495246f8bd37108f",
+    "normal_exit": 0,
+    "no_missing_media_dialog": true,
+    "source_project_unchanged": true,
+    "screenshots": [
+      {
+        "frame": 2393,
+        "requested_timecode": "00:01:19:23",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-02393.png",
+        "sha256": "3598b173036e29797bf729e7fd92ff29ac23a958638b0cf1e976e7960063f223"
+      },
+      {
+        "frame": 2394,
+        "requested_timecode": "00:01:19:24",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-02394.png",
+        "sha256": "a056b9ab8d5daacd782d26847c0ba2bb733018774ee1c1e18b1d489e89d2f715"
+      },
+      {
+        "frame": 2458,
+        "requested_timecode": "00:01:21:28",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-02458.png",
+        "sha256": "7a335755edb850be4b3ba70e6b7069ab5bd36ac2bb6c35c80e4d9079e03cc577"
+      },
+      {
+        "frame": 3904,
+        "requested_timecode": "00:02:10:04",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-03904.png",
+        "sha256": "4dba9340b1fac9fe5f0893a40d83a0113a57102a3e304d6ad2f8d883c1821cd9"
+      },
+      {
+        "frame": 3905,
+        "requested_timecode": "00:02:10:05",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-03905.png",
+        "sha256": "de6ebe5b24910eae749892f3c8782b971af48a4660c2ac1f260a86b6c7766157"
+      },
+      {
+        "frame": 3915,
+        "requested_timecode": "00:02:10:15",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-03915.png",
+        "sha256": "54625509cdc567ccef3b1a9dbd9609b79af151af435c683026c565f3f069c6e2"
+      },
+      {
+        "frame": 4800,
+        "requested_timecode": "00:02:40:00",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-04800.png",
+        "sha256": "7cef8f77986942e45513c68b3bc750cca4581f83986932b6f6a9b4a937e75aa8"
+      },
+      {
+        "frame": 5780,
+        "requested_timecode": "00:03:12:20",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-05780.png",
+        "sha256": "c83f11d5a4e110335a00f85d8c4cecd5e46d39e64fb19bdd62dad6ae9177b356"
+      },
+      {
+        "frame": 7140,
+        "requested_timecode": "00:03:58:00",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-07140.png",
+        "sha256": "e33b0d25e7b6e1526ae89e92c405b77b21263736034274971b2b7e74d7c3bd35"
+      },
+      {
+        "frame": 8743,
+        "requested_timecode": "00:04:51:13",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-08743.png",
+        "sha256": "409658da1c45e52aa90caf8db8fb76e53ecf288b1ee03866c41ad6e5bb80977d"
+      },
+      {
+        "frame": 8744,
+        "requested_timecode": "00:04:51:14",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-08744.png",
+        "sha256": "d48c83c43c91be1a47a370f52428ea1b9c2cb21735f2e24283802c532c6f1b87"
+      },
+      {
+        "frame": 8758,
+        "requested_timecode": "00:04:51:28",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-08758.png",
+        "sha256": "b7a9c150f870fc6ba45decf80c6483dce6c7ca08363d378e0ec94c70c02ac3af"
+      },
+      {
+        "frame": 8759,
+        "requested_timecode": "00:04:51:29",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-08759.png",
+        "sha256": "f6db0bd5f65ca12779878050c32bbf7cf0de72395a58251b6c805ad49c7cfb16"
+      },
+      {
+        "frame": 12567,
+        "requested_timecode": "00:06:58:27",
+        "actual_monitor_timecode_requires_visual_review": true,
+        "path": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-12567.png",
+        "sha256": "2d316493ee012bb9f37a5cc1a193cad2b534567c659a2da077bec68afd60e984"
+      }
+    ]
+  },
+  "semantic_check": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/post-gui-final-check.json",
+  "monitor_exact_pixel_comparison": [
+    {
+      "frame": 2393,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-02393.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-02393.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "815b1778feb610bf22a7a14eab31021738fb012cbab88de3b755ffdefbe89138",
+      "fresh_reopen_monitor_sha256": "815b1778feb610bf22a7a14eab31021738fb012cbab88de3b755ffdefbe89138",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 2394,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-02394.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-02394.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "401055f201aa58d525481d5d59ca4e282567eaad1b193515f49184df0e3da9b0",
+      "fresh_reopen_monitor_sha256": "401055f201aa58d525481d5d59ca4e282567eaad1b193515f49184df0e3da9b0",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 2458,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-02458.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-02458.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "507e7f4a5776ca17246a4ec6d69fb359d96a36927da38e9c6247843339f45efa",
+      "fresh_reopen_monitor_sha256": "507e7f4a5776ca17246a4ec6d69fb359d96a36927da38e9c6247843339f45efa",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 3904,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-03904.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-03904.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "2d1fcb3b87687c42c96b960513a4924f4c28a52b31b6762da87a2d633b389fca",
+      "fresh_reopen_monitor_sha256": "2d1fcb3b87687c42c96b960513a4924f4c28a52b31b6762da87a2d633b389fca",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 3905,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-03905.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-03905.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "5012d4754b17b17e904f7249e037fe1d48e2bc84a87d9938d48d1af32312cea6",
+      "fresh_reopen_monitor_sha256": "5012d4754b17b17e904f7249e037fe1d48e2bc84a87d9938d48d1af32312cea6",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 3915,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-03915.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-03915.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "a996ad682d38422e257c7ed22a0caa43d05176a95861358f09a1432bff669a3c",
+      "fresh_reopen_monitor_sha256": "a996ad682d38422e257c7ed22a0caa43d05176a95861358f09a1432bff669a3c",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 4800,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-04800.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-04800.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "718d960bf5f6ea6606fdaf81b73b7bf8a845e1e79f1094c169c1085b4b953ede",
+      "fresh_reopen_monitor_sha256": "718d960bf5f6ea6606fdaf81b73b7bf8a845e1e79f1094c169c1085b4b953ede",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 5780,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-05780.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-05780.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "9c3602c5bf2afa090997eae93c19e417ca96ed0e92a16f261209aa84e34401ab",
+      "fresh_reopen_monitor_sha256": "9c3602c5bf2afa090997eae93c19e417ca96ed0e92a16f261209aa84e34401ab",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 7140,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-07140.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-07140.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "d5a8103b458c8927fa0f7adf006b14a4df75da603508dc8f1c995dc5fd504ba2",
+      "fresh_reopen_monitor_sha256": "d5a8103b458c8927fa0f7adf006b14a4df75da603508dc8f1c995dc5fd504ba2",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 8743,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-08743.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-08743.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "25d1fe6ce58a05b7a1febcd681222f4d10f82db78aa48dd56e79055318be72db",
+      "fresh_reopen_monitor_sha256": "25d1fe6ce58a05b7a1febcd681222f4d10f82db78aa48dd56e79055318be72db",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 8744,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-08744.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-08744.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "7c580dea4e2f8c3322f8041e596e90bdb5c79b2a277417cdaa25e7026600bfd7",
+      "fresh_reopen_monitor_sha256": "7c580dea4e2f8c3322f8041e596e90bdb5c79b2a277417cdaa25e7026600bfd7",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 8758,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-08758.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-08758.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "765ca0e37db57c2ee01846da30ff4f330f9092df0248c77a09a9819e6dfb5c0f",
+      "fresh_reopen_monitor_sha256": "765ca0e37db57c2ee01846da30ff4f330f9092df0248c77a09a9819e6dfb5c0f",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 8759,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-08759.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-08759.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "81db1bb3f90ffc7c67fb2b2a318b473ef46dcb3f99111bdc03a5f7a504c8b270",
+      "fresh_reopen_monitor_sha256": "81db1bb3f90ffc7c67fb2b2a318b473ef46dcb3f99111bdc03a5f7a504c8b270",
+      "monitor_pixels_exactly_match": true
+    },
+    {
+      "frame": 12567,
+      "save_as_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/save-as-final/gui-frame-12567.png",
+      "fresh_reopen_screenshot": "/workspace/video-edit-1008/bilingual-v5/gui-diagnosis/final-fresh-reopen/gui-frame-12567.png",
+      "monitor_crop_for_comparison_only": [
+        1087,
+        66,
+        1920,
+        538
+      ],
+      "save_as_monitor_sha256": "b750bb3a761b545ee09123457709ea88d7f42a9277f1e3f1c85be42af4b5efe2",
+      "fresh_reopen_monitor_sha256": "b750bb3a761b545ee09123457709ea88d7f42a9277f1e3f1c85be42af4b5efe2",
+      "monitor_pixels_exactly_match": true
+    }
+  ],
+  "all14monitor_pixels_same_after_fresh_reopen": true
+}

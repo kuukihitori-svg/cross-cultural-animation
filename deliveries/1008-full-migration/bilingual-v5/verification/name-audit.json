@@ -1,0 +1,596 @@
+{
+  "request": "女性人物为拉拉·蕾；字幕可在同句中按背景变化切换黑白。",
+  "read_only_source_audit": true,
+  "source_saved_project": "/workspace/video-edit-1008/bilingual-v4/1008-bilingual-v4-verified.kdenlive",
+  "source_saved_project_sha256": "888795bbca92a0fa63008cd6e446202455a42ad470fcf4f1ad9d393b266af8ce",
+  "character_name": {
+    "user_confirmed_zh": "拉拉·蕾",
+    "existing_japanese": "ララ·レイ",
+    "recommendation": "保留现有日文发音/名字，中文所有 雷 改为 蕾；没有依据改成 ララァ・スン。日文中点规范化为 ・ 是可选排印调整。",
+    "full_name_English_in_editable_titles": false,
+    "rows": [
+      {
+        "segment_id": "B57A7960-A7C1-438f-B871-5D6C9BE991A5",
+        "cue": 23,
+        "start_frame": 2439,
+        "end_frame_exclusive": 2479,
+        "start_timecode": "00:01:21:09",
+        "current_ja": "ララ·レイです",
+        "current_zh": "我是拉拉·雷",
+        "recommended_ja": "ララ·レイです",
+        "recommended_zh": "我是拉拉·蕾",
+        "lexical_change_required": true,
+        "optional_japanese_punctuation_normalization": "ララ・レイです"
+      },
+      {
+        "segment_id": "D80E96D4-B602-4f7b-8582-5A64EB6B5C87",
+        "cue": 50,
+        "start_frame": 3897,
+        "end_frame_exclusive": 3907,
+        "start_timecode": "00:02:09:27",
+        "current_ja": "ララ",
+        "current_zh": "拉拉",
+        "recommended_ja": "ララ",
+        "recommended_zh": "拉拉",
+        "lexical_change_required": false,
+        "optional_japanese_punctuation_normalization": null
+      },
+      {
+        "segment_id": "ACA66CB1-1C73-4bdd-B211-B9711DC178BB",
+        "cue": 51,
+        "start_frame": 3907,
+        "end_frame_exclusive": 3925,
+        "start_timecode": "00:02:10:07",
+        "current_ja": "レイさん",
+        "current_zh": "·雷女士",
+        "recommended_ja": "レイさん",
+        "recommended_zh": "·蕾女士",
+        "lexical_change_required": true,
+        "optional_japanese_punctuation_normalization": null
+      }
+    ],
+    "required_zh_lexical_change_count": 2,
+    "unchanged_partial_name_count": 1,
+    "split_calling_name_note": "cue 50/51 原作分成 ララ / レイさん，中文对应 拉拉 / ·蕾女士，连续起来是 拉拉·蕾女士。可另行选择合并显示，但不属于必需姓名纠错。"
+  },
+  "repository_name_evidence": [
+    {
+      "path": "/workspace/cross-cultural-animation/storyboards/两位学者初次见面-v1说明.txt",
+      "lines": [
+        10,
+        25
+      ],
+      "text": "拉拉·蕾，中国学者；我是来自中国的拉拉·蕾，请多指教。"
+    },
+    {
+      "path": "/workspace/cross-cultural-animation/storyboards/两位学者初次见面-v1.prompt.txt",
+      "lines": [
+        3,
+        11
+      ],
+      "text": "The woman is from China, named 拉拉·蕾."
+    },
+    {
+      "path": "/workspace/cross-cultural-animation/storyboards/两位学者电脑前落座-v1.prompt.txt",
+      "lines": [
+        5
+      ],
+      "text": "拉拉·蕾, long dark hair ..."
+    },
+    {
+      "path": "/workspace/cross-cultural-animation/scripts/脑电的另一端_五分钟日文脚本.md",
+      "text": "只有人物 A/B，无女性名字，不能作为改日文的依据。"
+    }
+  ],
+  "dynamic_colour_evidence": {
+    "source_report": "/workspace/video-edit-1008/bilingual-v4/titles/bilingual-layout-report.json",
+    "sample_policy": "已有 title-free 原生背景 first/middle/last 测量，只作筛选，不能据此推断精确切换帧。",
+    "language_group_preference_flip_count": 13,
+    "groups": [
+      {
+        "segment_id": "D80E96D4-B602-4f7b-8582-5A64EB6B5C87",
+        "cue": 50,
+        "language": "zh",
+        "text": "拉拉",
+        "start_frame": 3897,
+        "end_frame_exclusive": 3907,
+        "v4_fixed_fill": "black",
+        "luminance_median_range": 0.7130312025547028,
+        "samples": [
+          {
+            "frame": 3897,
+            "timecode": "00:02:09:27",
+            "luminance_median": 0.8596475124359131,
+            "black_contrast_p10": 18.018386840820312,
+            "white_contrast_p10": 1.1440072059631348,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 3901,
+            "timecode": "00:02:10:01",
+            "luminance_median": 0.8596475124359131,
+            "black_contrast_p10": 18.018386840820312,
+            "white_contrast_p10": 1.1440072059631348,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 3906,
+            "timecode": "00:02:10:06",
+            "luminance_median": 0.14661630988121033,
+            "black_contrast_p10": 1.8755626678466797,
+            "white_contrast_p10": 1.996235728263855,
+            "preferred_fill": "white"
+          }
+        ]
+      },
+      {
+        "segment_id": "23311EFB-C7AF-49a8-8431-0890FE4B8881",
+        "cue": 25,
+        "language": "zh",
+        "text": "关照",
+        "start_frame": 2511,
+        "end_frame_exclusive": 2539,
+        "v4_fixed_fill": "black",
+        "luminance_median_range": 0.5570763647556305,
+        "samples": [
+          {
+            "frame": 2511,
+            "timecode": "00:01:23:21",
+            "luminance_median": 0.7232165932655334,
+            "black_contrast_p10": 5.445868968963623,
+            "white_contrast_p10": 1.2908879518508911,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 2524,
+            "timecode": "00:01:24:04",
+            "luminance_median": 0.7232165932655334,
+            "black_contrast_p10": 5.509040832519531,
+            "white_contrast_p10": 1.288253664970398,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 2538,
+            "timecode": "00:01:24:18",
+            "luminance_median": 0.16614022850990295,
+            "black_contrast_p10": 3.905317783355713,
+            "white_contrast_p10": 4.458524227142334,
+            "preferred_fill": "white"
+          }
+        ]
+      },
+      {
+        "segment_id": "9DD0F414-9A34-4710-87ED-57D290A95440",
+        "cue": 125,
+        "language": "ja",
+        "text": "識別を改善しました",
+        "start_frame": 7317,
+        "end_frame_exclusive": 7363,
+        "v4_fixed_fill": "black",
+        "luminance_median_range": 0.5369497239589691,
+        "samples": [
+          {
+            "frame": 7317,
+            "timecode": "00:04:03:27",
+            "luminance_median": 0.8708018660545349,
+            "black_contrast_p10": 18.157854080200195,
+            "white_contrast_p10": 1.0766849517822266,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 7339,
+            "timecode": "00:04:04:19",
+            "luminance_median": 0.8708018660545349,
+            "black_contrast_p10": 18.157854080200195,
+            "white_contrast_p10": 1.0766849517822266,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 7362,
+            "timecode": "00:04:05:12",
+            "luminance_median": 0.3338521420955658,
+            "black_contrast_p10": 1.230411171913147,
+            "white_contrast_p10": 1.8614495992660522,
+            "preferred_fill": "white"
+          }
+        ]
+      },
+      {
+        "segment_id": "B4577F4C-126A-4b22-A938-49CB53A6AE2E",
+        "cue": 153,
+        "language": "zh",
+        "text": "认识大脑，携手前行",
+        "start_frame": 8698,
+        "end_frame_exclusive": 8803,
+        "v4_fixed_fill": "black",
+        "luminance_median_range": 0.5349965542554855,
+        "samples": [
+          {
+            "frame": 8698,
+            "timecode": "00:04:49:28",
+            "luminance_median": 0.30759134888648987,
+            "black_contrast_p10": 2.842832088470459,
+            "white_contrast_p10": 1.727052927017212,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 8750,
+            "timecode": "00:04:51:20",
+            "luminance_median": 0.18463416397571564,
+            "black_contrast_p10": 2.374227523803711,
+            "white_contrast_p10": 3.8496618270874023,
+            "preferred_fill": "white"
+          },
+          {
+            "frame": 8802,
+            "timecode": "00:04:53:12",
+            "luminance_median": 0.7196307182312012,
+            "black_contrast_p10": 6.54238224029541,
+            "white_contrast_p10": 1.081609845161438,
+            "preferred_fill": "black"
+          }
+        ]
+      },
+      {
+        "segment_id": "D80E96D4-B602-4f7b-8582-5A64EB6B5C87",
+        "cue": 50,
+        "language": "ja",
+        "text": "ララ",
+        "start_frame": 3897,
+        "end_frame_exclusive": 3907,
+        "v4_fixed_fill": "black",
+        "luminance_median_range": 0.4747692346572876,
+        "samples": [
+          {
+            "frame": 3897,
+            "timecode": "00:02:09:27",
+            "luminance_median": 0.8731212615966797,
+            "black_contrast_p10": 18.228046417236328,
+            "white_contrast_p10": 1.1244897842407227,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 3901,
+            "timecode": "00:02:10:01",
+            "luminance_median": 0.8731212615966797,
+            "black_contrast_p10": 18.228046417236328,
+            "white_contrast_p10": 1.1244897842407227,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 3906,
+            "timecode": "00:02:10:06",
+            "luminance_median": 0.3983520269393921,
+            "black_contrast_p10": 1.70313560962677,
+            "white_contrast_p10": 2.0879409313201904,
+            "preferred_fill": "white"
+          }
+        ]
+      },
+      {
+        "segment_id": "6AECFAE9-4BAB-4c45-99F3-48E44ADBA75F",
+        "cue": 14,
+        "language": "zh",
+        "text": "这样的研究者吧",
+        "start_frame": 1098,
+        "end_frame_exclusive": 1136,
+        "v4_fixed_fill": "black",
+        "luminance_median_range": 0.4482642635703087,
+        "samples": [
+          {
+            "frame": 1098,
+            "timecode": "00:00:36:18",
+            "luminance_median": 0.08963149785995483,
+            "black_contrast_p10": 1.8834973573684692,
+            "white_contrast_p10": 1.6453185081481934,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 1116,
+            "timecode": "00:00:37:06",
+            "luminance_median": 0.08842603117227554,
+            "black_contrast_p10": 1.6863508224487305,
+            "white_contrast_p10": 1.690966010093689,
+            "preferred_fill": "white"
+          },
+          {
+            "frame": 1135,
+            "timecode": "00:00:37:25",
+            "luminance_median": 0.5366902947425842,
+            "black_contrast_p10": 11.189974784851074,
+            "white_contrast_p10": 1.7088550329208374,
+            "preferred_fill": "black"
+          }
+        ]
+      },
+      {
+        "segment_id": "70344952-2D62-40d4-8066-CC2C4D01EFB5",
+        "cue": 79,
+        "language": "zh",
+        "text": "彼此的联系",
+        "start_frame": 5212,
+        "end_frame_exclusive": 5236,
+        "v4_fixed_fill": "black",
+        "luminance_median_range": 0.20271609723567963,
+        "samples": [
+          {
+            "frame": 5212,
+            "timecode": "00:02:53:22",
+            "luminance_median": 0.39156174659729004,
+            "black_contrast_p10": 1.986343264579773,
+            "white_contrast_p10": 1.4536643028259277,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 5223,
+            "timecode": "00:02:54:03",
+            "luminance_median": 0.3662623167037964,
+            "black_contrast_p10": 1.9135576486587524,
+            "white_contrast_p10": 1.8212964534759521,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 5235,
+            "timecode": "00:02:54:15",
+            "luminance_median": 0.1888456493616104,
+            "black_contrast_p10": 1.9268330335617065,
+            "white_contrast_p10": 1.9403133392333984,
+            "preferred_fill": "white"
+          }
+        ]
+      },
+      {
+        "segment_id": "FB98CB93-CEF5-4af1-A6B3-E5EAB9D86990",
+        "cue": 127,
+        "language": "ja",
+        "text": "つまり",
+        "start_frame": 7443,
+        "end_frame_exclusive": 7465,
+        "v4_fixed_fill": "black",
+        "luminance_median_range": 0.1776150017976761,
+        "samples": [
+          {
+            "frame": 7443,
+            "timecode": "00:04:08:03",
+            "luminance_median": 0.1292286515235901,
+            "black_contrast_p10": 1.70130455493927,
+            "white_contrast_p10": 1.8907053470611572,
+            "preferred_fill": "white"
+          },
+          {
+            "frame": 7453,
+            "timecode": "00:04:08:13",
+            "luminance_median": 0.12018005549907684,
+            "black_contrast_p10": 1.7351796627044678,
+            "white_contrast_p10": 1.8580318689346313,
+            "preferred_fill": "white"
+          },
+          {
+            "frame": 7464,
+            "timecode": "00:04:08:24",
+            "luminance_median": 0.29779505729675293,
+            "black_contrast_p10": 2.083390712738037,
+            "white_contrast_p10": 1.4948108196258545,
+            "preferred_fill": "black"
+          }
+        ]
+      },
+      {
+        "segment_id": "AF2A2AA1-8681-4b30-8DA7-E165AC1D570C",
+        "cue": 80,
+        "language": "zh",
+        "text": "看来也能",
+        "start_frame": 5236,
+        "end_frame_exclusive": 5253,
+        "v4_fixed_fill": "white",
+        "luminance_median_range": 0.13434042036533356,
+        "samples": [
+          {
+            "frame": 5236,
+            "timecode": "00:02:54:16",
+            "luminance_median": 0.18702983856201172,
+            "black_contrast_p10": 1.763012170791626,
+            "white_contrast_p10": 1.9305744171142578,
+            "preferred_fill": "white"
+          },
+          {
+            "frame": 5244,
+            "timecode": "00:02:54:24",
+            "luminance_median": 0.3170214295387268,
+            "black_contrast_p10": 1.8929579257965088,
+            "white_contrast_p10": 1.9071831703186035,
+            "preferred_fill": "white"
+          },
+          {
+            "frame": 5252,
+            "timecode": "00:02:55:02",
+            "luminance_median": 0.18268100917339325,
+            "black_contrast_p10": 2.059281349182129,
+            "white_contrast_p10": 1.928431749343872,
+            "preferred_fill": "black"
+          }
+        ]
+      },
+      {
+        "segment_id": "95EE31DD-5926-4fbf-A1DC-1D87794D50EF",
+        "cue": 18,
+        "language": "zh",
+        "text": "中国·淮南",
+        "start_frame": 2084,
+        "end_frame_exclusive": 2174,
+        "v4_fixed_fill": "black",
+        "luminance_median_range": 0.08084991574287415,
+        "samples": [
+          {
+            "frame": 2084,
+            "timecode": "00:01:09:14",
+            "luminance_median": 0.29738306999206543,
+            "black_contrast_p10": 2.853482723236084,
+            "white_contrast_p10": 2.007394313812256,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 2128,
+            "timecode": "00:01:10:28",
+            "luminance_median": 0.21653315424919128,
+            "black_contrast_p10": 2.811978340148926,
+            "white_contrast_p10": 2.956968069076538,
+            "preferred_fill": "white"
+          },
+          {
+            "frame": 2173,
+            "timecode": "00:01:12:13",
+            "luminance_median": 0.23482108116149902,
+            "black_contrast_p10": 4.524436950683594,
+            "white_contrast_p10": 2.4487173557281494,
+            "preferred_fill": "black"
+          }
+        ]
+      },
+      {
+        "segment_id": "95EE31DD-5926-4fbf-A1DC-1D87794D50EF",
+        "cue": 18,
+        "language": "ja",
+        "text": "中国・淮南",
+        "start_frame": 2084,
+        "end_frame_exclusive": 2174,
+        "v4_fixed_fill": "black",
+        "luminance_median_range": 0.05812162160873413,
+        "samples": [
+          {
+            "frame": 2084,
+            "timecode": "00:01:09:14",
+            "luminance_median": 0.18361181020736694,
+            "black_contrast_p10": 1.6651711463928223,
+            "white_contrast_p10": 1.8962280750274658,
+            "preferred_fill": "white"
+          },
+          {
+            "frame": 2128,
+            "timecode": "00:01:10:28",
+            "luminance_median": 0.22734417021274567,
+            "black_contrast_p10": 4.280079364776611,
+            "white_contrast_p10": 1.8264492750167847,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 2173,
+            "timecode": "00:01:12:13",
+            "luminance_median": 0.24173343181610107,
+            "black_contrast_p10": 4.199450492858887,
+            "white_contrast_p10": 1.369592308998108,
+            "preferred_fill": "black"
+          }
+        ]
+      },
+      {
+        "segment_id": "E9B324FA-4ADB-440d-AAF9-0C8E23F86E09",
+        "cue": 53,
+        "language": "zh",
+        "text": "这个真厉害",
+        "start_frame": 3968,
+        "end_frame_exclusive": 4026,
+        "v4_fixed_fill": "white",
+        "luminance_median_range": 0.04908826947212219,
+        "samples": [
+          {
+            "frame": 3968,
+            "timecode": "00:02:12:08",
+            "luminance_median": 0.1433127373456955,
+            "black_contrast_p10": 1.6863508224487305,
+            "white_contrast_p10": 2.1334495544433594,
+            "preferred_fill": "white"
+          },
+          {
+            "frame": 3996,
+            "timecode": "00:02:13:06",
+            "luminance_median": 0.18451209366321564,
+            "black_contrast_p10": 2.242450714111328,
+            "white_contrast_p10": 1.9220218658447266,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 4025,
+            "timecode": "00:02:14:05",
+            "luminance_median": 0.1924010068178177,
+            "black_contrast_p10": 2.9143967628479004,
+            "white_contrast_p10": 1.9310293197631836,
+            "preferred_fill": "black"
+          }
+        ]
+      },
+      {
+        "segment_id": "62D70D60-C4AE-4f90-BDCF-4F8952149C8A",
+        "cue": 21,
+        "language": "ja",
+        "text": "よろしく",
+        "start_frame": 2388,
+        "end_frame_exclusive": 2407,
+        "v4_fixed_fill": "white",
+        "luminance_median_range": 0.024742498993873596,
+        "samples": [
+          {
+            "frame": 2388,
+            "timecode": "00:01:19:18",
+            "luminance_median": 0.2603417932987213,
+            "black_contrast_p10": 1.5725184679031372,
+            "white_contrast_p10": 2.107508897781372,
+            "preferred_fill": "white"
+          },
+          {
+            "frame": 2397,
+            "timecode": "00:01:19:27",
+            "luminance_median": 0.23559929430484772,
+            "black_contrast_p10": 5.582894802093506,
+            "white_contrast_p10": 1.6064091920852661,
+            "preferred_fill": "black"
+          },
+          {
+            "frame": 2406,
+            "timecode": "00:01:20:06",
+            "luminance_median": 0.23559929430484772,
+            "black_contrast_p10": 5.582894802093506,
+            "white_contrast_p10": 1.631064534187317,
+            "preferred_fill": "black"
+          }
+        ]
+      }
+    ],
+    "visually_confirmed_examples": [
+      {
+        "cue": 50,
+        "frames": [
+          3897,
+          3906
+        ],
+        "observation": "同句覆盖白色透明动画背景→真人电脑镜头的硬切，日文和中文背景都明显改变。",
+        "acceptance": "全帧找到实际硬切帧，切前/切后截图；避免只按整句固定颜色。"
+      },
+      {
+        "cue": 21,
+        "frames": [
+          2388,
+          2397
+        ],
+        "observation": "同句 よろしく 跨男方/女方镜头切换，字幕后方衣服和头发覆盖改变。",
+        "acceptance": "切换前后独立测量日/中文字底，必要时各自切黑白。"
+      },
+      {
+        "cue": 153,
+        "frames": [
+          8698,
+          8750,
+          8802
+        ],
+        "observation": "结尾人物转身开门，底部字幕区域从浅衣服→窗边阴影/窗帘→亮玻璃变化；中文 p10 偏好黑→白→黑。",
+        "acceptance": "连续运动下按真实时间区间切换，滞回避免闪烁，检查所有变化边界和手机预览。"
+      }
+    ],
+    "quality_notes": [
+      "黑白单一填充在混合亮暗背景上不能保证每个像素都达足够对比；保留反色细描边。",
+      "采用实际字形覆盖区域的 title-free 背景，全帧扫描；中文和日文分别判定。",
+      "3 帧/10 帧等短字幕也要检查，硬切可即时切色；连续纹理变化需避免每帧黑白闪烁。",
+      "最终验收以新原生成片真实截图为准，包含每个动态颜色区间和切换前后帧。"
+    ]
+  }
+}

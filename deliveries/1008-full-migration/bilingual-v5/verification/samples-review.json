@@ -1,0 +1,768 @@
+{
+  "passed": true,
+  "review_type": "Independent actual native MLT preflight sample visual review; all complete source frames, no subtitle-only crop.",
+  "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+  "source_active_sequence_MLT_sha256": "11648ac32de523fe737a19a4f8662fe7142d8ec9c4f28515be7942cd6f9d5225",
+  "source_samples_result": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/samples-result.json",
+  "source_samples_result_sha256": "743b288cb2aa04d111d95658153173428c43db37033ed608efc15a74f38c7792",
+  "source_stage": "early GUI Saved native preflight samples (2c33c055)",
+  "final_GUI_SaveAs_ef123_render_verified_here": false,
+  "final_full_HD_movie_reviewed_here": false,
+  "scope_note": "This report verifies only the real preflight PNGs produced from Saved 2c33c055. It does not claim the newer final SaveAs ef123 or its future full HD movie has been rendered or reviewed.",
+  "all_40_native_PNGs_visually_reviewed": true,
+  "all_15_joint_switch_before_after_pairs_visually_reviewed": true,
+  "counts": {
+    "unique_actual_native_full_frames": 40,
+    "complete_frame_review_sheets": 11,
+    "joint_colour_switches": 15,
+    "switch_boundary_frames": 30,
+    "corrected_name_frames": 6,
+    "scientific_country_lyric_frames": 4,
+    "native_language_colour_fill_observations": 94
+  },
+  "full_frame_method": "Each unmodified 1920x1080 native source PNG was placed as a complete 1280x720 panel on an inspection sheet. Only the surrounding sheet margin contains identifiers. Every panel was inspected visually; no content area was cropped or reconstructed.",
+  "switch_visual_findings": {
+    "each_before_after_palette_matches_native_switch_index": true,
+    "Japanese_and_Chinese_have_opposite_thin_black_white_outlines": true,
+    "no_text_position_font_size_word_or_linebreak_jump_at_palette_switch": true,
+    "no_missing_subtitle_or_duplicate_language_line_in_reviewed_boundary_frames": true,
+    "hard_scene_changes_adapt_on_exact_frames": [
+      2394,
+      3905,
+      7361
+    ],
+    "Chinese_changes_independently_while_Japanese_stays_fixed_at_door": [
+      8744,
+      8759
+    ],
+    "observation": "All paired frames retain the same wording and baseline while fill/outline reverse in the requested language. Scene-cut changes coincide with the scene boundary; moving-background switches preserve text position. Actual static before/after frames were reviewed, rather than claiming unreviewed continuous playback."
+  },
+  "corrected_name_visual_findings": [
+    {
+      "frames": [
+        2439,
+        2458,
+        2478
+      ],
+      "observed_JA": "ララ·レイです",
+      "observed_CN": "我是拉拉·蕾",
+      "passed": true,
+      "JA_fill": "black",
+      "CN_fill": "black"
+    },
+    {
+      "frames": [
+        3907,
+        3915,
+        3924
+      ],
+      "observed_JA": "レイさん",
+      "observed_CN": "·蕾女士",
+      "passed": true,
+      "JA_fill": "white",
+      "CN_fill": "black"
+    }
+  ],
+  "scientific_country_lyric_visual_findings": [
+    {
+      "frame": 4800,
+      "passed": true,
+      "observation": "Full three-panel scientific image remains visible, a/b/c Japanese labels with smaller Chinese are in right upper space, and the dialogue pair occupies right lower space without covering graph axes or legend."
+    },
+    {
+      "frame": 5780,
+      "passed": true,
+      "observation": "All six scientific panels and outer border remain visible; existing 0.92 scaling leaves room for dialogue below. Japanese and Chinese scientific annotation remain above the image, with no content overlap."
+    },
+    {
+      "frame": 7140,
+      "passed": true,
+      "observed_JA": "中国と日本の研究者は",
+      "observed_CN": "中国和日本的研究者",
+      "observation": "Country sentence remains China and Japan in both lines; the keyboard image, spectrum, and bilingual a/b annotation remain intact."
+    },
+    {
+      "frame": 12567,
+      "passed": true,
+      "observed_JA": "青空を",
+      "observed_CN": "蓝天啊",
+      "observation": "One larger white Japanese lyric above smaller white Chinese against black. Existing paired lyric producers create exactly two visible lines."
+    }
+  ],
+  "native_fill_pixel_verification": {
+    "passed": true,
+    "report": "/workspace/video-edit-1008/bilingual-v5/all-change-screenshots/preflight-visual-review/native-fill-colour-check.json",
+    "report_sha256": "c2277c0960201239f52e654d621684b9f3f4f64229746ce3e856bffaa5394356",
+    "observations": 94,
+    "largest_black_fill_RGB_median": 8.0,
+    "smallest_white_fill_RGB_median": 249.0,
+    "method": "Measured the real decoded PNG at the independent prepared native strict glyph fill masks; observed colours also match the visual before/after inspection."
+  },
+  "reviewed_frames": [
+    {
+      "frame": 1404,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-01405-frame-01404.png",
+      "PNG_sha256": "7db63f78a75cc058c0096f7653adf8638bc10949a218ce42920fb5260f363a0f",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-01405-01404-01406-video-only.mp4",
+      "source_native_sample_video_sha256": "fd55e548783a9e7fb88128f3397cf336729d5960c9c9d76017602b899aecf8e2",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 1405,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-01405-frame-01405.png",
+      "PNG_sha256": "edd7be7d0790768e138f52435f666bd367fed18b1330e807dc12b87523ed4216",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-01405-01404-01406-video-only.mp4",
+      "source_native_sample_video_sha256": "fd55e548783a9e7fb88128f3397cf336729d5960c9c9d76017602b899aecf8e2",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 1410,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-01411-frame-01410.png",
+      "PNG_sha256": "2f70ae9ae97f48c76a887d48a7fd8661f957053444acae9758d3418e62f03266",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-01411-01410-01412-video-only.mp4",
+      "source_native_sample_video_sha256": "dc0f0611e9bf1daa287828614b4d70c0e1d07fd916b11bf2dc436bdd7541c631",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 1411,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-01411-frame-01411.png",
+      "PNG_sha256": "f1bd705904a34c4d2bf9a8292479ac8efee4d38404e1a7fd68d553ecf89f1539",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-01411-01410-01412-video-only.mp4",
+      "source_native_sample_video_sha256": "dc0f0611e9bf1daa287828614b4d70c0e1d07fd916b11bf2dc436bdd7541c631",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2099,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02100-frame-02099.png",
+      "PNG_sha256": "1897112f6b33c00f396c9d257f951287383ea4b83c00a1cad6f223dcf3169ea6",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02100-02099-02101-video-only.mp4",
+      "source_native_sample_video_sha256": "a76ea15ddac6ae07682b0cea664ea8397868e61f2a74ca59bd7da353ba7e7d09",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2100,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02100-frame-02100.png",
+      "PNG_sha256": "ec0290987cf5810a60efd4f386a934787f921638bc46fb78b7ef94ac4811e5ff",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02100-02099-02101-video-only.mp4",
+      "source_native_sample_video_sha256": "a76ea15ddac6ae07682b0cea664ea8397868e61f2a74ca59bd7da353ba7e7d09",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2104,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02105-frame-02104.png",
+      "PNG_sha256": "77330681e708f3c9aaa0d01ae2ee47c9a7f63d8478dc70b1976c672e447d9d68",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02105-02104-02106-video-only.mp4",
+      "source_native_sample_video_sha256": "221249ccbffe785cce1e1a6d35cc7531d28090544d0615f706d22e96e3c9f0fe",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2105,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02105-frame-02105.png",
+      "PNG_sha256": "1d1eabc59bc0d53994b2d34e6f131311e0f2991a2cdc8fda8a2c4aa82ded04dd",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02105-02104-02106-video-only.mp4",
+      "source_native_sample_video_sha256": "221249ccbffe785cce1e1a6d35cc7531d28090544d0615f706d22e96e3c9f0fe",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2136,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02137-frame-02136.png",
+      "PNG_sha256": "3f33e3b2fbeba0a834fdcd835a6310399417dacd9f71867f77d812d9894a46a7",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02137-02136-02138-video-only.mp4",
+      "source_native_sample_video_sha256": "2556af883290f2034ec0044e0198e41f7f53fe3d484d4d1aa8672c0d125ae261",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2137,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02137-frame-02137.png",
+      "PNG_sha256": "610372b470429f4ee379a017c6d1394610be8515efb428a584438383e7c4ebc7",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02137-02136-02138-video-only.mp4",
+      "source_native_sample_video_sha256": "2556af883290f2034ec0044e0198e41f7f53fe3d484d4d1aa8672c0d125ae261",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2393,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02394-frame-02393.png",
+      "PNG_sha256": "b99aa7ce675cf337bb760b455c89f6b5138e8e83b935c27b9c8b18402f1c25bf",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02394-02393-02395-video-only.mp4",
+      "source_native_sample_video_sha256": "9af9531a2229d82542c8ad4d0007f4ec8939f3f99c0f650fc369737ab2b61342",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2394,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02394-frame-02394.png",
+      "PNG_sha256": "6543830110021ad4fb9b8007f9c2a891699a3dbeb3636cba5d2fa06ca5ce4738",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02394-02393-02395-video-only.mp4",
+      "source_native_sample_video_sha256": "9af9531a2229d82542c8ad4d0007f4ec8939f3f99c0f650fc369737ab2b61342",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2439,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-full-name-frame-02439.png",
+      "PNG_sha256": "47bee4e5d860f0c87ff206fc23b069e83c5c968556d9d82084a7cf5da9c7cb36",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-full-name-02439-02479-video-only.mp4",
+      "source_native_sample_video_sha256": "51dd7afb9b8ccf797f16b3fcb206fce8d1a8c92f2b662d7684470907f78e8eb8",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2458,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-full-name-frame-02458.png",
+      "PNG_sha256": "970738483b31c9cf5ed90276d50c8b5b52e5fc90493d090de5934be70212a4f3",
+      "exact_decoded_PTS_in_sample": "19/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-full-name-02439-02479-video-only.mp4",
+      "source_native_sample_video_sha256": "51dd7afb9b8ccf797f16b3fcb206fce8d1a8c92f2b662d7684470907f78e8eb8",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2478,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-full-name-frame-02478.png",
+      "PNG_sha256": "f66d12bbe62bbbc49c181808e341034349dda94106cfdba7d24fd197532597d3",
+      "exact_decoded_PTS_in_sample": "13/10",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-full-name-02439-02479-video-only.mp4",
+      "source_native_sample_video_sha256": "51dd7afb9b8ccf797f16b3fcb206fce8d1a8c92f2b662d7684470907f78e8eb8",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2535,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02536-frame-02535.png",
+      "PNG_sha256": "cb2cdc6ea665cedd1db0e529998eb036a053de506d9bd20f2b5c6a793e88f9cb",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02536-02535-02537-video-only.mp4",
+      "source_native_sample_video_sha256": "05e91aa66213809bbd515b82377c1c60ef07d8e03ab6f5dbc8e1bc6e1a03410f",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 2536,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02536-frame-02536.png",
+      "PNG_sha256": "a0b344398247780c788167685636717cc5b71fb785c15ff6f9a3a5c9b72b0fea",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-02536-02535-02537-video-only.mp4",
+      "source_native_sample_video_sha256": "05e91aa66213809bbd515b82377c1c60ef07d8e03ab6f5dbc8e1bc6e1a03410f",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 3904,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-03905-frame-03904.png",
+      "PNG_sha256": "528f526ad11345fea7f1786ebfb00e87b40ea3a84c461345e2543895b59636f1",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-03905-03904-03906-video-only.mp4",
+      "source_native_sample_video_sha256": "ccc4285fbf761b73515eceae061ec7f35d6e782f5f8b83e2a36f71a9b7ce02c9",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 3905,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-03905-frame-03905.png",
+      "PNG_sha256": "faa63c0779466dea6dd20a49e561f0f936e90bd0f014d9324f053995ef1c91c1",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-03905-03904-03906-video-only.mp4",
+      "source_native_sample_video_sha256": "ccc4285fbf761b73515eceae061ec7f35d6e782f5f8b83e2a36f71a9b7ce02c9",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 3907,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-surname-frame-03907.png",
+      "PNG_sha256": "4713870e41245e3f56a9e9c2766f8dad162abd036e728e96532edcb0bb96f02b",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-surname-03907-03925-video-only.mp4",
+      "source_native_sample_video_sha256": "d01bd20ef6cc7c972cb254d28961a2501de5a63c4f3fd0f5d05dbeb8c051a0b6",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 3915,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-surname-frame-03915.png",
+      "PNG_sha256": "0ca763bd5999d791fe0e26ca52716bfc45be375876374f075ccf3fd373b0e783",
+      "exact_decoded_PTS_in_sample": "4/15",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-surname-03907-03925-video-only.mp4",
+      "source_native_sample_video_sha256": "d01bd20ef6cc7c972cb254d28961a2501de5a63c4f3fd0f5d05dbeb8c051a0b6",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 3924,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-surname-frame-03924.png",
+      "PNG_sha256": "8dc2587d816e95aa7c7b48491c32999830fa9d55a68ebbbb77b8641f66767c22",
+      "exact_decoded_PTS_in_sample": "17/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/corrected-surname-03907-03925-video-only.mp4",
+      "source_native_sample_video_sha256": "d01bd20ef6cc7c972cb254d28961a2501de5a63c4f3fd0f5d05dbeb8c051a0b6",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 3995,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-03996-frame-03995.png",
+      "PNG_sha256": "fa1aedd42efcfb1a238e483bcac8181333c8d3ef798994c1ce42d5fe2a6bcf2e",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-03996-03995-03997-video-only.mp4",
+      "source_native_sample_video_sha256": "9d1b1621fba16d3d1a2e74a8c57fffb853e15f0fb304feb6ed14bef55ea775d3",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 3996,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-03996-frame-03996.png",
+      "PNG_sha256": "a86e11f2064954ae44be13c1942992b8ce98101c02cc56e1a3e0f5ffa8ba7cf1",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-03996-03995-03997-video-only.mp4",
+      "source_native_sample_video_sha256": "9d1b1621fba16d3d1a2e74a8c57fffb853e15f0fb304feb6ed14bef55ea775d3",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 4800,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/science-panels-frame-04800.png",
+      "PNG_sha256": "4639d8cf5f5dc08f5a5b42874444a4724ea44f610f2d322c0daa6c391ca101b6",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/science-panels-04800-04801-video-only.mp4",
+      "source_native_sample_video_sha256": "369023eba82c1bb38d0a9aa24a8c1a1944507cb39f1154813976f8b706ccaabe",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 5184,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-05185-frame-05184.png",
+      "PNG_sha256": "7b1e8d2ede575df4863c054651c21cca6fd2b2b699afbae4b56f013c5f03be4a",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-05185-05184-05186-video-only.mp4",
+      "source_native_sample_video_sha256": "4854667c4a7cf61c66b203a6177c094bd7e7ec856134c688d1f061ec083bfd81",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 5185,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-05185-frame-05185.png",
+      "PNG_sha256": "38894cadad645164cc9974f9da324d3ef15225737e3f6db5de20a2c4db9143bf",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-05185-05184-05186-video-only.mp4",
+      "source_native_sample_video_sha256": "4854667c4a7cf61c66b203a6177c094bd7e7ec856134c688d1f061ec083bfd81",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 5199,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-05200-frame-05199.png",
+      "PNG_sha256": "cd19694c8954a877f89252a03abcf0b78ae4953c9e315fd46d89ab3f6e184ecb",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-05200-05199-05201-video-only.mp4",
+      "source_native_sample_video_sha256": "e3a1d7ce3fbd8626ead0da4c58cf1de0616ece22358f10f43c7c920a6e7daac6",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 5200,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-05200-frame-05200.png",
+      "PNG_sha256": "699c9d229c21aa1111a52b6c68b207f680e2c58732f477d409984ad984bb8f7b",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-05200-05199-05201-video-only.mp4",
+      "source_native_sample_video_sha256": "e3a1d7ce3fbd8626ead0da4c58cf1de0616ece22358f10f43c7c920a6e7daac6",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 5780,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/marmoset-layout-frame-05780.png",
+      "PNG_sha256": "3b5952dba89d2a8febd3210e1d873c0b00130a919ee3d86fa73705dc49a0c528",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/marmoset-layout-05780-05781-video-only.mp4",
+      "source_native_sample_video_sha256": "c93fb373c8e658fca9d3dff529b3f6ceff075531d4e4ecc8a0448f3d98df1801",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 7140,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/country-frame-07140.png",
+      "PNG_sha256": "8c5f92fce5b432869fc9ec39d1491ad872aec781dfa11cfd9fb47766f6ef6d96",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/country-07140-07141-video-only.mp4",
+      "source_native_sample_video_sha256": "7212a717627183d65d84dceba3bdfdbff9fed05b7ae1e8899f51537903061375",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 7360,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-07361-frame-07360.png",
+      "PNG_sha256": "b61275f4e6608c9a6526dd30d14041e7e276dfa7d1fbd010de0aa8fcabc515bf",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-07361-07360-07362-video-only.mp4",
+      "source_native_sample_video_sha256": "a9505bd174dace58771d922d6565b57cbe66eba48745a135a51da25c8a204c7d",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 7361,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-07361-frame-07361.png",
+      "PNG_sha256": "f0868a7b545175b60cc0877fa074fededb536067974aaf67117faeb5e2c334cb",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-07361-07360-07362-video-only.mp4",
+      "source_native_sample_video_sha256": "a9505bd174dace58771d922d6565b57cbe66eba48745a135a51da25c8a204c7d",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 7455,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-07456-frame-07455.png",
+      "PNG_sha256": "1c3cc3f340733a1c724ae5e7aabf1a18a8590f60cba98d8e1e567e4b1c86a884",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-07456-07455-07457-video-only.mp4",
+      "source_native_sample_video_sha256": "6c4aa26d721369a798a32a8ae746a51078f4cb7cb440f8e1384b22c2bb32c678",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 7456,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-07456-frame-07456.png",
+      "PNG_sha256": "91348393873ebed62fd1d97c470ff2466ea863784722ccd19422e172c5e4acc6",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-07456-07455-07457-video-only.mp4",
+      "source_native_sample_video_sha256": "6c4aa26d721369a798a32a8ae746a51078f4cb7cb440f8e1384b22c2bb32c678",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 8743,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-08744-frame-08743.png",
+      "PNG_sha256": "d52f8e936bc39e3c3160fdc0df7ebae55452cd4aa070ce1444f01c7f61092416",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-08744-08743-08745-video-only.mp4",
+      "source_native_sample_video_sha256": "903555aa73d1d55b23a519b58ef3cd9bf2f0e91ef056e21f0d83fb89e059506f",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 8744,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-08744-frame-08744.png",
+      "PNG_sha256": "2c679b99512807d97489659bbdf3f9f9190772238d4e625598d4c6502aef7495",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-08744-08743-08745-video-only.mp4",
+      "source_native_sample_video_sha256": "903555aa73d1d55b23a519b58ef3cd9bf2f0e91ef056e21f0d83fb89e059506f",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 8758,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-08759-frame-08758.png",
+      "PNG_sha256": "cebf4d6118cc0967498a96ad33aa8fccd041a2094f703898bd86a86cf68677c7",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-08759-08758-08760-video-only.mp4",
+      "source_native_sample_video_sha256": "eb9af9fc68b94c07e3d3eb2ee71e5afecd0f2d11f7948cb3c29af75e962a9f27",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 8759,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-08759-frame-08759.png",
+      "PNG_sha256": "81aa62455222a568e8ffce88d7f02d11e12a7d37e9eb2bbea7dfbcbfe66f2c8b",
+      "exact_decoded_PTS_in_sample": "1/30",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/switch-08759-08758-08760-video-only.mp4",
+      "source_native_sample_video_sha256": "eb9af9fc68b94c07e3d3eb2ee71e5afecd0f2d11f7948cb3c29af75e962a9f27",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    },
+    {
+      "frame": 12567,
+      "PNG": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/ending-lyric-frame-12567.png",
+      "PNG_sha256": "161e7f388533ca466a16e26aeaad30a8d5aa48f00274c42fce773818cb13e838",
+      "exact_decoded_PTS_in_sample": "0",
+      "source_native_sample_video": "/workspace/video-edit-1008/bilingual-v5/render/preflight-saved-samples/native-samples/ending-lyric-12567-12568-video-only.mp4",
+      "source_native_sample_video_sha256": "31ea6ffd0acb12c34a81ca09bf2b3016473a9708bb604e439d4c3558951c764c",
+      "source_saved_project_sha256": "2c33c055fb681fe44ca38049590496b16324611c3cfd3ca6f2a64f978d8ab899",
+      "whole_frame_visually_reviewed": true
+    }
+  ],
+  "reviewed_switches": [
+    {
+      "segment_id": "7236D73A-F0DE-444e-B75F-F1617D8508CC",
+      "cue": 17,
+      "frame": 1405,
+      "before_frame": 1404,
+      "after_frame": 1405,
+      "previous_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "new_palette": {
+        "ja": "white",
+        "zh": "white"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "7236D73A-F0DE-444e-B75F-F1617D8508CC",
+      "cue": 17,
+      "frame": 1411,
+      "before_frame": 1410,
+      "after_frame": 1411,
+      "previous_palette": {
+        "ja": "white",
+        "zh": "white"
+      },
+      "new_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "95EE31DD-5926-4fbf-A1DC-1D87794D50EF",
+      "cue": 18,
+      "frame": 2100,
+      "before_frame": 2099,
+      "after_frame": 2100,
+      "previous_palette": {
+        "ja": "white",
+        "zh": "black"
+      },
+      "new_palette": {
+        "ja": "white",
+        "zh": "white"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "95EE31DD-5926-4fbf-A1DC-1D87794D50EF",
+      "cue": 18,
+      "frame": 2105,
+      "before_frame": 2104,
+      "after_frame": 2105,
+      "previous_palette": {
+        "ja": "white",
+        "zh": "white"
+      },
+      "new_palette": {
+        "ja": "black",
+        "zh": "white"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "95EE31DD-5926-4fbf-A1DC-1D87794D50EF",
+      "cue": 18,
+      "frame": 2137,
+      "before_frame": 2136,
+      "after_frame": 2137,
+      "previous_palette": {
+        "ja": "black",
+        "zh": "white"
+      },
+      "new_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "62D70D60-C4AE-4f90-BDCF-4F8952149C8A",
+      "cue": 21,
+      "frame": 2394,
+      "before_frame": 2393,
+      "after_frame": 2394,
+      "previous_palette": {
+        "ja": "white",
+        "zh": "black"
+      },
+      "new_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "23311EFB-C7AF-49a8-8431-0890FE4B8881",
+      "cue": 25,
+      "frame": 2536,
+      "before_frame": 2535,
+      "after_frame": 2536,
+      "previous_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "new_palette": {
+        "ja": "black",
+        "zh": "white"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "D80E96D4-B602-4f7b-8582-5A64EB6B5C87",
+      "cue": 50,
+      "frame": 3905,
+      "before_frame": 3904,
+      "after_frame": 3905,
+      "previous_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "new_palette": {
+        "ja": "white",
+        "zh": "white"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "E9B324FA-4ADB-440d-AAF9-0C8E23F86E09",
+      "cue": 53,
+      "frame": 3996,
+      "before_frame": 3995,
+      "after_frame": 3996,
+      "previous_palette": {
+        "ja": "black",
+        "zh": "white"
+      },
+      "new_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "704206BE-C6D3-4f42-82C5-B15FE358E369",
+      "cue": 78,
+      "frame": 5185,
+      "before_frame": 5184,
+      "after_frame": 5185,
+      "previous_palette": {
+        "ja": "white",
+        "zh": "black"
+      },
+      "new_palette": {
+        "ja": "white",
+        "zh": "white"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "704206BE-C6D3-4f42-82C5-B15FE358E369",
+      "cue": 78,
+      "frame": 5200,
+      "before_frame": 5199,
+      "after_frame": 5200,
+      "previous_palette": {
+        "ja": "white",
+        "zh": "white"
+      },
+      "new_palette": {
+        "ja": "white",
+        "zh": "black"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "9DD0F414-9A34-4710-87ED-57D290A95440",
+      "cue": 125,
+      "frame": 7361,
+      "before_frame": 7360,
+      "after_frame": 7361,
+      "previous_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "new_palette": {
+        "ja": "white",
+        "zh": "black"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "FB98CB93-CEF5-4af1-A6B3-E5EAB9D86990",
+      "cue": 127,
+      "frame": 7456,
+      "before_frame": 7455,
+      "after_frame": 7456,
+      "previous_palette": {
+        "ja": "white",
+        "zh": "black"
+      },
+      "new_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "B4577F4C-126A-4b22-A938-49CB53A6AE2E",
+      "cue": 153,
+      "frame": 8744,
+      "before_frame": 8743,
+      "after_frame": 8744,
+      "previous_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "new_palette": {
+        "ja": "black",
+        "zh": "white"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    },
+    {
+      "segment_id": "B4577F4C-126A-4b22-A938-49CB53A6AE2E",
+      "cue": 153,
+      "frame": 8759,
+      "before_frame": 8758,
+      "after_frame": 8759,
+      "previous_palette": {
+        "ja": "black",
+        "zh": "white"
+      },
+      "new_palette": {
+        "ja": "black",
+        "zh": "black"
+      },
+      "whole_before_after_frames_visually_reviewed": true,
+      "passed": true
+    }
+  ],
+  "inspection_sheets_index": "/workspace/video-edit-1008/bilingual-v5/all-change-screenshots/preflight-visual-review/sheets-index.json",
+  "inspection_sheets_index_sha256": "9aaecd733a752117e1fb0de4f3fb8221a1a02870450f3943af0b893328bc7a50",
+  "failed_findings": [],
+  "source_projects_video_PNGs_reports_and_Git_modified": false,
+  "new_files_created_only": [
+    "all-change-screenshots/preflight-visual-review inspection sheets/index/colour check",
+    "root-preflight-native-visual-review.json"
+  ]
+}
