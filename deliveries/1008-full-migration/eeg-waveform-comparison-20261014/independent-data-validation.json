@@ -1,0 +1,182 @@
+{
+  "numeric_extraction_and_label_audit": "PASS",
+  "files_modified_or_downloaded": false,
+  "calibration_formula": "(digital - digital_min) * (physical_max - physical_min) / (digital_max - digital_min) + physical_min",
+  "chinese": {
+    "text_verified_from_original_xlsx_row56": "我打算回学校",
+    "shared_word": "学校",
+    "raw_event_edge_sample": 593715,
+    "raw_trigger_previous_value": 65280.0,
+    "raw_trigger_at_event_value": 65380.0,
+    "imagery_epoch_offset_seconds_verified_from_official_fif_tags": 5,
+    "start_sample": 598715,
+    "start_s": 598.715,
+    "sampling_hz": 1000,
+    "sample_count": 3000,
+    "half_open_window_relative_seconds": [
+      0,
+      3
+    ],
+    "last_sample_relative_seconds": 2.999,
+    "channels": {
+      "Fz_uV": {
+        "original_edf_label": "Fz",
+        "edf_index_zero_based": 59,
+        "physical_unit": "uV",
+        "gain_uV_per_count": 0.0029204058899824524,
+        "points_checked": 3000,
+        "maximum_csv_rounding_error_uV": 4.998064184746909e-10,
+        "first_original_int16": -8332,
+        "first_physical_uV": -17.2702616723888,
+        "range_uV": [
+          -31.521842415503166,
+          46.920259789425515
+        ],
+        "only_digital_to_physical_calibration_detected": true
+      },
+      "Cz_uV": {
+        "original_edf_label": "Cz",
+        "edf_index_zero_based": 62,
+        "physical_unit": "uV",
+        "gain_uV_per_count": 0.0025027084763866634,
+        "points_checked": 3000,
+        "maximum_csv_rounding_error_uV": 4.995914792971234e-10,
+        "first_original_int16": 6310,
+        "first_physical_uV": 3.495141840238034,
+        "range_uV": [
+          -2.1534711909666697,
+          28.116787830930022
+        ],
+        "only_digital_to_physical_calibration_detected": true
+      },
+      "C3_uV": {
+        "original_edf_label": "C3",
+        "edf_index_zero_based": 25,
+        "physical_unit": "uV",
+        "gain_uV_per_count": 0.007312741283283741,
+        "points_checked": 3000,
+        "maximum_csv_rounding_error_uV": 4.998175207049371e-10,
+        "first_original_int16": 1682,
+        "first_physical_uV": -31.6390627908751,
+        "range_uV": [
+          -41.59901641870755,
+          30.03659719233997
+        ],
+        "only_digital_to_physical_calibration_detected": true
+      },
+      "C4_uV": {
+        "original_edf_label": "C4",
+        "edf_index_zero_based": 104,
+        "physical_unit": "uV",
+        "gain_uV_per_count": 0.017609538414587622,
+        "points_checked": 3000,
+        "maximum_csv_rounding_error_uV": 5.000853064984767e-10,
+        "first_original_int16": 14331,
+        "first_physical_uV": -21.658350211337506,
+        "range_uV": [
+          -47.896562449073144,
+          33.97018164034478
+        ],
+        "only_digital_to_physical_calibration_detected": true
+      }
+    },
+    "reference": "not explicitly specified in checked header; not inferred",
+    "csv_sha256": "87b99296f1c31b3b4035a8cc306f2b44f49fef978843219e9177096abbe00826"
+  },
+  "japanese": {
+    "official_events_value": "現在は地域外の学校へ通っている。成績は?",
+    "official_events_trial_type": "covert",
+    "shared_word": "学校",
+    "start_sample": 1940323,
+    "start_s_exact_from_samples": 1616.9358333333332,
+    "events_rounded_onset_s": 1616.9358,
+    "sampling_hz": 1200,
+    "sample_count": 3600,
+    "half_open_window_relative_seconds": [
+      0,
+      3
+    ],
+    "last_sample_relative_seconds": 2.9991666666666665,
+    "continuous_tal_record_times_s": [
+      1616.0,
+      1617.0,
+      1618.0,
+      1619.0
+    ],
+    "all_128_int16_npz_values_equal_source_bytes": true,
+    "channels": {
+      "EEG001_uV": {
+        "original_edf_label": "EEG001",
+        "edf_index_zero_based": 0,
+        "physical_unit": "uV",
+        "gain_uV_per_count": 11.951110873744925,
+        "points_checked": 3600,
+        "maximum_csv_rounding_error_uV": 4.997673386242241e-10,
+        "first_original_int16": -3151,
+        "first_physical_uV": -405.900363170309,
+        "range_uV": [
+          -1290.2825678274385,
+          -11.513704336714
+        ],
+        "only_digital_to_physical_calibration_detected": true
+      },
+      "EEG064_uV": {
+        "original_edf_label": "EEG064",
+        "edf_index_zero_based": 63,
+        "physical_unit": "uV",
+        "gain_uV_per_count": 11.951110873744925,
+        "points_checked": 3600,
+        "maximum_csv_rounding_error_uV": 4.997673386242241e-10,
+        "first_original_int16": -3149,
+        "first_physical_uV": -381.99814142280957,
+        "range_uV": [
+          -1170.7714590899996,
+          215.55740226444323
+        ],
+        "only_digital_to_physical_calibration_detected": true
+      },
+      "EEG128_uV": {
+        "original_edf_label": "EEG128",
+        "edf_index_zero_based": 127,
+        "physical_unit": "uV",
+        "gain_uV_per_count": 11.951110873744925,
+        "points_checked": 3600,
+        "maximum_csv_rounding_error_uV": 4.974936018697917e-10,
+        "first_original_int16": -3151,
+        "first_physical_uV": -405.900363170309,
+        "range_uV": [
+          -1075.1625721000019,
+          167.75295876944438
+        ],
+        "only_digital_to_physical_calibration_detected": true
+      }
+    },
+    "reference": "FCz",
+    "original_channel_names_preserved": true,
+    "trigger_edge_independently_observed_in_exported_edf": false,
+    "trigger_slot_139_digital_values_around_onset": [
+      -3117,
+      -3117,
+      -3117,
+      -3117,
+      -3117,
+      -3117,
+      -3117,
+      -3117,
+      -3117,
+      -3117,
+      -3117
+    ],
+    "csv_sha256": "fbee3632a9656196ba10b5ea7f53c0d5033cb0254fff5b37b18e56e25867aec9"
+  },
+  "scope": "Task-phase-aligned actual raw traces from two sentence imagery trials, both containing the shared word 学校. No word-level onset is established.",
+  "limitations": [
+    "Different full sentences, people, recording systems, electrode positions and references; not a controlled Chinese-vs-Japanese language experiment.",
+    "Japanese transcript comes from ASR-labelled events; this audit did not listen to source audio or verify the sentence by ear.",
+    "No independent inner-speech actual onset or within-sentence school-word onset is observable; t0 is a task/event marker.",
+    "Japanese source export has a physical calibration step about 11.9511 uV/count. Raw offset and amplitude are not comparable language effects.",
+    "Japanese EEG001/EEG064/EEG128 must not be renamed Fz/Cz/C4 or presented as equivalent recording sites.",
+    "Source raw traces contain acquisition/export properties and artifacts; no filtering, baseline subtraction, normalization, re-referencing or averaging was added in the audited CSVs.",
+    "Partial source range hashes verified; full 449 MB / 1.25 GB files were not downloaded or independently full-file checksummed."
+  ]
+}

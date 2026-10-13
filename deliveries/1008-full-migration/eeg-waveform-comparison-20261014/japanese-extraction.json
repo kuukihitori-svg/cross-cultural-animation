@@ -1,0 +1,96 @@
+{
+  "dataset": "NEMAR on007808",
+  "version": "v1.0.0",
+  "doi": "10.82901/nemar.on007808.v1.0.0",
+  "recording": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01",
+  "source_eeg_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+  "source_events_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+  "trial": {
+    "onset": "1616.9358",
+    "duration": "5.0000",
+    "trial_type": "covert",
+    "wav_onset": "n/a",
+    "sample": "1940323",
+    "value": "現在は地域外の学校へ通っている。成績は?"
+  },
+  "word_specific_time_unknown": true,
+  "window_seconds": [
+    0,
+    3
+  ],
+  "samples": 3600,
+  "sampling_frequency_hz": 1200,
+  "exact_start_seconds": 1616.9358333333332,
+  "label_rounded_onset_seconds": 1616.9358,
+  "onset_rounding_error_seconds": 3.333333324917476e-05,
+  "EDF_type": "EDF+C",
+  "continuity_verified_record_tal_times": [
+    {
+      "record_index": 1616,
+      "edf_tal_time_seconds": 1616.0,
+      "annotation_ascii_repr": "'+1616\\x14\\x14\\x00'"
+    },
+    {
+      "record_index": 1617,
+      "edf_tal_time_seconds": 1617.0,
+      "annotation_ascii_repr": "'+1617\\x14\\x14\\x00'"
+    },
+    {
+      "record_index": 1618,
+      "edf_tal_time_seconds": 1618.0,
+      "annotation_ascii_repr": "'+1618\\x14\\x14\\x00'"
+    },
+    {
+      "record_index": 1619,
+      "edf_tal_time_seconds": 1619.0,
+      "annotation_ascii_repr": "'+1619\\x14\\x14\\x00'"
+    }
+  ],
+  "raw_edf_range": [
+    543025280,
+    544369311
+  ],
+  "physical_unit": "microvolts",
+  "unit_evidence": "EDF signal dimensions uV and channels.tsv units µV",
+  "calibration_formula": "physical=(digital-digital_min)*(physical_max-physical_min)/(digital_max-digital_min)+physical_min",
+  "calibration_gain_microvolts_per_count": 11.951110873744925,
+  "filtering_applied": false,
+  "baseline_subtraction_applied": false,
+  "normalization_applied": false,
+  "reference": "FCz (run eeg.json)",
+  "channel_mapping": "Actual EEG001..EEG128 labels; not asserted equal to standard Cz/Fz",
+  "files": {
+    "japanese-school-raw-0-3sec.npz": "d995022102cf6994ec21e7ecc9458ca66627e583aa3d527dc01c5bddd1041197",
+    "japanese-school-raw-0-3sec.csv": "fbee3632a9656196ba10b5ea7f53c0d5033cb0254fff5b37b18e56e25867aec9",
+    "school-records-1616-1619.response": "78a00d7f4e39592321ca65df7d3d18903117050587e711ad7d99f39510e6578d",
+    "school-edf-header.response": "75a1ae8f58d8d4b858b2937dcd2d764d58f44def2cd9cd8c1c9e109d9e4487ad",
+    "school-channels.response": "78a674e8f073981a85a75875185488f6390a869c22ecfdc28637a25d6b3ea895",
+    "school-eeg-json.response": "63019cf12f65251837f3d163cdce71696ca297985b4cbf6f90b89c7e8ecbd0bd",
+    "ses-20240326_run-01_events.response": "c33ea1cf508bdd5f609d66503300eb8d93e5b7fb9ea069d51e887e3fafbf49b7"
+  },
+  "all128_min_microvolts": -4003.1847361675464,
+  "all128_max_microvolts": 1637.739596240106,
+  "csv_channel_ranges": {
+    "EEG001": [
+      -1290.2825678274385,
+      -11.513704336714
+    ],
+    "EEG064": [
+      -1170.7714590899996,
+      215.55740226444323
+    ],
+    "EEG128": [
+      -1075.1625721000019,
+      167.75295876944438
+    ]
+  },
+  "word_present_in_provided_ASR_label": "学校",
+  "provided_label_provenance": "ASR transcript according to task-listeningcovert_acq-pangolin_events.json; no visual Kanji prompt verified",
+  "pairing_limitations": [
+    "Japanese task uses auditory prompt followed by inner speech, while Chisco uses visual Chinese sentence prompt",
+    "Contains a common written word in labels, not a controlled isolated-word bilingual experiment",
+    "Provided transcript does not verify the exact contents of an individual internal utterance",
+    "No within-sentence word-specific onset available",
+    "Native channel IDs do not imply equal electrode positions"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "dataset": "Chisco ds005170",
+  "paper_doi": "10.1038/s41597-024-04114-1",
+  "task": "whole-sentence imagined speech / covert articulation after sentence disappears",
+  "text": "我打算回学校",
+  "shared_exact_hanzi_word": "学校",
+  "shared_word_is_only_part_of_the_chinese_sentence": true,
+  "shared_word_individual_onset_available": false,
+  "subject": "sub-01",
+  "session": "ses-02",
+  "run": "08",
+  "trial_number_one_based": 55,
+  "original_trial_index_zero_based": 54,
+  "source_excel_row": 56,
+  "fif_retained_epoch_index_zero_based": 54,
+  "raw_trial_marker": 65380,
+  "raw_trial_onset_sample": 593715,
+  "raw_trial_onset_s": 593.715,
+  "author_fif_trial_onset_sample_at_500Hz": 296858,
+  "author_fif_trial_onset_s": 593.716,
+  "raw_to_fif_onset_difference_ms": 1,
+  "imagery_onset_definition": "trial start + 5 seconds, verified by published paradigm, author preprocessing code and actual official FIF first/last sample tags",
+  "raw_imagery_onset_sample": 598715,
+  "raw_imagery_onset_s": 598.715,
+  "full_imagery_duration_s": 3.3,
+  "selected_interval_s_half_open": [
+    598.715,
+    601.715
+  ],
+  "raw_selected_relative_times_ms": [
+    0,
+    2999
+  ],
+  "raw_selected_points": 3000,
+  "raw_sampling_hz": 1000,
+  "raw_channels": {
+    "Fz": {
+      "edf_channel_index_zero_based": 59,
+      "unit": "uV",
+      "physical_min": -88.6333,
+      "physical_max": 102.7555,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "Cz": {
+      "edf_channel_index_zero_based": 62,
+      "unit": "uV",
+      "physical_min": -94.3057,
+      "physical_max": 69.7093,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "C3": {
+      "edf_channel_index_zero_based": 25,
+      "unit": "uV",
+      "physical_min": -283.563,
+      "physical_max": 195.6775,
+      "digital_min": -32768,
+      "digital_max": 32767
+    },
+    "C4": {
+      "edf_channel_index_zero_based": 104,
+      "unit": "uV",
+      "physical_min": -851.05,
+      "physical_max": 302.9911,
+      "digital_min": -32768,
+      "digital_max": 32767
+    }
+  },
+  "raw_transformations": "EDF digital-to-physical calibration only; no added filter, baseline subtraction, re-reference, normalization or averaging",
+  "raw_acquisition_reference": "not explicitly specified in checked paper or EDF header; not inferred",
+  "Pz_available": false,
+  "author_preprocessed_sampling_hz": 500,
+  "author_preprocessed_relative_times_ms": [
+    0,
+    2998
+  ],
+  "author_preprocessed_points": 1500,
+  "author_preprocessed_transformations": "original author processing: resampling, PREP/reference and bad-channel handling, line-noise and 1Hz high-pass filtering, Autoreject, ICA; only V-to-uV conversion added here",
+  "raw_csv": "chisco-sub01-run08-trial055-school-raw-imagery-0-2999ms.csv",
+  "author_preprocessed_csv": "chisco-sub01-run08-trial055-school-author-preprocessed-imagery-0-2998ms.csv",
+  "author_fif_source_trial_count": 150,
+  "author_fif_retained_trial_count": 146,
+  "all_metadata_sentences_matched_to_official_selection_and_stimulus_rows": true,
+  "raw_marker_observed_in_actual_edf": true,
+  "raw_edf_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+  "official_fif_url": "https://s3.amazonaws.com/openneuro.org/ds005170/derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-08_eeg.fif",
+  "official_stimulus_url": "https://s3.amazonaws.com/openneuro.org/ds005170/textdataset/split_data_8.xlsx",
+  "source_version_check": {
+    "pointers": [
+      {
+        "snapshot": "1.0.1",
+        "kind": "edf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005170/1.0.1/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+        "size": 449577760,
+        "sha256": "f0a52410a1e6fb32651f90adac817ab9405a5ad760d23fa4477ba38454e8bd15"
+      },
+      {
+        "snapshot": "1.0.1",
+        "kind": "fif",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005170/1.0.1/derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-08_eeg.fif",
+        "size": 120556361,
+        "sha256": "ab95d749008aba4891cbf645284dd32ad64a7754e41adf6aaf042ea1c78b1be2"
+      },
+      {
+        "snapshot": "1.0.1",
+        "kind": "xlsx",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005170/1.0.1/textdataset/split_data_8.xlsx",
+        "size": 9690,
+        "sha256": "0052d86a59ab149ec2532aa3c617b081567ce4afae22d106392b28ed87aacbdc"
+      },
+      {
+        "snapshot": "1.1.2",
+        "kind": "edf",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005170/1.1.2/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+        "size": 449577760,
+        "sha256": "f0a52410a1e6fb32651f90adac817ab9405a5ad760d23fa4477ba38454e8bd15"
+      },
+      {
+        "snapshot": "1.1.2",
+        "kind": "fif",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005170/1.1.2/derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-08_eeg.fif",
+        "size": 120556361,
+        "sha256": "ab95d749008aba4891cbf645284dd32ad64a7754e41adf6aaf042ea1c78b1be2"
+      },
+      {
+        "snapshot": "1.1.2",
+        "kind": "xlsx",
+        "url": "https://raw.githubusercontent.com/OpenNeuroDatasets/ds005170/1.1.2/textdataset/split_data_8.xlsx",
+        "size": 9690,
+        "sha256": "0052d86a59ab149ec2532aa3c617b081567ce4afae22d106392b28ed87aacbdc"
+      }
+    ],
+    "xlsx_actual_sha256": "0052d86a59ab149ec2532aa3c617b081567ce4afae22d106392b28ed87aacbdc",
+    "identical_annex_identifier_at_both_snapshots": true,
+    "edf_and_fif_full_file_checksums_computed": false
+  },
+  "raw_source_ranges": {
+    "raw_event_sample": 593715,
+    "raw_event_time_s": 593.715,
+    "fif_event_sample": 296858,
+    "fif_event_time_s": 593.716,
+    "imagery_onset_sample": 598715,
+    "imagery_onset_s": 598.715,
+    "event_range": {
+      "first_record": 2967,
+      "requested_start_byte": 159065760,
+      "requested_end_byte": 159280159,
+      "content_range": "bytes 159065760-159280159/449577760",
+      "bytes": 214400,
+      "sha256": "86e691a37b10330306d0732add6ff3d5960225f19794a4e94e442e4b49def942"
+    },
+    "imagery_range": {
+      "first_record": 2993,
+      "requested_start_byte": 160459360,
+      "requested_end_byte": 161316959,
+      "content_range": "bytes 160459360-161316959/449577760",
+      "bytes": 857600,
+      "sha256": "17a892d512cba3a771a307a447faf2ff305a668c897ba87e9f2d41a3f4bc2ea1"
+    }
+  },
+  "csv_sha256": {
+    "chisco-sub01-run08-trial055-school-raw-imagery-0-2999ms.csv": "87b99296f1c31b3b4035a8cc306f2b44f49fef978843219e9177096abbe00826",
+    "chisco-sub01-run08-trial055-school-author-preprocessed-imagery-0-2998ms.csv": "d4dc08aa5cbdf8658ef6f2c058dc55a3d2a50346eb1e9803bd079c561364bcf7"
+  },
+  "japanese_dataset_read_or_rendered_by_this_agent": false
+}

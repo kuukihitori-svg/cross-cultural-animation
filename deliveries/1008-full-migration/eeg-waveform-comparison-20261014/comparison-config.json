@@ -1,0 +1,26 @@
+{
+  "font_path": "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc",
+  "sources": [
+    {
+      "csv": "chisco-sub01-run08-trial055-school-raw-imagery-0-2999ms.csv",
+      "time_column": "imagery_relative_ms",
+      "time_to_seconds": 0.001,
+      "channel_column": "Cz_uV",
+      "sample_count": 3000,
+      "sampling_frequency_hz": 1000,
+      "color": "#087d83",
+      "display_title": "中文｜整句想象：我打算回学校",
+      "display_metadata": "Chisco · sub-01 / ses-02 / run-08 / trial 55 · Cz · 1000 Hz · 起点 = 598.715 秒 · 原始 μV"
+    },
+    {
+      "csv": "japanese-school-raw-0-3sec.csv",
+      "time_column": "time_from_imagery_onset_s",
+      "channel_column": "EEG001_uV",
+      "sample_count": 3600,
+      "sampling_frequency_hz": 1200,
+      "color": "#b86316",
+      "display_title": "日语｜听后默念：現在は地域外の学校へ通っている。成績は?",
+      "display_metadata": "NEMAR on007808 · sub-01 / ses-20240326 / run-01 · EEG001（自定义电极）· 1200 Hz · 起点 = 1616.935833 秒"
+    }
+  ]
+}
