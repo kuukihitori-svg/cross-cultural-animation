@@ -1,0 +1,1680 @@
+{
+  "candidate": "/workspace/video-edit-1008/subtitle-revert-country/1008-country-reverted-candidate.kdenlive",
+  "candidate_sha256": "78b640d7c26fef43519bea1a0f46ead0edc52aa0c1d39c7ce18e23bbb0cf22b6",
+  "previous_verified_revision": "/workspace/video-edit-1008/subtitle-fix/1008-subtitle-fixed-verified.kdenlive",
+  "previous_verified_revision_sha256": "ffb92385d90aaed52e6a48dd10041c6c17baf381f386c0a642819199735f8301",
+  "original_migration": "/workspace/video-edit-1008/full-migration/1008-full-verified-pcm.kdenlive",
+  "original_migration_sha256": "9bbaf7958e83620b1f1c642d8104f6698da47db116757800844704d2c81818a3",
+  "user_reverted_country": true,
+  "changes": [
+    {
+      "segment_id": "C24DE085-31D7-4170-9309-DAC7745F7FB0",
+      "cue": 120,
+      "bin_id": "196",
+      "producer_ids": [
+        "source_193"
+      ],
+      "old_text": "中国とアメリカの研究者は",
+      "new_text": "中国と日本の研究者は",
+      "word_correction": true,
+      "layout_only": false,
+      "change_type": "user_requested_revert",
+      "global_start_frame": 7100,
+      "global_end_frame_exclusive": 7164,
+      "restored_exact_original_gui_xml": true,
+      "restored_title_xml": "/workspace/video-edit-1008/subtitle-revert-country/titles/country-original-restored.kdenlivetitle",
+      "source_original_gui_title_xml_sha256": "9df3683c7995351ec8e3efc30b0628ceeea153c98cbe9c8e8732ff2125eda6b0",
+      "audio_revision_pending": false,
+      "reason": "用户明确要求截图4第一行恢复原句「中国と日本の研究者は」。仅撤回该项科学国别改写；原句和原布局完全恢复，其余修正保留。"
+    }
+  ],
+  "changed_segment_ids": [
+    "C24DE085-31D7-4170-9309-DAC7745F7FB0"
+  ],
+  "text_difference_count_relative_to_v2": 1,
+  "title_xml_difference_count_relative_to_v2": 1,
+  "layout_only_changes_relative_to_v2": 0,
+  "word_corrections": 16,
+  "layout_only_titles": 3,
+  "total_changed_titles": 19,
+  "summary_counts_scope": "cumulative relative to original migration",
+  "cumulative_changes": [
+    {
+      "segment_id": "002BE3EB-C460-48ae-BC36-7066B4260F30",
+      "bin_id": "96",
+      "original_manifest_bin_id": "103",
+      "producer_ids": [
+        "source_93"
+      ],
+      "old_text": "シェア·フロントです",
+      "new_text": "シャア・フロンタルです",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 2341,
+      "global_end_frame_exclusive": 2388,
+      "correction_evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/片尾字幕/片尾字幕_日文.txt",
+          "quote": "シャア.フロンタル 役"
+        },
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 1,
+          "quote": "who: 夏亚"
+        },
+        {
+          "path": "articles/ten-minute-neuroscience/十分钟讲述与对白.md",
+          "quote": "夏亚／シャア｜日文配音"
+        }
+      ],
+      "correction_reason": "片尾正式角色名为シャア.フロンタル，现シェア·フロント与两个词均不一致。按作品自身角色表修正，不按其他作品名字推定。",
+      "source_title_xmldata_sha256": "eadf6a67f2af6e841d54c53c98667579451cb0b817be4146fd7c575b27013813",
+      "source_item_count": 3,
+      "actual_native_glyph_bbox_before": [
+        575,
+        989,
+        1291,
+        1054
+      ],
+      "native_origin_glyph_bbox": [
+        7,
+        4,
+        831,
+        75
+      ],
+      "target_native_ink_center": [
+        933.0,
+        1021.5
+      ],
+      "reference_native_ink_center": [
+        933.0,
+        1021.5
+      ],
+      "revised_item_count": 3,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400",
+        "400",
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        521,
+        986,
+        1345,
+        1057
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-001.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/002BE3EB-C460-48ae-BC36-7066B4260F30.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "002BE3EB-C460-48ae-BC36-7066B4260F30",
+        "old": "シェア·フロントです",
+        "new": "シャア・フロンタルです",
+        "start_frame": 2341,
+        "end_frame": 2388,
+        "kind": "dialogue",
+        "cue": 20,
+        "evidence": [
+          {
+            "path": "articles/ten-minute-neuroscience/片尾字幕/片尾字幕_日文.txt",
+            "quote": "シャア.フロンタル 役"
+          },
+          {
+            "path": "articles/ten-minute-neuroscience/dialogue.json",
+            "section": 1,
+            "quote": "who: 夏亚"
+          },
+          {
+            "path": "articles/ten-minute-neuroscience/十分钟讲述与对白.md",
+            "quote": "夏亚／シャア｜日文配音"
+          }
+        ],
+        "reason": "片尾正式角色名为シャア.フロンタル，现シェア·フロント与两个词均不一致。按作品自身角色表修正，不按其他作品名字推定。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "61BFBFE6-6048-4fe4-942B-1D2E7DB36C86",
+      "bin_id": "107",
+      "original_manifest_bin_id": "114",
+      "producer_ids": [
+        "source_104"
+      ],
+      "old_text": "分类モデルの",
+      "new_text": "分類モデルの",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 2953,
+      "global_end_frame_exclusive": 2982,
+      "correction_evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 10,
+          "quote": "分類の正確さと、生活の中での役立ち方も"
+        }
+      ],
+      "correction_reason": "日语分類误用了中文简体类。只改字形，保留演员的词序。",
+      "source_title_xmldata_sha256": "172c3d3ab08f5a4337e65155bfe725775acdf327e59df1815e911b900c272555",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        710,
+        985,
+        1156,
+        1058
+      ],
+      "native_origin_glyph_bbox": [
+        7,
+        1,
+        454,
+        74
+      ],
+      "target_native_ink_center": [
+        933.0,
+        1021.5
+      ],
+      "reference_native_ink_center": [
+        933.0,
+        1021.5
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        709,
+        985,
+        1156,
+        1058
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-002.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/61BFBFE6-6048-4fe4-942B-1D2E7DB36C86.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "61BFBFE6-6048-4fe4-942B-1D2E7DB36C86",
+        "old": "分类モデルの",
+        "new": "分類モデルの",
+        "start_frame": 2953,
+        "end_frame": 2982,
+        "kind": "dialogue",
+        "cue": 31,
+        "evidence": [
+          {
+            "path": "articles/ten-minute-neuroscience/dialogue.json",
+            "section": 10,
+            "quote": "分類の正確さと、生活の中での役立ち方も"
+          }
+        ],
+        "reason": "日语分類误用了中文简体类。只改字形，保留演员的词序。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "ABB5948D-9604-428a-A884-6B28C7089512",
+      "bin_id": "111",
+      "original_manifest_bin_id": "118",
+      "producer_ids": [
+        "source_108"
+      ],
+      "old_text": "うん四つの分类があります",
+      "new_text": "うん四つの分類があります",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 3065,
+      "global_end_frame_exclusive": 3125,
+      "correction_evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 10,
+          "quote": "分類の正確さと、生活の中での役立ち方も"
+        }
+      ],
+      "correction_reason": "日语分類误用了中文简体类。保留うん和四つ等演员口语。",
+      "source_title_xmldata_sha256": "f7fec37366c2cf8276f7d628c9b5b618f9ed08b8e17fe19d1b1c045bf558ca35",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        486,
+        985,
+        1381,
+        1057
+      ],
+      "native_origin_glyph_bbox": [
+        16,
+        2,
+        911,
+        74
+      ],
+      "target_native_ink_center": [
+        933.5,
+        1021.0
+      ],
+      "reference_native_ink_center": [
+        933.5,
+        1021.0
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        486,
+        985,
+        1381,
+        1057
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-003.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/ABB5948D-9604-428a-A884-6B28C7089512.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "ABB5948D-9604-428a-A884-6B28C7089512",
+        "old": "うん四つの分类があります",
+        "new": "うん四つの分類があります",
+        "start_frame": 3065,
+        "end_frame": 3125,
+        "kind": "dialogue",
+        "cue": 35,
+        "evidence": [
+          {
+            "path": "articles/ten-minute-neuroscience/dialogue.json",
+            "section": 10,
+            "quote": "分類の正確さと、生活の中での役立ち方も"
+          }
+        ],
+        "reason": "日语分類误用了中文简体类。保留うん和四つ等演员口语。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "30735297-BBFF-4efe-8C3E-2870CDADACBE",
+      "bin_id": "119",
+      "original_manifest_bin_id": "126",
+      "producer_ids": [
+        "source_116"
+      ],
+      "old_text": "実際にあなたのドウツを",
+      "new_text": "実際にあなたのdotsを",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 3562,
+      "global_end_frame_exclusive": 3619,
+      "correction_evidence": [
+        {
+          "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+          "quote": "dots 是电脑里的 AI 小助手"
+        },
+        {
+          "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+          "quote": "こんにちは、dotsです。記録の整理と解析を手伝います。"
+        },
+        {
+          "source": "original_srt",
+          "cue": 39,
+          "quote": "dots をアップロードしました"
+        }
+      ],
+      "correction_reason": "作品前期脚本明确命名助手dots；用既定拉丁拼写统一ドウツ，不猜测日文发音。",
+      "source_title_xmldata_sha256": "a67919d2204da94445971c14025303c07792094cc275ab9155d52bcb34f00859",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        521,
+        985,
+        1345,
+        1057
+      ],
+      "native_origin_glyph_bbox": [
+        8,
+        3,
+        762,
+        74
+      ],
+      "target_native_ink_center": [
+        933.0,
+        1021.0
+      ],
+      "reference_native_ink_center": [
+        933.0,
+        1021.0
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        556,
+        985,
+        1310,
+        1056
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-004.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/30735297-BBFF-4efe-8C3E-2870CDADACBE.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "30735297-BBFF-4efe-8C3E-2870CDADACBE",
+        "old": "実際にあなたのドウツを",
+        "new": "実際にあなたのdotsを",
+        "start_frame": 3562,
+        "end_frame": 3619,
+        "kind": "dialogue",
+        "cue": 43,
+        "evidence": [
+          {
+            "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+            "quote": "dots 是电脑里的 AI 小助手"
+          },
+          {
+            "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+            "quote": "こんにちは、dotsです。記録の整理と解析を手伝います。"
+          },
+          {
+            "source": "original_srt",
+            "cue": 39,
+            "quote": "dots をアップロードしました"
+          }
+        ],
+        "reason": "作品前期脚本明确命名助手dots；用既定拉丁拼写统一ドウツ，不猜测日文发音。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "425093F1-A30B-4348-AF92-D205D11E3B59",
+      "bin_id": "123",
+      "original_manifest_bin_id": "130",
+      "producer_ids": [
+        "source_120"
+      ],
+      "old_text": "DotsのRIZUです",
+      "new_text": "dotsのRIZUです",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 3792,
+      "global_end_frame_exclusive": 3836,
+      "correction_evidence": [
+        {
+          "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+          "quote": "こんにちは、dotsです。記録の整理と解析を手伝います。"
+        }
+      ],
+      "correction_reason": "统一正式助手名dots的大小写；RIZU缺少完整名字表，保持原样。",
+      "source_title_xmldata_sha256": "cc67e307c66796b925e7cc8e877a44dac524c4c181fc7fd5f0df369497a6bfa4",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        656,
+        989,
+        1210,
+        1054
+      ],
+      "native_origin_glyph_bbox": [
+        7,
+        6,
+        560,
+        72
+      ],
+      "target_native_ink_center": [
+        933.0,
+        1021.5
+      ],
+      "reference_native_ink_center": [
+        933.0,
+        1021.5
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        657,
+        988,
+        1209,
+        1054
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-005.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/425093F1-A30B-4348-AF92-D205D11E3B59.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "425093F1-A30B-4348-AF92-D205D11E3B59",
+        "old": "DotsのRIZUです",
+        "new": "dotsのRIZUです",
+        "start_frame": 3792,
+        "end_frame": 3836,
+        "kind": "dialogue",
+        "cue": 47,
+        "evidence": [
+          {
+            "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+            "quote": "こんにちは、dotsです。記録の整理と解析を手伝います。"
+          }
+        ],
+        "reason": "统一正式助手名dots的大小写；RIZU缺少完整名字表，保持原样。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "ACA66CB1-1C73-4bdd-B211-B9711DC178BB",
+      "bin_id": "127",
+      "original_manifest_bin_id": "134",
+      "producer_ids": [
+        "source_124"
+      ],
+      "old_text": "ベイさん",
+      "new_text": "レイさん",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 3907,
+      "global_end_frame_exclusive": 3925,
+      "correction_evidence": [
+        "Latest original film credits: ララ.レイ 役",
+        "Original source voice file 九州そら_丽兹自己紹介_rara_reisan.wav"
+      ],
+      "correction_reason": "正式角色名及原独立语音文件名均为レイ/reisan，统一人物称呼。",
+      "source_title_xmldata_sha256": "5c38e942aa1353eb8125571e6df650652c7082b31a1e36f1ff587aae572ac25f",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        784,
+        989,
+        1082,
+        1053
+      ],
+      "native_origin_glyph_bbox": [
+        19,
+        6,
+        304,
+        71
+      ],
+      "target_native_ink_center": [
+        933.0,
+        1021.0
+      ],
+      "reference_native_ink_center": [
+        933.0,
+        1021.0
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        791,
+        988,
+        1076,
+        1053
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-006.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/ACA66CB1-1C73-4bdd-B211-B9711DC178BB.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "ACA66CB1-1C73-4bdd-B211-B9711DC178BB",
+        "old": "ベイさん",
+        "new": "レイさん",
+        "start_frame": 3907,
+        "end_frame": 3925,
+        "kind": "dialogue",
+        "cue": 51,
+        "evidence": [
+          "Latest original film credits: ララ.レイ 役",
+          "Original source voice file 九州そら_丽兹自己紹介_rara_reisan.wav"
+        ],
+        "reason": "正式角色名及原独立语音文件名均为レイ/reisan，统一人物称呼。",
+        "audio_revision_pending": false
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "44C01C27-0F6F-4fc5-8E30-A505C5AA79BC",
+      "bin_id": "135",
+      "original_manifest_bin_id": "142",
+      "producer_ids": [
+        "source_132"
+      ],
+      "old_text": "じゃあドッツに",
+      "new_text": "じゃあdotsに",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 4212,
+      "global_end_frame_exclusive": 4254,
+      "correction_evidence": [
+        {
+          "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+          "quote": "dots 是电脑里的 AI 小助手"
+        },
+        {
+          "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+          "quote": "こんにちは、dotsです。記録の整理と解析を手伝います。"
+        }
+      ],
+      "correction_reason": "作品前期脚本明确命名助手dots；统一ドッツ为既定拉丁拼写。",
+      "source_title_xmldata_sha256": "4a39b2ff89d478f394c6a12618f3e2a6f963f74858bb0699f583a565327d09a9",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        679,
+        987,
+        1187,
+        1055
+      ],
+      "native_origin_glyph_bbox": [
+        20,
+        6,
+        459,
+        73
+      ],
+      "target_native_ink_center": [
+        933.0,
+        1021.0
+      ],
+      "reference_native_ink_center": [
+        933.0,
+        1021.0
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        713,
+        987,
+        1153,
+        1055
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-007.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/44C01C27-0F6F-4fc5-8E30-A505C5AA79BC.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "44C01C27-0F6F-4fc5-8E30-A505C5AA79BC",
+        "old": "じゃあドッツに",
+        "new": "じゃあdotsに",
+        "start_frame": 4212,
+        "end_frame": 4254,
+        "kind": "dialogue",
+        "cue": 59,
+        "evidence": [
+          {
+            "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+            "quote": "dots 是电脑里的 AI 小助手"
+          },
+          {
+            "path": "scripts/脑电的另一端_五分钟日文脚本.md",
+            "quote": "こんにちは、dotsです。記録の整理と解析を手伝います。"
+          }
+        ],
+        "reason": "作品前期脚本明确命名助手dots；统一ドッツ为既定拉丁拼写。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "2042D2F0-6B86-4f5e-8E45-0EA6B6DD290E",
+      "bin_id": "140",
+      "original_manifest_bin_id": "147",
+      "producer_ids": [
+        "source_137"
+      ],
+      "old_text": "はいシャーさん",
+      "new_text": "はいシャアさん",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 4443,
+      "global_end_frame_exclusive": 4477,
+      "correction_evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/片尾字幕/片尾字幕_日文.txt",
+          "quote": "シャア.フロンタル 役"
+        },
+        {
+          "source": "imported_audio_filename",
+          "quote": "九州そら_はい_シャアさん_清晰加速版_14590118551224045995.wav"
+        }
+      ],
+      "correction_reason": "正式名字シャア；原配音素材名也明确为はい_シャアさん。シャー虽近似发音，但不是本片名字写法。",
+      "source_title_xmldata_sha256": "eb2b82d4a8188abfa8f93be068b1e03ef1a9fcebee2804b1c5403ac338d88e0a",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        673,
+        987,
+        1194,
+        1056
+      ],
+      "native_origin_glyph_bbox": [
+        12,
+        6,
+        532,
+        75
+      ],
+      "target_native_ink_center": [
+        933.5,
+        1021.5
+      ],
+      "reference_native_ink_center": [
+        933.5,
+        1021.5
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        673,
+        987,
+        1194,
+        1056
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-008.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/2042D2F0-6B86-4f5e-8E45-0EA6B6DD290E.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "2042D2F0-6B86-4f5e-8E45-0EA6B6DD290E",
+        "old": "はいシャーさん",
+        "new": "はいシャアさん",
+        "start_frame": 4443,
+        "end_frame": 4477,
+        "kind": "dialogue",
+        "cue": 64,
+        "evidence": [
+          {
+            "path": "articles/ten-minute-neuroscience/片尾字幕/片尾字幕_日文.txt",
+            "quote": "シャア.フロンタル 役"
+          },
+          {
+            "source": "imported_audio_filename",
+            "quote": "九州そら_はい_シャアさん_清晰加速版_14590118551224045995.wav"
+          }
+        ],
+        "reason": "正式名字シャア；原配音素材名也明确为はい_シャアさん。シャー虽近似发音，但不是本片名字写法。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "86C141FD-83E5-4510-B917-AF4CB54A0A5F",
+      "bin_id": "143",
+      "original_manifest_bin_id": "150",
+      "producer_ids": [
+        "source_140"
+      ],
+      "old_text": "协力について紹介するね",
+      "new_text": "協力について紹介するね",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 4623,
+      "global_end_frame_exclusive": 4664,
+      "correction_evidence": [
+        {
+          "source": "original_srt",
+          "cue": 61,
+          "quote": "協力について"
+        },
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 6,
+          "quote": "研究者同士の協力でも育ってきました"
+        }
+      ],
+      "correction_reason": "日语協力误用了中文简体协；前一段61已用協力。",
+      "source_title_xmldata_sha256": "1a7e9d2f4e38865e4a101c05b0a5a1ce826f96eba80239baed103bfb2b1fb904",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        519,
+        985,
+        1348,
+        1057
+      ],
+      "native_origin_glyph_bbox": [
+        7,
+        2,
+        836,
+        74
+      ],
+      "target_native_ink_center": [
+        933.5,
+        1021.0
+      ],
+      "reference_native_ink_center": [
+        933.5,
+        1021.0
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        519,
+        985,
+        1348,
+        1057
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-009.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/86C141FD-83E5-4510-B917-AF4CB54A0A5F.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "86C141FD-83E5-4510-B917-AF4CB54A0A5F",
+        "old": "协力について紹介するね",
+        "new": "協力について紹介するね",
+        "start_frame": 4623,
+        "end_frame": 4664,
+        "kind": "dialogue",
+        "cue": 67,
+        "evidence": [
+          {
+            "source": "original_srt",
+            "cue": 61,
+            "quote": "協力について"
+          },
+          {
+            "path": "articles/ten-minute-neuroscience/dialogue.json",
+            "section": 6,
+            "quote": "研究者同士の協力でも育ってきました"
+          }
+        ],
+        "reason": "日语協力误用了中文简体协；前一段61已用協力。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "E103E720-562F-434c-A6F6-67962AF02AC4",
+      "bin_id": "152",
+      "original_manifest_bin_id": "159",
+      "producer_ids": [
+        "source_149"
+      ],
+      "old_text": "問い国境を超えて",
+      "new_text": "問いは国境を越えて",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 5018,
+      "global_end_frame_exclusive": 5067,
+      "correction_evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 1,
+          "quote": "問いは国境を越えて共有されています。"
+        }
+      ],
+      "correction_reason": "正文同一句明确为問いは国境を越えて共有されています；原字幕漏は。本次仅补は，超えて与越えて的选择不属于确定听写错误，保留原写法。；越えて沿用GitHub原稿正字。",
+      "source_title_xmldata_sha256": "3827e2ab4aa58b93ffae6858ca24349a018f182d239985135a0ca376448dc373",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        639,
+        986,
+        1228,
+        1057
+      ],
+      "native_origin_glyph_bbox": [
+        10,
+        2,
+        675,
+        74
+      ],
+      "target_native_ink_center": [
+        933.5,
+        1021.5
+      ],
+      "reference_native_ink_center": [
+        933.5,
+        1021.5
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        601,
+        986,
+        1266,
+        1057
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-010.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/E103E720-562F-434c-A6F6-67962AF02AC4.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "E103E720-562F-434c-A6F6-67962AF02AC4",
+        "old": "問い国境を超えて",
+        "new": "問いは国境を越えて",
+        "start_frame": 5018,
+        "end_frame": 5067,
+        "kind": "dialogue",
+        "cue": 76,
+        "evidence": [
+          {
+            "path": "articles/ten-minute-neuroscience/dialogue.json",
+            "section": 1,
+            "quote": "問いは国境を越えて共有されています。"
+          }
+        ],
+        "reason": "正文同一句明确为問いは国境を越えて共有されています；原字幕漏は。本次仅补は，超えて与越えて的选择不属于确定听写错误，保留原写法。；越えて沿用GitHub原稿正字。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "3950DC46-F510-4a7f-8E6C-A9470CBC0F23",
+      "bin_id": "163",
+      "original_manifest_bin_id": "170",
+      "producer_ids": [
+        "source_160"
+      ],
+      "old_text": "臼井切片を連続して撮影し",
+      "new_text": "薄い切片を連続して撮影し",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 5610,
+      "global_end_frame_exclusive": 5683,
+      "correction_evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 2,
+          "quote": "中国では2010年、薄い切片を連続して撮影し、マウスの脳を細かく再構成する技術が報告されました。"
+        }
+      ],
+      "correction_reason": "正文技术说明是薄い切片；臼井是同音人名，放在切片前与科学原文不符。",
+      "source_title_xmldata_sha256": "6fc1d9535eca7e9fd4bae558932e50ddc1f42dd3ecd056422ef0075eb8b14851",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        486,
+        986,
+        1381,
+        1057
+      ],
+      "native_origin_glyph_bbox": [
+        7,
+        3,
+        906,
+        74
+      ],
+      "target_native_ink_center": [
+        933.5,
+        1021.5
+      ],
+      "reference_native_ink_center": [
+        933.5,
+        1021.5
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        484,
+        986,
+        1383,
+        1057
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-011.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/3950DC46-F510-4a7f-8E6C-A9470CBC0F23.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "3950DC46-F510-4a7f-8E6C-A9470CBC0F23",
+        "old": "臼井切片を連続して撮影し",
+        "new": "薄い切片を連続して撮影し",
+        "start_frame": 5610,
+        "end_frame": 5683,
+        "kind": "dialogue",
+        "cue": 87,
+        "evidence": [
+          {
+            "path": "articles/ten-minute-neuroscience/dialogue.json",
+            "section": 2,
+            "quote": "中国では2010年、薄い切片を連続して撮影し、マウスの脳を細かく再構成する技術が報告されました。"
+          }
+        ],
+        "reason": "正文技术说明是薄い切片；臼井是同音人名，放在切片前与科学原文不符。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "AE8F4E78-A0C7-438f-A461-D65E3EBD2D24",
+      "bin_id": "66",
+      "original_manifest_bin_id": "73",
+      "producer_ids": [
+        "source_63"
+      ],
+      "old_text": "a.脳領域どうしのつながり",
+      "new_text": "a.つながりから区分したヒトの脳地図",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": {
+        "width": 780,
+        "center_y": 916,
+        "x_bounds": [
+          40,
+          860
+        ],
+        "y_bounds": [
+          850,
+          980
+        ],
+        "compact_lines": true,
+        "reason": "Long corrected left Brainnetome label fits below its picture and above the dialogue."
+      },
+      "global_start_frame": 5889,
+      "global_end_frame_exclusive": 6053,
+      "correction_evidence": [
+        "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+      ],
+      "correction_reason": "图注语义与左右图像对应修正，保留a/b位置字母。",
+      "source_title_xmldata_sha256": "90e6dee3efb97ebf236bc75c5c8c970ef1935668f1a0644562c65481ff3b53d2",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        127,
+        870,
+        783,
+        927
+      ],
+      "native_origin_glyph_bbox": [
+        4,
+        0,
+        779,
+        121
+      ],
+      "target_native_ink_center": [
+        455.0,
+        916
+      ],
+      "reference_native_ink_center": [
+        455.0,
+        898.5
+      ],
+      "revised_item_count": 2,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400",
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        68,
+        855,
+        842,
+        977
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-012.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/AE8F4E78-A0C7-438f-A461-D65E3EBD2D24.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "AE8F4E78-A0C7-438f-A461-D65E3EBD2D24",
+        "old": "a.脳領域どうしのつながり",
+        "new": "a.つながりから区分したヒトの脳地図",
+        "start_frame": 5889,
+        "end_frame": 6053,
+        "kind": "title_or_figure_label",
+        "evidence": [
+          "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+        ],
+        "reason": "图注语义与左右图像对应修正，保留a/b位置字母。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "52C7552A-D7AB-4aa5-8C6C-FCFB0EAB8C39",
+      "bin_id": "71",
+      "original_manifest_bin_id": "78",
+      "producer_ids": [
+        "source_68"
+      ],
+      "old_text": "b.つながりから区分したヒトの脳地図",
+      "new_text": "b.脳領域どうしのつながり",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": {
+        "width": 740,
+        "x_bounds": [
+          1140,
+          1900
+        ],
+        "y_bounds": [
+          850,
+          980
+        ],
+        "compact_lines": true,
+        "reason": "Short corrected right connectivity label fits its own half-screen."
+      },
+      "global_start_frame": 5889,
+      "global_end_frame_exclusive": 6053,
+      "correction_evidence": [
+        "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+      ],
+      "correction_reason": "图注语义与左右图像对应修正，保留a/b位置字母。",
+      "source_title_xmldata_sha256": "ba8bac8b248483923b32cffaa68e4f26286ffb8e854561915c6e5f3b59f690db",
+      "source_item_count": 2,
+      "actual_native_glyph_bbox_before": [
+        1286,
+        856,
+        1836,
+        999
+      ],
+      "native_origin_glyph_bbox": [
+        2,
+        0,
+        659,
+        57
+      ],
+      "target_native_ink_center": [
+        1561.0,
+        927.5
+      ],
+      "reference_native_ink_center": [
+        1561.0,
+        927.5
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        1233,
+        899,
+        1889,
+        956
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-013.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/52C7552A-D7AB-4aa5-8C6C-FCFB0EAB8C39.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "52C7552A-D7AB-4aa5-8C6C-FCFB0EAB8C39",
+        "old": "b.つながりから区分したヒトの脳地図",
+        "new": "b.脳領域どうしのつながり",
+        "start_frame": 5889,
+        "end_frame": 6053,
+        "kind": "title_or_figure_label",
+        "evidence": [
+          "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+        ],
+        "reason": "图注语义与左右图像对应修正，保留a/b位置字母。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "57367AA9-FEC6-470e-8523-62719888EF32",
+      "bin_id": "68",
+      "original_manifest_bin_id": "75",
+      "producer_ids": [
+        "source_65"
+      ],
+      "old_text": "a.脳領域の尺度で見るヒトの前頭葉",
+      "new_text": "a.細胞の尺度で見るラットの脳",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": {
+        "width": 830,
+        "x_bounds": [
+          20,
+          870
+        ],
+        "y_bounds": [
+          100,
+          260
+        ],
+        "compact_lines": true,
+        "reason": "Corrected left rat cellular-scale label remains above the picture."
+      },
+      "global_start_frame": 6541,
+      "global_end_frame_exclusive": 6654,
+      "correction_evidence": [
+        "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+      ],
+      "correction_reason": "图注语义与左右图像对应修正，保留a/b位置字母。",
+      "source_title_xmldata_sha256": "4a9b77df0d97fc865f925fb1f2bc12aac6be377751fc6a228d1160743be6d96f",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        8,
+        180,
+        897,
+        237
+      ],
+      "native_origin_glyph_bbox": [
+        4,
+        0,
+        781,
+        57
+      ],
+      "target_native_ink_center": [
+        452.5,
+        208.5
+      ],
+      "reference_native_ink_center": [
+        452.5,
+        208.5
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        64,
+        180,
+        841,
+        237
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-014.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/57367AA9-FEC6-470e-8523-62719888EF32.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "57367AA9-FEC6-470e-8523-62719888EF32",
+        "old": "a.脳領域の尺度で見るヒトの前頭葉",
+        "new": "a.細胞の尺度で見るラットの脳",
+        "start_frame": 6541,
+        "end_frame": 6654,
+        "kind": "title_or_figure_label",
+        "evidence": [
+          "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+        ],
+        "reason": "图注语义与左右图像对应修正，保留a/b位置字母。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "CEECF26E-4D35-4bce-974C-BE872D6BF64A",
+      "bin_id": "73",
+      "original_manifest_bin_id": "80",
+      "producer_ids": [
+        "source_70"
+      ],
+      "old_text": "b.細胞の尺度で見るラットの脳",
+      "new_text": "b.脳領域の尺度で見るヒトの前頭葉",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": {
+        "width": 740,
+        "x_bounds": [
+          1110,
+          1890
+        ],
+        "y_bounds": [
+          100,
+          260
+        ],
+        "compact_lines": true,
+        "reason": "Long corrected right human frontal-lobe label wraps within the right half-screen."
+      },
+      "global_start_frame": 6541,
+      "global_end_frame_exclusive": 6654,
+      "correction_evidence": [
+        "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+      ],
+      "correction_reason": "图注语义与左右图像对应修正，保留a/b位置字母。",
+      "source_title_xmldata_sha256": "94fd5deb2be4e08fddf9ea6ece6fe3b382a82842538114ff4259739493ae5ed9",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        1094,
+        168,
+        1871,
+        226
+      ],
+      "native_origin_glyph_bbox": [
+        6,
+        0,
+        725,
+        121
+      ],
+      "target_native_ink_center": [
+        1482.5,
+        197.0
+      ],
+      "reference_native_ink_center": [
+        1482.5,
+        197.0
+      ],
+      "revised_item_count": 2,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400",
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        1123,
+        137,
+        1842,
+        258
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-015.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/CEECF26E-4D35-4bce-974C-BE872D6BF64A.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "CEECF26E-4D35-4bce-974C-BE872D6BF64A",
+        "old": "b.細胞の尺度で見るラットの脳",
+        "new": "b.脳領域の尺度で見るヒトの前頭葉",
+        "start_frame": 6541,
+        "end_frame": 6654,
+        "kind": "title_or_figure_label",
+        "evidence": [
+          "Source illustrations and actual migrated frames 5970/6600 confirm opposite labels."
+        ],
+        "reason": "图注语义与左右图像对应修正，保留a/b位置字母。"
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "0BE407A8-B23C-4665-867E-2A58FCAE2916",
+      "bin_id": "204",
+      "original_manifest_bin_id": "211",
+      "producer_ids": [
+        "source_201"
+      ],
+      "old_text": "反応の近いから",
+      "new_text": "反応の違いから",
+      "word_correction": true,
+      "layout_only": false,
+      "layout_policy": null,
+      "global_start_frame": 7465,
+      "global_end_frame_exclusive": 7503,
+      "correction_evidence": [
+        {
+          "path": "articles/ten-minute-neuroscience/dialogue.json",
+          "section": 5,
+          "quote": "見ている選択肢を、反応の違いから推定するのですね。"
+        }
+      ],
+      "correction_reason": "正文说明通过不同反应推定选项，明确为反応の違いから。原近いから语法及意思都不符。只改词，不把整句改成正文原词序。",
+      "source_title_xmldata_sha256": "8147d8b00149eeff05ea5cd6d7b6a69bea8c64ae144bc8c16a001d2cbb0e935c",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        674,
+        985,
+        1192,
+        1056
+      ],
+      "native_origin_glyph_bbox": [
+        8,
+        3,
+        526,
+        74
+      ],
+      "target_native_ink_center": [
+        933.0,
+        1020.5
+      ],
+      "reference_native_ink_center": [
+        933.0,
+        1020.5
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        674,
+        985,
+        1192,
+        1056
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-017.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/0BE407A8-B23C-4665-867E-2A58FCAE2916.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": {
+        "segment_id": "0BE407A8-B23C-4665-867E-2A58FCAE2916",
+        "old": "反応の近いから",
+        "new": "反応の違いから",
+        "start_frame": 7465,
+        "end_frame": 7503,
+        "kind": "dialogue",
+        "cue": 128,
+        "evidence": [
+          {
+            "path": "articles/ten-minute-neuroscience/dialogue.json",
+            "section": 5,
+            "quote": "見ている選択肢を、反応の違いから推定するのですね。"
+          }
+        ],
+        "reason": "正文说明通过不同反应推定选项，明确为反応の違いから。原近いから语法及意思都不符。只改词，不把整句改成正文原词序。",
+        "audio_check_status": "机器核对原独立MP3识别出近い，口播可能也需复核；字幕按GitHub意图/科学语境采用違い。",
+        "audio_review_pending": true
+      },
+      "audio_revision_pending": false,
+      "audio_review_pending": true,
+      "audio_check_status": "机器核对原独立MP3识别出近い，口播可能也需复核；字幕按GitHub意图/科学语境采用違い。"
+    },
+    {
+      "segment_id": "A1C9DFCC-CA7E-478b-9C75-4ADBE553C942",
+      "bin_id": "72",
+      "original_manifest_bin_id": "79",
+      "producer_ids": [
+        "source_69"
+      ],
+      "old_text": "b.透明化したマーモセット脳の細胞核",
+      "new_text": "b.透明化したマーモセット脳の細胞核",
+      "word_correction": false,
+      "layout_only": true,
+      "layout_policy": {
+        "width": 730,
+        "x_bounds": [
+          1130,
+          1890
+        ],
+        "y_bounds": [
+          85,
+          225
+        ],
+        "center_y": 165,
+        "compact_lines": true,
+        "reason": "Observed CUBIC-related right label crossed the canvas boundary; reflowed inside the right title area."
+      },
+      "global_start_frame": 6085,
+      "global_end_frame_exclusive": 6541,
+      "correction_evidence": [],
+      "correction_reason": "Observed CUBIC-related right label crossed the canvas boundary; reflowed inside the right title area.",
+      "source_title_xmldata_sha256": "ed45674c371f1eee0d39db79aff4dbb99750eaa3ca5bfcde0d6bae62e378989b",
+      "source_item_count": 2,
+      "actual_native_glyph_bbox_before": [
+        1151,
+        95,
+        1920,
+        237
+      ],
+      "native_origin_glyph_bbox": [
+        2,
+        0,
+        723,
+        121
+      ],
+      "target_native_ink_center": [
+        1529.5,
+        164.5
+      ],
+      "reference_native_ink_center": [
+        1535.5,
+        166.0
+      ],
+      "revised_item_count": 2,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400",
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        1169,
+        104,
+        1890,
+        225
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-018.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/A1C9DFCC-CA7E-478b-9C75-4ADBE553C942.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": null,
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "DA967373-8842-4bb5-ADEE-3E32B3FAF3DD",
+      "bin_id": "20",
+      "original_manifest_bin_id": "27",
+      "producer_ids": [
+        "source_17"
+      ],
+      "old_text": "a.日中共同研究の論文\n",
+      "new_text": "a.日中共同研究の論文\n",
+      "word_correction": false,
+      "layout_only": true,
+      "layout_policy": {
+        "width": 740,
+        "x_bounds": [
+          40,
+          860
+        ],
+        "y_bounds": [
+          35,
+          130
+        ],
+        "center_y": 100,
+        "compact_lines": true,
+        "reason": "2023 left caption moved above its paper image to clear the bottom dialogue."
+      },
+      "global_start_frame": 7615,
+      "global_end_frame_exclusive": 7954,
+      "correction_evidence": [],
+      "correction_reason": "2023 left caption moved above its paper image to clear the bottom dialogue.",
+      "source_title_xmldata_sha256": "322bc34db0ae10cc9afa9f05dbe7a1a40c59c5c3fa09b66b444ea47929ffb337",
+      "source_item_count": 1,
+      "actual_native_glyph_bbox_before": [
+        121,
+        985,
+        670,
+        1039
+      ],
+      "native_origin_glyph_bbox": [
+        7,
+        2,
+        555,
+        55
+      ],
+      "target_native_ink_center": [
+        395.5,
+        100
+      ],
+      "reference_native_ink_center": [
+        395.5,
+        1012.0
+      ],
+      "revised_item_count": 1,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        121,
+        74,
+        670,
+        127
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-019.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/DA967373-8842-4bb5-ADEE-3E32B3FAF3DD.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": null,
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    },
+    {
+      "segment_id": "B84AD924-1D05-42d2-A8CD-50CD7934A93C",
+      "bin_id": "61",
+      "original_manifest_bin_id": "68",
+      "producer_ids": [
+        "source_58"
+      ],
+      "old_text": "b.他者と本人のデータを組み合わせる仕組み\n",
+      "new_text": "b.他者と本人のデータを組み合わせる仕組み\n",
+      "word_correction": false,
+      "layout_only": true,
+      "layout_policy": {
+        "width": 690,
+        "x_bounds": [
+          1130,
+          1890
+        ],
+        "y_bounds": [
+          25,
+          130
+        ],
+        "center_y": 90,
+        "compact_lines": true,
+        "reason": "2023 right caption moved above its image and wrapped as needed to clear the bottom dialogue."
+      },
+      "global_start_frame": 7615,
+      "global_end_frame_exclusive": 7954,
+      "correction_evidence": [],
+      "correction_reason": "2023 right caption moved above its image and wrapped as needed to clear the bottom dialogue.",
+      "source_title_xmldata_sha256": "fab10916096859e7fd65fafa8be7cfece77cd2759d50137225f83064d6a52dd6",
+      "source_item_count": 2,
+      "actual_native_glyph_bbox_before": [
+        1306,
+        955,
+        1721,
+        1060
+      ],
+      "native_origin_glyph_bbox": [
+        3,
+        0,
+        666,
+        89
+      ],
+      "target_native_ink_center": [
+        1513.5,
+        85.5
+      ],
+      "reference_native_ink_center": [
+        1513.5,
+        1007.5
+      ],
+      "revised_item_count": 2,
+      "native_font_metrics_version": "Qt 5.15.15",
+      "saved_font_weight_values_preserved": [
+        "400",
+        "400"
+      ],
+      "actual_native_glyph_bbox_after": [
+        1182,
+        41,
+        1845,
+        130
+      ],
+      "rendered_title_png": "/workspace/video-edit-1008/subtitle-fix/titles/corrected-positioned-probes/title-020.png",
+      "native_render_verified": true,
+      "title_xml": "/workspace/video-edit-1008/subtitle-fix/titles/changed-title-xml/B84AD924-1D05-42d2-A8CD-50CD7934A93C.kdenlivetitle",
+      "referencing_entries": 2,
+      "stale_thumbnail_hash_invalidated": true,
+      "source_confirmation_record": null,
+      "audio_revision_pending": false,
+      "audio_review_pending": false,
+      "audio_check_status": ""
+    }
+  ],
+  "cumulative_changed_segment_ids": [
+    "DA967373-8842-4bb5-ADEE-3E32B3FAF3DD",
+    "B84AD924-1D05-42d2-A8CD-50CD7934A93C",
+    "AE8F4E78-A0C7-438f-A461-D65E3EBD2D24",
+    "57367AA9-FEC6-470e-8523-62719888EF32",
+    "52C7552A-D7AB-4aa5-8C6C-FCFB0EAB8C39",
+    "A1C9DFCC-CA7E-478b-9C75-4ADBE553C942",
+    "CEECF26E-4D35-4bce-974C-BE872D6BF64A",
+    "002BE3EB-C460-48ae-BC36-7066B4260F30",
+    "61BFBFE6-6048-4fe4-942B-1D2E7DB36C86",
+    "ABB5948D-9604-428a-A884-6B28C7089512",
+    "30735297-BBFF-4efe-8C3E-2870CDADACBE",
+    "425093F1-A30B-4348-AF92-D205D11E3B59",
+    "ACA66CB1-1C73-4bdd-B211-B9711DC178BB",
+    "44C01C27-0F6F-4fc5-8E30-A505C5AA79BC",
+    "2042D2F0-6B86-4f5e-8E45-0EA6B6DD290E",
+    "86C141FD-83E5-4510-B917-AF4CB54A0A5F",
+    "E103E720-562F-434c-A6F6-67962AF02AC4",
+    "3950DC46-F510-4a7f-8E6C-A9470CBC0F23",
+    "0BE407A8-B23C-4665-867E-2A58FCAE2916"
+  ],
+  "cumulative_word_changed_segment_ids": [
+    "AE8F4E78-A0C7-438f-A461-D65E3EBD2D24",
+    "57367AA9-FEC6-470e-8523-62719888EF32",
+    "52C7552A-D7AB-4aa5-8C6C-FCFB0EAB8C39",
+    "CEECF26E-4D35-4bce-974C-BE872D6BF64A",
+    "002BE3EB-C460-48ae-BC36-7066B4260F30",
+    "61BFBFE6-6048-4fe4-942B-1D2E7DB36C86",
+    "ABB5948D-9604-428a-A884-6B28C7089512",
+    "30735297-BBFF-4efe-8C3E-2870CDADACBE",
+    "425093F1-A30B-4348-AF92-D205D11E3B59",
+    "ACA66CB1-1C73-4bdd-B211-B9711DC178BB",
+    "44C01C27-0F6F-4fc5-8E30-A505C5AA79BC",
+    "2042D2F0-6B86-4f5e-8E45-0EA6B6DD290E",
+    "86C141FD-83E5-4510-B917-AF4CB54A0A5F",
+    "E103E720-562F-434c-A6F6-67962AF02AC4",
+    "3950DC46-F510-4a7f-8E6C-A9470CBC0F23",
+    "0BE407A8-B23C-4665-867E-2A58FCAE2916"
+  ],
+  "cumulative_word_corrections_from_original": 16,
+  "cumulative_layout_only_adjustments_from_original": 3,
+  "only_requested_title_properties_changed_vs_v2": true,
+  "all_timing_sources_resources_speeds_effects_audio_and_other_titles_unchanged_vs_v2": true,
+  "all_173_titles_native_editable": true,
+  "actual_original_clip_id_mapping_used": true,
+  "stale_title_hash_removed": true,
+  "corrections": "/workspace/video-edit-1008/subtitle-revert-country/confirmed-corrections.json",
+  "corrections_sha256": "96ca2ac09a838a384c36186bd20741e7648abbbbd17c3668f7888f33e38817a8",
+  "sidecar_counts": {
+    "dialogue": 153,
+    "figure_and_title": 18,
+    "lyrics": 2,
+    "all": 173
+  },
+  "rendered_here": false,
+  "GUI_verified_here": false,
+  "note": "按用户要求恢复原句，不再科学重改该国别字幕；country配音待改事项已撤回。其他原有口播复核项不受影响。"
+}

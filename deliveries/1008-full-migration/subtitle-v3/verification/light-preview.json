@@ -1,0 +1,542 @@
+{
+  "source_dimensions": [
+    1920,
+    1080
+  ],
+  "expected_output_dimensions": [
+    1280,
+    720
+  ],
+  "expected_frame_rate": "30",
+  "expected_source_frames": 12703,
+  "note": "Video and audio fully decoded. Segment first PTS may be offset by B-frame reordering; adjacent decoded video frames must remain exactly 1/30 second apart. No manual listening is claimed.",
+  "full_preview": {
+    "path": "/workspace/video-edit-1008/subtitle-revert-country/previews/full-720p.mp4",
+    "bytes": 43130295,
+    "sha256": "c6ee6b4ee3b07c6574d0d30a676fffc1606bd04630853903a9f63fa214972f0e",
+    "container_duration_seconds": 423.44,
+    "video_codec": "h264",
+    "width": 1280,
+    "height": 720,
+    "average_rate": "30/1",
+    "video_time_base": "1/15360",
+    "audio_codec": "aac",
+    "audio_sample_rate": 44100,
+    "audio_channels": 2,
+    "mp4_boxes": [
+      {
+        "type": "ftyp",
+        "offset": 0,
+        "bytes": 32
+      },
+      {
+        "type": "moov",
+        "offset": 32,
+        "bytes": 459632
+      },
+      {
+        "type": "free",
+        "offset": 459664,
+        "bytes": 8
+      },
+      {
+        "type": "mdat",
+        "offset": 459672,
+        "bytes": 42670623
+      }
+    ],
+    "moov_before_mdat": true,
+    "decoded_video_frames": 12703,
+    "decoded_video_duration_seconds": 423.43333333333334,
+    "first_video_pts_seconds": 0.0,
+    "last_video_pts_seconds": 423.4,
+    "video_frame_interval_equals_1_over_30": true,
+    "full_video_pts_equals_n_over_30": true,
+    "missing_or_invalid_pts_count": 0,
+    "wrong_interval_count": 0,
+    "decoded_audio_frames": 18236,
+    "decoded_audio_samples_per_channel": 18673664,
+    "decoded_audio_duration_seconds": 423.43909297052153,
+    "decoded_audio_finite": true,
+    "decoded_audio_peak_absolute_sample": 0.5420829057693481,
+    "decoded_audio_rms": 0.03507467691017615,
+    "under_8_MB": false,
+    "errors": [],
+    "passed": true
+  },
+  "segments": [
+    {
+      "path": "/workspace/video-edit-1008/subtitle-revert-country/previews/parts/part-01.mp4",
+      "bytes": 6561664,
+      "sha256": "c7f784e9554c397f9783a2a7b0ed855f6426698b51bc019dbc220c6a934b1e5d",
+      "container_duration_seconds": 60.023023,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 66368
+        },
+        {
+          "type": "free",
+          "offset": 66400,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 66408,
+          "bytes": 6495256
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 1800,
+      "decoded_video_duration_seconds": 60.0,
+      "first_video_pts_seconds": 0.066015625,
+      "last_video_pts_seconds": 60.03268229166667,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": null,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 2583,
+      "decoded_audio_samples_per_channel": 2644992,
+      "decoded_audio_duration_seconds": 59.97714285714286,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.3354681432247162,
+      "decoded_audio_rms": 0.03280861355253922,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/workspace/video-edit-1008/subtitle-revert-country/previews/parts/part-02.mp4",
+      "bytes": 6245812,
+      "sha256": "91a2b589a05796a40b6f121a83be4f9f5bdd0ffd0623a59a1475da7f5dc15b70",
+      "container_duration_seconds": 60.0,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 66248
+        },
+        {
+          "type": "free",
+          "offset": 66280,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 66288,
+          "bytes": 6179524
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 1800,
+      "decoded_video_duration_seconds": 60.0,
+      "first_video_pts_seconds": 0.0,
+      "last_video_pts_seconds": 59.96666666666667,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": null,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 2583,
+      "decoded_audio_samples_per_channel": 2643989,
+      "decoded_audio_duration_seconds": 59.95439909297052,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.41814902424812317,
+      "decoded_audio_rms": 0.03799890207434333,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/workspace/video-edit-1008/subtitle-revert-country/previews/parts/part-03.mp4",
+      "bytes": 6533396,
+      "sha256": "8d82821ccc1ddebdfdb3f14a10c8d083504c34b52de691baf7ece73acf3d27a9",
+      "container_duration_seconds": 60.0,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 66336
+        },
+        {
+          "type": "free",
+          "offset": 66368,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 66376,
+          "bytes": 6467020
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 1800,
+      "decoded_video_duration_seconds": 60.0,
+      "first_video_pts_seconds": 0.0,
+      "last_video_pts_seconds": 59.96666666666667,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": null,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 2583,
+      "decoded_audio_samples_per_channel": 2644010,
+      "decoded_audio_duration_seconds": 59.95487528344671,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.5527298450469971,
+      "decoded_audio_rms": 0.04298970384866947,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/workspace/video-edit-1008/subtitle-revert-country/previews/parts/part-04.mp4",
+      "bytes": 6604603,
+      "sha256": "a1cd5faa0c46701c5d5f8ff41b43b3bdf1e4b6c67854c0677c3d150685ebf6a4",
+      "container_duration_seconds": 60.0,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 66344
+        },
+        {
+          "type": "free",
+          "offset": 66376,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 66384,
+          "bytes": 6538219
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 1800,
+      "decoded_video_duration_seconds": 60.0,
+      "first_video_pts_seconds": 0.0,
+      "last_video_pts_seconds": 59.96666666666667,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": null,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 2583,
+      "decoded_audio_samples_per_channel": 2644032,
+      "decoded_audio_duration_seconds": 59.95537414965986,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.29349398612976074,
+      "decoded_audio_rms": 0.037375068720982174,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/workspace/video-edit-1008/subtitle-revert-country/previews/parts/part-05.mp4",
+      "bytes": 6624020,
+      "sha256": "b1acb2766661d50b30dcf1abe7052459b7988c139d6018144c3997e4dc47bdd9",
+      "container_duration_seconds": 60.0,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 66448
+        },
+        {
+          "type": "free",
+          "offset": 66480,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 66488,
+          "bytes": 6557532
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 1800,
+      "decoded_video_duration_seconds": 60.0,
+      "first_video_pts_seconds": 0.0,
+      "last_video_pts_seconds": 59.96666666666667,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": null,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 2583,
+      "decoded_audio_samples_per_channel": 2644053,
+      "decoded_audio_duration_seconds": 59.95585034013605,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.5467865467071533,
+      "decoded_audio_rms": 0.04108902473657233,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/workspace/video-edit-1008/subtitle-revert-country/previews/parts/part-06.mp4",
+      "bytes": 4386032,
+      "sha256": "113e757a1f490104626aec60e3a0955a1350bfb75f9fc735916cc31b4c541011",
+      "container_duration_seconds": 60.0,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 66280
+        },
+        {
+          "type": "free",
+          "offset": 66312,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 66320,
+          "bytes": 4319712
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 1800,
+      "decoded_video_duration_seconds": 60.0,
+      "first_video_pts_seconds": 0.0,
+      "last_video_pts_seconds": 59.96666666666667,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": null,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 2583,
+      "decoded_audio_samples_per_channel": 2644055,
+      "decoded_audio_duration_seconds": 59.955895691609975,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.14224494993686676,
+      "decoded_audio_rms": 0.022617786671130995,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/workspace/video-edit-1008/subtitle-revert-country/previews/parts/part-07.mp4",
+      "bytes": 6147083,
+      "sha256": "fac413a42b7457796cfb0cfe29e78bbb602f833977c905f11ab6e880d194ae6c",
+      "container_duration_seconds": 60.0,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 66184
+        },
+        {
+          "type": "free",
+          "offset": 66216,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 66224,
+          "bytes": 6080859
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 1800,
+      "decoded_video_duration_seconds": 60.0,
+      "first_video_pts_seconds": 0.0,
+      "last_video_pts_seconds": 59.96666666666667,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": null,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 2582,
+      "decoded_audio_samples_per_channel": 2643071,
+      "decoded_audio_duration_seconds": 59.93358276643991,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.14389358460903168,
+      "decoded_audio_rms": 0.026745024506847303,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "path": "/workspace/video-edit-1008/subtitle-revert-country/previews/parts/part-08.mp4",
+      "bytes": 37733,
+      "sha256": "e4d2c81a4207f9a4cce587c9d0a483dcb83b829b59f97f516dd667637c15efcb",
+      "container_duration_seconds": 3.44,
+      "video_codec": "h264",
+      "width": 1280,
+      "height": 720,
+      "average_rate": "30/1",
+      "video_time_base": "1/15360",
+      "audio_codec": "aac",
+      "audio_sample_rate": 44100,
+      "audio_channels": 2,
+      "mp4_boxes": [
+        {
+          "type": "ftyp",
+          "offset": 0,
+          "bytes": 32
+        },
+        {
+          "type": "moov",
+          "offset": 32,
+          "bytes": 5136
+        },
+        {
+          "type": "free",
+          "offset": 5168,
+          "bytes": 8
+        },
+        {
+          "type": "mdat",
+          "offset": 5176,
+          "bytes": 32557
+        }
+      ],
+      "moov_before_mdat": true,
+      "decoded_video_frames": 103,
+      "decoded_video_duration_seconds": 3.433333333333333,
+      "first_video_pts_seconds": 0.0,
+      "last_video_pts_seconds": 3.4,
+      "video_frame_interval_equals_1_over_30": true,
+      "full_video_pts_equals_n_over_30": null,
+      "missing_or_invalid_pts_count": 0,
+      "wrong_interval_count": 0,
+      "decoded_audio_frames": 149,
+      "decoded_audio_samples_per_channel": 151700,
+      "decoded_audio_duration_seconds": 3.439909297052154,
+      "decoded_audio_finite": true,
+      "decoded_audio_peak_absolute_sample": 0.052018117159605026,
+      "decoded_audio_rms": 0.007844596456309789,
+      "under_8_MB": true,
+      "errors": [],
+      "passed": true
+    }
+  ],
+  "segments_total_decoded_frames": 12703,
+  "segment_size_limit_decimal_bytes": 8000000,
+  "errors": [],
+  "passed": true,
+  "source_hd": "/workspace/video-edit-1008/subtitle-revert-country/render/final/1008-subtitles-v3-full-hd.mp4",
+  "source_hd_sha256": "ed26cab5602b371120fbb15b462e06ef97246df841ba297d24adff7f67568192",
+  "revision": "1008 subtitles v3 — country cue restored to the original",
+  "exact_part_frame_counts": [
+    1800,
+    1800,
+    1800,
+    1800,
+    1800,
+    1800,
+    1800,
+    103
+  ],
+  "all_parts_decoded_video_at_most_60_seconds": true,
+  "all_parts_strictly_under_8_000_000_bytes": true,
+  "all_audio_44100_Hz_stereo": true,
+  "maximum_container_duration_seconds": 60.023023,
+  "container_duration_note": "AAC/container timestamps may add a few milliseconds; decoded video duration of each part is at most exactly 60 seconds.",
+  "encode_parameters": {
+    "scale": "1280:720:flags=lanczos",
+    "video_codec": "libx264",
+    "preset": "fast",
+    "video_bitrate": "800k",
+    "maxrate": "900k",
+    "bufsize": "1800k",
+    "g": 60,
+    "keyint_min": 60,
+    "sc_threshold": 0,
+    "audio_codec": "aac",
+    "audio_bitrate": "64k",
+    "audio_rate": 44100,
+    "audio_channels": 2,
+    "faststart": true,
+    "segment_time": 60,
+    "segment_time_delta": 0.05,
+    "segment_start_number": 1
+  }
+}
