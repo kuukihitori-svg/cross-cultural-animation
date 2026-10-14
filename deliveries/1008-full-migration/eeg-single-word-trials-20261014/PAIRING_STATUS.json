@@ -1,0 +1,49 @@
+{
+  "user_requirement": "Real independent single-word inner-speech trials on both Chinese and Japanese sides, with verifiable corresponding text",
+  "chinese_numeric_word_trial_extraction_completed": true,
+  "chinese_trials": 30,
+  "chinese_classes": 10,
+  "chinese_shape": [
+    30,
+    64,
+    1000
+  ],
+  "chinese_word_labels": "code-derived from released V4 images and MATLAB filename order; original trial-to-image log not available",
+  "chinese_actual_image_words": [
+    "要",
+    "吃",
+    "喝",
+    "好",
+    "不",
+    "痛",
+    "帮",
+    "冷",
+    "热",
+    "医"
+  ],
+  "chinese_timing": "Original Curry TRIGGER rising edge, verified against source CEO; 1s prompted imagery trial",
+  "color_word_candidate_trials": 10,
+  "color_word_candidate_labels": [
+    "green",
+    "magenta",
+    "orange",
+    "violet",
+    "yellow"
+  ],
+  "color_word_candidate_shape": [
+    10,
+    128,
+    1600
+  ],
+  "japanese_word_forms_verified": false,
+  "color_word_candidate_timing": "Author decoding analysis window from pre-trigger epoch; five planned repetitions per word, not five independent trials",
+  "matched_chinese_japanese_single_word_pair_completed": false,
+  "comparison_video_present": false,
+  "remaining_blocker": "No verified downloadable Japanese independent single-word trials corresponding to the Chinese targets. English color word labels cannot be translated to invented Japanese/Chinese experiment labels.",
+  "psychological_onset_independently_measured": false,
+  "eeg_values_verified_chinese": 1920000,
+  "eeg_values_verified_color_candidate": 2048000,
+  "preprocessing_added": [],
+  "raw_recordings_included": false,
+  "raw_evidence_included": "30 original Curry byte excerpts and calibrated values; EDF digital/physical trial NPZs; exact event files, hashes and decoding provenance"
+}

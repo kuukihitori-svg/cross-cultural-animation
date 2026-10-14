@@ -1,0 +1,1417 @@
+{
+  "dataset": "ds007591",
+  "dataset_doi": "10.18112/openneuro.ds007591.v1.0.3",
+  "source_repository_commit": "cf733a064bbd10827611c50647399d3761d2b196",
+  "author_code_commit": "0d1726f291866d7da34041a89fdd4e01ecf6da63",
+  "condition": "covert",
+  "subject": "sub-1",
+  "session": "ses-20230529",
+  "acquisition": "calibration",
+  "run": "01",
+  "sampling_frequency_hz": 256,
+  "eeg_channel_count": 128,
+  "all_signal_channel_count": 139,
+  "japanese_lexeme_verified": false,
+  "language_claim": "The public metadata explicitly labels English words. Actual Japanese spoken/imagined forms are not verified.",
+  "matched_chinese_japanese_word_pair": false,
+  "timing_method": {
+    "source": "Author extract_epochs_from_trigger, then DatasetUHD.parse_npy_files tail window",
+    "trigger_type": "actual EDF TRIGGER rising edge; exactly equals published BIDS onset",
+    "author_full_epoch_start_sample_zero_based": "(trigger_sample // 8 - 359) * 8",
+    "author_full_epoch_samples": 2880,
+    "author_full_epoch_duration_seconds": 11.25,
+    "analysis_start_sample_zero_based": "author_full_epoch_start + 2880 - 1600",
+    "analysis_samples": 1600,
+    "analysis_duration_seconds": 6.25,
+    "analysis_window_half_open": true,
+    "repetitions_per_trial": 5,
+    "nominal_seconds_per_repetition": 1.25,
+    "individual_repetition_onsets_measured": false,
+    "mental_speech_onset_measured": false,
+    "published_bids_onset_used_as_analysis_start": false,
+    "author_code_comment_inconsistency": "constants.py describes 2880 samples as 6.25s; 2880/256=11.25s. Numeric code is followed.",
+    "limitations": "These are the author's decoding analysis windows, not independent observed mental onsets. Do not call five nominal 1.25s splits five independent trials. Do not cut onset to onset+6.25s: it conflicts with author's extraction code."
+  },
+  "units": {
+    "csv": "uV from original EDF calibrated physical values",
+    "npz_eeg_volts": "V; EDF native uV multiplied by 1e-6",
+    "digital": "original EDF int16 encoding, not ADC microvolts",
+    "preamp_gain": 10,
+    "gain_correction_applied": false,
+    "preprocessing_applied": [],
+    "note": "Preserves distributed raw calibration and DC offset. No baseline removal, filtering, CAR, resampling, artifact removal or preamp divide-by-ten. Auxiliary channels retain native EDF units; TRIGGER is unitless."
+  },
+  "sources": {
+    "edf": {
+      "path": "source/sub-1/ses-20230529/eeg/sub-1_ses-20230529_task-covert_acq-calibration_run-01_eeg.edf",
+      "bytes": 109485866,
+      "sha256": "6636c862212b5fe74bb1c394c3ce899d4bf82764ae86b2f0d084e7ee888864fc",
+      "download_url": "https://s3.amazonaws.com/openneuro.org/ds007591/sub-1/ses-20230529/eeg/sub-1_ses-20230529_task-covert_acq-calibration_run-01_eeg.edf"
+    },
+    "events": {
+      "path": "source/sub-1/ses-20230529/eeg/sub-1_ses-20230529_task-covert_acq-calibration_run-01_events.tsv",
+      "sha256": "222d9f8e11be8ecdb9bd98ce59808a240fc70c9b67be7fa161979a068051df3b"
+    },
+    "channels": {
+      "path": "source/sub-1/ses-20230529/eeg/sub-1_ses-20230529_task-covert_acq-calibration_run-01_channels.tsv",
+      "sha256": "914ca2559cfeb3dd7e86877c0ea69740bb43067a2c3b21a5f8551387c962bdf2"
+    }
+  },
+  "channels": [
+    {
+      "name": "EEG001",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG002",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG003",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG004",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG005",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG006",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG007",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG008",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG009",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG010",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG011",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG012",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG013",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG014",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG015",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG016",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG017",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG018",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG019",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG020",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG021",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG022",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG023",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG024",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG025",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG026",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG027",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG028",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG029",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG030",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG031",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG032",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG033",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG034",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG035",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG036",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG037",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG038",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG039",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG040",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG041",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG042",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG043",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG044",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG045",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG046",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG047",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG048",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG049",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG050",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG051",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG052",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG053",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG054",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG055",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG056",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG057",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG058",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG059",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG060",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG061",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG062",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG063",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG064",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG065",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG066",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG067",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG068",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG069",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG070",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG071",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG072",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG073",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG074",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG075",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG076",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG077",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG078",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG079",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG080",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG081",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "bad"
+    },
+    {
+      "name": "EEG082",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG083",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG084",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG085",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG086",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG087",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG088",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG089",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG090",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG091",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG092",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG093",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG094",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG095",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG096",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG097",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG098",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG099",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG100",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG101",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG102",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG103",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG104",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG105",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG106",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG107",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG108",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG109",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG110",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG111",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG112",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG113",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG114",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG115",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG116",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG117",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG118",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG119",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG120",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG121",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG122",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG123",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG124",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG125",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG126",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG127",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EEG128",
+      "type": "EEG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "DISPLAY+",
+      "type": "MISC",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "DISPLAY-",
+      "type": "MISC",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "MIC+",
+      "type": "MISC",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "MIC-",
+      "type": "MISC",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EOG+",
+      "type": "EOG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EOG-",
+      "type": "EOG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EMG_UPPER_OOris+",
+      "type": "EMG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EMG_UPPER_OOris-",
+      "type": "EMG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EMG_LOWER_OOris+",
+      "type": "EMG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "EMG_LOWER_OOris-",
+      "type": "EMG",
+      "units": "V",
+      "sampling_frequency": "256",
+      "status": "good"
+    },
+    {
+      "name": "TRIGGER",
+      "type": "TRIG",
+      "units": "n/a",
+      "sampling_frequency": "256",
+      "status": "good"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "trial-000_green",
+      "event_row_zero_based": 0,
+      "event_tsv_line_one_based": 2,
+      "published_event": {
+        "onset": "97.625",
+        "duration": "6.25",
+        "trial_type": "green",
+        "value": "0",
+        "session_type": "calibration",
+        "task_condition": "covert"
+      },
+      "actual_word_label": "green",
+      "japanese_lexeme_verified": false,
+      "trigger_sample_zero_based": 24992,
+      "trigger_time_seconds": 97.625,
+      "author_full_epoch_start_sample_zero_based": 22120,
+      "analysis_start_sample_zero_based": 23400,
+      "analysis_stop_sample_exclusive": 25000,
+      "analysis_start_seconds": 91.40625,
+      "analysis_stop_seconds_exclusive": 97.65625,
+      "last_sample_seconds": 97.65234375,
+      "sample_count": 1600,
+      "duration_seconds": 6.25,
+      "trigger_offset_from_analysis_start_seconds": 6.21875,
+      "csv": {
+        "path": "extracted/trial-000_green_eeg-uV.csv",
+        "sha256": "2f27dd3800a458c68bc662fe2078df19289a0895a7f8ce1e04cb2ad27944fb4a",
+        "bytes": 3946289
+      },
+      "npz": {
+        "path": "extracted/trial-000_green_lossless.npz",
+        "sha256": "05b3536916204f9aaf377170ebbb2933c72e92d108bfc42aca68d75cd3dba72f",
+        "bytes": 1056227
+      },
+      "csv_roundtrip_exact": true,
+      "npz_roundtrip_exact": true
+    },
+    {
+      "trial_id": "trial-001_green",
+      "event_row_zero_based": 1,
+      "event_tsv_line_one_based": 3,
+      "published_event": {
+        "onset": "108.05078125",
+        "duration": "6.25",
+        "trial_type": "green",
+        "value": "0",
+        "session_type": "calibration",
+        "task_condition": "covert"
+      },
+      "actual_word_label": "green",
+      "japanese_lexeme_verified": false,
+      "trigger_sample_zero_based": 27661,
+      "trigger_time_seconds": 108.05078125,
+      "author_full_epoch_start_sample_zero_based": 24784,
+      "analysis_start_sample_zero_based": 26064,
+      "analysis_stop_sample_exclusive": 27664,
+      "analysis_start_seconds": 101.8125,
+      "analysis_stop_seconds_exclusive": 108.0625,
+      "last_sample_seconds": 108.05859375,
+      "sample_count": 1600,
+      "duration_seconds": 6.25,
+      "trigger_offset_from_analysis_start_seconds": 6.23828125,
+      "csv": {
+        "path": "extracted/trial-001_green_eeg-uV.csv",
+        "sha256": "c033ff19db42b1d56c1452db4a3e1e153cab2cc6d60579aed225dd4ca5d8f414",
+        "bytes": 3956361
+      },
+      "npz": {
+        "path": "extracted/trial-001_green_lossless.npz",
+        "sha256": "a01367c23638d078f1f81334bee20f0927f8cc9e4660252bd878dceecb2e7694",
+        "bytes": 1021377
+      },
+      "csv_roundtrip_exact": true,
+      "npz_roundtrip_exact": true
+    },
+    {
+      "trial_id": "trial-003_magenta",
+      "event_row_zero_based": 3,
+      "event_tsv_line_one_based": 5,
+      "published_event": {
+        "onset": "133.47265625",
+        "duration": "6.25",
+        "trial_type": "magenta",
+        "value": "1",
+        "session_type": "calibration",
+        "task_condition": "covert"
+      },
+      "actual_word_label": "magenta",
+      "japanese_lexeme_verified": false,
+      "trigger_sample_zero_based": 34169,
+      "trigger_time_seconds": 133.47265625,
+      "author_full_epoch_start_sample_zero_based": 31296,
+      "analysis_start_sample_zero_based": 32576,
+      "analysis_stop_sample_exclusive": 34176,
+      "analysis_start_seconds": 127.25,
+      "analysis_stop_seconds_exclusive": 133.5,
+      "last_sample_seconds": 133.49609375,
+      "sample_count": 1600,
+      "duration_seconds": 6.25,
+      "trigger_offset_from_analysis_start_seconds": 6.22265625,
+      "csv": {
+        "path": "extracted/trial-003_magenta_eeg-uV.csv",
+        "sha256": "5a622f8abb6d2bde962aeaefcdfd46101cdaa6ad348ed3d24e73533912f82a1e",
+        "bytes": 3943851
+      },
+      "npz": {
+        "path": "extracted/trial-003_magenta_lossless.npz",
+        "sha256": "024a4ef5fd7a5a151048c235ec6b48bdefbf2a34ac4b16a348f7e085a187eebc",
+        "bytes": 997942
+      },
+      "csv_roundtrip_exact": true,
+      "npz_roundtrip_exact": true
+    },
+    {
+      "trial_id": "trial-006_magenta",
+      "event_row_zero_based": 6,
+      "event_tsv_line_one_based": 8,
+      "published_event": {
+        "onset": "178.9609375",
+        "duration": "6.25",
+        "trial_type": "magenta",
+        "value": "1",
+        "session_type": "calibration",
+        "task_condition": "covert"
+      },
+      "actual_word_label": "magenta",
+      "japanese_lexeme_verified": false,
+      "trigger_sample_zero_based": 45814,
+      "trigger_time_seconds": 178.9609375,
+      "author_full_epoch_start_sample_zero_based": 42936,
+      "analysis_start_sample_zero_based": 44216,
+      "analysis_stop_sample_exclusive": 45816,
+      "analysis_start_seconds": 172.71875,
+      "analysis_stop_seconds_exclusive": 178.96875,
+      "last_sample_seconds": 178.96484375,
+      "sample_count": 1600,
+      "duration_seconds": 6.25,
+      "trigger_offset_from_analysis_start_seconds": 6.2421875,
+      "csv": {
+        "path": "extracted/trial-006_magenta_eeg-uV.csv",
+        "sha256": "068c2553e3648d98a39c6e4ecb3b04618b3ca948df9e03f9f108e217c9d5cfdf",
+        "bytes": 3938947
+      },
+      "npz": {
+        "path": "extracted/trial-006_magenta_lossless.npz",
+        "sha256": "f83d19b91c6b9fc119fa86334a93b6a7a44e6da1d299c408a1a646189dbe931c",
+        "bytes": 960789
+      },
+      "csv_roundtrip_exact": true,
+      "npz_roundtrip_exact": true
+    },
+    {
+      "trial_id": "trial-002_orange",
+      "event_row_zero_based": 2,
+      "event_tsv_line_one_based": 4,
+      "published_event": {
+        "onset": "122.6015625",
+        "duration": "6.25",
+        "trial_type": "orange",
+        "value": "2",
+        "session_type": "calibration",
+        "task_condition": "covert"
+      },
+      "actual_word_label": "orange",
+      "japanese_lexeme_verified": false,
+      "trigger_sample_zero_based": 31386,
+      "trigger_time_seconds": 122.6015625,
+      "author_full_epoch_start_sample_zero_based": 28512,
+      "analysis_start_sample_zero_based": 29792,
+      "analysis_stop_sample_exclusive": 31392,
+      "analysis_start_seconds": 116.375,
+      "analysis_stop_seconds_exclusive": 122.625,
+      "last_sample_seconds": 122.62109375,
+      "sample_count": 1600,
+      "duration_seconds": 6.25,
+      "trigger_offset_from_analysis_start_seconds": 6.2265625,
+      "csv": {
+        "path": "extracted/trial-002_orange_eeg-uV.csv",
+        "sha256": "015cc862909aa7b79cdfd4d039c9d5eaae271cc88f3f76c870b4ccb96e2e3c14",
+        "bytes": 3943241
+      },
+      "npz": {
+        "path": "extracted/trial-002_orange_lossless.npz",
+        "sha256": "5e31768552bf4bed9fcd8e5a6cdf745474c79a354b679e3db36d0a01f0bcc387",
+        "bytes": 996525
+      },
+      "csv_roundtrip_exact": true,
+      "npz_roundtrip_exact": true
+    },
+    {
+      "trial_id": "trial-010_orange",
+      "event_row_zero_based": 10,
+      "event_tsv_line_one_based": 12,
+      "published_event": {
+        "onset": "224.7734375",
+        "duration": "6.25",
+        "trial_type": "orange",
+        "value": "2",
+        "session_type": "calibration",
+        "task_condition": "covert"
+      },
+      "actual_word_label": "orange",
+      "japanese_lexeme_verified": false,
+      "trigger_sample_zero_based": 57542,
+      "trigger_time_seconds": 224.7734375,
+      "author_full_epoch_start_sample_zero_based": 54664,
+      "analysis_start_sample_zero_based": 55944,
+      "analysis_stop_sample_exclusive": 57544,
+      "analysis_start_seconds": 218.53125,
+      "analysis_stop_seconds_exclusive": 224.78125,
+      "last_sample_seconds": 224.77734375,
+      "sample_count": 1600,
+      "duration_seconds": 6.25,
+      "trigger_offset_from_analysis_start_seconds": 6.2421875,
+      "csv": {
+        "path": "extracted/trial-010_orange_eeg-uV.csv",
+        "sha256": "b7309bdadc400896cce91080e485b41fc1674a16043b152529e6a0e5a2972b25",
+        "bytes": 3940955
+      },
+      "npz": {
+        "path": "extracted/trial-010_orange_lossless.npz",
+        "sha256": "1f3013d195b6c7946985f85112e63b5dc2ae63a7f9ed97ee21be4810b411aba4",
+        "bytes": 945641
+      },
+      "csv_roundtrip_exact": true,
+      "npz_roundtrip_exact": true
+    },
+    {
+      "trial_id": "trial-012_violet",
+      "event_row_zero_based": 12,
+      "event_tsv_line_one_based": 14,
+      "published_event": {
+        "onset": "257.265625",
+        "duration": "6.25",
+        "trial_type": "violet",
+        "value": "3",
+        "session_type": "calibration",
+        "task_condition": "covert"
+      },
+      "actual_word_label": "violet",
+      "japanese_lexeme_verified": false,
+      "trigger_sample_zero_based": 65860,
+      "trigger_time_seconds": 257.265625,
+      "author_full_epoch_start_sample_zero_based": 62984,
+      "analysis_start_sample_zero_based": 64264,
+      "analysis_stop_sample_exclusive": 65864,
+      "analysis_start_seconds": 251.03125,
+      "analysis_stop_seconds_exclusive": 257.28125,
+      "last_sample_seconds": 257.27734375,
+      "sample_count": 1600,
+      "duration_seconds": 6.25,
+      "trigger_offset_from_analysis_start_seconds": 6.234375,
+      "csv": {
+        "path": "extracted/trial-012_violet_eeg-uV.csv",
+        "sha256": "144eb30e6d120d5de57e00b6c32bc7ae9dc67d264fb6664626812eb427e159a7",
+        "bytes": 3933906
+      },
+      "npz": {
+        "path": "extracted/trial-012_violet_lossless.npz",
+        "sha256": "14a2fab641a0824c847adc099b3e4f4efc657f2c2bf48a3b1e8a7d425cdd226c",
+        "bytes": 936616
+      },
+      "csv_roundtrip_exact": true,
+      "npz_roundtrip_exact": true
+    },
+    {
+      "trial_id": "trial-014_violet",
+      "event_row_zero_based": 14,
+      "event_tsv_line_one_based": 16,
+      "published_event": {
+        "onset": "289.64453125",
+        "duration": "6.25",
+        "trial_type": "violet",
+        "value": "3",
+        "session_type": "calibration",
+        "task_condition": "covert"
+      },
+      "actual_word_label": "violet",
+      "japanese_lexeme_verified": false,
+      "trigger_sample_zero_based": 74149,
+      "trigger_time_seconds": 289.64453125,
+      "author_full_epoch_start_sample_zero_based": 71272,
+      "analysis_start_sample_zero_based": 72552,
+      "analysis_stop_sample_exclusive": 74152,
+      "analysis_start_seconds": 283.40625,
+      "analysis_stop_seconds_exclusive": 289.65625,
+      "last_sample_seconds": 289.65234375,
+      "sample_count": 1600,
+      "duration_seconds": 6.25,
+      "trigger_offset_from_analysis_start_seconds": 6.23828125,
+      "csv": {
+        "path": "extracted/trial-014_violet_eeg-uV.csv",
+        "sha256": "b334399d165fde9e8df0f77a124a6b9fbb2c8f705ac49df7f2f6cec4a8bad93d",
+        "bytes": 3936087
+      },
+      "npz": {
+        "path": "extracted/trial-014_violet_lossless.npz",
+        "sha256": "9edd65264cba75b3bfe728a561a5f2019e92c122974aa6d8bde79b0ee9b66a61",
+        "bytes": 937129
+      },
+      "csv_roundtrip_exact": true,
+      "npz_roundtrip_exact": true
+    },
+    {
+      "trial_id": "trial-004_yellow",
+      "event_row_zero_based": 4,
+      "event_tsv_line_one_based": 6,
+      "published_event": {
+        "onset": "154.6796875",
+        "duration": "6.25",
+        "trial_type": "yellow",
+        "value": "4",
+        "session_type": "calibration",
+        "task_condition": "covert"
+      },
+      "actual_word_label": "yellow",
+      "japanese_lexeme_verified": false,
+      "trigger_sample_zero_based": 39598,
+      "trigger_time_seconds": 154.6796875,
+      "author_full_epoch_start_sample_zero_based": 36720,
+      "analysis_start_sample_zero_based": 38000,
+      "analysis_stop_sample_exclusive": 39600,
+      "analysis_start_seconds": 148.4375,
+      "analysis_stop_seconds_exclusive": 154.6875,
+      "last_sample_seconds": 154.68359375,
+      "sample_count": 1600,
+      "duration_seconds": 6.25,
+      "trigger_offset_from_analysis_start_seconds": 6.2421875,
+      "csv": {
+        "path": "extracted/trial-004_yellow_eeg-uV.csv",
+        "sha256": "73dbc05efb8739f4935d2c452ffa967def56855d3749ad9a354a56831878faf6",
+        "bytes": 3945035
+      },
+      "npz": {
+        "path": "extracted/trial-004_yellow_lossless.npz",
+        "sha256": "04414097d2459529908d59f1a3f1a218dd48b5a9abd2420ecc1bfc4d5fb0cc75",
+        "bytes": 973893
+      },
+      "csv_roundtrip_exact": true,
+      "npz_roundtrip_exact": true
+    },
+    {
+      "trial_id": "trial-009_yellow",
+      "event_row_zero_based": 9,
+      "event_tsv_line_one_based": 11,
+      "published_event": {
+        "onset": "214.04296875",
+        "duration": "6.25",
+        "trial_type": "yellow",
+        "value": "4",
+        "session_type": "calibration",
+        "task_condition": "covert"
+      },
+      "actual_word_label": "yellow",
+      "japanese_lexeme_verified": false,
+      "trigger_sample_zero_based": 54795,
+      "trigger_time_seconds": 214.04296875,
+      "author_full_epoch_start_sample_zero_based": 51920,
+      "analysis_start_sample_zero_based": 53200,
+      "analysis_stop_sample_exclusive": 54800,
+      "analysis_start_seconds": 207.8125,
+      "analysis_stop_seconds_exclusive": 214.0625,
+      "last_sample_seconds": 214.05859375,
+      "sample_count": 1600,
+      "duration_seconds": 6.25,
+      "trigger_offset_from_analysis_start_seconds": 6.23046875,
+      "csv": {
+        "path": "extracted/trial-009_yellow_eeg-uV.csv",
+        "sha256": "1611363a1f29efb896f7231027a4e624733283e08aa30e92823e0c1e0a11fd89",
+        "bytes": 3941336
+      },
+      "npz": {
+        "path": "extracted/trial-009_yellow_lossless.npz",
+        "sha256": "5dd7cced1a74eea652982726c7e8224793d6a0a28990e026e5bbcfa263da7859",
+        "bytes": 946097
+      },
+      "csv_roundtrip_exact": true,
+      "npz_roundtrip_exact": true
+    }
+  ]
+}

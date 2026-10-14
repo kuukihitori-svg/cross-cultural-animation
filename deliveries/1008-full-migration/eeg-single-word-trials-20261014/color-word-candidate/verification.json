@@ -1,0 +1,83 @@
+{
+  "secondary_reader": "MNE 1.11.0 read_raw_edf",
+  "primary_reader": "extract_trials.py EDF header digital-to-physical calibration",
+  "all_passed": true,
+  "source_sha256_verified": true,
+  "all_100_event_onsets_exactly_match_trigger_samples": true,
+  "csv_exact_roundtrip": true,
+  "npz_digital_exact_roundtrip": true,
+  "total_eeg_values": 2048000,
+  "total_eeg_aux_trigger_values": 2224000,
+  "checks": [
+    {
+      "trial_id": "trial-000_green",
+      "all_139_channels_match_mne": true,
+      "max_absolute_error_volts_signal_channels": 6.938893903907228e-18,
+      "trigger_exact_match": true,
+      "samples_per_channel": 1600
+    },
+    {
+      "trial_id": "trial-001_green",
+      "all_139_channels_match_mne": true,
+      "max_absolute_error_volts_signal_channels": 6.938893903907228e-18,
+      "trigger_exact_match": true,
+      "samples_per_channel": 1600
+    },
+    {
+      "trial_id": "trial-003_magenta",
+      "all_139_channels_match_mne": true,
+      "max_absolute_error_volts_signal_channels": 3.686287386450715e-18,
+      "trigger_exact_match": true,
+      "samples_per_channel": 1600
+    },
+    {
+      "trial_id": "trial-006_magenta",
+      "all_139_channels_match_mne": true,
+      "max_absolute_error_volts_signal_channels": 6.938893903907228e-18,
+      "trigger_exact_match": true,
+      "samples_per_channel": 1600
+    },
+    {
+      "trial_id": "trial-002_orange",
+      "all_139_channels_match_mne": true,
+      "max_absolute_error_volts_signal_channels": 6.938893903907228e-18,
+      "trigger_exact_match": true,
+      "samples_per_channel": 1600
+    },
+    {
+      "trial_id": "trial-010_orange",
+      "all_139_channels_match_mne": true,
+      "max_absolute_error_volts_signal_channels": 3.686287386450715e-18,
+      "trigger_exact_match": true,
+      "samples_per_channel": 1600
+    },
+    {
+      "trial_id": "trial-012_violet",
+      "all_139_channels_match_mne": true,
+      "max_absolute_error_volts_signal_channels": 6.938893903907228e-18,
+      "trigger_exact_match": true,
+      "samples_per_channel": 1600
+    },
+    {
+      "trial_id": "trial-014_violet",
+      "all_139_channels_match_mne": true,
+      "max_absolute_error_volts_signal_channels": 6.938893903907228e-18,
+      "trigger_exact_match": true,
+      "samples_per_channel": 1600
+    },
+    {
+      "trial_id": "trial-004_yellow",
+      "all_139_channels_match_mne": true,
+      "max_absolute_error_volts_signal_channels": 3.686287386450715e-18,
+      "trigger_exact_match": true,
+      "samples_per_channel": 1600
+    },
+    {
+      "trial_id": "trial-009_yellow",
+      "all_139_channels_match_mne": true,
+      "max_absolute_error_volts_signal_channels": 3.686287386450715e-18,
+      "trigger_exact_match": true,
+      "samples_per_channel": 1600
+    }
+  ]
+}
