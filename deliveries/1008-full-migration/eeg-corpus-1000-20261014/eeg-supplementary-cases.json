@@ -1,0 +1,1257 @@
+[
+  {
+    "word": "一杯",
+    "theme_annotation": "待人工主题分类",
+    "semantic_equivalence_confirmed": false,
+    "lexical_review_status": "unreviewed",
+    "semantic_ambiguity_flag": null,
+    "chinese": {
+      "trial_id": "chisco-sub01-run15-trial0113",
+      "dataset": "ds005170",
+      "snapshot_ref": "1.0.1",
+      "language": "zh",
+      "participant_id": "sub-01",
+      "recording_id": "sub-01_ses-02_task-imagine_run-015",
+      "run": 15,
+      "task": "imagine",
+      "condition": "sentence imagined speech",
+      "text": "您想先点一杯饮料吗",
+      "sentence_category": "饮食习惯",
+      "retained_epoch_zero": 111,
+      "original_trial_zero": 113,
+      "trial_index": 113,
+      "excel_row_one_based": 115,
+      "metadata_text_column": "Word",
+      "source_file": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-015_eeg.edf",
+      "eeg_file": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-015_eeg.edf",
+      "official_fif_file": "derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-015_eeg.fif",
+      "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-015_eeg.edf",
+      "official_event": [
+        580421,
+        65280,
+        65380
+      ],
+      "official_sample_rate": 500,
+      "official_epoch_first_sample": 2500,
+      "official_epoch_last_sample": 4150,
+      "sample_rate": 1000,
+      "n_samples": 3000,
+      "onset": 1165.842,
+      "onset_basis": "predicted from official 500 Hz event + 5 s; not native-trigger verified",
+      "predicted_trial_native_sample": 1160842,
+      "native_trigger_verified": false,
+      "eeg_samples_extracted": false,
+      "source_evidence_dir": "catalog/chinese-sources/run-15",
+      "source_identity": {
+        "path": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-015_eeg.edf",
+        "snapshot_ref": "1.0.1",
+        "git_blob_sha1": "15f54b8be0b73d3fa4e25c7005591b6cb4f96215",
+        "pointer_text": "../../../.git/annex/objects/g2/fm/SHA256E-s419990560--b2ccff470b16a627481ecc67c0cfacb56efa4bb07e0821fdae34b8d5e5456d2c.edf/SHA256E-s419990560--b2ccff470b16a627481ecc67c0cfacb56efa4bb07e0821fdae34b8d5e5456d2c.edf",
+        "algorithm": "SHA256",
+        "source_size": 419990560,
+        "source_digest_from_pointer": "b2ccff470b16a627481ecc67c0cfacb56efa4bb07e0821fdae34b8d5e5456d2c",
+        "source_digest_independently_verified": false
+      },
+      "source_location_status": "retained Word, original Excel row, event layout and EDF header verified",
+      "lexical_occurrences": [
+        {
+          "word": "一杯",
+          "start": 4,
+          "end": 6
+        },
+        {
+          "word": "饮料",
+          "start": 6,
+          "end": 8
+        }
+      ],
+      "lexical_tokens": [
+        "一杯",
+        "饮料"
+      ]
+    },
+    "japanese": {
+      "id": "sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02__sample-3384343",
+      "trial_id": "sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02__sample-3384343",
+      "unique_trial_key": "sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02__sample-3384343",
+      "recording_id": "sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02",
+      "subject": "sub-01",
+      "participant_id": "sub-01",
+      "session": "ses-20240603",
+      "run": "run-02",
+      "acq": "pangolin",
+      "task": "listeningcovert",
+      "condition": "covert",
+      "trial_type": "covert",
+      "sample": 3384343,
+      "onset": 2820.2858,
+      "onset_seconds": 2820.2858,
+      "duration_seconds": 5.0,
+      "n_samples": 6000,
+      "text": "あんたそいつに一杯食わされたんだよ",
+      "asr_label": "あんたそいつに一杯食わされたんだよ",
+      "label_is_asr": true,
+      "asr_label_verified_by_listening": false,
+      "fs_hz": 1200,
+      "sample_rate": 1200,
+      "channel_names": [
+        "EEG001",
+        "EEG064",
+        "EEG128"
+      ],
+      "channel_units": "µV",
+      "source_file": "sub-01/ses-20240603/eeg/sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "source_events_path": "sub-01/ses-20240603/eeg/sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "source_events_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240603/eeg/sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "trial_index": 250,
+      "source_event_line_number": 252,
+      "source_event_raw": "2820.2858\t5.0000\tcovert\tn/a\t3384343\tあんたそいつに一杯食わされたんだよ",
+      "source_event_row": {
+        "onset": "2820.2858",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "3384343",
+        "value": "あんたそいつに一杯食わされたんだよ"
+      },
+      "eeg_file": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240603/eeg/sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02_eeg.edf",
+      "edf_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240603/eeg/sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02_eeg.edf",
+      "recording_source_directory": "catalog/japanese-sources/sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02",
+      "dataset_version": "1.0.0",
+      "pinned_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "lexical_occurrences": [
+        {
+          "word": "一杯",
+          "start": 7,
+          "end": 9,
+          "reading_katakana": "イッパイ",
+          "pos": [
+            "副詞",
+            "*",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        }
+      ],
+      "lexical_tokens": [
+        "一杯"
+      ]
+    },
+    "shared_exact_tokens": [
+      "一杯"
+    ],
+    "comparison_status": "cross-study illustrative pair, not a matched experiment",
+    "case_id": "EEGPAIR-0002",
+    "dictionary_readings_katakana": [
+      "イッパイ"
+    ],
+    "dictionary_readings_hiragana": [
+      "いっぱい"
+    ]
+  },
+  {
+    "word": "一段",
+    "theme_annotation": "待人工主题分类",
+    "semantic_equivalence_confirmed": false,
+    "lexical_review_status": "unreviewed",
+    "semantic_ambiguity_flag": null,
+    "chinese": {
+      "trial_id": "chisco-sub01-run40-trial0094",
+      "dataset": "ds005170",
+      "snapshot_ref": "1.0.1",
+      "language": "zh",
+      "participant_id": "sub-01",
+      "recording_id": "sub-01_ses-05_task-imagine_run-040",
+      "run": 40,
+      "task": "imagine",
+      "condition": "sentence imagined speech",
+      "text": "分手终结了一段关系",
+      "sentence_category": "人际交往和情感表达",
+      "retained_epoch_zero": 77,
+      "original_trial_zero": 94,
+      "trial_index": 94,
+      "excel_row_one_based": 96,
+      "metadata_text_column": "Word",
+      "source_file": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-040_eeg.edf",
+      "eeg_file": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-040_eeg.edf",
+      "official_fif_file": "derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-040_eeg.fif",
+      "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-040_eeg.edf",
+      "official_event": [
+        485352,
+        65280,
+        65380
+      ],
+      "official_sample_rate": 500,
+      "official_epoch_first_sample": 2500,
+      "official_epoch_last_sample": 4150,
+      "sample_rate": 1000,
+      "n_samples": 3000,
+      "onset": 975.704,
+      "onset_basis": "predicted from official 500 Hz event + 5 s; not native-trigger verified",
+      "predicted_trial_native_sample": 970704,
+      "native_trigger_verified": false,
+      "eeg_samples_extracted": false,
+      "source_evidence_dir": "catalog/chinese-sources/run-40",
+      "source_identity": {
+        "path": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-040_eeg.edf",
+        "snapshot_ref": "1.0.1",
+        "git_blob_sha1": "bad1e69ebf1076c2162dd3dd37cf707ccbd301ce",
+        "pointer_text": "../../../.git/annex/objects/kX/1W/SHA256E-s423956960--fd6247cdcd1986d4bf35f85ab9d9c5c9614d10e87533dff4b455ffecb801f8f9.edf/SHA256E-s423956960--fd6247cdcd1986d4bf35f85ab9d9c5c9614d10e87533dff4b455ffecb801f8f9.edf",
+        "algorithm": "SHA256",
+        "source_size": 423956960,
+        "source_digest_from_pointer": "fd6247cdcd1986d4bf35f85ab9d9c5c9614d10e87533dff4b455ffecb801f8f9",
+        "source_digest_independently_verified": false
+      },
+      "source_location_status": "retained Word, original Excel row, event layout and EDF header verified",
+      "lexical_occurrences": [
+        {
+          "word": "分手",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "word": "终结",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "word": "一段",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "word": "关系",
+          "start": 7,
+          "end": 9
+        }
+      ],
+      "lexical_tokens": [
+        "一段",
+        "关系",
+        "分手",
+        "终结"
+      ]
+    },
+    "japanese": {
+      "id": "sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06__sample-894013",
+      "trial_id": "sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06__sample-894013",
+      "unique_trial_key": "sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06__sample-894013",
+      "recording_id": "sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06",
+      "subject": "sub-01",
+      "participant_id": "sub-01",
+      "session": "ses-20240627",
+      "run": "run-06",
+      "acq": "pangolin",
+      "task": "listeningcovert",
+      "condition": "covert",
+      "trial_type": "covert",
+      "sample": 894013,
+      "onset": 745.0108,
+      "onset_seconds": 745.0108,
+      "duration_seconds": 5.0,
+      "n_samples": 6000,
+      "text": "遠ざかる一段猿靴が外れたのだろう犠牲",
+      "asr_label": "遠ざかる一段猿靴が外れたのだろう犠牲",
+      "label_is_asr": true,
+      "asr_label_verified_by_listening": false,
+      "fs_hz": 1200,
+      "sample_rate": 1200,
+      "channel_names": [
+        "EEG001",
+        "EEG064",
+        "EEG128"
+      ],
+      "channel_units": "µV",
+      "source_file": "sub-01/ses-20240627/eeg/sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06_events.tsv",
+      "source_events_path": "sub-01/ses-20240627/eeg/sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06_events.tsv",
+      "source_events_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240627/eeg/sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06_events.tsv",
+      "trial_index": 72,
+      "source_event_line_number": 74,
+      "source_event_raw": "745.0108\t5.0000\tcovert\tn/a\t894013\t遠ざかる一段猿靴が外れたのだろう犠牲",
+      "source_event_row": {
+        "onset": "745.0108",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "894013",
+        "value": "遠ざかる一段猿靴が外れたのだろう犠牲"
+      },
+      "eeg_file": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240627/eeg/sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06_eeg.edf",
+      "edf_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240627/eeg/sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06_eeg.edf",
+      "recording_source_directory": "catalog/japanese-sources/sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06",
+      "dataset_version": "1.0.0",
+      "pinned_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "lexical_occurrences": [
+        {
+          "word": "一段",
+          "start": 4,
+          "end": 6,
+          "reading_katakana": "イチダン",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "副詞可能",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        },
+        {
+          "word": "犠牲",
+          "start": 16,
+          "end": 18,
+          "reading_katakana": "ギセイ",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        }
+      ],
+      "lexical_tokens": [
+        "一段",
+        "犠牲"
+      ]
+    },
+    "shared_exact_tokens": [
+      "一段"
+    ],
+    "comparison_status": "cross-study illustrative pair, not a matched experiment",
+    "case_id": "EEGPAIR-0003",
+    "dictionary_readings_katakana": [
+      "イチダン"
+    ],
+    "dictionary_readings_hiragana": [
+      "いちだん"
+    ]
+  },
+  {
+    "word": "山中",
+    "theme_annotation": "待人工主题分类",
+    "semantic_equivalence_confirmed": false,
+    "lexical_review_status": "unreviewed",
+    "semantic_ambiguity_flag": null,
+    "chinese": {
+      "trial_id": "chisco-sub01-run24-trial0089",
+      "dataset": "ds005170",
+      "snapshot_ref": "1.0.1",
+      "language": "zh",
+      "participant_id": "sub-01",
+      "recording_id": "sub-01_ses-03_task-imagine_run-024",
+      "run": 24,
+      "task": "imagine",
+      "condition": "sentence imagined speech",
+      "text": "公司组织郊游，将在山中举行",
+      "sentence_category": "旅游和度假",
+      "retained_epoch_zero": 89,
+      "original_trial_zero": 89,
+      "trial_index": 89,
+      "excel_row_one_based": 91,
+      "metadata_text_column": "Word",
+      "source_file": "sub-01/ses-03/eeg/sub-01_ses-03_task-imagine_run-024_eeg.edf",
+      "eeg_file": "sub-01/ses-03/eeg/sub-01_ses-03_task-imagine_run-024_eeg.edf",
+      "official_fif_file": "derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-024_eeg.fif",
+      "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-03/eeg/sub-01_ses-03_task-imagine_run-024_eeg.edf",
+      "official_event": [
+        468989,
+        65280,
+        65380
+      ],
+      "official_sample_rate": 500,
+      "official_epoch_first_sample": 2500,
+      "official_epoch_last_sample": 4150,
+      "sample_rate": 1000,
+      "n_samples": 3000,
+      "onset": 942.978,
+      "onset_basis": "predicted from official 500 Hz event + 5 s; not native-trigger verified",
+      "predicted_trial_native_sample": 937978,
+      "native_trigger_verified": false,
+      "eeg_samples_extracted": false,
+      "source_evidence_dir": "catalog/chinese-sources/run-24",
+      "source_identity": {
+        "path": "sub-01/ses-03/eeg/sub-01_ses-03_task-imagine_run-024_eeg.edf",
+        "snapshot_ref": "1.0.1",
+        "git_blob_sha1": "ea5a8c3b7ed651c768cdfa5fb244fdd0799870e6",
+        "pointer_text": "../../../.git/annex/objects/Fv/z3/SHA256E-s428620160--af71adf0ee34a5185ba4daf1460d16e02663d7a9ee9a23ebb57e56df3ce6a4fe.edf/SHA256E-s428620160--af71adf0ee34a5185ba4daf1460d16e02663d7a9ee9a23ebb57e56df3ce6a4fe.edf",
+        "algorithm": "SHA256",
+        "source_size": 428620160,
+        "source_digest_from_pointer": "af71adf0ee34a5185ba4daf1460d16e02663d7a9ee9a23ebb57e56df3ce6a4fe",
+        "source_digest_independently_verified": false
+      },
+      "source_location_status": "retained Word, original Excel row, event layout and EDF header verified",
+      "lexical_occurrences": [
+        {
+          "word": "公司",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "word": "组织",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "word": "郊游",
+          "start": 4,
+          "end": 6
+        },
+        {
+          "word": "山中",
+          "start": 9,
+          "end": 11
+        },
+        {
+          "word": "举行",
+          "start": 11,
+          "end": 13
+        }
+      ],
+      "lexical_tokens": [
+        "举行",
+        "公司",
+        "山中",
+        "组织",
+        "郊游"
+      ]
+    },
+    "japanese": {
+      "id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03__sample-3837118",
+      "trial_id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03__sample-3837118",
+      "unique_trial_key": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03__sample-3837118",
+      "recording_id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03",
+      "subject": "sub-01",
+      "participant_id": "sub-01",
+      "session": "ses-20240412",
+      "run": "run-03",
+      "acq": "pangolin",
+      "task": "listeningcovert",
+      "condition": "covert",
+      "trial_type": "covert",
+      "sample": 3837118,
+      "onset": 3197.5983,
+      "onset_seconds": 3197.5983,
+      "duration_seconds": 5.0,
+      "n_samples": 6000,
+      "text": "山中で白のハエなども相手に戦い、湯で猫で空腹をして、",
+      "asr_label": "山中で白のハエなども相手に戦い、湯で猫で空腹をして、",
+      "label_is_asr": true,
+      "asr_label_verified_by_listening": false,
+      "fs_hz": 1200,
+      "sample_rate": 1200,
+      "channel_names": [
+        "EEG001",
+        "EEG064",
+        "EEG128"
+      ],
+      "channel_units": "µV",
+      "source_file": "sub-01/ses-20240412/eeg/sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03_events.tsv",
+      "source_events_path": "sub-01/ses-20240412/eeg/sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03_events.tsv",
+      "source_events_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240412/eeg/sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03_events.tsv",
+      "trial_index": 213,
+      "source_event_line_number": 215,
+      "source_event_raw": "3197.5983\t5.0000\tcovert\tn/a\t3837118\t山中で白のハエなども相手に戦い、湯で猫で空腹をして、",
+      "source_event_row": {
+        "onset": "3197.5983",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "3837118",
+        "value": "山中で白のハエなども相手に戦い、湯で猫で空腹をして、"
+      },
+      "eeg_file": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240412/eeg/sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03_eeg.edf",
+      "edf_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240412/eeg/sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03_eeg.edf",
+      "recording_source_directory": "catalog/japanese-sources/sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03",
+      "dataset_version": "1.0.0",
+      "pinned_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "lexical_occurrences": [
+        {
+          "word": "山中",
+          "start": 0,
+          "end": 2,
+          "reading_katakana": "サンチュウ",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        },
+        {
+          "word": "相手",
+          "start": 10,
+          "end": 12,
+          "reading_katakana": "アイテ",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        },
+        {
+          "word": "空腹",
+          "start": 20,
+          "end": 22,
+          "reading_katakana": "クウフク",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "形状詞可能",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        }
+      ],
+      "lexical_tokens": [
+        "山中",
+        "相手",
+        "空腹"
+      ]
+    },
+    "shared_exact_tokens": [
+      "山中"
+    ],
+    "comparison_status": "cross-study illustrative pair, not a matched experiment",
+    "case_id": "EEGPAIR-0154",
+    "dictionary_readings_katakana": [
+      "サンチュウ"
+    ],
+    "dictionary_readings_hiragana": [
+      "さんちゅう"
+    ]
+  },
+  {
+    "word": "最低",
+    "theme_annotation": "待人工主题分类",
+    "semantic_equivalence_confirmed": false,
+    "lexical_review_status": "unreviewed",
+    "semantic_ambiguity_flag": null,
+    "chinese": {
+      "trial_id": "chisco-sub01-run08-trial0115",
+      "dataset": "ds005170",
+      "snapshot_ref": "1.0.1",
+      "language": "zh",
+      "participant_id": "sub-01",
+      "recording_id": "sub-01_ses-02_task-imagine_run-08",
+      "run": 8,
+      "task": "imagine",
+      "condition": "sentence imagined speech",
+      "text": "我们的价格已经最低",
+      "sentence_category": "价格和费用",
+      "retained_epoch_zero": 112,
+      "original_trial_zero": 115,
+      "trial_index": 115,
+      "excel_row_one_based": 117,
+      "metadata_text_column": "Word",
+      "source_file": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+      "eeg_file": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+      "official_fif_file": "derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-08_eeg.fif",
+      "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+      "official_event": [
+        604196,
+        65280,
+        65380
+      ],
+      "official_sample_rate": 500,
+      "official_epoch_first_sample": 2500,
+      "official_epoch_last_sample": 4150,
+      "sample_rate": 1000,
+      "n_samples": 3000,
+      "onset": 1213.392,
+      "onset_basis": "predicted from official 500 Hz event + 5 s; not native-trigger verified",
+      "predicted_trial_native_sample": 1208392,
+      "native_trigger_verified": false,
+      "eeg_samples_extracted": false,
+      "source_evidence_dir": "catalog/chinese-sources/run-8",
+      "source_identity": {
+        "path": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+        "snapshot_ref": "1.0.1",
+        "git_blob_sha1": "728c75ffd5167995f7c038747c777e175236fd83",
+        "pointer_text": "../../../.git/annex/objects/9J/q8/SHA256E-s449577760--f0a52410a1e6fb32651f90adac817ab9405a5ad760d23fa4477ba38454e8bd15.edf/SHA256E-s449577760--f0a52410a1e6fb32651f90adac817ab9405a5ad760d23fa4477ba38454e8bd15.edf",
+        "algorithm": "SHA256",
+        "source_size": 449577760,
+        "source_digest_from_pointer": "f0a52410a1e6fb32651f90adac817ab9405a5ad760d23fa4477ba38454e8bd15",
+        "source_digest_independently_verified": false
+      },
+      "source_location_status": "retained Word, original Excel row, event layout and EDF header verified",
+      "lexical_occurrences": [
+        {
+          "word": "我们",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "word": "价格",
+          "start": 3,
+          "end": 5
+        },
+        {
+          "word": "已经",
+          "start": 5,
+          "end": 7
+        },
+        {
+          "word": "最低",
+          "start": 7,
+          "end": 9
+        }
+      ],
+      "lexical_tokens": [
+        "价格",
+        "已经",
+        "我们",
+        "最低"
+      ]
+    },
+    "japanese": {
+      "id": "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01__sample-1931935",
+      "trial_id": "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01__sample-1931935",
+      "unique_trial_key": "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01__sample-1931935",
+      "recording_id": "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01",
+      "subject": "sub-01",
+      "participant_id": "sub-01",
+      "session": "ses-20240508",
+      "run": "run-01",
+      "acq": "pangolin",
+      "task": "listeningcovert",
+      "condition": "covert",
+      "trial_type": "covert",
+      "sample": 1931935,
+      "onset": 1609.9458,
+      "onset_seconds": 1609.9458,
+      "duration_seconds": 5.0,
+      "n_samples": 6000,
+      "text": "最低でも何か役に立ちたい。俺たちの力で",
+      "asr_label": "最低でも何か役に立ちたい。俺たちの力で",
+      "label_is_asr": true,
+      "asr_label_verified_by_listening": false,
+      "fs_hz": 1200,
+      "sample_rate": 1200,
+      "channel_names": [
+        "EEG001",
+        "EEG064",
+        "EEG128"
+      ],
+      "channel_units": "µV",
+      "source_file": "sub-01/ses-20240508/eeg/sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "source_events_path": "sub-01/ses-20240508/eeg/sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "source_events_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240508/eeg/sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "trial_index": 101,
+      "source_event_line_number": 103,
+      "source_event_raw": "1609.9458\t5.0000\tcovert\tn/a\t1931935\t最低でも何か役に立ちたい。俺たちの力で",
+      "source_event_row": {
+        "onset": "1609.9458",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "1931935",
+        "value": "最低でも何か役に立ちたい。俺たちの力で"
+      },
+      "eeg_file": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240508/eeg/sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "edf_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240508/eeg/sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "recording_source_directory": "catalog/japanese-sources/sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01",
+      "dataset_version": "1.0.0",
+      "pinned_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "lexical_occurrences": [
+        {
+          "word": "最低",
+          "start": 0,
+          "end": 2,
+          "reading_katakana": "サイテイ",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "形状詞可能",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        }
+      ],
+      "lexical_tokens": [
+        "最低"
+      ]
+    },
+    "shared_exact_tokens": [
+      "最低"
+    ],
+    "comparison_status": "cross-study illustrative pair, not a matched experiment",
+    "case_id": "EEGPAIR-0238",
+    "dictionary_readings_katakana": [
+      "サイテイ"
+    ],
+    "dictionary_readings_hiragana": [
+      "さいてい"
+    ]
+  },
+  {
+    "word": "最大",
+    "theme_annotation": "时间与数量",
+    "semantic_equivalence_confirmed": false,
+    "lexical_review_status": "unreviewed",
+    "semantic_ambiguity_flag": null,
+    "chinese": {
+      "trial_id": "chisco-sub01-run08-trial0093",
+      "dataset": "ds005170",
+      "snapshot_ref": "1.0.1",
+      "language": "zh",
+      "participant_id": "sub-01",
+      "recording_id": "sub-01_ses-02_task-imagine_run-08",
+      "run": 8,
+      "task": "imagine",
+      "condition": "sentence imagined speech",
+      "text": "我们将尽最大努力提前发货",
+      "sentence_category": "产品和质量保证",
+      "retained_epoch_zero": 91,
+      "original_trial_zero": 93,
+      "trial_index": 93,
+      "excel_row_one_based": 95,
+      "metadata_text_column": "Word",
+      "source_file": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+      "eeg_file": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+      "official_fif_file": "derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-08_eeg.fif",
+      "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+      "official_event": [
+        493353,
+        65280,
+        65380
+      ],
+      "official_sample_rate": 500,
+      "official_epoch_first_sample": 2500,
+      "official_epoch_last_sample": 4150,
+      "sample_rate": 1000,
+      "n_samples": 3000,
+      "onset": 991.706,
+      "onset_basis": "predicted from official 500 Hz event + 5 s; not native-trigger verified",
+      "predicted_trial_native_sample": 986706,
+      "native_trigger_verified": false,
+      "eeg_samples_extracted": false,
+      "source_evidence_dir": "catalog/chinese-sources/run-8",
+      "source_identity": {
+        "path": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-08_eeg.edf",
+        "snapshot_ref": "1.0.1",
+        "git_blob_sha1": "728c75ffd5167995f7c038747c777e175236fd83",
+        "pointer_text": "../../../.git/annex/objects/9J/q8/SHA256E-s449577760--f0a52410a1e6fb32651f90adac817ab9405a5ad760d23fa4477ba38454e8bd15.edf/SHA256E-s449577760--f0a52410a1e6fb32651f90adac817ab9405a5ad760d23fa4477ba38454e8bd15.edf",
+        "algorithm": "SHA256",
+        "source_size": 449577760,
+        "source_digest_from_pointer": "f0a52410a1e6fb32651f90adac817ab9405a5ad760d23fa4477ba38454e8bd15",
+        "source_digest_independently_verified": false
+      },
+      "source_location_status": "retained Word, original Excel row, event layout and EDF header verified",
+      "lexical_occurrences": [
+        {
+          "word": "我们",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "word": "最大",
+          "start": 4,
+          "end": 6
+        },
+        {
+          "word": "努力",
+          "start": 6,
+          "end": 8
+        },
+        {
+          "word": "提前",
+          "start": 8,
+          "end": 10
+        },
+        {
+          "word": "发货",
+          "start": 10,
+          "end": 12
+        }
+      ],
+      "lexical_tokens": [
+        "努力",
+        "发货",
+        "我们",
+        "提前",
+        "最大"
+      ]
+    },
+    "japanese": {
+      "id": "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01__sample-3813508",
+      "trial_id": "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01__sample-3813508",
+      "unique_trial_key": "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01__sample-3813508",
+      "recording_id": "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01",
+      "subject": "sub-01",
+      "participant_id": "sub-01",
+      "session": "ses-20240410",
+      "run": "run-01",
+      "acq": "pangolin",
+      "task": "listeningcovert",
+      "condition": "covert",
+      "trial_type": "covert",
+      "sample": 3813508,
+      "onset": 3177.9233,
+      "onset_seconds": 3177.9233,
+      "duration_seconds": 5.0,
+      "n_samples": 6000,
+      "text": "彼女の最大の被護者である父親が死んだ。",
+      "asr_label": "彼女の最大の被護者である父親が死んだ。",
+      "label_is_asr": true,
+      "asr_label_verified_by_listening": false,
+      "fs_hz": 1200,
+      "sample_rate": 1200,
+      "channel_names": [
+        "EEG001",
+        "EEG064",
+        "EEG128"
+      ],
+      "channel_units": "µV",
+      "source_file": "sub-01/ses-20240410/eeg/sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "source_events_path": "sub-01/ses-20240410/eeg/sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "source_events_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240410/eeg/sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "trial_index": 211,
+      "source_event_line_number": 213,
+      "source_event_raw": "3177.9233\t5.0000\tcovert\tn/a\t3813508\t彼女の最大の被護者である父親が死んだ。",
+      "source_event_row": {
+        "onset": "3177.9233",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "3813508",
+        "value": "彼女の最大の被護者である父親が死んだ。"
+      },
+      "eeg_file": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240410/eeg/sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "edf_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240410/eeg/sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "recording_source_directory": "catalog/japanese-sources/sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01",
+      "dataset_version": "1.0.0",
+      "pinned_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "lexical_occurrences": [
+        {
+          "word": "最大",
+          "start": 3,
+          "end": 5,
+          "reading_katakana": "サイダイ",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        },
+        {
+          "word": "父親",
+          "start": 12,
+          "end": 14,
+          "reading_katakana": "チチオヤ",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        }
+      ],
+      "lexical_tokens": [
+        "最大",
+        "父親"
+      ]
+    },
+    "shared_exact_tokens": [
+      "最大"
+    ],
+    "comparison_status": "cross-study illustrative pair, not a matched experiment",
+    "case_id": "EEGPAIR-0239",
+    "dictionary_readings_katakana": [
+      "サイダイ"
+    ],
+    "dictionary_readings_hiragana": [
+      "さいだい"
+    ]
+  },
+  {
+    "word": "水中",
+    "theme_annotation": "待人工主题分类",
+    "semantic_equivalence_confirmed": false,
+    "lexical_review_status": "unreviewed",
+    "semantic_ambiguity_flag": null,
+    "chinese": {
+      "trial_id": "chisco-sub01-run11-trial0090",
+      "dataset": "ds005170",
+      "snapshot_ref": "1.0.1",
+      "language": "zh",
+      "participant_id": "sub-01",
+      "recording_id": "sub-01_ses-02_task-imagine_run-011",
+      "run": 11,
+      "task": "imagine",
+      "condition": "sentence imagined speech",
+      "text": "水中芭蕾优雅美丽",
+      "sentence_category": "表演艺术",
+      "retained_epoch_zero": 81,
+      "original_trial_zero": 90,
+      "trial_index": 90,
+      "excel_row_one_based": 92,
+      "metadata_text_column": "Word",
+      "source_file": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-011_eeg.edf",
+      "eeg_file": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-011_eeg.edf",
+      "official_fif_file": "derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-011_eeg.fif",
+      "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-011_eeg.edf",
+      "official_event": [
+        484186,
+        65280,
+        65380
+      ],
+      "official_sample_rate": 500,
+      "official_epoch_first_sample": 2500,
+      "official_epoch_last_sample": 4150,
+      "sample_rate": 1000,
+      "n_samples": 3000,
+      "onset": 973.372,
+      "onset_basis": "predicted from official 500 Hz event + 5 s; not native-trigger verified",
+      "predicted_trial_native_sample": 968372,
+      "native_trigger_verified": false,
+      "eeg_samples_extracted": false,
+      "source_evidence_dir": "catalog/chinese-sources/run-11",
+      "source_identity": {
+        "path": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-011_eeg.edf",
+        "snapshot_ref": "1.0.1",
+        "git_blob_sha1": "2c50cad5ee57f4eb3694de03fbade684e2c87f30",
+        "pointer_text": "../../../.git/annex/objects/q7/1g/SHA256E-s480290560--3c6c41e137113fe5d24c11af8ba133add0994ab8365f65952f340cb1e75281c9.edf/SHA256E-s480290560--3c6c41e137113fe5d24c11af8ba133add0994ab8365f65952f340cb1e75281c9.edf",
+        "algorithm": "SHA256",
+        "source_size": 480290560,
+        "source_digest_from_pointer": "3c6c41e137113fe5d24c11af8ba133add0994ab8365f65952f340cb1e75281c9",
+        "source_digest_independently_verified": false
+      },
+      "source_location_status": "retained Word, original Excel row, event layout and EDF header verified",
+      "lexical_occurrences": [
+        {
+          "word": "水中",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "word": "芭蕾",
+          "start": 2,
+          "end": 4
+        },
+        {
+          "word": "优雅",
+          "start": 4,
+          "end": 6
+        },
+        {
+          "word": "美丽",
+          "start": 6,
+          "end": 8
+        }
+      ],
+      "lexical_tokens": [
+        "优雅",
+        "水中",
+        "美丽",
+        "芭蕾"
+      ]
+    },
+    "japanese": {
+      "id": "sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03__sample-2418341",
+      "trial_id": "sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03__sample-2418341",
+      "unique_trial_key": "sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03__sample-2418341",
+      "recording_id": "sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03",
+      "subject": "sub-01",
+      "participant_id": "sub-01",
+      "session": "ses-20240416",
+      "run": "run-03",
+      "acq": "pangolin",
+      "task": "listeningcovert",
+      "condition": "covert",
+      "trial_type": "covert",
+      "sample": 2418341,
+      "onset": 2015.2842,
+      "onset_seconds": 2015.2842,
+      "duration_seconds": 5.0,
+      "n_samples": 6000,
+      "text": "水中にずるずると滑り落ちつつある巨大な悲しみに",
+      "asr_label": "水中にずるずると滑り落ちつつある巨大な悲しみに",
+      "label_is_asr": true,
+      "asr_label_verified_by_listening": false,
+      "fs_hz": 1200,
+      "sample_rate": 1200,
+      "channel_names": [
+        "EEG001",
+        "EEG064",
+        "EEG128"
+      ],
+      "channel_units": "µV",
+      "source_file": "sub-01/ses-20240416/eeg/sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03_events.tsv",
+      "source_events_path": "sub-01/ses-20240416/eeg/sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03_events.tsv",
+      "source_events_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240416/eeg/sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03_events.tsv",
+      "trial_index": 130,
+      "source_event_line_number": 132,
+      "source_event_raw": "2015.2842\t5.0000\tcovert\tn/a\t2418341\t水中にずるずると滑り落ちつつある巨大な悲しみに",
+      "source_event_row": {
+        "onset": "2015.2842",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "2418341",
+        "value": "水中にずるずると滑り落ちつつある巨大な悲しみに"
+      },
+      "eeg_file": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240416/eeg/sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03_eeg.edf",
+      "edf_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240416/eeg/sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03_eeg.edf",
+      "recording_source_directory": "catalog/japanese-sources/sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03",
+      "dataset_version": "1.0.0",
+      "pinned_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "lexical_occurrences": [
+        {
+          "word": "水中",
+          "start": 0,
+          "end": 2,
+          "reading_katakana": "スイチュウ",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        },
+        {
+          "word": "巨大",
+          "start": 16,
+          "end": 18,
+          "reading_katakana": "キョダイ",
+          "pos": [
+            "形状詞",
+            "一般",
+            "*",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        }
+      ],
+      "lexical_tokens": [
+        "巨大",
+        "水中"
+      ]
+    },
+    "shared_exact_tokens": [
+      "水中"
+    ],
+    "comparison_status": "cross-study illustrative pair, not a matched experiment",
+    "case_id": "EEGPAIR-0259",
+    "dictionary_readings_katakana": [
+      "スイチュウ"
+    ],
+    "dictionary_readings_hiragana": [
+      "すいちゅう"
+    ]
+  },
+  {
+    "word": "街角",
+    "theme_annotation": "待人工主题分类",
+    "semantic_equivalence_confirmed": false,
+    "lexical_review_status": "unreviewed",
+    "semantic_ambiguity_flag": null,
+    "chinese": {
+      "trial_id": "chisco-sub01-run40-trial0121",
+      "dataset": "ds005170",
+      "snapshot_ref": "1.0.1",
+      "language": "zh",
+      "participant_id": "sub-01",
+      "recording_id": "sub-01_ses-05_task-imagine_run-040",
+      "run": 40,
+      "task": "imagine",
+      "condition": "sentence imagined speech",
+      "text": "街角新开了家咖啡店",
+      "sentence_category": "饮食习惯",
+      "retained_epoch_zero": 101,
+      "original_trial_zero": 121,
+      "trial_index": 121,
+      "excel_row_one_based": 123,
+      "metadata_text_column": "Word",
+      "source_file": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-040_eeg.edf",
+      "eeg_file": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-040_eeg.edf",
+      "official_fif_file": "derivatives/preprocessed_fif/sub-01/eeg/sub-01_task-imagine_run-040_eeg.fif",
+      "source_url": "https://s3.amazonaws.com/openneuro.org/ds005170/sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-040_eeg.edf",
+      "official_event": [
+        621387,
+        65280,
+        65380
+      ],
+      "official_sample_rate": 500,
+      "official_epoch_first_sample": 2500,
+      "official_epoch_last_sample": 4150,
+      "sample_rate": 1000,
+      "n_samples": 3000,
+      "onset": 1247.774,
+      "onset_basis": "predicted from official 500 Hz event + 5 s; not native-trigger verified",
+      "predicted_trial_native_sample": 1242774,
+      "native_trigger_verified": false,
+      "eeg_samples_extracted": false,
+      "source_evidence_dir": "catalog/chinese-sources/run-40",
+      "source_identity": {
+        "path": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-040_eeg.edf",
+        "snapshot_ref": "1.0.1",
+        "git_blob_sha1": "bad1e69ebf1076c2162dd3dd37cf707ccbd301ce",
+        "pointer_text": "../../../.git/annex/objects/kX/1W/SHA256E-s423956960--fd6247cdcd1986d4bf35f85ab9d9c5c9614d10e87533dff4b455ffecb801f8f9.edf/SHA256E-s423956960--fd6247cdcd1986d4bf35f85ab9d9c5c9614d10e87533dff4b455ffecb801f8f9.edf",
+        "algorithm": "SHA256",
+        "source_size": 423956960,
+        "source_digest_from_pointer": "fd6247cdcd1986d4bf35f85ab9d9c5c9614d10e87533dff4b455ffecb801f8f9",
+        "source_digest_independently_verified": false
+      },
+      "source_location_status": "retained Word, original Excel row, event layout and EDF header verified",
+      "lexical_occurrences": [
+        {
+          "word": "街角",
+          "start": 0,
+          "end": 2
+        },
+        {
+          "word": "咖啡店",
+          "start": 6,
+          "end": 9
+        }
+      ],
+      "lexical_tokens": [
+        "咖啡店",
+        "街角"
+      ]
+    },
+    "japanese": {
+      "id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01__sample-155361",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01__sample-155361",
+      "unique_trial_key": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01__sample-155361",
+      "recording_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01",
+      "subject": "sub-01",
+      "participant_id": "sub-01",
+      "session": "ses-20240515",
+      "run": "run-01",
+      "acq": "pangolin",
+      "task": "listeningcovert",
+      "condition": "covert",
+      "trial_type": "covert",
+      "sample": 155361,
+      "onset": 129.4675,
+      "onset_seconds": 129.4675,
+      "duration_seconds": 5.0,
+      "n_samples": 6000,
+      "text": "街角で購入したものでこの生活スタイルは",
+      "asr_label": "街角で購入したものでこの生活スタイルは",
+      "label_is_asr": true,
+      "asr_label_verified_by_listening": false,
+      "fs_hz": 1200,
+      "sample_rate": 1200,
+      "channel_names": [
+        "EEG001",
+        "EEG064",
+        "EEG128"
+      ],
+      "channel_units": "µV",
+      "source_file": "sub-01/ses-20240515/eeg/sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "source_events_path": "sub-01/ses-20240515/eeg/sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "source_events_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240515/eeg/sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "trial_index": 4,
+      "source_event_line_number": 6,
+      "source_event_raw": "129.4675\t5.0000\tcovert\tn/a\t155361\t街角で購入したものでこの生活スタイルは",
+      "source_event_row": {
+        "onset": "129.4675",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "155361",
+        "value": "街角で購入したものでこの生活スタイルは"
+      },
+      "eeg_file": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240515/eeg/sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "edf_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240515/eeg/sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "recording_source_directory": "catalog/japanese-sources/sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01",
+      "dataset_version": "1.0.0",
+      "pinned_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "lexical_occurrences": [
+        {
+          "word": "街角",
+          "start": 0,
+          "end": 2,
+          "reading_katakana": "マチカド",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "一般",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        },
+        {
+          "word": "購入",
+          "start": 3,
+          "end": 5,
+          "reading_katakana": "コウニュウ",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "サ変可能",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        },
+        {
+          "word": "生活",
+          "start": 12,
+          "end": 14,
+          "reading_katakana": "セイカツ",
+          "pos": [
+            "名詞",
+            "普通名詞",
+            "サ変可能",
+            "*",
+            "*",
+            "*"
+          ],
+          "sudachi_split_mode": "C"
+        }
+      ],
+      "lexical_tokens": [
+        "生活",
+        "街角",
+        "購入"
+      ]
+    },
+    "shared_exact_tokens": [
+      "街角"
+    ],
+    "comparison_status": "cross-study illustrative pair, not a matched experiment",
+    "case_id": "EEGPAIR-0332",
+    "dictionary_readings_katakana": [
+      "マチカド"
+    ],
+    "dictionary_readings_hiragana": [
+      "まちかど"
+    ]
+  }
+]

@@ -1,0 +1,78 @@
+{
+  "generated_at_utc": "2026-10-14T04:02:26.380620+00:00",
+  "method": "Playwright Chromium actual embedded JS, page.set_content; managed policy blocks file://. A synthetic https base resolves local assets through a local-file route, without external HTTP requests.",
+  "checks": {
+    "all_163_eeg_group_local_asset_links_exist": true,
+    "initial_1000_total_20_cards_50_pages": true,
+    "pagination_and_page_size": true,
+    "eeg_filter_163_with_loaded_plot": true,
+    "text_filter_999_excludes_no_sentence_record": true,
+    "difference_filter_21": true,
+    "teacher_target_card_and_bilingual_dictionary_readings": true,
+    "empty_query_result_and_disabled_pagination": true,
+    "1975_tatoeba_18_eeg_labels_correctly_distinguished": true,
+    "eeg_asr_labels_marked_unverified": true,
+    "1993_original_sentence_texts_render_unchanged": true,
+    "desktop_and_mobile_no_horizontal_page_overflow": true,
+    "two_comparison_png_labels_visually_unobstructed": true,
+    "portal_preview_is_1440_by_1080": true
+  },
+  "browser_errors": [],
+  "console_errors": [],
+  "failed_requests": [],
+  "limitations": [
+    "The published GitHub hosting URL and remote download links were not visited in this test.",
+    "file:// direct navigation is blocked by managed Chromium policy; DOM/JavaScript were tested using the exact generated HTML via set_content.",
+    "This validates browser behavior and source presentation, not dictionary sense equivalence, Japanese ASR accuracy, or experimental comparability."
+  ],
+  "html_sha256": "3e320a9c7ebddc7d49c234c83c9f9f3f8a0b5d7228ad7b0426b1a4a612505b09",
+  "observed_data_counts": {
+    "groups": 1000,
+    "unique_words": 1000,
+    "eeg_groups": 163,
+    "text_at_least_one_side": 999,
+    "text_both_sides": 994,
+    "text_both_Tatoeba": 976
+  },
+  "search_teacher_matches": "找到 13 个不同词",
+  "source_sentence_render_counts": {
+    "Tatoeba": 1975,
+    "EEG_trial_label": 18,
+    "EEG_labels_marked_ASR": 12
+  },
+  "passed": true,
+  "review_fixes": [
+    "Text filter now requires at least one existing Chinese or Japanese sentence instead of treating an empty text-example record as usable; excludes 結束 and reports 999.",
+    "Tatoeba footer says attributed account (署名账户), matching the detailed-export current owner field; it does not claim the original author has been reconstructed."
+  ],
+  "visual_inspection": {
+    "portal_preview": {
+      "path": "portal-preview.png",
+      "viewport_pixels": [
+        1440,
+        1080
+      ],
+      "sha256": "0cb3b79d5cfd7b2420f490b5bd44e5326eb105e34602682fe8b0a590f2982761",
+      "observed": "Desktop overview, statistics, controls, first bilingual dictionary/example card and EEG source links render clearly without clipping or overlapping labels."
+    },
+    "plots": [
+      {
+        "case_id": "EEGPAIR-0019",
+        "word": "人事",
+        "path": "comparisons/EEGPAIR-0019/comparison.png",
+        "observed": "Title, Japanese dictionary reading, both source sentences, acquisition labels, independent axes and interpretation notes do not overlap."
+      },
+      {
+        "case_id": "EEGPAIR-0009",
+        "word": "世界",
+        "path": "comparisons/EEGPAIR-0009/comparison.png",
+        "observed": "Longest Japanese ASR label among dictionary EEG groups remains on its intended line, with no collision with source metadata or axes; bottom interpretation notes are readable."
+      }
+    ]
+  },
+  "post_review_download_instructions_check": {
+    "passed": true,
+    "browser_errors": [],
+    "index_sha256": "c9eb40d64cbfc5db09fc6593874cc6b1a857a53645662f77132367c720056f9e"
+  }
+}

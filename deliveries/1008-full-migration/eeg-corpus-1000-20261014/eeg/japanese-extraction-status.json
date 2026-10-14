@@ -1,0 +1,3322 @@
+{
+  "started_at_utc": "2026-10-14T03:46:44.561747+00:00",
+  "updated_at_utc": "2026-10-14T03:49:08.594271+00:00",
+  "status": "incomplete",
+  "cases_source": "catalog/pairing/cases.json",
+  "cases_sha256": "9f563396809dbbf6d10954a8fe4037f8546b717d3c4a9b316b3ed74f2946ae14",
+  "candidate_count": 372,
+  "distinct_shared_words": 372,
+  "selected_unique_japanese_trials": 372,
+  "completed_count": 278,
+  "failed_count": 94,
+  "recordings_count": 132,
+  "finished_recordings_count": 132,
+  "native_points_per_case": 3600,
+  "sampling_frequency_hz": 1200,
+  "process_workers": 4,
+  "http_timeout_seconds": 15,
+  "maximum_retries_per_request": 2,
+  "HTTP_requests_started": 341,
+  "HTTP_requests_completed": 329,
+  "HTTP_request_seconds_summed": 401.2581506220122,
+  "completed": [
+    {
+      "case_id": "EEGPAIR-0001",
+      "word": "一定",
+      "trial_id": "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-03__sample-475496",
+      "status": "complete",
+      "reused_verified_artifacts": true,
+      "manifest": "eeg/japanese/EEGPAIR-0001/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0002",
+      "word": "一杯",
+      "trial_id": "sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02__sample-3384343",
+      "status": "complete",
+      "reused_verified_artifacts": true,
+      "manifest": "eeg/japanese/EEGPAIR-0002/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0003",
+      "word": "一段",
+      "trial_id": "sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06__sample-894013",
+      "status": "complete",
+      "reused_verified_artifacts": true,
+      "manifest": "eeg/japanese/EEGPAIR-0003/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0005",
+      "word": "不安",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-1421583",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0005/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0006",
+      "word": "不能",
+      "trial_id": "sub-01_ses-20240501_task-listeningcovert_acq-pangolin_run-02__sample-1913602",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0006/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0007",
+      "word": "不要",
+      "trial_id": "sub-01_ses-20240405_task-listeningcovert_acq-pangolin_run-03__sample-4402515",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0007/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0008",
+      "word": "不足",
+      "trial_id": "sub-01_ses-20240426_task-listeningcovert_acq-pangolin_run-02__sample-3508059",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0008/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0009",
+      "word": "世界",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02__sample-346116",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0009/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0010",
+      "word": "中国",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-04__sample-1485841",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0010/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0011",
+      "word": "中心",
+      "trial_id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-01__sample-991486",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0011/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0012",
+      "word": "主人",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-02__sample-5038420",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0012/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0013",
+      "word": "主要",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01__sample-1699760",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0013/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0014",
+      "word": "了解",
+      "trial_id": "sub-01_ses-20240426_task-listeningcovert_acq-pangolin_run-02__sample-1592056",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0014/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0015",
+      "word": "事件",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-02__sample-1423378",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0015/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0016",
+      "word": "事情",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-2477845",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0016/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0017",
+      "word": "事故",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-1789392",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0017/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0018",
+      "word": "交流",
+      "trial_id": "sub-01_ses-20240625_task-listeningcovert_acq-pangolin_run-02__sample-3269309",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0018/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0019",
+      "word": "人事",
+      "trial_id": "sub-01_ses-20240426_task-listeningcovert_acq-pangolin_run-02__sample-1411563",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0019/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0021",
+      "word": "人手",
+      "trial_id": "sub-01_ses-20240625_task-listeningcovert_acq-pangolin_run-02__sample-404292",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0021/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0022",
+      "word": "人物",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-4356337",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0022/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0023",
+      "word": "人生",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-2640577",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0023/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0024",
+      "word": "今年",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01__sample-1676092",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0024/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0025",
+      "word": "今日",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02__sample-211156",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0025/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0026",
+      "word": "他人",
+      "trial_id": "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-02__sample-70836",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0026/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0027",
+      "word": "代理",
+      "trial_id": "sub-01_ses-20240606_task-listeningcovert_acq-pangolin_run-01__sample-3601248",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0027/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0028",
+      "word": "代表",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-03__sample-1236439",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0028/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0029",
+      "word": "以前",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-1635018",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0029/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0030",
+      "word": "位置",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01__sample-3677320",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0030/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0032",
+      "word": "体育",
+      "trial_id": "sub-01_ses-20240611_task-listeningcovert_acq-pangolin_run-03__sample-854419",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0032/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0036",
+      "word": "作用",
+      "trial_id": "sub-01_ses-20240502_task-listeningcovert_acq-pangolin_run-01__sample-324695",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0036/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0037",
+      "word": "使用",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-02__sample-1438952",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0037/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0042",
+      "word": "保管",
+      "trial_id": "sub-01_ses-20240509_task-listeningcovert_acq-pangolin_run-04__sample-1124692",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0042/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0043",
+      "word": "保障",
+      "trial_id": "sub-01_ses-20240531_task-listeningcovert_acq-pangolin_run-01__sample-2701397",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0043/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0045",
+      "word": "信用",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-03__sample-2152384",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0045/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0046",
+      "word": "修理",
+      "trial_id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03__sample-628127",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0046/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0047",
+      "word": "健康",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-04__sample-2284905",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0047/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0048",
+      "word": "兄弟",
+      "trial_id": "sub-01_ses-20240507_task-listeningcovert_acq-pangolin_run-01__sample-2769516",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0048/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0050",
+      "word": "全面",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01__sample-3253448",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0050/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0051",
+      "word": "公共",
+      "trial_id": "sub-01_ses-20240411_task-listeningcovert_acq-pangolin_run-02__sample-2909195",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0051/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0052",
+      "word": "共同",
+      "trial_id": "sub-01_ses-20240625_task-listeningcovert_acq-pangolin_run-02__sample-3409599",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0052/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0053",
+      "word": "内容",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-02__sample-1332185",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0053/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0054",
+      "word": "内心",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-3360202",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0054/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0055",
+      "word": "冷静",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02__sample-3623076",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0055/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0057",
+      "word": "出生",
+      "trial_id": "sub-01_ses-20240411_task-listeningcovert_acq-pangolin_run-02__sample-2270024",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0057/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0058",
+      "word": "分析",
+      "trial_id": "sub-01_ses-20240417_task-listeningcovert_acq-pangolin_run-01__sample-3729037",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0058/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0059",
+      "word": "分配",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-03__sample-975484",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0059/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0060",
+      "word": "初期",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-04__sample-2104281",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0060/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0061",
+      "word": "利用",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-1080259",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0061/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0062",
+      "word": "到底",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-01__sample-3639979",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0062/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0063",
+      "word": "制作",
+      "trial_id": "sub-01_ses-20240530_task-listeningcovert_acq-pangolin_run-03__sample-845172",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0063/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0064",
+      "word": "制定",
+      "trial_id": "sub-01_ses-20240531_task-listeningcovert_acq-pangolin_run-01__sample-1779419",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0064/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0065",
+      "word": "制度",
+      "trial_id": "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01__sample-1095033",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0065/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0066",
+      "word": "制服",
+      "trial_id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03__sample-4502652",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0066/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0067",
+      "word": "刺激",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-1049984",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0067/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0068",
+      "word": "加入",
+      "trial_id": "sub-01_ses-20240606_task-listeningcovert_acq-pangolin_run-01__sample-645114",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0068/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0069",
+      "word": "努力",
+      "trial_id": "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-03__sample-2373769",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0069/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0070",
+      "word": "勇敢",
+      "trial_id": "sub-01_ses-20240423_task-listeningcovert_acq-pangolin_run-03__sample-1266905",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0070/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0071",
+      "word": "包装",
+      "trial_id": "sub-01_ses-20240415_task-listeningcovert_acq-pangolin_run-01__sample-3846229",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0071/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0072",
+      "word": "化石",
+      "trial_id": "sub-01_ses-20240530_task-listeningcovert_acq-pangolin_run-04__sample-1485144",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0072/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0073",
+      "word": "北京",
+      "trial_id": "sub-01_ses-20240528_task-listeningcovert_acq-pangolin_run-04__sample-2764729",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0073/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0074",
+      "word": "南方",
+      "trial_id": "sub-01_ses-20240501_task-listeningcovert_acq-pangolin_run-02__sample-188876",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0074/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0075",
+      "word": "印象",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-4127508",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0075/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0076",
+      "word": "原因",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04__sample-541159",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0076/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0078",
+      "word": "原料",
+      "trial_id": "sub-01_ses-20240628_task-listeningcovert_acq-pangolin_run-05__sample-2254547",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0078/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0079",
+      "word": "原材料",
+      "trial_id": "sub-01_ses-20240628_task-listeningcovert_acq-pangolin_run-05__sample-2236257",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0079/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0080",
+      "word": "去年",
+      "trial_id": "sub-01_ses-20240417_task-listeningcovert_acq-pangolin_run-04__sample-4553806",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0080/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0081",
+      "word": "参加",
+      "trial_id": "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-03__sample-2946932",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0081/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0084",
+      "word": "双眼",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-02__sample-1649250",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0084/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0086",
+      "word": "取得",
+      "trial_id": "sub-01_ses-20240528_task-listeningcovert_acq-pangolin_run-04__sample-1175647",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0086/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0087",
+      "word": "可能",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01__sample-3694131",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0087/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0088",
+      "word": "各国",
+      "trial_id": "sub-01_ses-20240607_task-listeningcovert_acq-pangolin_run-03__sample-3574955",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0088/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0089",
+      "word": "各自",
+      "trial_id": "sub-01_ses-20240607_task-listeningcovert_acq-pangolin_run-03__sample-4113220",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0089/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0090",
+      "word": "合作",
+      "trial_id": "sub-01_ses-20240507_task-listeningcovert_acq-pangolin_run-01__sample-1495737",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0090/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0091",
+      "word": "同情",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2943215",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0091/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0092",
+      "word": "同意",
+      "trial_id": "sub-01_ses-20240417_task-listeningcovert_acq-pangolin_run-04__sample-3549140",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0092/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0095",
+      "word": "名称",
+      "trial_id": "sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-01__sample-1857735",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0095/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0096",
+      "word": "呼吸",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-01__sample-1668232",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0096/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0097",
+      "word": "咀嚼",
+      "trial_id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03__sample-852581",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0097/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0098",
+      "word": "商品",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04__sample-1450511",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0098/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0099",
+      "word": "商店",
+      "trial_id": "sub-01_ses-20240606_task-listeningcovert_acq-pangolin_run-01__sample-3802313",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0099/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0100",
+      "word": "善良",
+      "trial_id": "sub-01_ses-20240411_task-listeningcovert_acq-pangolin_run-02__sample-695126",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0100/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0102",
+      "word": "困惑",
+      "trial_id": "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-01__sample-1840567",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0102/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0103",
+      "word": "固定",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-1747912",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0103/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0104",
+      "word": "国家",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-4116896",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0104/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0105",
+      "word": "土地",
+      "trial_id": "sub-01_ses-20240507_task-listeningcovert_acq-pangolin_run-01__sample-867132",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0105/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0106",
+      "word": "地下室",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01__sample-1716747",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0106/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0107",
+      "word": "地区",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01__sample-1756741",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0107/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0108",
+      "word": "地方",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01__sample-2433576",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0108/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0109",
+      "word": "地点",
+      "trial_id": "sub-01_ses-20240611_task-listeningcovert_acq-pangolin_run-03__sample-521821",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0109/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0110",
+      "word": "地震",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01__sample-3316870",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0110/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0114",
+      "word": "夏季",
+      "trial_id": "sub-01_ses-20240507_task-listeningcovert_acq-pangolin_run-01__sample-4371013",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0114/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0115",
+      "word": "外出",
+      "trial_id": "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-02__sample-2697024",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0115/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0116",
+      "word": "外国人",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-02__sample-3044852",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0116/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0117",
+      "word": "多少",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-3033664",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0117/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0119",
+      "word": "大声",
+      "trial_id": "sub-01_ses-20240418_task-listeningcovert_acq-pangolin_run-03__sample-820708",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0119/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0120",
+      "word": "大多数",
+      "trial_id": "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-02__sample-3604101",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0120/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0121",
+      "word": "大学",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2819051",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0121/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0124",
+      "word": "大量",
+      "trial_id": "sub-01_ses-20240402_task-listeningcovert_acq-pangolin_run-04__sample-5443409",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0124/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0125",
+      "word": "天使",
+      "trial_id": "sub-01_ses-20240415_task-listeningcovert_acq-pangolin_run-01__sample-880492",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0125/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0127",
+      "word": "夫人",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-04__sample-1414369",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0127/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0128",
+      "word": "失望",
+      "trial_id": "sub-01_ses-20240426_task-listeningcovert_acq-pangolin_run-04__sample-1705304",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0128/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0130",
+      "word": "女性",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2912266",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0130/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0132",
+      "word": "孤独",
+      "trial_id": "sub-01_ses-20240411_task-listeningcovert_acq-pangolin_run-02__sample-4563093",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0132/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0133",
+      "word": "学校",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-1940323",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0133/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0134",
+      "word": "学生",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01__sample-1378663",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0134/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0135",
+      "word": "宇宙",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01__sample-3422489",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0135/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0136",
+      "word": "安全",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-03__sample-1906326",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0136/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0138",
+      "word": "完全",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-01__sample-1148358",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0138/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0139",
+      "word": "完成",
+      "trial_id": "sub-01_ses-20240611_task-listeningcovert_acq-pangolin_run-03__sample-505139",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0139/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0140",
+      "word": "宗教",
+      "trial_id": "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-02__sample-4800456",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0140/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0142",
+      "word": "宝物",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01__sample-415379",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0142/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0144",
+      "word": "室内",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-02__sample-3525158",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0144/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0145",
+      "word": "家具",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-03__sample-433899",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0145/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0146",
+      "word": "家庭",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-04__sample-1300384",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0146/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0147",
+      "word": "家族",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01__sample-1067168",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0147/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0148",
+      "word": "容易",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-822420",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0148/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0149",
+      "word": "将来",
+      "trial_id": "sub-01_ses-20240405_task-listeningcovert_acq-pangolin_run-03__sample-498214",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0149/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0150",
+      "word": "尊敬",
+      "trial_id": "sub-01_ses-20240411_task-listeningcovert_acq-pangolin_run-04__sample-3505071",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0150/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0151",
+      "word": "尊重",
+      "trial_id": "sub-01_ses-20240417_task-listeningcovert_acq-pangolin_run-04__sample-506859",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0151/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0152",
+      "word": "小屋",
+      "trial_id": "sub-01_ses-20240417_task-listeningcovert_acq-pangolin_run-01__sample-2418755",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0152/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0154",
+      "word": "山中",
+      "trial_id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03__sample-3837118",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0154/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0155",
+      "word": "工作",
+      "trial_id": "sub-01_ses-20240422_task-listeningcovert_acq-pangolin_run-03__sample-1772800",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0155/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0156",
+      "word": "巨大",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-04__sample-98155",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0156/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0157",
+      "word": "希望",
+      "trial_id": "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-01__sample-3894744",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0157/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0158",
+      "word": "帽子",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-03__sample-450857",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0158/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0160",
+      "word": "幸福",
+      "trial_id": "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-02__sample-456490",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0160/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0161",
+      "word": "弱点",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01__sample-1295692",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0161/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0162",
+      "word": "当然",
+      "trial_id": "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-01__sample-2292800",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0162/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0163",
+      "word": "形状",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01__sample-279708",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0163/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0165",
+      "word": "得体",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01__sample-657386",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0165/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0167",
+      "word": "心情",
+      "trial_id": "sub-01_ses-20240423_task-listeningcovert_acq-pangolin_run-03__sample-815423",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0167/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0168",
+      "word": "心理",
+      "trial_id": "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-02__sample-1767318",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0168/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0169",
+      "word": "必要",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-1764730",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0169/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0171",
+      "word": "思考",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2547748",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0171/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0172",
+      "word": "性格",
+      "trial_id": "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-03__sample-2513682",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0172/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0173",
+      "word": "性能",
+      "trial_id": "sub-01_ses-20240419_task-listeningcovert_acq-pangolin_run-03__sample-4006501",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0173/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0175",
+      "word": "恐怖",
+      "trial_id": "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-01__sample-96705",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0175/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0177",
+      "word": "想念",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-02__sample-1167521",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0177/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0179",
+      "word": "意外",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-04__sample-2013194",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0179/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0180",
+      "word": "意思",
+      "trial_id": "sub-01_ses-20240423_task-listeningcovert_acq-pangolin_run-01__sample-1903782",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0180/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0182",
+      "word": "感情",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-71421",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0182/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0183",
+      "word": "感染",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-3456637",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0183/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0184",
+      "word": "慎重",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01__sample-2701667",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0184/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0185",
+      "word": "成功",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-01__sample-318506",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0185/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0190",
+      "word": "打算",
+      "trial_id": "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-02__sample-1881355",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0190/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0192",
+      "word": "投票",
+      "trial_id": "sub-01_ses-20240625_task-listeningcovert_acq-pangolin_run-02__sample-1612392",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0192/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0193",
+      "word": "抵抗",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04__sample-2573431",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0193/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0194",
+      "word": "指示",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-02__sample-1111677",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0194/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0195",
+      "word": "排除",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-3301549",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0195/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0196",
+      "word": "接近",
+      "trial_id": "sub-01_ses-20240411_task-listeningcovert_acq-pangolin_run-04__sample-1935712",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0196/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0197",
+      "word": "推理",
+      "trial_id": "sub-01_ses-20240530_task-listeningcovert_acq-pangolin_run-04__sample-3534964",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0197/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0198",
+      "word": "提供",
+      "trial_id": "sub-01_ses-20240415_task-listeningcovert_acq-pangolin_run-02__sample-2860875",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0198/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0199",
+      "word": "提出",
+      "trial_id": "sub-01_ses-20240419_task-listeningcovert_acq-pangolin_run-03__sample-627384",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0199/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0201",
+      "word": "握手",
+      "trial_id": "sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-01__sample-4298395",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0201/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0202",
+      "word": "援助",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-04__sample-1406962",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0202/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0203",
+      "word": "操作",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-2690949",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0203/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0205",
+      "word": "改善",
+      "trial_id": "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01__sample-1914598",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0205/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0206",
+      "word": "放置",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-03__sample-2986523",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0206/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0207",
+      "word": "政府",
+      "trial_id": "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01__sample-4044727",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0207/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0212",
+      "word": "教授",
+      "trial_id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03__sample-2689120",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0212/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0213",
+      "word": "教育",
+      "trial_id": "sub-01_ses-20240411_task-listeningcovert_acq-pangolin_run-02__sample-1785115",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0213/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0214",
+      "word": "数字",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04__sample-1585137",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0214/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0215",
+      "word": "数学",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01__sample-794986",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0215/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0216",
+      "word": "整理",
+      "trial_id": "sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-01__sample-2499456",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0216/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0217",
+      "word": "文化",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01__sample-637607",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0217/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0218",
+      "word": "文明",
+      "trial_id": "sub-01_ses-20240531_task-listeningcovert_acq-pangolin_run-01__sample-1728566",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0218/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0219",
+      "word": "文章",
+      "trial_id": "sub-01_ses-20240403_task-listeningcovert_acq-pangolin_run-01__sample-2408914",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0219/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0222",
+      "word": "方向",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-02__sample-3575644",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0222/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0223",
+      "word": "方法",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04__sample-2468133",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0223/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0226",
+      "word": "日常",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-02__sample-2649555",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0226/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0227",
+      "word": "日本",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-3672763",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0227/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0228",
+      "word": "昆虫",
+      "trial_id": "sub-01_ses-20240530_task-listeningcovert_acq-pangolin_run-04__sample-1501881",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0228/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0229",
+      "word": "明日",
+      "trial_id": "sub-01_ses-20240403_task-listeningcovert_acq-pangolin_run-01__sample-3081045",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0229/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0230",
+      "word": "明智",
+      "trial_id": "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-03__sample-161504",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0230/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0231",
+      "word": "明白",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-3610711",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0231/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0233",
+      "word": "普通",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-02__sample-1987754",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0233/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0234",
+      "word": "景色",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01__sample-260830",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0234/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0235",
+      "word": "晴天",
+      "trial_id": "sub-01_ses-20240423_task-listeningcovert_acq-pangolin_run-01__sample-1920379",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0235/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0236",
+      "word": "暴力",
+      "trial_id": "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-03__sample-3311226",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0236/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0237",
+      "word": "更新",
+      "trial_id": "sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-01__sample-4897965",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0237/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0238",
+      "word": "最低",
+      "trial_id": "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01__sample-1931935",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0238/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0239",
+      "word": "最大",
+      "trial_id": "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01__sample-3813508",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0239/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0241",
+      "word": "最近",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-02__sample-2207855",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0241/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0242",
+      "word": "有利",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-01__sample-1651451",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0242/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0243",
+      "word": "有名",
+      "trial_id": "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01__sample-2751154",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0243/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0245",
+      "word": "服用",
+      "trial_id": "sub-01_ses-20240402_task-listeningcovert_acq-pangolin_run-03__sample-3840008",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0245/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0246",
+      "word": "服装",
+      "trial_id": "sub-01_ses-20240507_task-listeningcovert_acq-pangolin_run-01__sample-3597578",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0246/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0248",
+      "word": "期限",
+      "trial_id": "sub-01_ses-20240502_task-listeningcovert_acq-pangolin_run-01__sample-252158",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0248/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0249",
+      "word": "未来",
+      "trial_id": "sub-01_ses-20240606_task-listeningcovert_acq-pangolin_run-01__sample-3930084",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0249/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0250",
+      "word": "本来",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01__sample-3346002",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0250/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0251",
+      "word": "材料",
+      "trial_id": "sub-01_ses-20240422_task-listeningcovert_acq-pangolin_run-03__sample-568786",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0251/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0252",
+      "word": "条件",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-02__sample-1194398",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0252/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0253",
+      "word": "果汁",
+      "trial_id": "sub-01_ses-20240628_task-listeningcovert_acq-pangolin_run-05__sample-2321495",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0253/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0254",
+      "word": "椅子",
+      "trial_id": "sub-01_ses-20240402_task-listeningcovert_acq-pangolin_run-03__sample-635443",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0254/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0256",
+      "word": "正式",
+      "trial_id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03__sample-3618706",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0256/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0257",
+      "word": "武器",
+      "trial_id": "sub-01_ses-20240423_task-listeningcovert_acq-pangolin_run-03__sample-333846",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0257/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0258",
+      "word": "死亡",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01__sample-3725166",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0258/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0260",
+      "word": "永久",
+      "trial_id": "sub-01_ses-20240501_task-listeningcovert_acq-pangolin_run-02__sample-1463615",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0260/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0261",
+      "word": "法律",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01__sample-219613",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0261/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0262",
+      "word": "注意",
+      "trial_id": "sub-01_ses-20240426_task-listeningcovert_acq-pangolin_run-04__sample-1108101",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0262/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0267",
+      "word": "深刻",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01__sample-1184348",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0267/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0268",
+      "word": "温度",
+      "trial_id": "sub-01_ses-20240426_task-listeningcovert_acq-pangolin_run-04__sample-993497",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0268/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0271",
+      "word": "演出",
+      "trial_id": "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-02__sample-3622829",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0271/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0273",
+      "word": "激励",
+      "trial_id": "sub-01_ses-20240607_task-listeningcovert_acq-pangolin_run-03__sample-4754439",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0273/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0274",
+      "word": "灰色",
+      "trial_id": "sub-01_ses-20240502_task-listeningcovert_acq-pangolin_run-01__sample-167551",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0274/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0277",
+      "word": "特殊",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2610596",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0277/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0278",
+      "word": "特色",
+      "trial_id": "sub-01_ses-20240606_task-listeningcovert_acq-pangolin_run-01__sample-1541478",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0278/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0279",
+      "word": "犯罪",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04__sample-808598",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0279/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0280",
+      "word": "独特",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-3607600",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0280/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0281",
+      "word": "独立",
+      "trial_id": "sub-01_ses-20240530_task-listeningcovert_acq-pangolin_run-03__sample-1183338",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0281/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0282",
+      "word": "独自",
+      "trial_id": "sub-01_ses-20240422_task-listeningcovert_acq-pangolin_run-03__sample-1610223",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0282/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0283",
+      "word": "玩具",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2364866",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0283/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0284",
+      "word": "理想",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-04__sample-341826",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0284/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0285",
+      "word": "理解",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-3076643",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0285/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0286",
+      "word": "生命",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01__sample-622922",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0286/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0287",
+      "word": "生活",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-1851743",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0287/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0289",
+      "word": "用心",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01__sample-4115858",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0289/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0290",
+      "word": "男女",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-02__sample-483915",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0290/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0292",
+      "word": "症状",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2468662",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0292/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0294",
+      "word": "盛大",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-1000914",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0294/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0295",
+      "word": "目的",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-3138648",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0295/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0296",
+      "word": "目的地",
+      "trial_id": "sub-01_ses-20240607_task-listeningcovert_acq-pangolin_run-03__sample-1318529",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0296/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0297",
+      "word": "盲目",
+      "trial_id": "sub-01_ses-20240528_task-listeningcovert_acq-pangolin_run-04__sample-720650",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0297/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0298",
+      "word": "直接",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-02__sample-2947363",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0298/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0299",
+      "word": "相似",
+      "trial_id": "sub-01_ses-20240625_task-listeningcovert_acq-pangolin_run-02__sample-209372",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0299/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0300",
+      "word": "相当",
+      "trial_id": "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-01__sample-172009",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0300/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0302",
+      "word": "研究",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04__sample-2501582",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0302/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0303",
+      "word": "礼服",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-02__sample-4739464",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0303/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0304",
+      "word": "祖母",
+      "trial_id": "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01__sample-4385618",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0304/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0305",
+      "word": "禁止",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-04__sample-2050095",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0305/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0306",
+      "word": "科学",
+      "trial_id": "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-02__sample-3705899",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0306/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0307",
+      "word": "秘密",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-3094452",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0307/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0309",
+      "word": "突然",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-01__sample-517801",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0309/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0310",
+      "word": "管理",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-02__sample-614347",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0310/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0311",
+      "word": "精神",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2568492",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0311/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0314",
+      "word": "美容院",
+      "trial_id": "sub-01_ses-20240530_task-listeningcovert_acq-pangolin_run-03__sample-349363",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0314/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0318",
+      "word": "能力",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-884677",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0318/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0319",
+      "word": "自信",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-4250213",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0319/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0320",
+      "word": "自己",
+      "trial_id": "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-03__sample-4637746",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0320/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0321",
+      "word": "自然",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2007743",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0321/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0322",
+      "word": "自由",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-206628",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0322/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0324",
+      "word": "舞台",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04__sample-790922",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0324/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0325",
+      "word": "航空",
+      "trial_id": "sub-01_ses-20240509_task-listeningcovert_acq-pangolin_run-04__sample-3250798",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0325/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0327",
+      "word": "花束",
+      "trial_id": "sub-01_ses-20240509_task-listeningcovert_acq-pangolin_run-04__sample-331793",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0327/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0329",
+      "word": "英雄",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-03__sample-996652",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0329/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0332",
+      "word": "街角",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01__sample-155361",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0332/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0333",
+      "word": "衣服",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01__sample-659897",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0333/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0334",
+      "word": "表示",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-855726",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0334/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0335",
+      "word": "表面",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-03__sample-3196060",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0335/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0337",
+      "word": "要求",
+      "trial_id": "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-03__sample-3337704",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0337/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0338",
+      "word": "警察",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-2430173",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0338/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0339",
+      "word": "趣味",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01__sample-2166021",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0339/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0340",
+      "word": "路上",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2278217",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0340/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0341",
+      "word": "身体",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01__sample-2487256",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0341/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0342",
+      "word": "迅速",
+      "trial_id": "sub-01_ses-20240417_task-listeningcovert_acq-pangolin_run-01__sample-1199894",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0342/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0344",
+      "word": "追求",
+      "trial_id": "sub-01_ses-20240415_task-listeningcovert_acq-pangolin_run-01__sample-2796610",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0344/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0345",
+      "word": "逃避",
+      "trial_id": "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01__sample-3388921",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0345/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0346",
+      "word": "透明",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-1173177",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0346/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0347",
+      "word": "途中",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-03__sample-3083963",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0347/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0348",
+      "word": "通信",
+      "trial_id": "sub-01_ses-20240419_task-listeningcovert_acq-pangolin_run-03__sample-3490564",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0348/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0349",
+      "word": "通常",
+      "trial_id": "sub-01_ses-20240402_task-listeningcovert_acq-pangolin_run-04__sample-2166914",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0349/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0350",
+      "word": "通知",
+      "trial_id": "sub-01_ses-20240402_task-listeningcovert_acq-pangolin_run-04__sample-1575523",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0350/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0351",
+      "word": "速度",
+      "trial_id": "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-01__sample-2282977",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0351/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0352",
+      "word": "逮捕",
+      "trial_id": "sub-01_ses-20240402_task-listeningcovert_acq-pangolin_run-03__sample-4491792",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0352/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0353",
+      "word": "遭遇",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-02__sample-1359500",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0353/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0355",
+      "word": "郊外",
+      "trial_id": "sub-01_ses-20240607_task-listeningcovert_acq-pangolin_run-03__sample-4076913",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0355/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0356",
+      "word": "部分",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04__sample-585820",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0356/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0357",
+      "word": "配置",
+      "trial_id": "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-02__sample-5236801",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0357/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0359",
+      "word": "重要",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-4493661",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0359/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0360",
+      "word": "重量",
+      "trial_id": "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03__sample-2599421",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0360/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0363",
+      "word": "防止",
+      "trial_id": "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-02__sample-4458499",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0363/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0364",
+      "word": "防水",
+      "trial_id": "sub-01_ses-20240422_task-listeningcovert_acq-pangolin_run-03__sample-2102774",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0364/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0365",
+      "word": "非常",
+      "trial_id": "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03__sample-549505",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0365/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0366",
+      "word": "食品",
+      "trial_id": "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04__sample-308517",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0366/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0368",
+      "word": "食欲",
+      "trial_id": "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01__sample-2245543",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0368/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0370",
+      "word": "高速",
+      "trial_id": "sub-01_ses-20240419_task-listeningcovert_acq-pangolin_run-03__sample-3751496",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0370/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0371",
+      "word": "魅力",
+      "trial_id": "sub-01_ses-20240423_task-listeningcovert_acq-pangolin_run-01__sample-2434759",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0371/japanese-extraction.json",
+      "points": 3600
+    },
+    {
+      "case_id": "EEGPAIR-0372",
+      "word": "黄色",
+      "trial_id": "sub-01_ses-20240415_task-listeningcovert_acq-pangolin_run-01__sample-837173",
+      "status": "complete",
+      "reused_verified_artifacts": false,
+      "manifest": "eeg/japanese/EEGPAIR-0372/japanese-extraction.json",
+      "points": 3600
+    }
+  ],
+  "failures": [
+    {
+      "case_id": "EEGPAIR-0004",
+      "word": "不便",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0020",
+      "word": "人心",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0031",
+      "word": "体温",
+      "stage": "exact_trial_extraction",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0033",
+      "word": "体重",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0034",
+      "word": "作家",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0035",
+      "word": "作文",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0038",
+      "word": "便利",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0039",
+      "word": "便宜",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0040",
+      "word": "保守",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0041",
+      "word": "保留",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0044",
+      "word": "信号",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0049",
+      "word": "克服",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0056",
+      "word": "出口",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0077",
+      "word": "原始",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0082",
+      "word": "友好",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0083",
+      "word": "双方",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0085",
+      "word": "反映",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0093",
+      "word": "名人",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0094",
+      "word": "名字",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0101",
+      "word": "回答",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0111",
+      "word": "垂直",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0112",
+      "word": "基本",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0113",
+      "word": "墓地",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0118",
+      "word": "大型",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0122",
+      "word": "大小",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0123",
+      "word": "大部分",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0126",
+      "word": "天性",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0129",
+      "word": "失踪",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0131",
+      "word": "妥当",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0137",
+      "word": "安心",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0141",
+      "word": "定期",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0143",
+      "word": "客人",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0153",
+      "word": "展示",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0159",
+      "word": "平静",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0164",
+      "word": "待遇",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0166",
+      "word": "微笑",
+      "stage": "exact_trial_extraction",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0170",
+      "word": "思想",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0174",
+      "word": "怪人",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0176",
+      "word": "患者",
+      "stage": "exact_trial_extraction",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0178",
+      "word": "愉快",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0181",
+      "word": "感受",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0186",
+      "word": "成熟",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0187",
+      "word": "成立",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0188",
+      "word": "手柄",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0189",
+      "word": "才能",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0191",
+      "word": "技能",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0200",
+      "word": "提案",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0204",
+      "word": "支持",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0208",
+      "word": "政治家",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0209",
+      "word": "故障",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0210",
+      "word": "敏感",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0211",
+      "word": "救援",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0220",
+      "word": "新人",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0221",
+      "word": "方便",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0224",
+      "word": "旅行",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0225",
+      "word": "旅行者",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0232",
+      "word": "普及",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0240",
+      "word": "最新",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0244",
+      "word": "有益",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0247",
+      "word": "期待",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0255",
+      "word": "植物",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0259",
+      "word": "水中",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0263",
+      "word": "活力",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0264",
+      "word": "浴室",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0265",
+      "word": "海外",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0266",
+      "word": "消失",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0269",
+      "word": "温暖",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0270",
+      "word": "漏水",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0272",
+      "word": "演奏",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0275",
+      "word": "父母",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0276",
+      "word": "特定",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0288",
+      "word": "用品",
+      "stage": "exact_trial_extraction",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0291",
+      "word": "病人",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0293",
+      "word": "白色",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0301",
+      "word": "真相",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0308",
+      "word": "空腹",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0312",
+      "word": "系列",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0313",
+      "word": "美女",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0315",
+      "word": "老人",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0316",
+      "word": "肯定",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0317",
+      "word": "背景",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0323",
+      "word": "自立",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0326",
+      "word": "良好",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0328",
+      "word": "花瓶",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0330",
+      "word": "草原",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0331",
+      "word": "虐待",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0336",
+      "word": "裁判",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0343",
+      "word": "追加",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0354",
+      "word": "遵守",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0358",
+      "word": "重大",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0361",
+      "word": "野心",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0362",
+      "word": "金融",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0367",
+      "word": "食堂",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "case_id": "EEGPAIR-0369",
+      "word": "香水",
+      "stage": "source_metadata_or_header",
+      "error_type": "HTTPError",
+      "message": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "finished_recordings": [
+    "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240325_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240401_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240402_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240402_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240403_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240405_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240405_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240408_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240409_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240410_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240411_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240411_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240412_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240415_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240415_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240416_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240417_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240417_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240417_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240418_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240418_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240418_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240418_task-listeningcovert_acq-pangolin_run-05",
+    "sub-01_ses-20240419_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240419_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240422_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240422_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240423_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240423_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240425_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240425_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240426_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240426_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240426_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240430_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240501_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240501_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240502_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240502_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240507_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240507_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240507_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240508_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240509_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240509_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240509_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240510_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240513_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240513_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240514_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240515_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240516_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240516_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240516_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240517_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240517_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240520_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240521_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240521_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240524_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240527_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240527_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240528_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240528_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240529_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240529_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240530_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240530_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240531_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240531_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240603_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240604_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240605_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240605_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240605_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240606_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240606_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240607_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240607_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240607_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240610_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240611_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240611_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240612_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240613_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240614_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240614_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240617_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240617_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240618_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240619_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240619_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240620_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240620_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240621_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240624_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240625_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240626_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240627_task-listeningcovert_acq-pangolin_run-06",
+    "sub-01_ses-20240628_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240628_task-listeningcovert_acq-pangolin_run-04",
+    "sub-01_ses-20240628_task-listeningcovert_acq-pangolin_run-05",
+    "sub-01_ses-20240701_task-listeningcovert_acq-pangolin_run-01",
+    "sub-01_ses-20240701_task-listeningcovert_acq-pangolin_run-02",
+    "sub-01_ses-20240701_task-listeningcovert_acq-pangolin_run-03",
+    "sub-01_ses-20240701_task-listeningcovert_acq-pangolin_run-05"
+  ],
+  "selection_is_predeclared_metadata_only": true,
+  "whole_EDF_downloaded_or_hashed": false
+}

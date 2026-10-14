@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-10-14T03:47:13.874900+00:00",
+  "algorithm": "sha256",
+  "case_count": 372,
+  "case_identity_sequence_sha256": "5d3f2bac1b890ae623ffc8f4e24e637dcbe159d8c084fd5c8347116452df0d51",
+  "case_identity_hash_encoding": "UTF-8 JSON, ensure_ascii=False, sort_keys=True, separators=(comma,colon), ordered list of case_id/word/chinese_trial_id/japanese_trial_id",
+  "files": [
+    {
+      "path": "catalog/chinese-trials.json",
+      "bytes": 14625450,
+      "sha256": "e2b8517fc3099c8e8e1017ead059bc6fc78fcdc5aed5a6e315bee8f392e1e337"
+    },
+    {
+      "path": "catalog/japanese-trials.json",
+      "bytes": 50543619,
+      "sha256": "f5e15c14c6c759491e2bad8a0ab9cbcd7dbdd85a1fa854b52f110b17f99aff55"
+    },
+    {
+      "path": "scripts/select_pairs.py",
+      "bytes": 25414,
+      "sha256": "84d6bce6d450b628bae256c74a4581776aa16dfe40861fa9323740fc50c333d9"
+    },
+    {
+      "path": "catalog/pairing/cases.json",
+      "bytes": 2545889,
+      "sha256": "9f563396809dbbf6d10954a8fe4037f8546b717d3c4a9b316b3ed74f2946ae14"
+    },
+    {
+      "path": "catalog/pairing/pairs.csv",
+      "bytes": 148242,
+      "sha256": "934c03b52f6a90bb4f935cc206e48a4d743f96591cba31e94abc58594570f54c"
+    },
+    {
+      "path": "catalog/pairing/lexical-candidates.json",
+      "bytes": 678443,
+      "sha256": "d7bb9ea6364a6f2bd514b69c1d6a3f748c07a96c6bceef91e419be07ebe5d134"
+    },
+    {
+      "path": "catalog/pairing/pairing-summary.json",
+      "bytes": 23950,
+      "sha256": "1e70947f3f1dce275219130fe0c95c78d6bffb837c5e51d3b8feed26fc11e888"
+    },
+    {
+      "path": "catalog/pairing/priority-wordlist.json",
+      "bytes": 72838,
+      "sha256": "274462930664693009ec227d848c18c16d638ba1e574b2c3d6f354eb813f7e26"
+    },
+    {
+      "path": "catalog/pairing/split-mode-sensitivity.json",
+      "bytes": 1236,
+      "sha256": "8e6bea23f91d4de30061f79c006428ab7a578556171375e6627cbdd7c9faabce"
+    },
+    {
+      "path": "catalog/pairing/README.md",
+      "bytes": 5637,
+      "sha256": "1a0f2fd7c3e51b47afd65f4dddda84413c1512e1c06a043b208445f352859f5d"
+    },
+    {
+      "path": "catalog/pairing/PAIRING_PLAN.md",
+      "bytes": 2026,
+      "sha256": "674a0c5b9d9017656170c59d9969c6767468889188f0e28a0f2579a1e957b2b9"
+    },
+    {
+      "path": "catalog/pairing-abc/cases.json",
+      "bytes": 2690871,
+      "sha256": "1296b064239eebec01de7d6497680f7173bf11447ba29663fc686641d85c72ca"
+    },
+    {
+      "path": "catalog/pairing-abc/pairing-summary.json",
+      "bytes": 24223,
+      "sha256": "33bccb10cc811bca8ad0377d735504b9c32c29cfdbdf466357176d20d8273f6f"
+    }
+  ],
+  "source_version_notes": {
+    "chinese": "OpenNeuro ds005170 snapshot 1.0.1; source-tree SHA 1852bc52696e528846012ea62af6c18a8884aae3",
+    "japanese": "NEMAR on007808 v1.0.0; exact source identities and version retained per trial"
+  },
+  "scope": "Local catalog/artifact hashes and fixed case identity only. Whole EDF repository-pointer digests are not independently verified by this manifest. Signal extraction and native trigger verification are separate reports."
+}
