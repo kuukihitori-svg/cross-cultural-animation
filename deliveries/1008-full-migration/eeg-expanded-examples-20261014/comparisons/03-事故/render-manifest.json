@@ -1,0 +1,177 @@
+{
+  "id": "03",
+  "shared_word": "事故",
+  "rendered_utc": "2026-10-14T01:25:49.256116+00:00",
+  "canvas_pixels": [
+    1280,
+    720
+  ],
+  "render_script_sha256": "716cf12f6e387df84edfe424c8828010bef4804aabf78885bd1d9eaf62a62fcb",
+  "candidate_label_fields": {
+    "id": "03",
+    "shared_word": "事故",
+    "chinese_text": "谁对事故负责",
+    "japanese_ASR_label": "状況していた兄も職務中の事故によって亡くなってしまったため、",
+    "japanese_dictionary_reading": "じこ"
+  },
+  "input_files": {
+    "chinese/03-事故/chinese-raw.csv": {
+      "bytes": 191479,
+      "sha256": "bcd63846b09d6abd7e76bb91dd9dba60b94e44d1a7fc3a1781323dc244679651"
+    },
+    "japanese/03-事故/japanese-raw.csv": {
+      "bytes": 218404,
+      "sha256": "83980a6ce8fcfb8974dbaf3f1e7c5404a9dc0cb521e5b65d7e4707104b76ae81"
+    }
+  },
+  "native_window_half_open_s": [
+    0,
+    3
+  ],
+  "fixed_chinese_display_channel": "Cz",
+  "fixed_japanese_display_channel": "EEG001",
+  "chinese_signal": {
+    "source_min_uV": -8.45919285,
+    "source_max_uV": 13.4197923,
+    "axis_limits_uV": [
+      -10.209511662,
+      15.170111111999999
+    ],
+    "plotted_samples": 3000
+  },
+  "japanese_signal": {
+    "source_min_uV": -5497.073595386,
+    "source_max_uV": 1147.744050417,
+    "axis_limits_uV": [
+      -6028.659007050241,
+      1679.3294620812399
+    ],
+    "plotted_samples": 3600
+  },
+  "all_samples_plotted_in_original_order": true,
+  "added_signal_transformations": [],
+  "y_axes_are_independent_and_numeric": true,
+  "target_word_onset_claimed": false,
+  "language_effect_claimed": false,
+  "video_timing": {
+    "duration_s": 12,
+    "fps": 30,
+    "initial_hold_s": 1,
+    "cursor_sweep_s": 9,
+    "final_hold_s": 2,
+    "signal_seconds_per_video_second_during_sweep": 0.3333333333333333
+  },
+  "files": {
+    "comparison.png": {
+      "bytes": 219728,
+      "sha256": "0f3b9a7250b8600e055e7aaf630ca08001f050c86597526db36f6f39097ec619"
+    },
+    "comparison.svg": {
+      "bytes": 366768,
+      "sha256": "561aad6b809f6f114d1832ab8e2884b481d5f85b33ddc7e1deeb14207d72db61"
+    },
+    "comparison-12s-720p.mp4": {
+      "bytes": 304331,
+      "sha256": "b2a6a6d3be659ce2698d51f5825b5a4aa2a926dc23f41b450fda31617f682ae1"
+    }
+  },
+  "video_validation": {
+    "ffprobe": {
+      "format": {
+        "filename": "/workspace/eeg-expansion-20261014-v2/comparisons/03-事故/comparison-12s-720p.mp4",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "12.000000",
+        "size": "304331",
+        "bit_rate": "202887",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf61.7.103"
+        }
+      },
+      "video_stream": {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 184320,
+        "duration": "12.000000",
+        "bit_rate": "199912",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "360",
+        "extradata_size": 46,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      "audio_streams": 0
+    },
+    "expected_frames": 360,
+    "full_decode_exit_code": 0,
+    "full_decode_stderr": "",
+    "top_level_atom_first_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 4446,
+      "mdat": 4454
+    },
+    "faststart_moov_before_mdat": true,
+    "checked_utc": "2026-10-14T01:25:49.255689+00:00",
+    "bytes": 304331,
+    "sha256": "b2a6a6d3be659ce2698d51f5825b5a4aa2a926dc23f41b450fda31617f682ae1"
+  }
+}

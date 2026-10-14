@@ -1,0 +1,177 @@
+{
+  "id": "08",
+  "shared_word": "原因",
+  "rendered_utc": "2026-10-14T01:26:01.014546+00:00",
+  "canvas_pixels": [
+    1280,
+    720
+  ],
+  "render_script_sha256": "716cf12f6e387df84edfe424c8828010bef4804aabf78885bd1d9eaf62a62fcb",
+  "candidate_label_fields": {
+    "id": "08",
+    "shared_word": "原因",
+    "chinese_text": "迟到了，却忘了原因。",
+    "japanese_ASR_label": "この部屋にさっきから漂う悪臭の原因はこれらしい",
+    "japanese_dictionary_reading": "げんいん"
+  },
+  "input_files": {
+    "chinese/08-原因/chinese-raw.csv": {
+      "bytes": 195199,
+      "sha256": "fe431693f246c3c1fa0e082d843e4a7977f38e2f9f79cbe71693c4380bddcd21"
+    },
+    "japanese/08-原因/japanese-raw.csv": {
+      "bytes": 217941,
+      "sha256": "af6154d6f27ba9f313fa3a1fa603be904e8b63039990a51e700313a5ebb489d0"
+    }
+  },
+  "native_window_half_open_s": [
+    0,
+    3
+  ],
+  "fixed_chinese_display_channel": "Cz",
+  "fixed_japanese_display_channel": "EEG001",
+  "chinese_signal": {
+    "source_min_uV": 25.248829166,
+    "source_max_uV": 59.114503696,
+    "axis_limits_uV": [
+      22.539575203600002,
+      61.8237576584
+    ],
+    "plotted_samples": 3000
+  },
+  "japanese_signal": {
+    "source_min_uV": -6664.16494644,
+    "source_max_uV": 2976.427259133,
+    "axis_limits_uV": [
+      -7435.41232288584,
+      3747.67463557884
+    ],
+    "plotted_samples": 3600
+  },
+  "all_samples_plotted_in_original_order": true,
+  "added_signal_transformations": [],
+  "y_axes_are_independent_and_numeric": true,
+  "target_word_onset_claimed": false,
+  "language_effect_claimed": false,
+  "video_timing": {
+    "duration_s": 12,
+    "fps": 30,
+    "initial_hold_s": 1,
+    "cursor_sweep_s": 9,
+    "final_hold_s": 2,
+    "signal_seconds_per_video_second_during_sweep": 0.3333333333333333
+  },
+  "files": {
+    "comparison.png": {
+      "bytes": 199312,
+      "sha256": "ccbbabe302f708d4bb49a3c842a8fb3b769c748260e2cf1e56b3a176eefaa250"
+    },
+    "comparison.svg": {
+      "bytes": 366363,
+      "sha256": "ffc758b428e2276cea140df8e18adde6f43f18a96e4b15b6c20b8b7cef130bb8"
+    },
+    "comparison-12s-720p.mp4": {
+      "bytes": 274441,
+      "sha256": "9e0787640bcdf98bb2a296d538cdcf828f6dd136f388b2c1f9f5b7bd30289e37"
+    }
+  },
+  "video_validation": {
+    "ffprobe": {
+      "format": {
+        "filename": "/workspace/eeg-expansion-20261014-v2/comparisons/08-原因/comparison-12s-720p.mp4",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "12.000000",
+        "size": "274441",
+        "bit_rate": "182960",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf61.7.103"
+        }
+      },
+      "video_stream": {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 184320,
+        "duration": "12.000000",
+        "bit_rate": "180135",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "360",
+        "extradata_size": 46,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      "audio_streams": 0
+    },
+    "expected_frames": 360,
+    "full_decode_exit_code": 0,
+    "full_decode_stderr": "",
+    "top_level_atom_first_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 4222,
+      "mdat": 4230
+    },
+    "faststart_moov_before_mdat": true,
+    "checked_utc": "2026-10-14T01:26:01.013991+00:00",
+    "bytes": 274441,
+    "sha256": "9e0787640bcdf98bb2a296d538cdcf828f6dd136f388b2c1f9f5b7bd30289e37"
+  }
+}

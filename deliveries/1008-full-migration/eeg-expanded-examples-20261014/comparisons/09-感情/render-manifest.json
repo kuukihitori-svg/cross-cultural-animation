@@ -1,0 +1,177 @@
+{
+  "id": "09",
+  "shared_word": "感情",
+  "rendered_utc": "2026-10-14T01:26:05.753153+00:00",
+  "canvas_pixels": [
+    1280,
+    720
+  ],
+  "render_script_sha256": "716cf12f6e387df84edfe424c8828010bef4804aabf78885bd1d9eaf62a62fcb",
+  "candidate_label_fields": {
+    "id": "09",
+    "shared_word": "感情",
+    "chinese_text": "感情结束，分手了",
+    "japanese_ASR_label": "死ぬと分かった以上いかなる感情からも解放されて良さそうだがそうは",
+    "japanese_dictionary_reading": "かんじょう"
+  },
+  "input_files": {
+    "chinese/09-感情/chinese-raw.csv": {
+      "bytes": 194496,
+      "sha256": "2cf247ac94deb2f5b842da88bed1a8d79052f3762880ca0bc395a7b16366b793"
+    },
+    "japanese/09-感情/japanese-raw.csv": {
+      "bytes": 217362,
+      "sha256": "739c13907dbbf6defd80c695bd8ce173f802c0bfb5c634ba47ca589473eac373"
+    }
+  },
+  "native_window_half_open_s": [
+    0,
+    3
+  ],
+  "fixed_chinese_display_channel": "Cz",
+  "fixed_japanese_display_channel": "EEG001",
+  "chinese_signal": {
+    "source_min_uV": -4.307886676,
+    "source_max_uV": 18.286376473,
+    "axis_limits_uV": [
+      -6.11542772792,
+      20.093917524920002
+    ],
+    "plotted_samples": 3000
+  },
+  "japanese_signal": {
+    "source_min_uV": -1908.931115146,
+    "source_max_uV": 402.568575091,
+    "axis_limits_uV": [
+      -2093.85109036496,
+      587.48855030996
+    ],
+    "plotted_samples": 3600
+  },
+  "all_samples_plotted_in_original_order": true,
+  "added_signal_transformations": [],
+  "y_axes_are_independent_and_numeric": true,
+  "target_word_onset_claimed": false,
+  "language_effect_claimed": false,
+  "video_timing": {
+    "duration_s": 12,
+    "fps": 30,
+    "initial_hold_s": 1,
+    "cursor_sweep_s": 9,
+    "final_hold_s": 2,
+    "signal_seconds_per_video_second_during_sweep": 0.3333333333333333
+  },
+  "files": {
+    "comparison.png": {
+      "bytes": 232239,
+      "sha256": "100202563e5945167efeb8539bbcc2cc0febdec022f96c3b122712aea5314df7"
+    },
+    "comparison.svg": {
+      "bytes": 373087,
+      "sha256": "8e48ec9e400e07461b76f1caccc756796cca98b940e784077f9eab38d5d8df02"
+    },
+    "comparison-12s-720p.mp4": {
+      "bytes": 308792,
+      "sha256": "86a05049eeb5dfebc3bfff02af302766ec6b7b6fcc138ef110ad68bb57eac80e"
+    }
+  },
+  "video_validation": {
+    "ffprobe": {
+      "format": {
+        "filename": "/workspace/eeg-expansion-20261014-v2/comparisons/09-感情/comparison-12s-720p.mp4",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "12.000000",
+        "size": "308792",
+        "bit_rate": "205861",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf61.7.103"
+        }
+      },
+      "video_stream": {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 184320,
+        "duration": "12.000000",
+        "bit_rate": "202817",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "360",
+        "extradata_size": 46,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      "audio_streams": 0
+    },
+    "expected_frames": 360,
+    "full_decode_exit_code": 0,
+    "full_decode_stderr": "",
+    "top_level_atom_first_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 4550,
+      "mdat": 4558
+    },
+    "faststart_moov_before_mdat": true,
+    "checked_utc": "2026-10-14T01:26:05.752767+00:00",
+    "bytes": 308792,
+    "sha256": "86a05049eeb5dfebc3bfff02af302766ec6b7b6fcc138ef110ad68bb57eac80e"
+  }
+}

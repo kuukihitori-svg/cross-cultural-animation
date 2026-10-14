@@ -1,0 +1,687 @@
+{
+  "schema_version": 1,
+  "scope": "10 new distinct lexically reviewed shared Hanzi candidates; no EEG waveform-dependent selection",
+  "created_date_utc": "2026-10-14",
+  "source_metadata": {
+    "chinese_repo": "OpenNeuroDatasets/ds005170",
+    "chinese_ref": "1.0.1",
+    "chinese_path": "json/textmaps.json",
+    "japanese_repo": "nemarDatasets/on007808",
+    "japanese_ref": "2e4306dfa3e742ad5201c993e041af86a6468130",
+    "japanese_version": "1.0.0"
+  },
+  "selection_rules": [
+    "Exact shared Unicode Hanzi spelling; do not silently convert simplified/traditional characters.",
+    "The lexical item must make sense as a full word in each original sentence, not a substring spanning unrelated Chinese words or clipped from a longer Japanese compound.",
+    "Exclude school/Japan/world/research/life/science used in the previous six examples.",
+    "Select solely using sentence labels, task and metadata, before viewing waveforms; fix EEG001/064/128 and retain all 128 channels.",
+    "All records are full-sentence task labels and author-provided Japanese ASR, not a controlled isolated-word or orthographic experiment.",
+    "Chinese textmaps establishes sentence existence only; exact stimulus XLSX run/row, FIF metadata/selection and native trigger remain to be resolved independently."
+  ],
+  "candidates": [
+    {
+      "id": "01",
+      "shared_word": "警察",
+      "chinese_text": "街头骚乱，警察到场",
+      "chinese_text_source": "OpenNeuroDatasets/ds005170@1.0.1/json/textmaps.json",
+      "chinese_textmap_index_zero_based": 5090,
+      "chinese_trial_run_selection_not_yet_resolved": true,
+      "japanese_ASR_label": "警察は情報を掴んでいる。いくらでも素性をごまかせる個性とは…",
+      "japanese_dictionary_reading": "けいさつ",
+      "reading_is_dictionary_annotation_not_verified_source_audio": true,
+      "japanese_sample": 465308,
+      "japanese_onset_s": 387.75666666666666,
+      "japanese_sampling_hz": 1200,
+      "japanese_recording": "ses-20240328_run-02",
+      "japanese_event_line": 36,
+      "japanese_event_path": "sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "japanese_event_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "japanese_edf_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_eeg.edf",
+      "metadata_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "not_isolated_word_experiment": true,
+      "japanese_trial_full_row": {
+        "onset": "387.7567",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "465308",
+        "value": "警察は情報を掴んでいる。いくらでも素性をごまかせる個性とは…",
+        "line": 36,
+        "recording": "ses-20240328_run-02",
+        "path": "sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv"
+      },
+      "lexical_review_reason": "Complete recognized word in both selected sentence contexts; Japanese occurrence retained with original ASR label. Dictionary reading is an annotation, not measured inner-speech audio.",
+      "selection_waveform_independent": true,
+      "chinese_textmap_category": 30,
+      "selection_revision": {
+        "previous": {
+          "chinese_text": "别担心，警察会帮忙的",
+          "chinese_textmap_index_zero_based": 3409
+        },
+        "reason": "Original sentence was absent from official retained FIF selection. Substitute was fixed from existing stimulus/retention metadata before viewing any Chinese EEG waveform.",
+        "source_run": 35,
+        "source_excel_row": 14
+      }
+    },
+    {
+      "id": "02",
+      "shared_word": "能力",
+      "chinese_text": "我的写作能力很强",
+      "chinese_text_source": "OpenNeuroDatasets/ds005170@1.0.1/json/textmaps.json",
+      "chinese_textmap_index_zero_based": 506,
+      "chinese_trial_run_selection_not_yet_resolved": true,
+      "japanese_ASR_label": "タイプA、タイプB能力までが文字によって詳しく",
+      "japanese_dictionary_reading": "のうりょく",
+      "reading_is_dictionary_annotation_not_verified_source_audio": true,
+      "japanese_sample": 940487,
+      "japanese_onset_s": 783.7391666666666,
+      "japanese_sampling_hz": 1200,
+      "japanese_recording": "ses-20240326_run-01",
+      "japanese_event_line": 20,
+      "japanese_event_path": "sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "japanese_event_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "japanese_edf_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "metadata_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "not_isolated_word_experiment": true,
+      "japanese_trial_full_row": {
+        "onset": "783.7392",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "940487",
+        "value": "タイプA、タイプB能力までが文字によって詳しく",
+        "line": 20,
+        "recording": "ses-20240326_run-01",
+        "path": "sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv"
+      },
+      "lexical_review_reason": "Complete recognized word in both selected sentence contexts; Japanese occurrence retained with original ASR label. Dictionary reading is an annotation, not measured inner-speech audio.",
+      "selection_waveform_independent": true
+    },
+    {
+      "id": "03",
+      "shared_word": "事故",
+      "chinese_text": "谁对事故负责",
+      "chinese_text_source": "OpenNeuroDatasets/ds005170@1.0.1/json/textmaps.json",
+      "chinese_textmap_index_zero_based": 1445,
+      "chinese_trial_run_selection_not_yet_resolved": true,
+      "japanese_ASR_label": "状況していた兄も職務中の事故によって亡くなってしまったため、",
+      "japanese_dictionary_reading": "じこ",
+      "reading_is_dictionary_annotation_not_verified_source_audio": true,
+      "japanese_sample": 1789392,
+      "japanese_onset_s": 1491.16,
+      "japanese_sampling_hz": 1200,
+      "japanese_recording": "ses-20240326_run-01",
+      "japanese_event_line": 45,
+      "japanese_event_path": "sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "japanese_event_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "japanese_edf_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "metadata_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "not_isolated_word_experiment": true,
+      "japanese_trial_full_row": {
+        "onset": "1491.1600",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "1789392",
+        "value": "状況していた兄も職務中の事故によって亡くなってしまったため、",
+        "line": 45,
+        "recording": "ses-20240326_run-01",
+        "path": "sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv"
+      },
+      "lexical_review_reason": "Complete recognized word in both selected sentence contexts; Japanese occurrence retained with original ASR label. Dictionary reading is an annotation, not measured inner-speech audio.",
+      "selection_waveform_independent": true
+    },
+    {
+      "id": "04",
+      "shared_word": "生活",
+      "chinese_text": "我的生活原则是勤奋节俭",
+      "chinese_text_source": "OpenNeuroDatasets/ds005170@1.0.1/json/textmaps.json",
+      "chinese_textmap_index_zero_based": 510,
+      "chinese_trial_run_selection_not_yet_resolved": true,
+      "japanese_ASR_label": "このために苦心はなく深沢の被護課で生活を続けています。",
+      "japanese_dictionary_reading": "せいかつ",
+      "reading_is_dictionary_annotation_not_verified_source_audio": true,
+      "japanese_sample": 1851743,
+      "japanese_onset_s": 1543.1191666666666,
+      "japanese_sampling_hz": 1200,
+      "japanese_recording": "ses-20240326_run-01",
+      "japanese_event_line": 49,
+      "japanese_event_path": "sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "japanese_event_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "japanese_edf_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "metadata_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "not_isolated_word_experiment": true,
+      "japanese_trial_full_row": {
+        "onset": "1543.1192",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "1851743",
+        "value": "このために苦心はなく深沢の被護課で生活を続けています。",
+        "line": 49,
+        "recording": "ses-20240326_run-01",
+        "path": "sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv"
+      },
+      "lexical_review_reason": "Complete recognized word in both selected sentence contexts; Japanese occurrence retained with original ASR label. Dictionary reading is an annotation, not measured inner-speech audio.",
+      "selection_waveform_independent": true
+    },
+    {
+      "id": "05",
+      "shared_word": "大学",
+      "chinese_text": "我刚从大学毕业，没有工作经验",
+      "chinese_text_source": "OpenNeuroDatasets/ds005170@1.0.1/json/textmaps.json",
+      "chinese_textmap_index_zero_based": 528,
+      "chinese_trial_run_selection_not_yet_resolved": true,
+      "japanese_ASR_label": "彼は町を出て大学へ進学したため、やはり疎遠となった。",
+      "japanese_dictionary_reading": "だいがく",
+      "reading_is_dictionary_annotation_not_verified_source_audio": true,
+      "japanese_sample": 2819051,
+      "japanese_onset_s": 2349.2091666666665,
+      "japanese_sampling_hz": 1200,
+      "japanese_recording": "ses-20240326_run-01",
+      "japanese_event_line": 103,
+      "japanese_event_path": "sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "japanese_event_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "japanese_edf_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "metadata_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "not_isolated_word_experiment": true,
+      "japanese_trial_full_row": {
+        "onset": "2349.2092",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "2819051",
+        "value": "彼は町を出て大学へ進学したため、やはり疎遠となった。",
+        "line": 103,
+        "recording": "ses-20240326_run-01",
+        "path": "sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv"
+      },
+      "lexical_review_reason": "Complete recognized word in both selected sentence contexts; Japanese occurrence retained with original ASR label. Dictionary reading is an annotation, not measured inner-speech audio.",
+      "selection_waveform_independent": true
+    },
+    {
+      "id": "06",
+      "shared_word": "理解",
+      "chinese_text": "我对基础知识有很好的理解",
+      "chinese_text_source": "OpenNeuroDatasets/ds005170@1.0.1/json/textmaps.json",
+      "chinese_textmap_index_zero_based": 602,
+      "chinese_trial_run_selection_not_yet_resolved": true,
+      "japanese_ASR_label": "ヘドロ団地で育ったんだろうそれが理解できないほど産むでもあるまい",
+      "japanese_dictionary_reading": "りかい",
+      "reading_is_dictionary_annotation_not_verified_source_audio": true,
+      "japanese_sample": 1099368,
+      "japanese_onset_s": 916.14,
+      "japanese_sampling_hz": 1200,
+      "japanese_recording": "ses-20240328_run-02",
+      "japanese_event_line": 78,
+      "japanese_event_path": "sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "japanese_event_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "japanese_edf_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_eeg.edf",
+      "metadata_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "not_isolated_word_experiment": true,
+      "japanese_trial_full_row": {
+        "onset": "916.1400",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "1099368",
+        "value": "ヘドロ団地で育ったんだろうそれが理解できないほど産むでもあるまい",
+        "line": 78,
+        "recording": "ses-20240328_run-02",
+        "path": "sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv"
+      },
+      "lexical_review_reason": "Complete recognized word in both selected sentence contexts; Japanese occurrence retained with original ASR label. Dictionary reading is an annotation, not measured inner-speech audio.",
+      "selection_waveform_independent": true
+    },
+    {
+      "id": "07",
+      "shared_word": "秘密",
+      "chinese_text": "复仇者揭露了公司秘密",
+      "chinese_text_source": "OpenNeuroDatasets/ds005170@1.0.1/json/textmaps.json",
+      "chinese_textmap_index_zero_based": 4422,
+      "chinese_trial_run_selection_not_yet_resolved": true,
+      "japanese_ASR_label": "ここで秘密の実験を行うのが彼のささやかな心の癒さだったのです。",
+      "japanese_dictionary_reading": "ひみつ",
+      "reading_is_dictionary_annotation_not_verified_source_audio": true,
+      "japanese_sample": 1109110,
+      "japanese_onset_s": 924.2583333333333,
+      "japanese_sampling_hz": 1200,
+      "japanese_recording": "ses-20240329_run-01",
+      "japanese_event_line": 68,
+      "japanese_event_path": "sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "japanese_event_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+      "japanese_edf_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_eeg.edf",
+      "metadata_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "not_isolated_word_experiment": true,
+      "japanese_trial_full_row": {
+        "onset": "924.2583",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "1109110",
+        "value": "ここで秘密の実験を行うのが彼のささやかな心の癒さだったのです。",
+        "line": 68,
+        "recording": "ses-20240329_run-01",
+        "path": "sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_events.tsv"
+      },
+      "lexical_review_reason": "Complete recognized word in both selected sentence contexts; Japanese occurrence retained with original ASR label. Dictionary reading is an annotation, not measured inner-speech audio.",
+      "selection_waveform_independent": true
+    },
+    {
+      "id": "08",
+      "shared_word": "原因",
+      "chinese_text": "迟到了，却忘了原因。",
+      "chinese_text_source": "OpenNeuroDatasets/ds005170@1.0.1/json/textmaps.json",
+      "chinese_textmap_index_zero_based": 5190,
+      "chinese_trial_run_selection_not_yet_resolved": true,
+      "japanese_ASR_label": "この部屋にさっきから漂う悪臭の原因はこれらしい",
+      "japanese_dictionary_reading": "げんいん",
+      "reading_is_dictionary_annotation_not_verified_source_audio": true,
+      "japanese_sample": 541159,
+      "japanese_onset_s": 450.9658333333333,
+      "japanese_sampling_hz": 1200,
+      "japanese_recording": "ses-20240327_run-04",
+      "japanese_event_line": 37,
+      "japanese_event_path": "sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_events.tsv",
+      "japanese_event_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_events.tsv",
+      "japanese_edf_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_eeg.edf",
+      "metadata_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "not_isolated_word_experiment": true,
+      "japanese_trial_full_row": {
+        "onset": "450.9658",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "541159",
+        "value": "この部屋にさっきから漂う悪臭の原因はこれらしい",
+        "line": 37,
+        "recording": "ses-20240327_run-04",
+        "path": "sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_events.tsv"
+      },
+      "lexical_review_reason": "Complete recognized word in both selected sentence contexts; Japanese occurrence retained with original ASR label. Dictionary reading is an annotation, not measured inner-speech audio.",
+      "selection_waveform_independent": true
+    },
+    {
+      "id": "09",
+      "shared_word": "感情",
+      "chinese_text": "感情结束，分手了",
+      "chinese_text_source": "OpenNeuroDatasets/ds005170@1.0.1/json/textmaps.json",
+      "chinese_textmap_index_zero_based": 6344,
+      "chinese_trial_run_selection_not_yet_resolved": true,
+      "japanese_ASR_label": "死ぬと分かった以上いかなる感情からも解放されて良さそうだがそうは",
+      "japanese_dictionary_reading": "かんじょう",
+      "reading_is_dictionary_annotation_not_verified_source_audio": true,
+      "japanese_sample": 3682615,
+      "japanese_onset_s": 3068.8458333333333,
+      "japanese_sampling_hz": 1200,
+      "japanese_recording": "ses-20240328_run-02",
+      "japanese_event_line": 245,
+      "japanese_event_path": "sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "japanese_event_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "japanese_edf_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_eeg.edf",
+      "metadata_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "not_isolated_word_experiment": true,
+      "japanese_trial_full_row": {
+        "onset": "3068.8458",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "3682615",
+        "value": "死ぬと分かった以上いかなる感情からも解放されて良さそうだがそうは",
+        "line": 245,
+        "recording": "ses-20240328_run-02",
+        "path": "sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv"
+      },
+      "lexical_review_reason": "Complete recognized word in both selected sentence contexts; Japanese occurrence retained with original ASR label. Dictionary reading is an annotation, not measured inner-speech audio.",
+      "selection_waveform_independent": true
+    },
+    {
+      "id": "10",
+      "shared_word": "呼吸",
+      "chinese_text": "他没有呼吸了",
+      "chinese_text_source": "OpenNeuroDatasets/ds005170@1.0.1/json/textmaps.json",
+      "chinese_textmap_index_zero_based": 5615,
+      "chinese_trial_run_selection_not_yet_resolved": true,
+      "japanese_ASR_label": "呼吸を苦しくした。",
+      "japanese_dictionary_reading": "こきゅう",
+      "reading_is_dictionary_annotation_not_verified_source_audio": true,
+      "japanese_sample": 3120821,
+      "japanese_onset_s": 2600.6841666666664,
+      "japanese_sampling_hz": 1200,
+      "japanese_recording": "ses-20240328_run-02",
+      "japanese_event_line": 184,
+      "japanese_event_path": "sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "japanese_event_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+      "japanese_edf_public_url": "https://data.nemar.org/on007808/v1.0.0/sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_eeg.edf",
+      "metadata_git_commit": "2e4306dfa3e742ad5201c993e041af86a6468130",
+      "not_isolated_word_experiment": true,
+      "japanese_trial_full_row": {
+        "onset": "2600.6842",
+        "duration": "5.0000",
+        "trial_type": "covert",
+        "wav_onset": "n/a",
+        "sample": "3120821",
+        "value": "呼吸を苦しくした。",
+        "line": 184,
+        "recording": "ses-20240328_run-02",
+        "path": "sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv"
+      },
+      "lexical_review_reason": "Complete recognized word in both selected sentence contexts; Japanese occurrence retained with original ASR label. Dictionary reading is an annotation, not measured inner-speech audio.",
+      "selection_waveform_independent": true
+    }
+  ],
+  "excluded_candidates": [
+    {
+      "string": "可能",
+      "reason": "Japanese selected labels use the longer complete lexical item 可能性; do not clip it to 可能."
+    },
+    {
+      "string": "自然",
+      "reason": "Possible ASR label mismatch with adjacent listening label; excluded from first ten."
+    },
+    {
+      "string": "家族",
+      "reason": "Covert label 家族 vs adjacent listening 自宅 may be ASR substitution; excluded."
+    },
+    {
+      "string": "以上",
+      "reason": "Chinese occurrence detected inside 可以上网 spanning 可[以上]网; false substring match."
+    },
+    {
+      "string": "物狂",
+      "reason": "Chinese 购物狂 and Japanese 死に物狂う do not establish shared full word."
+    },
+    {
+      "string": "意味",
+      "reason": "Chinese 意味着 is a longer word; not used as shared standalone 意味."
+    },
+    {
+      "string": "大学 in 国立大学",
+      "reason": "Use the alternative Japanese 大学へ event so the candidate is not cut out of 国立大学."
+    }
+  ],
+  "backup_complete_words": [
+    {
+      "word": "冷静",
+      "cn_examples": [
+        "请保持冷静，勇敢面对",
+        "我太生气了，无法冷静",
+        "虽然气愤，但我冷静下来了",
+        "室友争吵需要冷静处理"
+      ],
+      "ja": {
+        "value": "私は冷静に自分の状態をそう評価していた。",
+        "sample": 3623076,
+        "onset": 3019.23,
+        "recording": "ses-20240328_run-02",
+        "path": "sub-01/ses-20240328/eeg/sub-01_ses-20240328_task-listeningcovert_acq-pangolin_run-02_events.tsv",
+        "line": 238,
+        "previous_listening": [
+          {
+            "line": 235,
+            "label": "こんな場面で不思議なものだが",
+            "sample": "3600088"
+          },
+          {
+            "line": 237,
+            "label": "私は冷静に自分の状態をそう評価していた",
+            "sample": "3613720"
+          }
+        ],
+        "previous_listening_contains_same_word": true
+      }
+    },
+    {
+      "word": "事件",
+      "cn_examples": [
+        "事件不影响未来业务"
+      ],
+      "ja": {
+        "value": "事件のほとんどはこの部屋で起こり、我々が見つけることができて、",
+        "sample": 838017,
+        "onset": 698.3475,
+        "recording": "ses-20240327_run-04",
+        "path": "sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_events.tsv",
+        "line": 61,
+        "previous_listening": [
+          {
+            "line": 58,
+            "label": "考えていたが",
+            "sample": "803999"
+          },
+          {
+            "line": 60,
+            "label": "事件のほとんどはこの部屋で起こり我々が見つけることができた",
+            "sample": "818131"
+          }
+        ],
+        "previous_listening_contains_same_word": true
+      }
+    },
+    {
+      "word": "方法",
+      "cn_examples": [
+        "我尝试用新方法学习英文",
+        "操作传真机的方法",
+        "消磨时间的好方法",
+        "最快的去那里的方法是什么"
+      ],
+      "ja": {
+        "value": "すぐに呼び出し自体が切断されたしかしこの方法の",
+        "sample": 2468133,
+        "onset": 2056.7775,
+        "recording": "ses-20240327_run-04",
+        "path": "sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_events.tsv",
+        "line": 185,
+        "previous_listening": [
+          {
+            "line": 183,
+            "label": "すぐに呼び出し自体が切断された",
+            "sample": "2460038"
+          },
+          {
+            "line": 184,
+            "label": "しかしこの方法",
+            "sample": "2464492"
+          }
+        ],
+        "previous_listening_contains_same_word": true
+      }
+    },
+    {
+      "word": "表面",
+      "cn_examples": [
+        "他们表面和睦，背地里说坏话"
+      ],
+      "ja": {
+        "value": "表面を洗浄するとくすぐったそうにくねくねと動いた",
+        "sample": 1348236,
+        "onset": 1123.53,
+        "recording": "ses-20240329_run-01",
+        "path": "sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+        "line": 78,
+        "previous_listening": [
+          {
+            "line": 75,
+            "label": "持ち帰ってなおそれは活発に動いて",
+            "sample": "1324509"
+          },
+          {
+            "line": 77,
+            "label": "表面を洗浄するとくすぐったそうにくねくねと動いた",
+            "sample": "1340099"
+          }
+        ],
+        "previous_listening_contains_same_word": true
+      }
+    },
+    {
+      "word": "人物",
+      "cn_examples": [
+        "他不是什么重要人物",
+        "玩游戏猜人物"
+      ],
+      "ja": {
+        "value": "しかし最近彼の他にもこの部屋を訪れる人物が現れた",
+        "sample": 1806772,
+        "onset": 1505.6433333333334,
+        "recording": "ses-20240329_run-01",
+        "path": "sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+        "line": 110,
+        "previous_listening": [
+          {
+            "line": 107,
+            "label": "賢治郎その人しか足を踏み入れることができないようになっていた",
+            "sample": "1742455"
+          },
+          {
+            "line": 109,
+            "label": "しかし最近彼の他にもこの部屋を訪れる人物が現れた",
+            "sample": "1760042"
+          }
+        ],
+        "previous_listening_contains_same_word": true
+      }
+    },
+    {
+      "word": "可能性",
+      "cn_examples": [
+        "雷暴雨的可能性很高"
+      ],
+      "ja": {
+        "value": "あるいはこの無数の肉片の中に紛れ込んでいるという可能性があります。",
+        "sample": 978270,
+        "onset": 815.225,
+        "recording": "ses-20240327_run-04",
+        "path": "sub-01/ses-20240327/eeg/sub-01_ses-20240327_task-listeningcovert_acq-pangolin_run-04_events.tsv",
+        "line": 76,
+        "previous_listening": [
+          {
+            "line": 73,
+            "label": "甲子園もそしてハイガミ姉妹たちも",
+            "sample": "951801"
+          },
+          {
+            "line": 75,
+            "label": "前に関してはあるいはこの無数の肉片の中に紛れ込んでいるという可能性",
+            "sample": "969657"
+          }
+        ],
+        "previous_listening_contains_same_word": true
+      }
+    },
+    {
+      "word": "地下室",
+      "cn_examples": [
+        "去地下室洗衣服"
+      ],
+      "ja": {
+        "value": "家族には広い地下室があり、そこには生物の実験のための器具が所狭い。",
+        "sample": 1067168,
+        "onset": 889.3066666666666,
+        "recording": "ses-20240329_run-01",
+        "path": "sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+        "line": 63,
+        "previous_listening": [
+          {
+            "line": 60,
+            "label": "塩健次郎の字",
+            "sample": "933367"
+          },
+          {
+            "line": 62,
+            "label": "自宅には広い地下室がありそこには生物の実験のための器具があったことがあります",
+            "sample": "1058359"
+          }
+        ],
+        "previous_listening_contains_same_word": true
+      }
+    },
+    {
+      "word": "今日",
+      "cn_examples": [
+        "我的工作原则是今日事今日毕",
+        "今日汇率是多少",
+        "今日的日程安排非常紧凑"
+      ],
+      "ja": {
+        "value": "だが、今日は例のゴミ箱から拾った肉片を使う。",
+        "sample": 1312806,
+        "onset": 1094.005,
+        "recording": "ses-20240329_run-01",
+        "path": "sub-01/ses-20240329/eeg/sub-01_ses-20240329_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+        "line": 74,
+        "previous_listening": [
+          {
+            "line": 71,
+            "label": "形の動物を対象にするのだが",
+            "sample": "1288336"
+          },
+          {
+            "line": 73,
+            "label": "今日は例のゴミ箱から拾った肉片を使う",
+            "sample": "1305693"
+          }
+        ],
+        "previous_listening_contains_same_word": true
+      }
+    },
+    {
+      "word": "国家",
+      "cn_examples": [
+        "那个国家的士兵全副武装",
+        "不同国家有着各自的习俗",
+        "芒果来自热带国家",
+        "公立学校有国家资助"
+      ],
+      "ja": {
+        "value": "だからこそ国家の監視対象にもなるもんだろう私は知りません",
+        "sample": 4116896,
+        "onset": 3430.7466666666664,
+        "recording": "ses-20240326_run-01",
+        "path": "sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+        "line": 165,
+        "previous_listening": [
+          {
+            "line": 162,
+            "label": "何なレベルのサイキックはたとえ警察官だとしても",
+            "sample": "4052456"
+          },
+          {
+            "line": 164,
+            "label": "だからこそ国家の監視対象にもなるもんだろう私は知りません",
+            "sample": "4107868"
+          }
+        ],
+        "previous_listening_contains_same_word": true
+      }
+    },
+    {
+      "word": "症状",
+      "cn_examples": [
+        "脱水症状，及时补水，检查身体"
+      ],
+      "ja": {
+        "value": "抵抗値は不明、幻覚妄想などの症状は現在見られていない。",
+        "sample": 2468662,
+        "onset": 2057.2183333333332,
+        "recording": "ses-20240326_run-01",
+        "path": "sub-01/ses-20240326/eeg/sub-01_ses-20240326_task-listeningcovert_acq-pangolin_run-01_events.tsv",
+        "line": 80,
+        "previous_listening": [
+          {
+            "line": 77,
+            "label": "エリコかエリコはタイプB",
+            "sample": "2427445"
+          },
+          {
+            "line": 79,
+            "label": "平行値は不明幻覚妄想などの症状は現在見られていない",
+            "sample": "2442920"
+          }
+        ],
+        "previous_listening_contains_same_word": true
+      }
+    }
+  ]
+}

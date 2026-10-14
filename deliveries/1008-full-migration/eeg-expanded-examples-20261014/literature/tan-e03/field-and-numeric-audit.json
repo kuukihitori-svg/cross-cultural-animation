@@ -1,0 +1,712 @@
+{
+  "source_paper_doi": "10.1038/s41597-025-05671-9",
+  "source_dataset_doi": "10.17605/OSF.IO/NMKE5",
+  "data_level": "published participant-level condition-average ERP, not continuous raw EEG or single trials",
+  "channel_selection": "CZ fixed in advance; not selected by maximum effect",
+  "amplitude_unit": "microvolt",
+  "amplitude_unit_source": "Primary paper Table 4 and ERP figure amplitude convention; MAT data struct contains no unit field",
+  "operations": "Arithmetic mean and sample SD/SEM across 19 participant-average rows; no additional filtering, baseline correction, smoothing or statistical testing",
+  "subject_identity": "MAT cell order, participant index 1..19; no individual participant names/IDs inferred",
+  "specific_word_claim": "None: averages combine condition trials and are not a single 镜 trial",
+  "files": {
+    "syllable-related": {
+      "filename": "syllable-related.mat",
+      "source_url": "https://osf.io/download/67e96c90125f833e056ddcd2/",
+      "download_http_status": 200,
+      "bytes": 1403724,
+      "sha256": "b30fbd77659debfb632d71330b04e0807302d3f7b9b51f7688e6428cf72673cb",
+      "sha_matches_download_manifest": true,
+      "HDF_fields": {
+        "Fs": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "amp": {
+          "shape": [
+            19,
+            1
+          ],
+          "dtype": "object"
+        },
+        "label": {
+          "shape": [
+            1,
+            64
+          ],
+          "dtype": "object"
+        },
+        "mark": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "uint16"
+        },
+        "nChans": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "nSamples": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "nSub": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "time": {
+          "shape": [
+            301,
+            1
+          ],
+          "dtype": "float64"
+        }
+      },
+      "nSub": 19,
+      "nChans": 64,
+      "nSamples_as_reported": 953,
+      "Fs_hz": 500.0,
+      "mark_decoded_from_MATLAB_char": "21_61_81",
+      "channel_labels": [
+        "O2",
+        "O1",
+        "OZ",
+        "PZ",
+        "P4",
+        "CP4",
+        "P8",
+        "C4",
+        "TP8",
+        "T8",
+        "P7",
+        "P3",
+        "CP3",
+        "CPZ",
+        "CZ",
+        "FC4",
+        "FT8",
+        "TP7",
+        "C3",
+        "FCZ",
+        "FZ",
+        "F4",
+        "F8",
+        "T7",
+        "FT7",
+        "FC3",
+        "F3",
+        "FP2",
+        "F7",
+        "FP1",
+        "HEOG",
+        "VEOG",
+        "PO5",
+        "PO3",
+        "P1",
+        "POZ",
+        "P2",
+        "PO4",
+        "CP2",
+        "P6",
+        "PO6",
+        "CP6",
+        "C6",
+        "PO8",
+        "PO7",
+        "P5",
+        "CP5",
+        "CP1",
+        "C1",
+        "C2",
+        "FC2",
+        "FC6",
+        "C5",
+        "FC1",
+        "F2",
+        "F6",
+        "FC5",
+        "F1",
+        "AF4",
+        "AF8",
+        "F5",
+        "AF7",
+        "AF3",
+        "FPZ"
+      ],
+      "selected_channel": "CZ",
+      "selected_channel_zero_based_index": 14,
+      "subject_array_dimensions_verified": [
+        19,
+        301,
+        64
+      ],
+      "dimensions": [
+        "participant",
+        "time",
+        "channel"
+      ],
+      "time_ms": {
+        "first": -100.0,
+        "last": 500.0,
+        "step": 2.0
+      },
+      "unit_field_present": false,
+      "cz_subject_value_min": -19.950718300015318,
+      "cz_subject_value_max": 19.779052734375
+    },
+    "body-related": {
+      "filename": "body-related.mat",
+      "source_url": "https://osf.io/download/67e96c92235eea4ac88b809e/",
+      "download_http_status": 200,
+      "bytes": 1409072,
+      "sha256": "301c52dc16a9a7450c111780a169c1770f5becca6d15c3cbd2b2ba1016a3457f",
+      "sha_matches_download_manifest": true,
+      "HDF_fields": {
+        "Fs": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "amp": {
+          "shape": [
+            19,
+            1
+          ],
+          "dtype": "object"
+        },
+        "label": {
+          "shape": [
+            1,
+            64
+          ],
+          "dtype": "object"
+        },
+        "mark": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "uint16"
+        },
+        "nChans": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "nSamples": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "nSub": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "time": {
+          "shape": [
+            301,
+            1
+          ],
+          "dtype": "float64"
+        }
+      },
+      "nSub": 19,
+      "nChans": 64,
+      "nSamples_as_reported": 963,
+      "Fs_hz": 500.0,
+      "mark_decoded_from_MATLAB_char": "22_62_82",
+      "channel_labels": [
+        "O2",
+        "O1",
+        "OZ",
+        "PZ",
+        "P4",
+        "CP4",
+        "P8",
+        "C4",
+        "TP8",
+        "T8",
+        "P7",
+        "P3",
+        "CP3",
+        "CPZ",
+        "CZ",
+        "FC4",
+        "FT8",
+        "TP7",
+        "C3",
+        "FCZ",
+        "FZ",
+        "F4",
+        "F8",
+        "T7",
+        "FT7",
+        "FC3",
+        "F3",
+        "FP2",
+        "F7",
+        "FP1",
+        "HEOG",
+        "VEOG",
+        "PO5",
+        "PO3",
+        "P1",
+        "POZ",
+        "P2",
+        "PO4",
+        "CP2",
+        "P6",
+        "PO6",
+        "CP6",
+        "C6",
+        "PO8",
+        "PO7",
+        "P5",
+        "CP5",
+        "CP1",
+        "C1",
+        "C2",
+        "FC2",
+        "FC6",
+        "C5",
+        "FC1",
+        "F2",
+        "F6",
+        "FC5",
+        "F1",
+        "AF4",
+        "AF8",
+        "F5",
+        "AF7",
+        "AF3",
+        "FPZ"
+      ],
+      "selected_channel": "CZ",
+      "selected_channel_zero_based_index": 14,
+      "subject_array_dimensions_verified": [
+        19,
+        301,
+        64
+      ],
+      "dimensions": [
+        "participant",
+        "time",
+        "channel"
+      ],
+      "time_ms": {
+        "first": -100.0,
+        "last": 500.0,
+        "step": 2.0
+      },
+      "unit_field_present": false,
+      "cz_subject_value_min": -22.899552887561274,
+      "cz_subject_value_max": 21.63005325029481
+    },
+    "rhyme-related": {
+      "filename": "rhyme-related.mat",
+      "source_url": "https://osf.io/download/67e96c957dc509c60504ee52/",
+      "download_http_status": 200,
+      "bytes": 1409072,
+      "sha256": "a7a6d502ff0dea6f8d2a83be5e86b3ce0ef9de769dc779b77b4169aba62c1322",
+      "sha_matches_download_manifest": true,
+      "HDF_fields": {
+        "Fs": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "amp": {
+          "shape": [
+            19,
+            1
+          ],
+          "dtype": "object"
+        },
+        "label": {
+          "shape": [
+            1,
+            64
+          ],
+          "dtype": "object"
+        },
+        "mark": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "uint16"
+        },
+        "nChans": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "nSamples": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "nSub": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "time": {
+          "shape": [
+            301,
+            1
+          ],
+          "dtype": "float64"
+        }
+      },
+      "nSub": 19,
+      "nChans": 64,
+      "nSamples_as_reported": 963,
+      "Fs_hz": 500.0,
+      "mark_decoded_from_MATLAB_char": "22_62_82",
+      "channel_labels": [
+        "O2",
+        "O1",
+        "OZ",
+        "PZ",
+        "P4",
+        "CP4",
+        "P8",
+        "C4",
+        "TP8",
+        "T8",
+        "P7",
+        "P3",
+        "CP3",
+        "CPZ",
+        "CZ",
+        "FC4",
+        "FT8",
+        "TP7",
+        "C3",
+        "FCZ",
+        "FZ",
+        "F4",
+        "F8",
+        "T7",
+        "FT7",
+        "FC3",
+        "F3",
+        "FP2",
+        "F7",
+        "FP1",
+        "HEOG",
+        "VEOG",
+        "PO5",
+        "PO3",
+        "P1",
+        "POZ",
+        "P2",
+        "PO4",
+        "CP2",
+        "P6",
+        "PO6",
+        "CP6",
+        "C6",
+        "PO8",
+        "PO7",
+        "P5",
+        "CP5",
+        "CP1",
+        "C1",
+        "C2",
+        "FC2",
+        "FC6",
+        "C5",
+        "FC1",
+        "F2",
+        "F6",
+        "FC5",
+        "F1",
+        "AF4",
+        "AF8",
+        "F5",
+        "AF7",
+        "AF3",
+        "FPZ"
+      ],
+      "selected_channel": "CZ",
+      "selected_channel_zero_based_index": 14,
+      "subject_array_dimensions_verified": [
+        19,
+        301,
+        64
+      ],
+      "dimensions": [
+        "participant",
+        "time",
+        "channel"
+      ],
+      "time_ms": {
+        "first": -100.0,
+        "last": 500.0,
+        "step": 2.0
+      },
+      "unit_field_present": false,
+      "cz_subject_value_min": -22.899552887561274,
+      "cz_subject_value_max": 21.63005325029481
+    },
+    "unrelated": {
+      "filename": "unrelated.mat",
+      "source_url": "https://osf.io/download/67e96c94fe5b34a47b6ddbf1/",
+      "download_http_status": 200,
+      "bytes": 1412842,
+      "sha256": "6cd43e4c46a75237bae4eb807a69d3c1937d85a681ed996ad05eef237b3b0142",
+      "sha_matches_download_manifest": true,
+      "HDF_fields": {
+        "Fs": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "amp": {
+          "shape": [
+            19,
+            1
+          ],
+          "dtype": "object"
+        },
+        "label": {
+          "shape": [
+            1,
+            64
+          ],
+          "dtype": "object"
+        },
+        "mark": {
+          "shape": [
+            8,
+            1
+          ],
+          "dtype": "uint16"
+        },
+        "nChans": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "nSamples": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "nSub": {
+          "shape": [
+            1,
+            1
+          ],
+          "dtype": "float64"
+        },
+        "time": {
+          "shape": [
+            301,
+            1
+          ],
+          "dtype": "float64"
+        }
+      },
+      "nSub": 19,
+      "nChans": 64,
+      "nSamples_as_reported": 959,
+      "Fs_hz": 500.0,
+      "mark_decoded_from_MATLAB_char": "24_64_84",
+      "channel_labels": [
+        "O2",
+        "O1",
+        "OZ",
+        "PZ",
+        "P4",
+        "CP4",
+        "P8",
+        "C4",
+        "TP8",
+        "T8",
+        "P7",
+        "P3",
+        "CP3",
+        "CPZ",
+        "CZ",
+        "FC4",
+        "FT8",
+        "TP7",
+        "C3",
+        "FCZ",
+        "FZ",
+        "F4",
+        "F8",
+        "T7",
+        "FT7",
+        "FC3",
+        "F3",
+        "FP2",
+        "F7",
+        "FP1",
+        "HEOG",
+        "VEOG",
+        "PO5",
+        "PO3",
+        "P1",
+        "POZ",
+        "P2",
+        "PO4",
+        "CP2",
+        "P6",
+        "PO6",
+        "CP6",
+        "C6",
+        "PO8",
+        "PO7",
+        "P5",
+        "CP5",
+        "CP1",
+        "C1",
+        "C2",
+        "FC2",
+        "FC6",
+        "C5",
+        "FC1",
+        "F2",
+        "F6",
+        "FC5",
+        "F1",
+        "AF4",
+        "AF8",
+        "F5",
+        "AF7",
+        "AF3",
+        "FPZ"
+      ],
+      "selected_channel": "CZ",
+      "selected_channel_zero_based_index": 14,
+      "subject_array_dimensions_verified": [
+        19,
+        301,
+        64
+      ],
+      "dimensions": [
+        "participant",
+        "time",
+        "channel"
+      ],
+      "time_ms": {
+        "first": -100.0,
+        "last": 500.0,
+        "step": 2.0
+      },
+      "unit_field_present": false,
+      "cz_subject_value_min": -21.1688232421875,
+      "cz_subject_value_max": 19.134521484375
+    }
+  },
+  "rhyme_file_issue": {
+    "body_and_rhyme_all_19_by_301_by_64_amp_values_exactly_equal": true,
+    "maximum_absolute_amp_difference": 0.0,
+    "body_mark": "22_62_82",
+    "rhyme_mark": "22_62_82",
+    "rhyme_expected_folder_name_from_OSF_listing": "con23_63_83_rhyme-related",
+    "plot_action": "Exclude the unconfirmed rhyme-labelled file from condition-effect interpretation; retain original file and CSV values",
+    "conclusion": "Published download filenames are distinct, but the rhyme-labelled file has body-condition markers and identical numerical arrays. A fourth independent rhyme curve is not established.",
+    "underlying_rhyme_directory_listing": {
+      "local_evidence_file": "tan-list-e03-rhyme-subjects.json",
+      "sha256": "b92d83e866b2629ad652b54167bbb99dac8ef22246e4573eb751e37ddec4aa5e",
+      "file_count": 19,
+      "all_subject_files_contain_body_marker_con22_62_82": true,
+      "actual_filenames": [
+        "E03_sub03_con22_62_82.avg",
+        "E03_sub04_con22_62_82.avg",
+        "E03_sub06_con22_62_82.avg",
+        "E03_sub05_con22_62_82.avg",
+        "E03_sub07_con22_62_82.avg",
+        "E03_sub08_con22_62_82.avg",
+        "E03_sub09_con22_62_82.avg",
+        "E03_sub10_con22_62_82.avg",
+        "E03_sub11_con22_62_82.avg",
+        "E03_sub12_con22_62_82.avg",
+        "E03_sub13_con22_62_82.avg",
+        "E03_sub14_con22_62_82.avg",
+        "E03_sub15_con22_62_82.avg",
+        "E03_sub16_con22_62_82.avg",
+        "E03_sub17_con22_62_82.avg",
+        "E03_sub19_con22_62_82.avg",
+        "E03_sub18_con22_62_82.avg",
+        "E03_sub01_con22_62_82.avg",
+        "E03_sub02_con22_62_82.avg"
+      ],
+      "file_payloads_downloaded_here": false
+    }
+  },
+  "numerical_verification": {
+    "participant_csv_roundtrip_exact": true,
+    "participant_rows": 22876,
+    "condition_mean_rows": 1204,
+    "independent_arithmetic_mean_max_abs_error_uV": {
+      "syllable-related": 1.7763568394002505e-15,
+      "body-related": 1.1102230246251565e-15,
+      "rhyme-related": 1.1102230246251565e-15,
+      "unrelated": 1.7763568394002505e-15
+    },
+    "statistical_significance_test_performed": false
+  },
+  "outputs": {
+    "cz-participant-values.csv": {
+      "bytes": 1256967,
+      "sha256": "25fbbc07d8063f2eb9b64754882f4e94a29c442e0071a4224cf388da5bc5759e"
+    },
+    "cz-condition-means.csv": {
+      "bytes": 137578,
+      "sha256": "c151bcd49911cd23b6b7968b26fa5d116def317bc413f4694b0faa5312017143"
+    },
+    "cz-verified-conditions.png": {
+      "bytes": 333364,
+      "sha256": "60c92b0ff3494c9626e753c9369737d24c9c405501838babc3ae700a16b8fa61"
+    },
+    "cz-verified-conditions.svg": {
+      "bytes": 191344,
+      "sha256": "a9524279f52587964db5f7549d1d9c7992dd6e2be56312ce41b571011f12c33d"
+    },
+    "analyze_e03.py": {
+      "bytes": 10845,
+      "sha256": "5f33e19f8426a973be06c01e4482392a37b7126603d65d7578e0acf4c49311e0"
+    }
+  }
+}

@@ -1,0 +1,946 @@
+{
+  "id": "09",
+  "shared_word": "感情",
+  "original_chinese_text": "感情结束，分手了",
+  "selected_source_trial": {
+    "retained_epoch_zero": 94,
+    "original_trial_zero": 95,
+    "excel_row_one_based": 97,
+    "text": "感情结束，分手了",
+    "official_event": [
+      490482,
+      65280,
+      65380
+    ]
+  },
+  "all_retained_exact_sentence_matches": [
+    {
+      "retained_epoch_zero": 94,
+      "original_trial_zero": 95,
+      "excel_row_one_based": 97,
+      "text": "感情结束，分手了",
+      "official_event": [
+        490482,
+        65280,
+        65380
+      ]
+    }
+  ],
+  "selection_before_EEG_read": true,
+  "edf_path": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-043_eeg.edf",
+  "source_identity": {
+    "path": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-043_eeg.edf",
+    "snapshot_ref": "1.0.1",
+    "git_blob_sha1": "4c49905302318614e1681b9d11fd4531c5dbf758",
+    "pointer_text": "../../../.git/annex/objects/xv/p3/SHA256E-s425296960--02c1e9da30b64d4e6167c85d08bda032046e46494c24dde0c6be2a0cc033f9c4.edf/SHA256E-s425296960--02c1e9da30b64d4e6167c85d08bda032046e46494c24dde0c6be2a0cc033f9c4.edf",
+    "algorithm": "SHA256",
+    "source_size": 425296960,
+    "source_digest_from_pointer": "02c1e9da30b64d4e6167c85d08bda032046e46494c24dde0c6be2a0cc033f9c4",
+    "source_digest_independently_verified": false
+  },
+  "run_evidence_relative": "source-evidence/run-43",
+  "metadata_mapping_checks": {
+    "metadata_text_column": "Word",
+    "excel_header_rows": 1,
+    "excel_stimulus_column": "A",
+    "all_retained_rows_checked": 149,
+    "all_retained_rows_match": true
+  },
+  "official_trial_sample_500hz": 490482,
+  "actual_trial_trigger_sample_1000hz": 980963,
+  "actual_trial_trigger_seconds": 980.963,
+  "official_minus_native_trial_seconds": 0.00100000000009004,
+  "actual_trigger_search_native_int16": [
+    -32768,
+    -32768,
+    -32768,
+    -32768,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767
+  ],
+  "actual_trigger_search_physical_codes": [
+    65280.0,
+    65280.0,
+    65280.0,
+    65280.0,
+    65380.0,
+    65380.0,
+    65380.0,
+    65380.0,
+    65380.0,
+    65380.0,
+    65380.0,
+    65380.0
+  ],
+  "actual_trigger_signal_header": {
+    "label": "Trigger",
+    "transducer": "",
+    "unit": "",
+    "physical_min": 65280.0,
+    "physical_max": 65380.0,
+    "digital_min": -32768,
+    "digital_max": 32767,
+    "prefilter": "",
+    "samples_per_record": 200,
+    "reserved": "",
+    "index_zero": 132,
+    "byte_offset_in_record": 52800,
+    "sampling_hz": 1000.0
+  },
+  "actual_trigger_search_start_sample": 980959,
+  "trigger_ranges": [
+    {
+      "file": "actual-trigger-record-4904-samples-159-170.bin",
+      "byte_start": 262942078,
+      "byte_end_inclusive": 262942101,
+      "record_zero": 4904,
+      "first_native_sample": 980959,
+      "samples": 12,
+      "sha256": "7188ec14e9b46ba35bca651ce7b82f1ae655f61308266da4f2c56c7f864fda41"
+    }
+  ],
+  "imagery_delay_s": 5,
+  "imagery_start_sample": 985963,
+  "imagery_start_seconds": 985.963,
+  "sampling_hz": 1000,
+  "window_s_half_open": [
+    0,
+    3
+  ],
+  "samples": 3000,
+  "record_timekeeping": {
+    "format": "EDF+C",
+    "actual_timekeeping_TALs_verified": [
+      {
+        "record_zero": 4929,
+        "actual_TAL_onset_s": 985.8,
+        "expected_continuous_onset_s": 985.8000000000001,
+        "file": "annotation-record-4929.bin",
+        "byte_start": 264282160,
+        "byte_end_inclusive": 264282559,
+        "sha256": "b590fc59f118fc24a779c7d6cb0fdd882ac632b17f61565675585f8f529019c6"
+      },
+      {
+        "record_zero": 4930,
+        "actual_TAL_onset_s": 986.0,
+        "expected_continuous_onset_s": 986.0,
+        "file": "annotation-record-4930.bin",
+        "byte_start": 264335760,
+        "byte_end_inclusive": 264336159,
+        "sha256": "c25d60cf56d90bc0efc373c934df621bf48d7f26f2dcb8e3a2a5fee4ea61d922"
+      },
+      {
+        "record_zero": 4931,
+        "actual_TAL_onset_s": 986.2,
+        "expected_continuous_onset_s": 986.2,
+        "file": "annotation-record-4931.bin",
+        "byte_start": 264389360,
+        "byte_end_inclusive": 264389759,
+        "sha256": "1d8dd3ed7203e80dab83832cb4acb68cac282b52b82c34bebf2f22b0961f2044"
+      },
+      {
+        "record_zero": 4932,
+        "actual_TAL_onset_s": 986.4,
+        "expected_continuous_onset_s": 986.4000000000001,
+        "file": "annotation-record-4932.bin",
+        "byte_start": 264442960,
+        "byte_end_inclusive": 264443359,
+        "sha256": "38dfebc81fe323588a2e99621617532342df3615715833081e054eace3797200"
+      },
+      {
+        "record_zero": 4933,
+        "actual_TAL_onset_s": 986.6,
+        "expected_continuous_onset_s": 986.6,
+        "file": "annotation-record-4933.bin",
+        "byte_start": 264496560,
+        "byte_end_inclusive": 264496959,
+        "sha256": "8334a3e22fa7708fbfe91fd2d5e493500745a70a7cd53ce8de2b716bdbd6be20"
+      },
+      {
+        "record_zero": 4934,
+        "actual_TAL_onset_s": 986.8,
+        "expected_continuous_onset_s": 986.8000000000001,
+        "file": "annotation-record-4934.bin",
+        "byte_start": 264550160,
+        "byte_end_inclusive": 264550559,
+        "sha256": "0540018b0fa32ea34f278a0913e3c7565c114b679c3b649bc0eedf1738c4581d"
+      },
+      {
+        "record_zero": 4935,
+        "actual_TAL_onset_s": 987.0,
+        "expected_continuous_onset_s": 987.0,
+        "file": "annotation-record-4935.bin",
+        "byte_start": 264603760,
+        "byte_end_inclusive": 264604159,
+        "sha256": "139323186f85196a85210dd6c22d4418900bd535546f8fbc9d91776b4ec9c9b5"
+      },
+      {
+        "record_zero": 4936,
+        "actual_TAL_onset_s": 987.2,
+        "expected_continuous_onset_s": 987.2,
+        "file": "annotation-record-4936.bin",
+        "byte_start": 264657360,
+        "byte_end_inclusive": 264657759,
+        "sha256": "9f9c01f30679e6bea74eb8d8ab16b8c20f176c15f5734e1967a898221fcca536"
+      },
+      {
+        "record_zero": 4937,
+        "actual_TAL_onset_s": 987.4,
+        "expected_continuous_onset_s": 987.4000000000001,
+        "file": "annotation-record-4937.bin",
+        "byte_start": 264710960,
+        "byte_end_inclusive": 264711359,
+        "sha256": "a143ba67d0f5b98790e50f91e0fa5ab0da4d3378779c1b954d8950e7c77be804"
+      },
+      {
+        "record_zero": 4938,
+        "actual_TAL_onset_s": 987.6,
+        "expected_continuous_onset_s": 987.6,
+        "file": "annotation-record-4938.bin",
+        "byte_start": 264764560,
+        "byte_end_inclusive": 264764959,
+        "sha256": "2ef3130d87397210397312bea73be088918a2a58059378fbeceb81cbd04b1ac2"
+      },
+      {
+        "record_zero": 4939,
+        "actual_TAL_onset_s": 987.8,
+        "expected_continuous_onset_s": 987.8000000000001,
+        "file": "annotation-record-4939.bin",
+        "byte_start": 264818160,
+        "byte_end_inclusive": 264818559,
+        "sha256": "6ee63cffce039595e81d16bb29172011020ab9daa39178b5b832720fdb7c89b7"
+      },
+      {
+        "record_zero": 4940,
+        "actual_TAL_onset_s": 988.0,
+        "expected_continuous_onset_s": 988.0,
+        "file": "annotation-record-4940.bin",
+        "byte_start": 264871760,
+        "byte_end_inclusive": 264872159,
+        "sha256": "b1f576bfa44852fa3457ee800a296a492243244863e753167082ded3a9774e78"
+      },
+      {
+        "record_zero": 4941,
+        "actual_TAL_onset_s": 988.2,
+        "expected_continuous_onset_s": 988.2,
+        "file": "annotation-record-4941.bin",
+        "byte_start": 264925360,
+        "byte_end_inclusive": 264925759,
+        "sha256": "630643afca4c197428f8157cbc154b010e0074c0f85de98a8a62c6b48617e087"
+      },
+      {
+        "record_zero": 4942,
+        "actual_TAL_onset_s": 988.4,
+        "expected_continuous_onset_s": 988.4000000000001,
+        "file": "annotation-record-4942.bin",
+        "byte_start": 264978960,
+        "byte_end_inclusive": 264979359,
+        "sha256": "445620382bbd2afccdf57f798fb62d49f935355182955976b5574cf1f21092b9"
+      },
+      {
+        "record_zero": 4943,
+        "actual_TAL_onset_s": 988.6,
+        "expected_continuous_onset_s": 988.6,
+        "file": "annotation-record-4943.bin",
+        "byte_start": 265032560,
+        "byte_end_inclusive": 265032959,
+        "sha256": "4d5862c196b06041bbfdb86e405a440da79b2e0e3d4fc52a3c40a679e4125412"
+      },
+      {
+        "record_zero": 4944,
+        "actual_TAL_onset_s": 988.8,
+        "expected_continuous_onset_s": 988.8000000000001,
+        "file": "annotation-record-4944.bin",
+        "byte_start": 265086160,
+        "byte_end_inclusive": 265086559,
+        "sha256": "ebf1aade4231752ee1d5a792c72d3f832af50aa755fa43f39be60bde55ef7cb0"
+      }
+    ]
+  },
+  "imagery_full_record_excerpt": {
+    "file": "imagery-full-record-excerpt.bin",
+    "byte_start": 264228960,
+    "byte_end_inclusive": 265086559,
+    "first_record_zero": 4929,
+    "last_record_zero": 4944,
+    "sha256": "78ac020124488a02a03896b6314dbfee679605b11c0afeeddf0f940d5879ac27",
+    "downloaded_all_signals_in_these_records": true,
+    "whole_EDF_downloaded": false
+  },
+  "channels": {
+    "Fz": {
+      "signal_header": {
+        "label": "Fz",
+        "transducer": "",
+        "unit": "uV",
+        "physical_min": -125.891,
+        "physical_max": 186.896,
+        "digital_min": -32768,
+        "digital_max": 32767,
+        "prefilter": "",
+        "samples_per_record": 200,
+        "reserved": "",
+        "index_zero": 59,
+        "byte_offset_in_record": 23600,
+        "sampling_hz": 1000.0
+      },
+      "ranges": [
+        {
+          "file": "Fz-record-4929-samples-163-199.bin",
+          "byte_start": 264252886,
+          "byte_end_inclusive": 264252959,
+          "record_zero": 4929,
+          "first_native_sample": 985963,
+          "samples": 37,
+          "sha256": "b07c3d121cc96d477423c7195109b1932557054b17a68c4ab2f16805f272aa67"
+        },
+        {
+          "file": "Fz-record-4930-samples-0-199.bin",
+          "byte_start": 264306160,
+          "byte_end_inclusive": 264306559,
+          "record_zero": 4930,
+          "first_native_sample": 986000,
+          "samples": 200,
+          "sha256": "d8a73073736a0791b24e0edec1038464b9b17c7ce1064f9980d23ad727a754c1"
+        },
+        {
+          "file": "Fz-record-4931-samples-0-199.bin",
+          "byte_start": 264359760,
+          "byte_end_inclusive": 264360159,
+          "record_zero": 4931,
+          "first_native_sample": 986200,
+          "samples": 200,
+          "sha256": "c7bd01c49581c9a5e76d30fed2bf31cdd5b5cf9496deece7a7fc4f971eaa17c3"
+        },
+        {
+          "file": "Fz-record-4932-samples-0-199.bin",
+          "byte_start": 264413360,
+          "byte_end_inclusive": 264413759,
+          "record_zero": 4932,
+          "first_native_sample": 986400,
+          "samples": 200,
+          "sha256": "0d01ba34e9904497a6f0c7d87bd060d248351d458c92340f8c5582d14409ea90"
+        },
+        {
+          "file": "Fz-record-4933-samples-0-199.bin",
+          "byte_start": 264466960,
+          "byte_end_inclusive": 264467359,
+          "record_zero": 4933,
+          "first_native_sample": 986600,
+          "samples": 200,
+          "sha256": "50de93dfef69d5b637c3b564ff932bfe9a9aaf3b9bcb7557d706668a6ab88044"
+        },
+        {
+          "file": "Fz-record-4934-samples-0-199.bin",
+          "byte_start": 264520560,
+          "byte_end_inclusive": 264520959,
+          "record_zero": 4934,
+          "first_native_sample": 986800,
+          "samples": 200,
+          "sha256": "97bb8e7239065d6ab91c307dce82d7c06cf9f8092617bb7819e089e394b3aa9b"
+        },
+        {
+          "file": "Fz-record-4935-samples-0-199.bin",
+          "byte_start": 264574160,
+          "byte_end_inclusive": 264574559,
+          "record_zero": 4935,
+          "first_native_sample": 987000,
+          "samples": 200,
+          "sha256": "5026ee9bffe9c9a3390e4ca2da12cd43a37ff6459bdae901c2744fc496530c7c"
+        },
+        {
+          "file": "Fz-record-4936-samples-0-199.bin",
+          "byte_start": 264627760,
+          "byte_end_inclusive": 264628159,
+          "record_zero": 4936,
+          "first_native_sample": 987200,
+          "samples": 200,
+          "sha256": "25f266c44e7c9e318b0c347c7bc78c6f35aa2cf4115ef3b6136818c8ecee1826"
+        },
+        {
+          "file": "Fz-record-4937-samples-0-199.bin",
+          "byte_start": 264681360,
+          "byte_end_inclusive": 264681759,
+          "record_zero": 4937,
+          "first_native_sample": 987400,
+          "samples": 200,
+          "sha256": "6e60c65666c74fa75da13b698dd0b2060f595d5d6688d8b9679585ae162fba49"
+        },
+        {
+          "file": "Fz-record-4938-samples-0-199.bin",
+          "byte_start": 264734960,
+          "byte_end_inclusive": 264735359,
+          "record_zero": 4938,
+          "first_native_sample": 987600,
+          "samples": 200,
+          "sha256": "fda5ad50235b9a28a361b8b5852691210008b04e62334c8e282c7fc9f8aaa665"
+        },
+        {
+          "file": "Fz-record-4939-samples-0-199.bin",
+          "byte_start": 264788560,
+          "byte_end_inclusive": 264788959,
+          "record_zero": 4939,
+          "first_native_sample": 987800,
+          "samples": 200,
+          "sha256": "db12c9a4b72fd16212c4ce225df61bc53b37bc621856561cf37e4a458821e9d1"
+        },
+        {
+          "file": "Fz-record-4940-samples-0-199.bin",
+          "byte_start": 264842160,
+          "byte_end_inclusive": 264842559,
+          "record_zero": 4940,
+          "first_native_sample": 988000,
+          "samples": 200,
+          "sha256": "757657cf8ea167ba3d07e59501f0b3139854782e5977a114d1b721e4915b822c"
+        },
+        {
+          "file": "Fz-record-4941-samples-0-199.bin",
+          "byte_start": 264895760,
+          "byte_end_inclusive": 264896159,
+          "record_zero": 4941,
+          "first_native_sample": 988200,
+          "samples": 200,
+          "sha256": "a0cabaf65e6c0279427be1473821908fb9547751f99aebb2b6b673d20682f4c5"
+        },
+        {
+          "file": "Fz-record-4942-samples-0-199.bin",
+          "byte_start": 264949360,
+          "byte_end_inclusive": 264949759,
+          "record_zero": 4942,
+          "first_native_sample": 988400,
+          "samples": 200,
+          "sha256": "c28435c3f470df0caeda6c0b32459dcaff8655f55de7556bae167a7ad8a60d0f"
+        },
+        {
+          "file": "Fz-record-4943-samples-0-199.bin",
+          "byte_start": 265002960,
+          "byte_end_inclusive": 265003359,
+          "record_zero": 4943,
+          "first_native_sample": 988600,
+          "samples": 200,
+          "sha256": "24af486888c09a1bfdd4ec3b59e9495cf3d6b68bda53c0f8369909fbd96d9e8e"
+        },
+        {
+          "file": "Fz-record-4944-samples-0-162.bin",
+          "byte_start": 265056560,
+          "byte_end_inclusive": 265056885,
+          "record_zero": 4944,
+          "first_native_sample": 988800,
+          "samples": 163,
+          "sha256": "88eba7a2cf38c4b7358140d4fa7a582195fcdb49ab986dd9804cafaf798bbe3d"
+        }
+      ],
+      "native_first_sample": 985963,
+      "samples": 3000
+    },
+    "Cz": {
+      "signal_header": {
+        "label": "Cz",
+        "transducer": "",
+        "unit": "uV",
+        "physical_min": -53.5729,
+        "physical_max": 49.37607,
+        "digital_min": -32768,
+        "digital_max": 32767,
+        "prefilter": "",
+        "samples_per_record": 200,
+        "reserved": "",
+        "index_zero": 62,
+        "byte_offset_in_record": 24800,
+        "sampling_hz": 1000.0
+      },
+      "ranges": [
+        {
+          "file": "Cz-record-4929-samples-163-199.bin",
+          "byte_start": 264254086,
+          "byte_end_inclusive": 264254159,
+          "record_zero": 4929,
+          "first_native_sample": 985963,
+          "samples": 37,
+          "sha256": "62b09da9626a42c60d713c402ac8b0fb66673535029e66970c606b72b0098994"
+        },
+        {
+          "file": "Cz-record-4930-samples-0-199.bin",
+          "byte_start": 264307360,
+          "byte_end_inclusive": 264307759,
+          "record_zero": 4930,
+          "first_native_sample": 986000,
+          "samples": 200,
+          "sha256": "60f51fd35919614e22243960001ca98a9dce12751b59b53de7af67a41322d96b"
+        },
+        {
+          "file": "Cz-record-4931-samples-0-199.bin",
+          "byte_start": 264360960,
+          "byte_end_inclusive": 264361359,
+          "record_zero": 4931,
+          "first_native_sample": 986200,
+          "samples": 200,
+          "sha256": "7f1d47e31a93468c3a97f74ccc6a4242b5b55353880df23920ed17e34d760f50"
+        },
+        {
+          "file": "Cz-record-4932-samples-0-199.bin",
+          "byte_start": 264414560,
+          "byte_end_inclusive": 264414959,
+          "record_zero": 4932,
+          "first_native_sample": 986400,
+          "samples": 200,
+          "sha256": "3947e7907d876b0da874c7589a4d7f7b9a91a6eb59018a19f940b9d63ed1e524"
+        },
+        {
+          "file": "Cz-record-4933-samples-0-199.bin",
+          "byte_start": 264468160,
+          "byte_end_inclusive": 264468559,
+          "record_zero": 4933,
+          "first_native_sample": 986600,
+          "samples": 200,
+          "sha256": "8150d21d4643000fa24390a9d5fa0c04142671aab675ae22bbe2c032f1c9c4d8"
+        },
+        {
+          "file": "Cz-record-4934-samples-0-199.bin",
+          "byte_start": 264521760,
+          "byte_end_inclusive": 264522159,
+          "record_zero": 4934,
+          "first_native_sample": 986800,
+          "samples": 200,
+          "sha256": "d2db2a75cd4fa3d72c3029cfc098d6de88a29399a66b49bd4d5d53211dff5885"
+        },
+        {
+          "file": "Cz-record-4935-samples-0-199.bin",
+          "byte_start": 264575360,
+          "byte_end_inclusive": 264575759,
+          "record_zero": 4935,
+          "first_native_sample": 987000,
+          "samples": 200,
+          "sha256": "516774f6e21475b49704ccd9911ce2fddebb24b15824a7972ac3540c50b24c86"
+        },
+        {
+          "file": "Cz-record-4936-samples-0-199.bin",
+          "byte_start": 264628960,
+          "byte_end_inclusive": 264629359,
+          "record_zero": 4936,
+          "first_native_sample": 987200,
+          "samples": 200,
+          "sha256": "7c42f7fb81727555a17bc8d3e8bbad8a5594c5cc2ba1643212a93aada159b5c3"
+        },
+        {
+          "file": "Cz-record-4937-samples-0-199.bin",
+          "byte_start": 264682560,
+          "byte_end_inclusive": 264682959,
+          "record_zero": 4937,
+          "first_native_sample": 987400,
+          "samples": 200,
+          "sha256": "45ad66144f576534089d2f5c270c7463848b1e92f6a45bdcfdb55d5448399509"
+        },
+        {
+          "file": "Cz-record-4938-samples-0-199.bin",
+          "byte_start": 264736160,
+          "byte_end_inclusive": 264736559,
+          "record_zero": 4938,
+          "first_native_sample": 987600,
+          "samples": 200,
+          "sha256": "6923b773722e42ab7c825ff3de539b3ebbd57da93423e6a07209565eee2d2b26"
+        },
+        {
+          "file": "Cz-record-4939-samples-0-199.bin",
+          "byte_start": 264789760,
+          "byte_end_inclusive": 264790159,
+          "record_zero": 4939,
+          "first_native_sample": 987800,
+          "samples": 200,
+          "sha256": "5b966e2f0b8ac859d1c461c411b6de123562a7540f9d90a926e970e742a2f01f"
+        },
+        {
+          "file": "Cz-record-4940-samples-0-199.bin",
+          "byte_start": 264843360,
+          "byte_end_inclusive": 264843759,
+          "record_zero": 4940,
+          "first_native_sample": 988000,
+          "samples": 200,
+          "sha256": "4d6025272e69a7975e43e3e081880f3934d2832ffe48bbde41e173f15982f877"
+        },
+        {
+          "file": "Cz-record-4941-samples-0-199.bin",
+          "byte_start": 264896960,
+          "byte_end_inclusive": 264897359,
+          "record_zero": 4941,
+          "first_native_sample": 988200,
+          "samples": 200,
+          "sha256": "74deae0077a4aeecef834fddd0e360b8326318a03b7f133e15a205170be296d4"
+        },
+        {
+          "file": "Cz-record-4942-samples-0-199.bin",
+          "byte_start": 264950560,
+          "byte_end_inclusive": 264950959,
+          "record_zero": 4942,
+          "first_native_sample": 988400,
+          "samples": 200,
+          "sha256": "dd23d91877d8ff35f540e678e12d1a1335059ed190648dd7d4b00c589d4584e0"
+        },
+        {
+          "file": "Cz-record-4943-samples-0-199.bin",
+          "byte_start": 265004160,
+          "byte_end_inclusive": 265004559,
+          "record_zero": 4943,
+          "first_native_sample": 988600,
+          "samples": 200,
+          "sha256": "23c76ef0bae138a0b1695131b0a4a974b1697a62ac056c5f99e8da6ccd05f6b5"
+        },
+        {
+          "file": "Cz-record-4944-samples-0-162.bin",
+          "byte_start": 265057760,
+          "byte_end_inclusive": 265058085,
+          "record_zero": 4944,
+          "first_native_sample": 988800,
+          "samples": 163,
+          "sha256": "076d8ccdaea5e8a4450e1e2259f888a8ec32f6329e65699ae42b81db4dcd7a74"
+        }
+      ],
+      "native_first_sample": 985963,
+      "samples": 3000
+    },
+    "C3": {
+      "signal_header": {
+        "label": "C3",
+        "transducer": "",
+        "unit": "uV",
+        "physical_min": -98.8231,
+        "physical_max": 119.3226,
+        "digital_min": -32768,
+        "digital_max": 32767,
+        "prefilter": "",
+        "samples_per_record": 200,
+        "reserved": "",
+        "index_zero": 25,
+        "byte_offset_in_record": 10000,
+        "sampling_hz": 1000.0
+      },
+      "ranges": [
+        {
+          "file": "C3-record-4929-samples-163-199.bin",
+          "byte_start": 264239286,
+          "byte_end_inclusive": 264239359,
+          "record_zero": 4929,
+          "first_native_sample": 985963,
+          "samples": 37,
+          "sha256": "581b6cd710f4a01bd3d85409f7abf5f05473671ecf2bc8d7ed6cbccd93b9bb9e"
+        },
+        {
+          "file": "C3-record-4930-samples-0-199.bin",
+          "byte_start": 264292560,
+          "byte_end_inclusive": 264292959,
+          "record_zero": 4930,
+          "first_native_sample": 986000,
+          "samples": 200,
+          "sha256": "12e68c07b7a228836675836b7140e0629776ff54fb462f4371d83d7a7203e498"
+        },
+        {
+          "file": "C3-record-4931-samples-0-199.bin",
+          "byte_start": 264346160,
+          "byte_end_inclusive": 264346559,
+          "record_zero": 4931,
+          "first_native_sample": 986200,
+          "samples": 200,
+          "sha256": "3875dc5e873100600bb8397baafb6ab85340e132979395f7303105663e65129c"
+        },
+        {
+          "file": "C3-record-4932-samples-0-199.bin",
+          "byte_start": 264399760,
+          "byte_end_inclusive": 264400159,
+          "record_zero": 4932,
+          "first_native_sample": 986400,
+          "samples": 200,
+          "sha256": "ef1bbe035e68e38d2957f726587bf2ddaf13d085c47fa8323272857ac69093d1"
+        },
+        {
+          "file": "C3-record-4933-samples-0-199.bin",
+          "byte_start": 264453360,
+          "byte_end_inclusive": 264453759,
+          "record_zero": 4933,
+          "first_native_sample": 986600,
+          "samples": 200,
+          "sha256": "768989577717f9915f9a92d5fc3b17415f06f2d76ff2b6df0743001cf2ffb367"
+        },
+        {
+          "file": "C3-record-4934-samples-0-199.bin",
+          "byte_start": 264506960,
+          "byte_end_inclusive": 264507359,
+          "record_zero": 4934,
+          "first_native_sample": 986800,
+          "samples": 200,
+          "sha256": "2750596f03ad77dc4b8ec9c2ad1d38db17273a0c759104d31c1c65d8413fd783"
+        },
+        {
+          "file": "C3-record-4935-samples-0-199.bin",
+          "byte_start": 264560560,
+          "byte_end_inclusive": 264560959,
+          "record_zero": 4935,
+          "first_native_sample": 987000,
+          "samples": 200,
+          "sha256": "36623419cd3b5d694be534fa517ed61a0ac0597bfcbf14a2d3e1c25fd1c64eb2"
+        },
+        {
+          "file": "C3-record-4936-samples-0-199.bin",
+          "byte_start": 264614160,
+          "byte_end_inclusive": 264614559,
+          "record_zero": 4936,
+          "first_native_sample": 987200,
+          "samples": 200,
+          "sha256": "79d8af8a39cdedf1ef1c1801a1738c27eb5bdeae046da48374cf8ffccf61e50f"
+        },
+        {
+          "file": "C3-record-4937-samples-0-199.bin",
+          "byte_start": 264667760,
+          "byte_end_inclusive": 264668159,
+          "record_zero": 4937,
+          "first_native_sample": 987400,
+          "samples": 200,
+          "sha256": "292b97230ee16b90fc8af4362f0487a88fab38030026b051cf6ff9644ec0d7d3"
+        },
+        {
+          "file": "C3-record-4938-samples-0-199.bin",
+          "byte_start": 264721360,
+          "byte_end_inclusive": 264721759,
+          "record_zero": 4938,
+          "first_native_sample": 987600,
+          "samples": 200,
+          "sha256": "19e569c04027bd9ed9a2fbbcac1587aa22b4a57892f3969738b86462666d4f20"
+        },
+        {
+          "file": "C3-record-4939-samples-0-199.bin",
+          "byte_start": 264774960,
+          "byte_end_inclusive": 264775359,
+          "record_zero": 4939,
+          "first_native_sample": 987800,
+          "samples": 200,
+          "sha256": "bc069ae3c72266f7b57958295260dc1cd7ab6418417512dda30114e4cfcb8baa"
+        },
+        {
+          "file": "C3-record-4940-samples-0-199.bin",
+          "byte_start": 264828560,
+          "byte_end_inclusive": 264828959,
+          "record_zero": 4940,
+          "first_native_sample": 988000,
+          "samples": 200,
+          "sha256": "38115efca4be7c605899a167c0a8560b6d262eca42339f8cf0d68ba8befb1de8"
+        },
+        {
+          "file": "C3-record-4941-samples-0-199.bin",
+          "byte_start": 264882160,
+          "byte_end_inclusive": 264882559,
+          "record_zero": 4941,
+          "first_native_sample": 988200,
+          "samples": 200,
+          "sha256": "ab9526562a9e4dfa5f08fdac45ad7bee6438f7d8de9311f02f97d47b797591b0"
+        },
+        {
+          "file": "C3-record-4942-samples-0-199.bin",
+          "byte_start": 264935760,
+          "byte_end_inclusive": 264936159,
+          "record_zero": 4942,
+          "first_native_sample": 988400,
+          "samples": 200,
+          "sha256": "ed6caca6da43bf235ca1a85171e153103f7262a335202ee2be26cdec52dba523"
+        },
+        {
+          "file": "C3-record-4943-samples-0-199.bin",
+          "byte_start": 264989360,
+          "byte_end_inclusive": 264989759,
+          "record_zero": 4943,
+          "first_native_sample": 988600,
+          "samples": 200,
+          "sha256": "4b4d5a46df0d4ac7733d8ad62e2f8da662036638db69c43e29798f6927ec16b5"
+        },
+        {
+          "file": "C3-record-4944-samples-0-162.bin",
+          "byte_start": 265042960,
+          "byte_end_inclusive": 265043285,
+          "record_zero": 4944,
+          "first_native_sample": 988800,
+          "samples": 163,
+          "sha256": "d28e00d948458a67294742169d78af9cc7a21cafb17f90ee45b27fc2bc2f870f"
+        }
+      ],
+      "native_first_sample": 985963,
+      "samples": 3000
+    },
+    "C4": {
+      "signal_header": {
+        "label": "C4",
+        "transducer": "",
+        "unit": "uV",
+        "physical_min": -229.189,
+        "physical_max": 385.9854,
+        "digital_min": -32768,
+        "digital_max": 32767,
+        "prefilter": "",
+        "samples_per_record": 200,
+        "reserved": "",
+        "index_zero": 104,
+        "byte_offset_in_record": 41600,
+        "sampling_hz": 1000.0
+      },
+      "ranges": [
+        {
+          "file": "C4-record-4929-samples-163-199.bin",
+          "byte_start": 264270886,
+          "byte_end_inclusive": 264270959,
+          "record_zero": 4929,
+          "first_native_sample": 985963,
+          "samples": 37,
+          "sha256": "435ded574a5bd886ab3f254163775c0198cbe6d72f2e7eefebfa64ce1c00ca7a"
+        },
+        {
+          "file": "C4-record-4930-samples-0-199.bin",
+          "byte_start": 264324160,
+          "byte_end_inclusive": 264324559,
+          "record_zero": 4930,
+          "first_native_sample": 986000,
+          "samples": 200,
+          "sha256": "aebf260c4852b3095efed301b434c78f23a0a77a9cacc65f6389236ce5645739"
+        },
+        {
+          "file": "C4-record-4931-samples-0-199.bin",
+          "byte_start": 264377760,
+          "byte_end_inclusive": 264378159,
+          "record_zero": 4931,
+          "first_native_sample": 986200,
+          "samples": 200,
+          "sha256": "943512cfa042356ac372956815237b3d53f9fed91f8fd452a7f6cd93c6436739"
+        },
+        {
+          "file": "C4-record-4932-samples-0-199.bin",
+          "byte_start": 264431360,
+          "byte_end_inclusive": 264431759,
+          "record_zero": 4932,
+          "first_native_sample": 986400,
+          "samples": 200,
+          "sha256": "b0eed401164f129374865cb75ccb2e7d9f08d2037785eec94b57e5f0951f54da"
+        },
+        {
+          "file": "C4-record-4933-samples-0-199.bin",
+          "byte_start": 264484960,
+          "byte_end_inclusive": 264485359,
+          "record_zero": 4933,
+          "first_native_sample": 986600,
+          "samples": 200,
+          "sha256": "016351e1693d97e626728ad0f08a7ce38ec6d0a0221e5b4b9eb0e932601e3069"
+        },
+        {
+          "file": "C4-record-4934-samples-0-199.bin",
+          "byte_start": 264538560,
+          "byte_end_inclusive": 264538959,
+          "record_zero": 4934,
+          "first_native_sample": 986800,
+          "samples": 200,
+          "sha256": "434ff29a6177e071f83b5e55ad653083d18bd38aecfccf28a0ef996f7e5efca9"
+        },
+        {
+          "file": "C4-record-4935-samples-0-199.bin",
+          "byte_start": 264592160,
+          "byte_end_inclusive": 264592559,
+          "record_zero": 4935,
+          "first_native_sample": 987000,
+          "samples": 200,
+          "sha256": "b8fbe8a51b7d5d6c450e779eda681de686f038bfee26802c3c44d6b0a55c02b0"
+        },
+        {
+          "file": "C4-record-4936-samples-0-199.bin",
+          "byte_start": 264645760,
+          "byte_end_inclusive": 264646159,
+          "record_zero": 4936,
+          "first_native_sample": 987200,
+          "samples": 200,
+          "sha256": "b7634282d425430c1583e7055a13c93118348b6fc6619d60072acd39bf210adb"
+        },
+        {
+          "file": "C4-record-4937-samples-0-199.bin",
+          "byte_start": 264699360,
+          "byte_end_inclusive": 264699759,
+          "record_zero": 4937,
+          "first_native_sample": 987400,
+          "samples": 200,
+          "sha256": "9e46f8c5e075b7c088d1f6ba7bc551890d7129f9a50aa41d4657391afd6b5db9"
+        },
+        {
+          "file": "C4-record-4938-samples-0-199.bin",
+          "byte_start": 264752960,
+          "byte_end_inclusive": 264753359,
+          "record_zero": 4938,
+          "first_native_sample": 987600,
+          "samples": 200,
+          "sha256": "ec527069758b49598d1e00ae3c3074700ef5735bf806c753b4237a360d920cb3"
+        },
+        {
+          "file": "C4-record-4939-samples-0-199.bin",
+          "byte_start": 264806560,
+          "byte_end_inclusive": 264806959,
+          "record_zero": 4939,
+          "first_native_sample": 987800,
+          "samples": 200,
+          "sha256": "c605dcfd4eae4c221a0e00b7de3a175c9de8b19671932d0261ea000c5d3b12e1"
+        },
+        {
+          "file": "C4-record-4940-samples-0-199.bin",
+          "byte_start": 264860160,
+          "byte_end_inclusive": 264860559,
+          "record_zero": 4940,
+          "first_native_sample": 988000,
+          "samples": 200,
+          "sha256": "f4767cb63fb6e87ca16c663e161764a77e8c1d170c63d666f6cc4d900f5c6860"
+        },
+        {
+          "file": "C4-record-4941-samples-0-199.bin",
+          "byte_start": 264913760,
+          "byte_end_inclusive": 264914159,
+          "record_zero": 4941,
+          "first_native_sample": 988200,
+          "samples": 200,
+          "sha256": "e5eabc5c2eab2a47953acbec15f923a76b51a16625c4e91a4185ae1fd794abfb"
+        },
+        {
+          "file": "C4-record-4942-samples-0-199.bin",
+          "byte_start": 264967360,
+          "byte_end_inclusive": 264967759,
+          "record_zero": 4942,
+          "first_native_sample": 988400,
+          "samples": 200,
+          "sha256": "244f245840e0ea467d27482377080f9505a31e318702af1d3247f7bf26fe4bc3"
+        },
+        {
+          "file": "C4-record-4943-samples-0-199.bin",
+          "byte_start": 265020960,
+          "byte_end_inclusive": 265021359,
+          "record_zero": 4943,
+          "first_native_sample": 988600,
+          "samples": 200,
+          "sha256": "07a71d6068b082adf4560c40882e1cb78f99261f6addbaf3c84612e3c0073721"
+        },
+        {
+          "file": "C4-record-4944-samples-0-162.bin",
+          "byte_start": 265074560,
+          "byte_end_inclusive": 265074885,
+          "record_zero": 4944,
+          "first_native_sample": 988800,
+          "samples": 163,
+          "sha256": "ad021858e1ff9b620252e1d95479f8b030370f25541b377ac19b2c8433c1f302"
+        }
+      ],
+      "native_first_sample": 985963,
+      "samples": 3000
+    }
+  },
+  "csv_sha256": "2cf247ac94deb2f5b842da88bed1a8d79052f3762880ca0bc395a7b16366b793",
+  "transformations": [
+    "individual EDF digital-to-physical calibration",
+    "physical unit converted to microvolts"
+  ],
+  "no_added_filter_baseline_normalization_average_reference_resampling": true,
+  "whole_EDF_hash_independently_verified": false,
+  "not_isolated_word_experiment": true
+}

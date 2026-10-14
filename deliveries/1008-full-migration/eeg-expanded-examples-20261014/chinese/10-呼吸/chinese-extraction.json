@@ -1,0 +1,955 @@
+{
+  "id": "10",
+  "shared_word": "呼吸",
+  "original_chinese_text": "他没有呼吸了",
+  "selected_source_trial": {
+    "retained_epoch_zero": 86,
+    "original_trial_zero": 93,
+    "excel_row_one_based": 95,
+    "text": "他没有呼吸了",
+    "official_event": [
+      481697,
+      65280,
+      65380
+    ]
+  },
+  "all_retained_exact_sentence_matches": [
+    {
+      "retained_epoch_zero": 86,
+      "original_trial_zero": 93,
+      "excel_row_one_based": 95,
+      "text": "他没有呼吸了",
+      "official_event": [
+        481697,
+        65280,
+        65380
+      ]
+    }
+  ],
+  "selection_before_EEG_read": true,
+  "edf_path": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-038_eeg.edf",
+  "source_identity": {
+    "path": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-038_eeg.edf",
+    "snapshot_ref": "1.0.1",
+    "git_blob_sha1": "8663a76832384c75b0ce5599190be981c4dba528",
+    "pointer_text": "../../../.git/annex/objects/fQ/76/SHA256E-s422992160--7fe7ba9ab9fa926bdf934d4818dc9b9c747367d508430f7b4f0f9b6a8982f09f.edf/SHA256E-s422992160--7fe7ba9ab9fa926bdf934d4818dc9b9c747367d508430f7b4f0f9b6a8982f09f.edf",
+    "algorithm": "SHA256",
+    "source_size": 422992160,
+    "source_digest_from_pointer": "7fe7ba9ab9fa926bdf934d4818dc9b9c747367d508430f7b4f0f9b6a8982f09f",
+    "source_digest_independently_verified": false
+  },
+  "run_evidence_relative": "source-evidence/run-38",
+  "metadata_mapping_checks": {
+    "metadata_text_column": "Word",
+    "excel_header_rows": 1,
+    "excel_stimulus_column": "A",
+    "all_retained_rows_checked": 139,
+    "all_retained_rows_match": true
+  },
+  "official_trial_sample_500hz": 481697,
+  "actual_trial_trigger_sample_1000hz": 963394,
+  "actual_trial_trigger_seconds": 963.394,
+  "official_minus_native_trial_seconds": 0.0,
+  "actual_trigger_search_native_int16": [
+    -32768,
+    -32768,
+    -32768,
+    -32768,
+    -32768,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767,
+    32767
+  ],
+  "actual_trigger_search_physical_codes": [
+    65280.0,
+    65280.0,
+    65280.0,
+    65280.0,
+    65280.0,
+    65380.0,
+    65380.0,
+    65380.0,
+    65380.0,
+    65380.0,
+    65380.0,
+    65380.0
+  ],
+  "actual_trigger_signal_header": {
+    "label": "Trigger",
+    "transducer": "",
+    "unit": "",
+    "physical_min": 65280.0,
+    "physical_max": 65380.0,
+    "digital_min": -32768,
+    "digital_max": 32767,
+    "prefilter": "",
+    "samples_per_record": 200,
+    "reserved": "",
+    "index_zero": 132,
+    "byte_offset_in_record": 52800,
+    "sampling_hz": 1000.0
+  },
+  "actual_trigger_search_start_sample": 963389,
+  "trigger_ranges": [
+    {
+      "file": "actual-trigger-record-4816-samples-189-199.bin",
+      "byte_start": 258225338,
+      "byte_end_inclusive": 258225359,
+      "record_zero": 4816,
+      "first_native_sample": 963389,
+      "samples": 11,
+      "sha256": "806d0f38b1d72de7b3afc0e7ead21427449a3e9a9124e2510fdad2de69e656c0"
+    },
+    {
+      "file": "actual-trigger-record-4817-samples-0-0.bin",
+      "byte_start": 258278560,
+      "byte_end_inclusive": 258278561,
+      "record_zero": 4817,
+      "first_native_sample": 963400,
+      "samples": 1,
+      "sha256": "8f96c15501bef61baf5bd943201979595736b66b6a7e3b35c353729ab8d9a561"
+    }
+  ],
+  "imagery_delay_s": 5,
+  "imagery_start_sample": 968394,
+  "imagery_start_seconds": 968.394,
+  "sampling_hz": 1000,
+  "window_s_half_open": [
+    0,
+    3
+  ],
+  "samples": 3000,
+  "record_timekeeping": {
+    "format": "EDF+C",
+    "actual_timekeeping_TALs_verified": [
+      {
+        "record_zero": 4841,
+        "actual_TAL_onset_s": 968.2,
+        "expected_continuous_onset_s": 968.2,
+        "file": "annotation-record-4841.bin",
+        "byte_start": 259565360,
+        "byte_end_inclusive": 259565759,
+        "sha256": "9a2b40d06f801a917acd286b6994e1e31f87f91c1a4d8a9407862f79f2e4eab3"
+      },
+      {
+        "record_zero": 4842,
+        "actual_TAL_onset_s": 968.4,
+        "expected_continuous_onset_s": 968.4000000000001,
+        "file": "annotation-record-4842.bin",
+        "byte_start": 259618960,
+        "byte_end_inclusive": 259619359,
+        "sha256": "818479433dd0823f28aa2c6324a967714093bd536ba28ec820e78b04da01f1fb"
+      },
+      {
+        "record_zero": 4843,
+        "actual_TAL_onset_s": 968.6,
+        "expected_continuous_onset_s": 968.6,
+        "file": "annotation-record-4843.bin",
+        "byte_start": 259672560,
+        "byte_end_inclusive": 259672959,
+        "sha256": "be5a6021510edac08824942f12c33d572c13ed20b6657b5d0d69a2bd7f457269"
+      },
+      {
+        "record_zero": 4844,
+        "actual_TAL_onset_s": 968.8,
+        "expected_continuous_onset_s": 968.8000000000001,
+        "file": "annotation-record-4844.bin",
+        "byte_start": 259726160,
+        "byte_end_inclusive": 259726559,
+        "sha256": "79ae322847af001a2d339b032fdebb2f391d2b2ea28c15aa17356a544fa886ce"
+      },
+      {
+        "record_zero": 4845,
+        "actual_TAL_onset_s": 969.0,
+        "expected_continuous_onset_s": 969.0,
+        "file": "annotation-record-4845.bin",
+        "byte_start": 259779760,
+        "byte_end_inclusive": 259780159,
+        "sha256": "ef59c25c016264c4a5d0ceff4381f47bce57d60ae975f1d8bf68985c1518c20e"
+      },
+      {
+        "record_zero": 4846,
+        "actual_TAL_onset_s": 969.2,
+        "expected_continuous_onset_s": 969.2,
+        "file": "annotation-record-4846.bin",
+        "byte_start": 259833360,
+        "byte_end_inclusive": 259833759,
+        "sha256": "fa126500ca990324c4497ebbd4a9b17ce04a64d3993a18c24db828ca3e856e17"
+      },
+      {
+        "record_zero": 4847,
+        "actual_TAL_onset_s": 969.4,
+        "expected_continuous_onset_s": 969.4000000000001,
+        "file": "annotation-record-4847.bin",
+        "byte_start": 259886960,
+        "byte_end_inclusive": 259887359,
+        "sha256": "9f0207f1bdfd84cb3c6e8c6b1b0efd51ca1b29c8fbab1b68af0a38b70b510e82"
+      },
+      {
+        "record_zero": 4848,
+        "actual_TAL_onset_s": 969.6,
+        "expected_continuous_onset_s": 969.6,
+        "file": "annotation-record-4848.bin",
+        "byte_start": 259940560,
+        "byte_end_inclusive": 259940959,
+        "sha256": "281fffab416fb5502eddd8593c7f7a81125e0bff176926f0e6ff62f4e7bb9226"
+      },
+      {
+        "record_zero": 4849,
+        "actual_TAL_onset_s": 969.8,
+        "expected_continuous_onset_s": 969.8000000000001,
+        "file": "annotation-record-4849.bin",
+        "byte_start": 259994160,
+        "byte_end_inclusive": 259994559,
+        "sha256": "2a4a3254a824d5f6dc9af477b5785f4a02377c17d8f28551a363963d3e502526"
+      },
+      {
+        "record_zero": 4850,
+        "actual_TAL_onset_s": 970.0,
+        "expected_continuous_onset_s": 970.0,
+        "file": "annotation-record-4850.bin",
+        "byte_start": 260047760,
+        "byte_end_inclusive": 260048159,
+        "sha256": "59c084bd5f5def73143637443dc3d541bdcf05bdfa1ec87b2fd77022b15836bd"
+      },
+      {
+        "record_zero": 4851,
+        "actual_TAL_onset_s": 970.2,
+        "expected_continuous_onset_s": 970.2,
+        "file": "annotation-record-4851.bin",
+        "byte_start": 260101360,
+        "byte_end_inclusive": 260101759,
+        "sha256": "5f8a116b26b33cc404b6cf4a316321f0d52200353a043a9bfb836440a25a6f13"
+      },
+      {
+        "record_zero": 4852,
+        "actual_TAL_onset_s": 970.4,
+        "expected_continuous_onset_s": 970.4000000000001,
+        "file": "annotation-record-4852.bin",
+        "byte_start": 260154960,
+        "byte_end_inclusive": 260155359,
+        "sha256": "dd93d40cc3c03c589b412dcc1724b82fd3a91a8bdc59ce2eeb1c31e6bf009bba"
+      },
+      {
+        "record_zero": 4853,
+        "actual_TAL_onset_s": 970.6,
+        "expected_continuous_onset_s": 970.6,
+        "file": "annotation-record-4853.bin",
+        "byte_start": 260208560,
+        "byte_end_inclusive": 260208959,
+        "sha256": "2b9637992f096142afd25a6a3e4ddfd4519d27c8e8269a2494a23677522568b0"
+      },
+      {
+        "record_zero": 4854,
+        "actual_TAL_onset_s": 970.8,
+        "expected_continuous_onset_s": 970.8000000000001,
+        "file": "annotation-record-4854.bin",
+        "byte_start": 260262160,
+        "byte_end_inclusive": 260262559,
+        "sha256": "fd9d5a5196d6bf256984b380860e8c82bc077b307f5590495332f0d69ecd1d93"
+      },
+      {
+        "record_zero": 4855,
+        "actual_TAL_onset_s": 971.0,
+        "expected_continuous_onset_s": 971.0,
+        "file": "annotation-record-4855.bin",
+        "byte_start": 260315760,
+        "byte_end_inclusive": 260316159,
+        "sha256": "780c811d5e16129da5f2317ed3ff8eecef2f171324bb1c6398b8c63d28b8b8ef"
+      },
+      {
+        "record_zero": 4856,
+        "actual_TAL_onset_s": 971.2,
+        "expected_continuous_onset_s": 971.2,
+        "file": "annotation-record-4856.bin",
+        "byte_start": 260369360,
+        "byte_end_inclusive": 260369759,
+        "sha256": "aecad25678781105ae05528daa93d16190e40bb4ec854e8c1c4f48fe3fc19b3e"
+      }
+    ]
+  },
+  "imagery_full_record_excerpt": {
+    "file": "imagery-full-record-excerpt.bin",
+    "byte_start": 259512160,
+    "byte_end_inclusive": 260369759,
+    "first_record_zero": 4841,
+    "last_record_zero": 4856,
+    "sha256": "14be26927fd6d96594489732dee09ecdd4c23f9135f28f7a8e09eb26a147e658",
+    "downloaded_all_signals_in_these_records": true,
+    "whole_EDF_downloaded": false
+  },
+  "channels": {
+    "Fz": {
+      "signal_header": {
+        "label": "Fz",
+        "transducer": "",
+        "unit": "uV",
+        "physical_min": -156.359,
+        "physical_max": 151.0829,
+        "digital_min": -32768,
+        "digital_max": 32767,
+        "prefilter": "",
+        "samples_per_record": 200,
+        "reserved": "",
+        "index_zero": 59,
+        "byte_offset_in_record": 23600,
+        "sampling_hz": 1000.0
+      },
+      "ranges": [
+        {
+          "file": "Fz-record-4841-samples-194-199.bin",
+          "byte_start": 259536148,
+          "byte_end_inclusive": 259536159,
+          "record_zero": 4841,
+          "first_native_sample": 968394,
+          "samples": 6,
+          "sha256": "d8cd9b6fd8154a3d23ab6410b585176b1089e61e38eecca0d0a17a64c4a7a3c1"
+        },
+        {
+          "file": "Fz-record-4842-samples-0-199.bin",
+          "byte_start": 259589360,
+          "byte_end_inclusive": 259589759,
+          "record_zero": 4842,
+          "first_native_sample": 968400,
+          "samples": 200,
+          "sha256": "341a6c20ba926792d48a83bc66efe3c99246dfd1fef0f6c7354d81b300dd010d"
+        },
+        {
+          "file": "Fz-record-4843-samples-0-199.bin",
+          "byte_start": 259642960,
+          "byte_end_inclusive": 259643359,
+          "record_zero": 4843,
+          "first_native_sample": 968600,
+          "samples": 200,
+          "sha256": "f2b2d9abd080888a52a5664038a103e6d0c535ab54c0aa8ace75a754d6b91c2b"
+        },
+        {
+          "file": "Fz-record-4844-samples-0-199.bin",
+          "byte_start": 259696560,
+          "byte_end_inclusive": 259696959,
+          "record_zero": 4844,
+          "first_native_sample": 968800,
+          "samples": 200,
+          "sha256": "a6bede76ee399c038208b24a98a578cc81c797e0f6a7cd27944a667b6558c428"
+        },
+        {
+          "file": "Fz-record-4845-samples-0-199.bin",
+          "byte_start": 259750160,
+          "byte_end_inclusive": 259750559,
+          "record_zero": 4845,
+          "first_native_sample": 969000,
+          "samples": 200,
+          "sha256": "127b2d0ee5ba26a625dace2be1909756cb93438f2ee9d68c25078ec3d4bd0efe"
+        },
+        {
+          "file": "Fz-record-4846-samples-0-199.bin",
+          "byte_start": 259803760,
+          "byte_end_inclusive": 259804159,
+          "record_zero": 4846,
+          "first_native_sample": 969200,
+          "samples": 200,
+          "sha256": "896cfe4f7cef45a201a3dd177891dc3c29ff24dac94b373927787c6ed2506dd9"
+        },
+        {
+          "file": "Fz-record-4847-samples-0-199.bin",
+          "byte_start": 259857360,
+          "byte_end_inclusive": 259857759,
+          "record_zero": 4847,
+          "first_native_sample": 969400,
+          "samples": 200,
+          "sha256": "1c1511b06be2e2254e17d4a695e9985b3aed4a20c386511d4e2038038edd6882"
+        },
+        {
+          "file": "Fz-record-4848-samples-0-199.bin",
+          "byte_start": 259910960,
+          "byte_end_inclusive": 259911359,
+          "record_zero": 4848,
+          "first_native_sample": 969600,
+          "samples": 200,
+          "sha256": "312ea512697fd24c8d4d125916ea82c2343476d1a9f39156d7e0bb1507262aff"
+        },
+        {
+          "file": "Fz-record-4849-samples-0-199.bin",
+          "byte_start": 259964560,
+          "byte_end_inclusive": 259964959,
+          "record_zero": 4849,
+          "first_native_sample": 969800,
+          "samples": 200,
+          "sha256": "e4a3d9169ce9afa770bb1e38a6e72c9227dcc9a212337ac7f43cd0274c80c56a"
+        },
+        {
+          "file": "Fz-record-4850-samples-0-199.bin",
+          "byte_start": 260018160,
+          "byte_end_inclusive": 260018559,
+          "record_zero": 4850,
+          "first_native_sample": 970000,
+          "samples": 200,
+          "sha256": "47dfc16a688d3ab25a5fbf5595d521f32c4819ceb381f83ce8c80591223889fc"
+        },
+        {
+          "file": "Fz-record-4851-samples-0-199.bin",
+          "byte_start": 260071760,
+          "byte_end_inclusive": 260072159,
+          "record_zero": 4851,
+          "first_native_sample": 970200,
+          "samples": 200,
+          "sha256": "4dfe1cfdfcfa1cc2bc6df43f12d5518c15cb943c2cd8a9b97d937a467c97c447"
+        },
+        {
+          "file": "Fz-record-4852-samples-0-199.bin",
+          "byte_start": 260125360,
+          "byte_end_inclusive": 260125759,
+          "record_zero": 4852,
+          "first_native_sample": 970400,
+          "samples": 200,
+          "sha256": "ebe5dd2ef2ec3c0aad94a4f063477f5b1645021ff0ad99d40c7e0ef46b403c1e"
+        },
+        {
+          "file": "Fz-record-4853-samples-0-199.bin",
+          "byte_start": 260178960,
+          "byte_end_inclusive": 260179359,
+          "record_zero": 4853,
+          "first_native_sample": 970600,
+          "samples": 200,
+          "sha256": "402ec300dc6ffb3394f8ebcde49f705de6a086a10b29c133e9bbd35f0ca7a612"
+        },
+        {
+          "file": "Fz-record-4854-samples-0-199.bin",
+          "byte_start": 260232560,
+          "byte_end_inclusive": 260232959,
+          "record_zero": 4854,
+          "first_native_sample": 970800,
+          "samples": 200,
+          "sha256": "608f62e4865e8c4d76f55c80d123a9af5227286afc0ac5a9402ceede67e31354"
+        },
+        {
+          "file": "Fz-record-4855-samples-0-199.bin",
+          "byte_start": 260286160,
+          "byte_end_inclusive": 260286559,
+          "record_zero": 4855,
+          "first_native_sample": 971000,
+          "samples": 200,
+          "sha256": "5f6944f1e2d48b59b7c69818f9edda23f2ccb072dc218c950fc907a980c6a4a4"
+        },
+        {
+          "file": "Fz-record-4856-samples-0-193.bin",
+          "byte_start": 260339760,
+          "byte_end_inclusive": 260340147,
+          "record_zero": 4856,
+          "first_native_sample": 971200,
+          "samples": 194,
+          "sha256": "33db78db4c7e7071c0f219d064374b37b41b39eff59ccec39bc802ddcae042ad"
+        }
+      ],
+      "native_first_sample": 968394,
+      "samples": 3000
+    },
+    "Cz": {
+      "signal_header": {
+        "label": "Cz",
+        "transducer": "",
+        "unit": "uV",
+        "physical_min": -45.0042,
+        "physical_max": 51.9594,
+        "digital_min": -32768,
+        "digital_max": 32767,
+        "prefilter": "",
+        "samples_per_record": 200,
+        "reserved": "",
+        "index_zero": 62,
+        "byte_offset_in_record": 24800,
+        "sampling_hz": 1000.0
+      },
+      "ranges": [
+        {
+          "file": "Cz-record-4841-samples-194-199.bin",
+          "byte_start": 259537348,
+          "byte_end_inclusive": 259537359,
+          "record_zero": 4841,
+          "first_native_sample": 968394,
+          "samples": 6,
+          "sha256": "4de98cdc5f7e035c182e7b0db8de4a050f795ed1b4be18a8fd557f0cadc59480"
+        },
+        {
+          "file": "Cz-record-4842-samples-0-199.bin",
+          "byte_start": 259590560,
+          "byte_end_inclusive": 259590959,
+          "record_zero": 4842,
+          "first_native_sample": 968400,
+          "samples": 200,
+          "sha256": "cda5c29f229ed89ac706a8d3668b2bfe245205ea3b44198ee60eb3cea26da10d"
+        },
+        {
+          "file": "Cz-record-4843-samples-0-199.bin",
+          "byte_start": 259644160,
+          "byte_end_inclusive": 259644559,
+          "record_zero": 4843,
+          "first_native_sample": 968600,
+          "samples": 200,
+          "sha256": "972eb5217fbbf50c2ae5062f5fd476f1c8893d218dc73046bf121bca744c6434"
+        },
+        {
+          "file": "Cz-record-4844-samples-0-199.bin",
+          "byte_start": 259697760,
+          "byte_end_inclusive": 259698159,
+          "record_zero": 4844,
+          "first_native_sample": 968800,
+          "samples": 200,
+          "sha256": "57914596522992a01eeca7656a2a1e3d8b5b14fcd9b0f4571a27eed22130f7cc"
+        },
+        {
+          "file": "Cz-record-4845-samples-0-199.bin",
+          "byte_start": 259751360,
+          "byte_end_inclusive": 259751759,
+          "record_zero": 4845,
+          "first_native_sample": 969000,
+          "samples": 200,
+          "sha256": "6c9a2b7fe8374d4c5d7934592ae76e4baf7ef487fe8c1935154c2c399cc2844c"
+        },
+        {
+          "file": "Cz-record-4846-samples-0-199.bin",
+          "byte_start": 259804960,
+          "byte_end_inclusive": 259805359,
+          "record_zero": 4846,
+          "first_native_sample": 969200,
+          "samples": 200,
+          "sha256": "b83f48e4eb58c9bea7b529a959f88804d4ae49cee7cdc559d7b98c3530b99598"
+        },
+        {
+          "file": "Cz-record-4847-samples-0-199.bin",
+          "byte_start": 259858560,
+          "byte_end_inclusive": 259858959,
+          "record_zero": 4847,
+          "first_native_sample": 969400,
+          "samples": 200,
+          "sha256": "3650e3f3f80b4f9f86b49e7859b4bac18ce6ceef581065cb254f96b7eed19ad4"
+        },
+        {
+          "file": "Cz-record-4848-samples-0-199.bin",
+          "byte_start": 259912160,
+          "byte_end_inclusive": 259912559,
+          "record_zero": 4848,
+          "first_native_sample": 969600,
+          "samples": 200,
+          "sha256": "63ca6529074b4c4c4d7f65ab6cff94269a56236237061dcf7a5b126b17b1e026"
+        },
+        {
+          "file": "Cz-record-4849-samples-0-199.bin",
+          "byte_start": 259965760,
+          "byte_end_inclusive": 259966159,
+          "record_zero": 4849,
+          "first_native_sample": 969800,
+          "samples": 200,
+          "sha256": "e27ba769e884af2ccd0942ae3cd2d7baa0397e8d200d98c63c5d0baf91efe6c2"
+        },
+        {
+          "file": "Cz-record-4850-samples-0-199.bin",
+          "byte_start": 260019360,
+          "byte_end_inclusive": 260019759,
+          "record_zero": 4850,
+          "first_native_sample": 970000,
+          "samples": 200,
+          "sha256": "3a15736fe0be46fca888257c86364e9261179ca22e880b393f87fe9b53d0d52b"
+        },
+        {
+          "file": "Cz-record-4851-samples-0-199.bin",
+          "byte_start": 260072960,
+          "byte_end_inclusive": 260073359,
+          "record_zero": 4851,
+          "first_native_sample": 970200,
+          "samples": 200,
+          "sha256": "51a433cf702cb4bc6ff9ac59093be3fa94b1fc536c207008f11261eb3b926769"
+        },
+        {
+          "file": "Cz-record-4852-samples-0-199.bin",
+          "byte_start": 260126560,
+          "byte_end_inclusive": 260126959,
+          "record_zero": 4852,
+          "first_native_sample": 970400,
+          "samples": 200,
+          "sha256": "6452bb65485602e4215b999bab162c214ceb9a0b59a52c6b20e12eee16636511"
+        },
+        {
+          "file": "Cz-record-4853-samples-0-199.bin",
+          "byte_start": 260180160,
+          "byte_end_inclusive": 260180559,
+          "record_zero": 4853,
+          "first_native_sample": 970600,
+          "samples": 200,
+          "sha256": "144e67ef2ef8b69f160769d228a8f3e2fbf0076e1f44df323b62e8cd4c01af68"
+        },
+        {
+          "file": "Cz-record-4854-samples-0-199.bin",
+          "byte_start": 260233760,
+          "byte_end_inclusive": 260234159,
+          "record_zero": 4854,
+          "first_native_sample": 970800,
+          "samples": 200,
+          "sha256": "aca711caef912c7c3bd7ecdb2ec2b8aaa8145223b7c4e7b9bbe9733591ee27e2"
+        },
+        {
+          "file": "Cz-record-4855-samples-0-199.bin",
+          "byte_start": 260287360,
+          "byte_end_inclusive": 260287759,
+          "record_zero": 4855,
+          "first_native_sample": 971000,
+          "samples": 200,
+          "sha256": "51ce9c9db7b1c029c3ecd745c8819873c525d351c35d8654b9175a85c2038968"
+        },
+        {
+          "file": "Cz-record-4856-samples-0-193.bin",
+          "byte_start": 260340960,
+          "byte_end_inclusive": 260341347,
+          "record_zero": 4856,
+          "first_native_sample": 971200,
+          "samples": 194,
+          "sha256": "df70c1bc4770d4601f31398cc56aa96e5321a778d27f9d306cc889028f863f7d"
+        }
+      ],
+      "native_first_sample": 968394,
+      "samples": 3000
+    },
+    "C3": {
+      "signal_header": {
+        "label": "C3",
+        "transducer": "",
+        "unit": "uV",
+        "physical_min": -179.926,
+        "physical_max": 175.3654,
+        "digital_min": -32768,
+        "digital_max": 32767,
+        "prefilter": "",
+        "samples_per_record": 200,
+        "reserved": "",
+        "index_zero": 25,
+        "byte_offset_in_record": 10000,
+        "sampling_hz": 1000.0
+      },
+      "ranges": [
+        {
+          "file": "C3-record-4841-samples-194-199.bin",
+          "byte_start": 259522548,
+          "byte_end_inclusive": 259522559,
+          "record_zero": 4841,
+          "first_native_sample": 968394,
+          "samples": 6,
+          "sha256": "747cb6b130415fed515641489a6118f03dc1ae170298451dd53e82ebb231cd81"
+        },
+        {
+          "file": "C3-record-4842-samples-0-199.bin",
+          "byte_start": 259575760,
+          "byte_end_inclusive": 259576159,
+          "record_zero": 4842,
+          "first_native_sample": 968400,
+          "samples": 200,
+          "sha256": "9cb174d50db48849346708da0833454c350e339da02858564b239027c91bad2b"
+        },
+        {
+          "file": "C3-record-4843-samples-0-199.bin",
+          "byte_start": 259629360,
+          "byte_end_inclusive": 259629759,
+          "record_zero": 4843,
+          "first_native_sample": 968600,
+          "samples": 200,
+          "sha256": "2c14bf837f8d9df58092dd000564ba9ec4098b37f4b14af4ba9cba25d9690384"
+        },
+        {
+          "file": "C3-record-4844-samples-0-199.bin",
+          "byte_start": 259682960,
+          "byte_end_inclusive": 259683359,
+          "record_zero": 4844,
+          "first_native_sample": 968800,
+          "samples": 200,
+          "sha256": "dc84e52a9c407b4a047c5b3db557c396f794e514a21b17509ea5a188c60ba88c"
+        },
+        {
+          "file": "C3-record-4845-samples-0-199.bin",
+          "byte_start": 259736560,
+          "byte_end_inclusive": 259736959,
+          "record_zero": 4845,
+          "first_native_sample": 969000,
+          "samples": 200,
+          "sha256": "7c56870e1c23ef08fbf9791883590744652a38e97c43170b509ed4519313f5bf"
+        },
+        {
+          "file": "C3-record-4846-samples-0-199.bin",
+          "byte_start": 259790160,
+          "byte_end_inclusive": 259790559,
+          "record_zero": 4846,
+          "first_native_sample": 969200,
+          "samples": 200,
+          "sha256": "1091883c37d522104797b43439a30aa475a83ddbc43e82c423db0a13e44a6807"
+        },
+        {
+          "file": "C3-record-4847-samples-0-199.bin",
+          "byte_start": 259843760,
+          "byte_end_inclusive": 259844159,
+          "record_zero": 4847,
+          "first_native_sample": 969400,
+          "samples": 200,
+          "sha256": "77130f81fe31a9e6553ce3f3cb48e8feb9e4f0c2e0f251cc876cc5a425e9c42b"
+        },
+        {
+          "file": "C3-record-4848-samples-0-199.bin",
+          "byte_start": 259897360,
+          "byte_end_inclusive": 259897759,
+          "record_zero": 4848,
+          "first_native_sample": 969600,
+          "samples": 200,
+          "sha256": "02fdb714c95b397fdc880091d37a50e449532240d8bc03f85a52732768f802d7"
+        },
+        {
+          "file": "C3-record-4849-samples-0-199.bin",
+          "byte_start": 259950960,
+          "byte_end_inclusive": 259951359,
+          "record_zero": 4849,
+          "first_native_sample": 969800,
+          "samples": 200,
+          "sha256": "59364d15b2ec7718d89e6af0c1b4459026c7d4de1c87b4113c9fc67f22ff71ae"
+        },
+        {
+          "file": "C3-record-4850-samples-0-199.bin",
+          "byte_start": 260004560,
+          "byte_end_inclusive": 260004959,
+          "record_zero": 4850,
+          "first_native_sample": 970000,
+          "samples": 200,
+          "sha256": "70f1535a6e6a14e04bf944faa016fc9835f4f93c0241d6ee73cd83d29d403ff5"
+        },
+        {
+          "file": "C3-record-4851-samples-0-199.bin",
+          "byte_start": 260058160,
+          "byte_end_inclusive": 260058559,
+          "record_zero": 4851,
+          "first_native_sample": 970200,
+          "samples": 200,
+          "sha256": "8888a6f33d4eaf73747a0901aa04da14513ff0a450767e42bd3db965a96efba1"
+        },
+        {
+          "file": "C3-record-4852-samples-0-199.bin",
+          "byte_start": 260111760,
+          "byte_end_inclusive": 260112159,
+          "record_zero": 4852,
+          "first_native_sample": 970400,
+          "samples": 200,
+          "sha256": "6d418f8490307646cd275d2ef8f1a11a16ad191f01cc81de6b3550b2ec402090"
+        },
+        {
+          "file": "C3-record-4853-samples-0-199.bin",
+          "byte_start": 260165360,
+          "byte_end_inclusive": 260165759,
+          "record_zero": 4853,
+          "first_native_sample": 970600,
+          "samples": 200,
+          "sha256": "5986b2959db1278750c42384bf63bf9d21766d87d3aa8da2fa0cac8eadd64776"
+        },
+        {
+          "file": "C3-record-4854-samples-0-199.bin",
+          "byte_start": 260218960,
+          "byte_end_inclusive": 260219359,
+          "record_zero": 4854,
+          "first_native_sample": 970800,
+          "samples": 200,
+          "sha256": "d8e290c49f291e48d16d593e966a22f8e94db9631df88601e3e78ea146197530"
+        },
+        {
+          "file": "C3-record-4855-samples-0-199.bin",
+          "byte_start": 260272560,
+          "byte_end_inclusive": 260272959,
+          "record_zero": 4855,
+          "first_native_sample": 971000,
+          "samples": 200,
+          "sha256": "a00a56f1cfeff2c74ef6f1053e44252b47e0a49ceb15ca3a2d7847434d61e196"
+        },
+        {
+          "file": "C3-record-4856-samples-0-193.bin",
+          "byte_start": 260326160,
+          "byte_end_inclusive": 260326547,
+          "record_zero": 4856,
+          "first_native_sample": 971200,
+          "samples": 194,
+          "sha256": "9cef7be62774004f2141fc83d9b91851b1a3e5c1217279db94b54e90b1ba125b"
+        }
+      ],
+      "native_first_sample": 968394,
+      "samples": 3000
+    },
+    "C4": {
+      "signal_header": {
+        "label": "C4",
+        "transducer": "",
+        "unit": "uV",
+        "physical_min": -337.591,
+        "physical_max": 481.3503,
+        "digital_min": -32768,
+        "digital_max": 32767,
+        "prefilter": "",
+        "samples_per_record": 200,
+        "reserved": "",
+        "index_zero": 104,
+        "byte_offset_in_record": 41600,
+        "sampling_hz": 1000.0
+      },
+      "ranges": [
+        {
+          "file": "C4-record-4841-samples-194-199.bin",
+          "byte_start": 259554148,
+          "byte_end_inclusive": 259554159,
+          "record_zero": 4841,
+          "first_native_sample": 968394,
+          "samples": 6,
+          "sha256": "5971bf58cbe5666344ff54b90e4de1fae7ebdad2436a2daf14ccffa43f2e9acd"
+        },
+        {
+          "file": "C4-record-4842-samples-0-199.bin",
+          "byte_start": 259607360,
+          "byte_end_inclusive": 259607759,
+          "record_zero": 4842,
+          "first_native_sample": 968400,
+          "samples": 200,
+          "sha256": "a1166b4fbdd52b05fcd23c06e035549f45f1c8b16d129b1b71780f43bf962841"
+        },
+        {
+          "file": "C4-record-4843-samples-0-199.bin",
+          "byte_start": 259660960,
+          "byte_end_inclusive": 259661359,
+          "record_zero": 4843,
+          "first_native_sample": 968600,
+          "samples": 200,
+          "sha256": "013c8a7a1c6acfb29641686f64465b181dd5290996f10ba96f1ed6b72505c981"
+        },
+        {
+          "file": "C4-record-4844-samples-0-199.bin",
+          "byte_start": 259714560,
+          "byte_end_inclusive": 259714959,
+          "record_zero": 4844,
+          "first_native_sample": 968800,
+          "samples": 200,
+          "sha256": "934bee8d0f691b33236a7c4650a6233efa950f72bd2c769c24514ec5c11826aa"
+        },
+        {
+          "file": "C4-record-4845-samples-0-199.bin",
+          "byte_start": 259768160,
+          "byte_end_inclusive": 259768559,
+          "record_zero": 4845,
+          "first_native_sample": 969000,
+          "samples": 200,
+          "sha256": "b3cf5403e7b2291b9c8cc71662a5fb5c06ef13325c9f093de9a59441cc83436b"
+        },
+        {
+          "file": "C4-record-4846-samples-0-199.bin",
+          "byte_start": 259821760,
+          "byte_end_inclusive": 259822159,
+          "record_zero": 4846,
+          "first_native_sample": 969200,
+          "samples": 200,
+          "sha256": "85d3368b21366c1317b6593525815ffee333d752716bc124fdce0d9044c29511"
+        },
+        {
+          "file": "C4-record-4847-samples-0-199.bin",
+          "byte_start": 259875360,
+          "byte_end_inclusive": 259875759,
+          "record_zero": 4847,
+          "first_native_sample": 969400,
+          "samples": 200,
+          "sha256": "5fbd0372cc2cefaa86387efea04ed825a99185cbb3ade54d0d1647dc5098d093"
+        },
+        {
+          "file": "C4-record-4848-samples-0-199.bin",
+          "byte_start": 259928960,
+          "byte_end_inclusive": 259929359,
+          "record_zero": 4848,
+          "first_native_sample": 969600,
+          "samples": 200,
+          "sha256": "2ea5e1862f5bad197426eed82dfa7ecb4a4369cc856cb20cdcd8aaa56fe79673"
+        },
+        {
+          "file": "C4-record-4849-samples-0-199.bin",
+          "byte_start": 259982560,
+          "byte_end_inclusive": 259982959,
+          "record_zero": 4849,
+          "first_native_sample": 969800,
+          "samples": 200,
+          "sha256": "24b2c9e714a83ce6c22a4f726f76ed879537ed102f66fb08e11ef6ba140247de"
+        },
+        {
+          "file": "C4-record-4850-samples-0-199.bin",
+          "byte_start": 260036160,
+          "byte_end_inclusive": 260036559,
+          "record_zero": 4850,
+          "first_native_sample": 970000,
+          "samples": 200,
+          "sha256": "62977be120af46e31191216e5a4a6a264ca2c296263fbef077671c2f67d15578"
+        },
+        {
+          "file": "C4-record-4851-samples-0-199.bin",
+          "byte_start": 260089760,
+          "byte_end_inclusive": 260090159,
+          "record_zero": 4851,
+          "first_native_sample": 970200,
+          "samples": 200,
+          "sha256": "8ac0b9695cc22a6079bc7744b5b797661745c2f19064f6bbc616671aacf57de4"
+        },
+        {
+          "file": "C4-record-4852-samples-0-199.bin",
+          "byte_start": 260143360,
+          "byte_end_inclusive": 260143759,
+          "record_zero": 4852,
+          "first_native_sample": 970400,
+          "samples": 200,
+          "sha256": "ec550a31f2bf3b00dd81cd58eb79cd1ddb18c0bd25af568624465f76b748afea"
+        },
+        {
+          "file": "C4-record-4853-samples-0-199.bin",
+          "byte_start": 260196960,
+          "byte_end_inclusive": 260197359,
+          "record_zero": 4853,
+          "first_native_sample": 970600,
+          "samples": 200,
+          "sha256": "c639f2dfb8090b0f7e20eea449e12e3bc538dee184100d698338baace8196437"
+        },
+        {
+          "file": "C4-record-4854-samples-0-199.bin",
+          "byte_start": 260250560,
+          "byte_end_inclusive": 260250959,
+          "record_zero": 4854,
+          "first_native_sample": 970800,
+          "samples": 200,
+          "sha256": "8ccef4f83f47cb37c6d62252958214cc307bf8838771fe6c6073ebea4616c692"
+        },
+        {
+          "file": "C4-record-4855-samples-0-199.bin",
+          "byte_start": 260304160,
+          "byte_end_inclusive": 260304559,
+          "record_zero": 4855,
+          "first_native_sample": 971000,
+          "samples": 200,
+          "sha256": "aa15029842f929f1241f3fa68a0a0ce8429137736bcde720b579d51ad37a0877"
+        },
+        {
+          "file": "C4-record-4856-samples-0-193.bin",
+          "byte_start": 260357760,
+          "byte_end_inclusive": 260358147,
+          "record_zero": 4856,
+          "first_native_sample": 971200,
+          "samples": 194,
+          "sha256": "3282733fba3096e715c34d402213892c34873174cd2871a7dfcca562fe395851"
+        }
+      ],
+      "native_first_sample": 968394,
+      "samples": 3000
+    }
+  },
+  "csv_sha256": "675dad4fa51e3778ebc365c7557baed033d60869e45bdfed9dea9e481a1fe8ea",
+  "transformations": [
+    "individual EDF digital-to-physical calibration",
+    "physical unit converted to microvolts"
+  ],
+  "no_added_filter_baseline_normalization_average_reference_resampling": true,
+  "whole_EDF_hash_independently_verified": false,
+  "not_isolated_word_experiment": true
+}

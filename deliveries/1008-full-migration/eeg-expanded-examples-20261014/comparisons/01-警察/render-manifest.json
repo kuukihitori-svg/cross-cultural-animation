@@ -1,0 +1,177 @@
+{
+  "id": "01",
+  "shared_word": "警察",
+  "rendered_utc": "2026-10-14T01:25:44.411564+00:00",
+  "canvas_pixels": [
+    1280,
+    720
+  ],
+  "render_script_sha256": "716cf12f6e387df84edfe424c8828010bef4804aabf78885bd1d9eaf62a62fcb",
+  "candidate_label_fields": {
+    "id": "01",
+    "shared_word": "警察",
+    "chinese_text": "街头骚乱，警察到场",
+    "japanese_ASR_label": "警察は情報を掴んでいる。いくらでも素性をごまかせる個性とは…",
+    "japanese_dictionary_reading": "けいさつ"
+  },
+  "input_files": {
+    "chinese/01-警察/chinese-raw.csv": {
+      "bytes": 195010,
+      "sha256": "889a4c4e0717ff5e3e17a82545f0b0286d2d89a2b7a704f7bf296faf0d709e51"
+    },
+    "japanese/01-警察/japanese-raw.csv": {
+      "bytes": 218825,
+      "sha256": "0f4999de0ceb16d205c43a461f97748e8d0b8fbe750cf5f1946ba54d437dc9cf"
+    }
+  },
+  "native_window_half_open_s": [
+    0,
+    3
+  ],
+  "fixed_chinese_display_channel": "Cz",
+  "fixed_japanese_display_channel": "EEG001",
+  "chinese_signal": {
+    "source_min_uV": -68.826910655,
+    "source_max_uV": 40.848528832,
+    "axis_limits_uV": [
+      -77.60094581396001,
+      49.62256399096
+    ],
+    "plotted_samples": 3000
+  },
+  "japanese_signal": {
+    "source_min_uV": -914.866481521,
+    "source_max_uV": 103.15151677,
+    "axis_limits_uV": [
+      -996.30792138428,
+      184.59295663327998
+    ],
+    "plotted_samples": 3600
+  },
+  "all_samples_plotted_in_original_order": true,
+  "added_signal_transformations": [],
+  "y_axes_are_independent_and_numeric": true,
+  "target_word_onset_claimed": false,
+  "language_effect_claimed": false,
+  "video_timing": {
+    "duration_s": 12,
+    "fps": 30,
+    "initial_hold_s": 1,
+    "cursor_sweep_s": 9,
+    "final_hold_s": 2,
+    "signal_seconds_per_video_second_during_sweep": 0.3333333333333333
+  },
+  "files": {
+    "comparison.png": {
+      "bytes": 229276,
+      "sha256": "c27b0237f64eff101a8d594c0f9c98831dc96af27fd123668b44b9571c7528e2"
+    },
+    "comparison.svg": {
+      "bytes": 375652,
+      "sha256": "efd3084d0d4c9f31bf3ed9505329171a7de431bc9bd6d68518763f8a8e3fcdd3"
+    },
+    "comparison-12s-720p.mp4": {
+      "bytes": 299254,
+      "sha256": "358583c107ba20aff1554c882b6720a4e3efdd929f6485412eb8850250da0487"
+    }
+  },
+  "video_validation": {
+    "ffprobe": {
+      "format": {
+        "filename": "/workspace/eeg-expansion-20261014-v2/comparisons/01-警察/comparison-12s-720p.mp4",
+        "nb_streams": 1,
+        "nb_programs": 0,
+        "nb_stream_groups": 0,
+        "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+        "format_long_name": "QuickTime / MOV",
+        "start_time": "0.000000",
+        "duration": "12.000000",
+        "size": "299254",
+        "bit_rate": "199502",
+        "probe_score": 100,
+        "tags": {
+          "major_brand": "isom",
+          "minor_version": "512",
+          "compatible_brands": "isomiso2avc1mp41",
+          "encoder": "Lavf61.7.103"
+        }
+      },
+      "video_stream": {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "width": 1280,
+        "height": 720,
+        "coded_width": 1280,
+        "coded_height": 720,
+        "closed_captions": 0,
+        "film_grain": 0,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "refs": 1,
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 184320,
+        "duration": "12.000000",
+        "bit_rate": "196544",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "360",
+        "extradata_size": 46,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "vendor_id": "[0][0][0][0]",
+          "encoder": "Lavc61.19.101 libx264"
+        }
+      },
+      "audio_streams": 0
+    },
+    "expected_frames": 360,
+    "full_decode_exit_code": 0,
+    "full_decode_stderr": "",
+    "top_level_atom_first_offsets": {
+      "ftyp": 0,
+      "moov": 32,
+      "free": 4422,
+      "mdat": 4430
+    },
+    "faststart_moov_before_mdat": true,
+    "checked_utc": "2026-10-14T01:25:44.411155+00:00",
+    "bytes": 299254,
+    "sha256": "358583c107ba20aff1554c882b6720a4e3efdd929f6485412eb8850250da0487"
+  }
+}

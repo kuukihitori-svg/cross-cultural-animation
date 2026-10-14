@@ -1,0 +1,230 @@
+{
+  "status": "completed_real_source_acquisition_and_extraction",
+  "real_CSVs_created": 10,
+  "source_repo": "OpenNeuroDatasets/ds005170",
+  "source_ref": "1.0.1",
+  "requested_window": "imagery task [0,3) seconds; 3000 points at native 1000 Hz",
+  "required_channels": [
+    "Fz",
+    "Cz",
+    "C3",
+    "C4"
+  ],
+  "source_location_strategy": [
+    "Read actual recursive snapshot Git tree; preserve exact source run filenames.",
+    "Scan original textdataset/split_data_*.xlsx A cells for exact fixed candidate sentences.",
+    "Read official FIF metadata, retained selection, events, sfreq and epoch bounds using sparse tag reads.",
+    "Verify every retained metadata label equals Excel A[original selection + one header row].",
+    "Read each EDF's own header; independently resolve channel names and calibration.",
+    "Verify actual unsigned 65280→65380 native trigger within 1 ms of official 500 Hz event.",
+    "Extract native trigger+5000 samples through +7999, retain original bytes and individual header calibration.",
+    "Save calibration CSV only after all mandatory checks pass; record failures without fabricated data."
+  ],
+  "candidates": [
+    {
+      "id": "01",
+      "shared_word": "警察",
+      "original_text": "街头骚乱，警察到场",
+      "verified_source_trial": {
+        "retained_epoch_zero": 12,
+        "original_trial_zero": 12,
+        "excel_row_one_based": 14,
+        "text": "街头骚乱，警察到场",
+        "official_event": [
+          68552,
+          65280,
+          65380
+        ]
+      },
+      "edf_path": "sub-01/ses-04/eeg/sub-01_ses-04_task-imagine_run-035_eeg.edf",
+      "actual_native_trigger_s": 137.103,
+      "imagery_start_s": 142.103,
+      "native_trigger_verified": true
+    },
+    {
+      "id": "02",
+      "shared_word": "能力",
+      "original_text": "我的写作能力很强",
+      "verified_source_trial": {
+        "retained_epoch_zero": 5,
+        "original_trial_zero": 6,
+        "excel_row_one_based": 8,
+        "text": "我的写作能力很强",
+        "official_event": [
+          56724,
+          65280,
+          65380
+        ]
+      },
+      "edf_path": "sub-01/ses-01/eeg/sub-01_ses-01_task-imagine_run-04_eeg.edf",
+      "actual_native_trigger_s": 113.448,
+      "imagery_start_s": 118.448,
+      "native_trigger_verified": true
+    },
+    {
+      "id": "03",
+      "shared_word": "事故",
+      "original_text": "谁对事故负责",
+      "verified_source_trial": {
+        "retained_epoch_zero": 38,
+        "original_trial_zero": 45,
+        "excel_row_one_based": 47,
+        "text": "谁对事故负责",
+        "official_event": [
+          260722,
+          65280,
+          65380
+        ]
+      },
+      "edf_path": "sub-01/ses-02/eeg/sub-01_ses-02_task-imagine_run-010_eeg.edf",
+      "actual_native_trigger_s": 521.444,
+      "imagery_start_s": 526.444,
+      "native_trigger_verified": true
+    },
+    {
+      "id": "04",
+      "shared_word": "生活",
+      "original_text": "我的生活原则是勤奋节俭",
+      "verified_source_trial": {
+        "retained_epoch_zero": 9,
+        "original_trial_zero": 10,
+        "excel_row_one_based": 12,
+        "text": "我的生活原则是勤奋节俭",
+        "official_event": [
+          76877,
+          65280,
+          65380
+        ]
+      },
+      "edf_path": "sub-01/ses-01/eeg/sub-01_ses-01_task-imagine_run-04_eeg.edf",
+      "actual_native_trigger_s": 153.754,
+      "imagery_start_s": 158.754,
+      "native_trigger_verified": true
+    },
+    {
+      "id": "05",
+      "shared_word": "大学",
+      "original_text": "我刚从大学毕业，没有工作经验",
+      "verified_source_trial": {
+        "retained_epoch_zero": 27,
+        "original_trial_zero": 28,
+        "excel_row_one_based": 30,
+        "text": "我刚从大学毕业，没有工作经验",
+        "official_event": [
+          167567,
+          65280,
+          65380
+        ]
+      },
+      "edf_path": "sub-01/ses-01/eeg/sub-01_ses-01_task-imagine_run-04_eeg.edf",
+      "actual_native_trigger_s": 335.134,
+      "imagery_start_s": 340.134,
+      "native_trigger_verified": true
+    },
+    {
+      "id": "06",
+      "shared_word": "理解",
+      "original_text": "我对基础知识有很好的理解",
+      "verified_source_trial": {
+        "retained_epoch_zero": 95,
+        "original_trial_zero": 102,
+        "excel_row_one_based": 104,
+        "text": "我对基础知识有很好的理解",
+        "official_event": [
+          540404,
+          65280,
+          65380
+        ]
+      },
+      "edf_path": "sub-01/ses-01/eeg/sub-01_ses-01_task-imagine_run-04_eeg.edf",
+      "actual_native_trigger_s": 1080.807,
+      "imagery_start_s": 1085.807,
+      "native_trigger_verified": true
+    },
+    {
+      "id": "07",
+      "shared_word": "秘密",
+      "original_text": "复仇者揭露了公司秘密",
+      "verified_source_trial": {
+        "retained_epoch_zero": 70,
+        "original_trial_zero": 75,
+        "excel_row_one_based": 77,
+        "text": "复仇者揭露了公司秘密",
+        "official_event": [
+          389617,
+          65280,
+          65380
+        ]
+      },
+      "edf_path": "sub-01/ses-04/eeg/sub-01_ses-04_task-imagine_run-030_eeg.edf",
+      "actual_native_trigger_s": 779.234,
+      "imagery_start_s": 784.234,
+      "native_trigger_verified": true
+    },
+    {
+      "id": "08",
+      "shared_word": "原因",
+      "original_text": "迟到了，却忘了原因。",
+      "verified_source_trial": {
+        "retained_epoch_zero": 113,
+        "original_trial_zero": 114,
+        "excel_row_one_based": 116,
+        "text": "迟到了，却忘了原因。",
+        "official_event": [
+          582461,
+          65280,
+          65380
+        ]
+      },
+      "edf_path": "sub-01/ses-04/eeg/sub-01_ses-04_task-imagine_run-035_eeg.edf",
+      "actual_native_trigger_s": 1164.922,
+      "imagery_start_s": 1169.922,
+      "native_trigger_verified": true
+    },
+    {
+      "id": "09",
+      "shared_word": "感情",
+      "original_text": "感情结束，分手了",
+      "verified_source_trial": {
+        "retained_epoch_zero": 94,
+        "original_trial_zero": 95,
+        "excel_row_one_based": 97,
+        "text": "感情结束，分手了",
+        "official_event": [
+          490482,
+          65280,
+          65380
+        ]
+      },
+      "edf_path": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-043_eeg.edf",
+      "actual_native_trigger_s": 980.963,
+      "imagery_start_s": 985.963,
+      "native_trigger_verified": true
+    },
+    {
+      "id": "10",
+      "shared_word": "呼吸",
+      "original_text": "他没有呼吸了",
+      "verified_source_trial": {
+        "retained_epoch_zero": 86,
+        "original_trial_zero": 93,
+        "excel_row_one_based": 95,
+        "text": "他没有呼吸了",
+        "official_event": [
+          481697,
+          65280,
+          65380
+        ]
+      },
+      "edf_path": "sub-01/ses-05/eeg/sub-01_ses-05_task-imagine_run-038_eeg.edf",
+      "actual_native_trigger_s": 963.394,
+      "imagery_start_s": 968.394,
+      "native_trigger_verified": true
+    }
+  ],
+  "limitations": [
+    "All 10 actual source stimuli, official retained metadata/selection/events and native calibrated trigger edges verified.",
+    "Only required EDF/FIF byte ranges acquired; complete large source hashes not independently verified.",
+    "Independent numerical audit is recorded separately."
+  ]
+}

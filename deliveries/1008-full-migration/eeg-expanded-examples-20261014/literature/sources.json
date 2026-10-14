@@ -1,0 +1,361 @@
+{
+  "review_date": "2026-10-14",
+  "scope": "Primary-source review of orthography, phonology and semantics ERP studies with exact stimulus examples and waveform availability distinctions",
+  "new_waveforms_downloaded": true,
+  "new_stimulus_files_downloaded": true,
+  "remote_files_modified": false,
+  "network_status": {
+    "osf_web": "Earlier unsuccessful; superseded for E03 file availability by root HTTP200 fetch",
+    "osf_default_shell": "URLError: Operation not permitted",
+    "additional_permission_call": "not completed; user stopped it; no further permission calls planned",
+    "public_dataset_status_inference": "These access failures do not establish that OSF data are private or missing",
+    "root_delegated_fetch": "Root obtained OSF HTTP200 listings and four original MAT files plus E03 character DOC; see tan-e03/download-manifest.json"
+  },
+  "sources": [
+    {
+      "id": "tan_zhang_2025",
+      "title": "Open access dataset integrating behavioral and EEG measures in Chinese spoken word production",
+      "authors": [
+        "Chenghui Tan",
+        "Qingfang Zhang"
+      ],
+      "year": 2025,
+      "doi": "10.1038/s41597-025-05671-9",
+      "primary_paper": "https://www.nature.com/articles/s41597-025-05671-9.pdf",
+      "dataset": "https://doi.org/10.17605/OSF.IO/NMKE5",
+      "dataset_api_attempted": "https://api.osf.io/v2/nodes/nmke5/files/osfstorage/",
+      "language": "Mandarin Chinese",
+      "signal": "scalp EEG and ERP",
+      "participants_total_unique": 87,
+      "experiment_n": {
+        "E01": 27,
+        "E02": 23,
+        "E03": 19,
+        "E04": 18
+      },
+      "recording": {
+        "electrodes": 64,
+        "continuous_sampling_hz": 500
+      },
+      "tasks": [
+        "masked character priming followed by overt picture naming (E01/E02)",
+        "picture-word interference with overt picture naming (E03/E04)"
+      ],
+      "public_data_claim_in_primary_paper": [
+        "unprocessed EEG .cnt",
+        "preprocessed EEG epochs",
+        "subject-condition mean waveforms .mat",
+        "character and picture stimuli",
+        "trial-level behavior and ERP_Mark",
+        "processing and validation code"
+      ],
+      "waveform_files_actually_downloaded_here": true,
+      "evidence_level": "Primary PDF read; OSF HTTP200 original MAT downloads verified by SHA; HDF arrays and fields actually read; CZ descriptive means computed",
+      "evidence_location": [
+        "PDF physical page 2: stimulus examples and experiment table",
+        "PDF physical pages 3-4: recording and data records"
+      ],
+      "examples": [
+        {
+          "experiment": "E01",
+          "target": "鼻子",
+          "target_pinyin": "bi2.zi5",
+          "conditions": [
+            {
+              "prime": "彼",
+              "pinyin": "bi3",
+              "relation": "atonal syllable"
+            },
+            {
+              "prime": "并",
+              "pinyin": "bing4",
+              "relation": "phoneme"
+            },
+            {
+              "prime": "找",
+              "pinyin": "zhao3",
+              "relation": "unrelated"
+            }
+          ]
+        },
+        {
+          "experiment": "E01",
+          "target": "斑马",
+          "target_pinyin": "ban1.ma3",
+          "conditions": [
+            {
+              "prime": "扮",
+              "pinyin": "ban4",
+              "relation": "atonal syllable"
+            },
+            {
+              "prime": "罢",
+              "pinyin": "ba4",
+              "relation": "phoneme"
+            },
+            {
+              "prime": "内",
+              "pinyin": "nei4",
+              "relation": "unrelated"
+            }
+          ]
+        },
+        {
+          "experiment": "E03",
+          "target": "镜",
+          "target_pinyin": "jing4",
+          "conditions": [
+            {
+              "distractor": "景",
+              "pinyin": "jing3",
+              "relation": "atonal syllable"
+            },
+            {
+              "distractor": "姐",
+              "pinyin": "jie3",
+              "relation": "body: consonant and vowel"
+            },
+            {
+              "distractor": "倾",
+              "pinyin": "qing1",
+              "relation": "rhyme: vowel and nasal"
+            },
+            {
+              "distractor": "捞",
+              "pinyin": "lao1",
+              "relation": "unrelated"
+            }
+          ]
+        }
+      ],
+      "next_step": "Three confirmed conditions plotted descriptively. Resolve source rhyme-labelled duplicate before interpreting a fourth condition. Full continuous CNT not needed for this descriptive delivery.",
+      "supported_analysis": "Within-experiment effects of manipulated phonological overlap in overt naming",
+      "limitations": [
+        "not inner speech",
+        "not a Chinese-Japanese controlled experiment",
+        "phonetic units exclude tone in these overlap conditions",
+        "example trials have not yet been located in EEG bytes",
+        "Condition averages do not identify individual target words; E03 Character Materials.doc downloaded but not yet fully decoded"
+      ],
+      "continuous_raw_eeg_downloaded": false,
+      "condition_average_files_downloaded": 4,
+      "distinct_verified_conditions": 3,
+      "local_download_manifest": "tan-e03/download-manifest.json",
+      "local_numeric_audit": "tan-e03/field-and-numeric-audit.json",
+      "verified_mat_dimensions": {
+        "participants": 19,
+        "time_points": 301,
+        "channels": 64,
+        "time_ms": [
+          -100,
+          500
+        ],
+        "sampling_hz": 500,
+        "selected_channel": "CZ"
+      },
+      "source_issue": "rhyme-labelled and body-labelled MAT contain exactly equal 19x301x64 amp arrays and the same MATLAB-char marker 22_62_82; fourth independent rhyme condition unverified"
+    },
+    {
+      "id": "horie_2012",
+      "title": "Differential roles of spatial frequency on reading processes for ideograms and phonograms: A high-density ERP study",
+      "year": 2012,
+      "doi": "10.1016/j.neures.2011.10.003",
+      "primary_paper": "https://api.lib.kyushu-u.ac.jp/opac_download_md/21735/med2466.pdf",
+      "institutional_repository_doi": "10.15017/21735",
+      "language": "Japanese",
+      "signal": "scalp EEG and ERP",
+      "participants": 14,
+      "recording": {
+        "channels": 128,
+        "sampling_hz": 500
+      },
+      "task": "silent reading; broad-band and high/low spatial-frequency stimuli; early/late-acquired kanji, kana words/nonwords and scrambled forms",
+      "example_source": "Appendix 1 and Appendix 2, PDF physical pages 40 and 41 (zero-index 39/40)",
+      "examples": [
+        {
+          "kanji": "右手",
+          "kana": "みぎて",
+          "nonword": "ぎてみ"
+        },
+        {
+          "kanji": "出口",
+          "kana": "でぐち",
+          "nonword": "ちぐで"
+        },
+        {
+          "kanji": "科学",
+          "kana": "かがく",
+          "nonword": "くかが"
+        },
+        {
+          "kanji": "時間",
+          "kana": "じかん",
+          "nonword": "んかじ"
+        },
+        {
+          "kanji": "秘密",
+          "kana": "ひみつ",
+          "nonword": "つひみ"
+        }
+      ],
+      "evidence_level": "Complete institutional primary PDF, methods, published ERP plots and appendix word lists directly read",
+      "public_raw_eeg_verified": false,
+      "waveform_files_actually_downloaded_here": false,
+      "supported_use": "Design and published evidence for within-language kanji/kana comparison with visual spatial-frequency manipulation",
+      "limitations": [
+        "No verified public raw waveform repository",
+        "kana can be homophonically ambiguous",
+        "visual features and age of acquisition matter; script difference alone does not isolate phonology versus semantics"
+      ]
+    },
+    {
+      "id": "okano_2013",
+      "title": "An ERP investigation of visual word recognition in syllabary scripts",
+      "authors": [
+        "Kana Okano",
+        "Jonathan Grainger",
+        "Phillip J. Holcomb"
+      ],
+      "year": 2013,
+      "doi": "10.3758/s13415-013-0149-7",
+      "primary_paper": "https://neurocoglaboratorydotorg.wordpress.com/wp-content/uploads/2015/10/okano-cabn-2013.pdf",
+      "language": "Japanese",
+      "signal": "scalp EEG and ERP",
+      "recording": {
+        "scalp_electrodes": 29,
+        "sampling_hz": 200
+      },
+      "task": "Masked within-script and cross-script repetition priming, 50/80 ms primes; go/no-go human-body-part semantic categorization",
+      "experiment_1_participants": 48,
+      "experiment_2_participants": null,
+      "experiment_2_participants_note": "Exact sample count not independently transcribed in this report; no count inferred from Experiment 1",
+      "example_source": "Table 3, PDF physical page 8 (zero-index 7), screenshot visually inspected",
+      "examples": [
+        {
+          "script_condition": "cross-script",
+          "target": "みどり",
+          "repeated_prime": "ミドリ",
+          "unrelated_prime": "ラクダ",
+          "meaning": "green"
+        },
+        {
+          "script_condition": "cross-script",
+          "target": "マツリ",
+          "repeated_prime": "まつり",
+          "unrelated_prime": "すずり",
+          "meaning": "festival"
+        },
+        {
+          "script_condition": "within-script",
+          "target": "ほこり",
+          "repeated_prime": "ほこり",
+          "unrelated_prime": "ひさし",
+          "meaning": "dust"
+        },
+        {
+          "script_condition": "within-script",
+          "target": "パセリ",
+          "repeated_prime": "パセリ",
+          "unrelated_prime": "ハンマー",
+          "meaning": "parsley"
+        }
+      ],
+      "evidence_level": "Primary full PDF directly read, Table 3 screenshot directly inspected",
+      "public_raw_eeg_verified": false,
+      "waveform_files_actually_downloaded_here": false,
+      "supported_use": "Published and replicable hiragana/katakana priming design with physical target held constant across repeated/unrelated pairs",
+      "limitations": [
+        "hiragana versus katakana, not kanji versus kana",
+        "cross-script repetition shares phonology and semantics simultaneously",
+        "No verified public raw waveform repository"
+      ]
+    },
+    {
+      "id": "wang_2017",
+      "title": "Semantic Radicals Contribute More Than Phonetic Radicals to the Recognition of Chinese Phonograms: Behavioral and ERP Evidence in a Factorial Study",
+      "year": 2017,
+      "doi": "10.3389/fpsyg.2017.02230",
+      "primary_paper": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.02230/full",
+      "language": "Mandarin Chinese",
+      "signal": "scalp EEG and ERP",
+      "participants_recruited_erp": 20,
+      "participants_analyzed_erp": 18,
+      "recording": {
+        "channels": 64,
+        "sampling_hz": 1000
+      },
+      "conditions": [
+        "semantic transparent / phonetic regular",
+        "semantic transparent / phonetic irregular",
+        "semantic opaque / phonetic regular",
+        "semantic opaque / phonetic irregular"
+      ],
+      "task": "Delayed character versus pseudo-character decision; target appears 500 ms, followed by 600 ms blank before response prompt",
+      "evidence_level": "Full primary article methods/results directly read",
+      "public_raw_eeg_verified": false,
+      "waveform_files_actually_downloaded_here": false,
+      "supported_use": "Factorial semantic-radical versus phonetic-radical functional-validity design",
+      "limitations": [
+        "Only left-semantic/right-phonetic compound characters",
+        "No verified public EEG files",
+        "Nonsignificant regularity effects in this task do not imply absence of phonological processing"
+      ]
+    },
+    {
+      "id": "li_2025",
+      "title": "The transparency and position of semantic radicals modulate semantic activation in Chinese phonogram recognition: An ERP study",
+      "authors": [
+        "Zhuyang Li",
+        "Yamei Jiang",
+        "Qiaoming Zhang",
+        "Lu Liu"
+      ],
+      "year": 2025,
+      "doi": "10.1016/j.actpsy.2025.105898",
+      "primary_paper": "https://www.sciencedirect.com/science/article/pii/S0001691825012119",
+      "dataset": "https://osf.io/yd4pr/",
+      "dataset_api_attempted": "https://api.osf.io/v2/nodes/yd4pr/files/osfstorage/",
+      "language": "Chinese",
+      "signal": "ERP",
+      "task": "Semantic categorization; semantic-radical transparency crossed with left/right or top/bottom radical position",
+      "participants": null,
+      "participants_note": "Not independently verified from full primary methods in this review",
+      "evidence_level": "Publisher primary abstract and data-availability statement read via indexed source; full methods and OSF files not verified",
+      "public_data_claim": "Data analyzed during the study are available on OSF yd4pr",
+      "public_raw_eeg_verified": false,
+      "public_condition_waveforms_verified": false,
+      "waveform_files_actually_downloaded_here": false,
+      "supported_use": "Candidate for controlled radical-transparency/position contrasts after file-layer inspection",
+      "limitations": [
+        "Data-availability statement does not specify continuous raw EEG or single-trial waveforms",
+        "No downloaded numerical data in this delivery"
+      ]
+    }
+  ],
+  "excluded_or_separate": [
+    {
+      "id": "hino_english_2026",
+      "dataset": "https://data.mendeley.com/datasets/mc3njdxc62/4",
+      "dataset_doi": "10.17632/mc3njdxc62.4",
+      "primary_preprint": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6189627",
+      "language": "English",
+      "reason": "Primary preprint describes monomorphemic English words and addition/substitution neighbors; not Japanese despite author affiliation"
+    },
+    {
+      "title": "Spatiotemporal dynamics of reading Kana (syllabograms) and Kanji (morphograms)",
+      "year": 2025,
+      "primary_metadata": "https://pubmed.ncbi.nlm.nih.gov/40490093/",
+      "signal": "ECoG in epilepsy patients",
+      "reason": "Not scalp EEG; no public raw EEG verified"
+    },
+    {
+      "id": "hino_japanese_existing_2022",
+      "dataset": "https://data.mendeley.com/datasets/ky7d44ck47/3",
+      "language": "Japanese",
+      "signal": "cleaned single-trial ERP",
+      "reason": "Existing repository already documented this resource. It is orthographic-semantic consistency in lexical decision/relatedness tasks, not a direct kanji/kana or inner-speech contrast",
+      "independent_redownload_this_round": false
+    }
+  ],
+  "new_waveform_level": "E03 published participant-by-condition averages; not continuous raw EEG or single-trial records"
+}
