@@ -1,0 +1,160 @@
+{
+  "version": "v2",
+  "date": "2026-10-14",
+  "fps": 30,
+  "interval_convention": "half_open_frames",
+  "script_only": true,
+  "dialogue_and_action_timing": "budget_requires_actor_readthrough",
+  "body_end_frame": 9000,
+  "body_seconds": 300,
+  "credits_seconds": 122,
+  "total_seconds": 422,
+  "preserved_original_tail": {
+    "old_start_frame": 8368,
+    "old_end_frame_exclusive": 12703,
+    "new_start_frame": 8325,
+    "new_end_frame_exclusive": 12660,
+    "shift_frames": -43,
+    "duration_frames": 4335,
+    "duration_seconds": 144.5,
+    "do_not_change": [
+      "video",
+      "dialogue",
+      "audio",
+      "lyrics",
+      "subtitle_text",
+      "subtitle_style",
+      "subtitle_color_switches",
+      "music",
+      "credits",
+      "order",
+      "speed"
+    ],
+    "preservation_is_a_plan_not_a_new_render": true
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "name": "开场：寻找中国合作",
+      "new_start_frame": 0,
+      "new_end_frame_exclusive": 960,
+      "duration_frames": 960,
+      "duration_seconds": 32.0,
+      "status": "script_budget_not_filmed"
+    },
+    {
+      "id": "S02",
+      "name": "会面与暂停：明确任务",
+      "new_start_frame": 960,
+      "new_end_frame_exclusive": 2610,
+      "duration_frames": 1650,
+      "duration_seconds": 55.0,
+      "status": "script_budget_not_filmed"
+    },
+    {
+      "id": "S03",
+      "name": "相关中国脑电研究",
+      "new_start_frame": 2610,
+      "new_end_frame_exclusive": 3360,
+      "duration_frames": 750,
+      "duration_seconds": 25.0,
+      "status": "script_budget_not_filmed"
+    },
+    {
+      "id": "S04",
+      "name": "文字联系：左／zuǒ／ひだり",
+      "new_start_frame": 3360,
+      "new_end_frame_exclusive": 4560,
+      "duration_frames": 1200,
+      "duration_seconds": 40.0,
+      "status": "script_budget_not_filmed"
+    },
+    {
+      "id": "S05",
+      "name": "双语任务核对功能方案",
+      "new_start_frame": 4560,
+      "new_end_frame_exclusive": 6480,
+      "duration_frames": 1920,
+      "duration_seconds": 64.0,
+      "status": "script_budget_not_filmed"
+    },
+    {
+      "id": "S06",
+      "name": "记录回查与验证计划",
+      "new_start_frame": 6480,
+      "new_end_frame_exclusive": 7725,
+      "duration_frames": 1245,
+      "duration_seconds": 41.5,
+      "status": "script_budget_not_filmed"
+    },
+    {
+      "id": "S07",
+      "name": "共同分工并保存",
+      "new_start_frame": 7725,
+      "new_end_frame_exclusive": 8325,
+      "duration_frames": 600,
+      "duration_seconds": 20.0,
+      "status": "script_budget_not_filmed"
+    },
+    {
+      "id": "S08",
+      "name": "原邀请与机甲收束",
+      "new_start_frame": 8325,
+      "new_end_frame_exclusive": 9000,
+      "duration_frames": 675,
+      "duration_seconds": 22.5,
+      "status": "unchanged_original_block_planned"
+    },
+    {
+      "id": "S09",
+      "name": "原完整滚动片尾",
+      "new_start_frame": 9000,
+      "new_end_frame_exclusive": 12660,
+      "duration_frames": 3660,
+      "duration_seconds": 122.0,
+      "status": "unchanged_original_block_planned"
+    }
+  ],
+  "protected_asset_mappings": [
+    {
+      "asset_name": "沙扎比_降落衔接_v1.mp4",
+      "old_start_frame": 8385,
+      "old_end_frame_exclusive": 8698,
+      "new_start_frame": 8342,
+      "new_end_frame_exclusive": 8655,
+      "content_change": "none_planned"
+    },
+    {
+      "asset_name": "沙扎比_转身起飞_v2.mp4",
+      "old_start_frame": 8698,
+      "old_end_frame_exclusive": 9043,
+      "new_start_frame": 8655,
+      "new_end_frame_exclusive": 9000,
+      "content_change": "none_planned"
+    },
+    {
+      "asset_name": "片尾字幕_横屏滚动_1080p.mp4",
+      "old_start_frame": 9043,
+      "old_end_frame_exclusive": 12703,
+      "new_start_frame": 9000,
+      "new_end_frame_exclusive": 12660,
+      "content_change": "none_planned"
+    },
+    {
+      "asset_name": "标准录音 12_1(1).mp3",
+      "old_start_frame": 8368,
+      "old_end_frame_exclusive": 8576,
+      "new_start_frame": 8325,
+      "new_end_frame_exclusive": 8533,
+      "content_change": "none_planned"
+    },
+    {
+      "asset_name": "TM NETWORK - テーマVocal BEYOND THE TIME MOVIE ENDING EDIT.mp3",
+      "old_start_frame": 8617,
+      "old_end_frame_exclusive": 12703,
+      "new_start_frame": 8574,
+      "new_end_frame_exclusive": 12660,
+      "content_change": "none_planned"
+    }
+  ]
+}

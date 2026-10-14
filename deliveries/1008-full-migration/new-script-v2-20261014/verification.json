@@ -1,0 +1,74 @@
+{
+  "scope": "script_and_planning_only",
+  "passed_checks": {
+    "body_300_seconds": true,
+    "original_invite_mech_22_5_seconds": true,
+    "credits_122_seconds": true,
+    "total_422_seconds": true,
+    "preserved_block_shift_43_frames": true,
+    "scene_intervals_contiguous": true,
+    "original_source_project_matches_verified_v5_hash": true,
+    "original_title_retained": true,
+    "character_name_lalah_correct": true,
+    "new_20_dialogue_lines_bilingual": true
+  },
+  "source_protected_files_sha256": {
+    "1008-bilingual-v5-final-verified.kdenlive": "ef123d9d52ae1b066539b2e68cecb7e4f86b2d494b9a8e06495246f8bd37108f",
+    "1008_日中双语字幕.srt": "010de0ecff2a812d4f483f3bb73b0994254a04b1816d764f1ac9ab1f8edcfc05",
+    "1008_日本語字幕.srt": "9cb1dfb3bcaf9a0342034828891bdaff9c42c2a68f7cc2c378155afdffa66b35",
+    "1008_双语文字索引.csv": "bb3cf99ef173cd11489a06ca6c87be0af9487a7eaa038095c24c14ff55020206"
+  },
+  "dialogue_character_counts": [
+    {
+      "scene": "第一场｜00:00–00:32：从寻找合作开始",
+      "new_japanese_lines": 0,
+      "characters_not_timing": 0
+    },
+    {
+      "scene": "第二场｜00:32–01:27：一次暂停，暴露没有说清的任务",
+      "new_japanese_lines": 4,
+      "characters_not_timing": 175
+    },
+    {
+      "scene": "第三场｜01:27–01:52：用相关中国研究提供参照",
+      "new_japanese_lines": 2,
+      "characters_not_timing": 87
+    },
+    {
+      "scene": "第四场｜01:52–02:32：同一个“左”，带来新的问题",
+      "new_japanese_lines": 4,
+      "characters_not_timing": 146
+    },
+    {
+      "scene": "第五场｜02:32–03:36：两人各做一处改动，让新功能看得见",
+      "new_japanese_lines": 5,
+      "characters_not_timing": 203
+    },
+    {
+      "scene": "第六场｜03:36–04:17.5：让功能进入检验，而不是只留在对白里",
+      "new_japanese_lines": 3,
+      "characters_not_timing": 100
+    },
+    {
+      "scene": "第七场｜04:17.5–04:37.5：共同承担下一步工作",
+      "new_japanese_lines": 2,
+      "characters_not_timing": 47
+    }
+  ],
+  "not_performed": [
+    "actor_readthrough",
+    "reshoot",
+    "new_voice_recording",
+    "model_feature_implementation",
+    "model_effect_validation",
+    "video_reedit_or_render",
+    "new_full_frame_video_review"
+  ],
+  "reuse_source_evidence": "v5 subtitle files and expanded source timeline; clip suitability still needs editing review",
+  "files_sha256": {
+    "README.md": "ce411aaa286f169e042f58a23425e81d7783ce86d9ae9de7cd5fff7f87f8c4cf",
+    "script-bilingual-v2.md": "04e3c52e87472dbdd64137dab7266a6d2f03d8c3690c722dcbd39e9981eed95b",
+    "shots-and-reuse.csv": "a5ff4dcc64d61b977abed90ae1470225c2e6baa5ff90cc591ef7705692239a1e",
+    "timeline-plan.json": "293865ba942b92d252a2f78d24eeebe807d7aadcf06780db6f74d58a1f7a2e54"
+  }
+}
