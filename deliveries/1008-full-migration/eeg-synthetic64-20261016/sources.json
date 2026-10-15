@@ -1,0 +1,118 @@
+{
+  "title": "64通道合成内言语演示：来源与使用边界",
+  "all_generated_waveforms_are_synthetic": true,
+  "real_human_subject_count_in_this_package": 0,
+  "recorded_EEG_samples_copied": false,
+  "speech_audio_copied": false,
+  "sources": [
+    {
+      "id": "physionet_eegmmidb",
+      "name": "EEG Motor Movement/Imagery Dataset v1.0.0",
+      "url": "https://physionet.org/content/eegmmidb/1.0.0/",
+      "scope_zh": "64通道、160 Hz，运动执行／运动想象及基线；不是中文／日语内言语。",
+      "used_for_zh": "公开64通道EEG展示背景参考。",
+      "not_used_for_zh": "未复制波形，未当作目标词内言语，也未采用其原生布局冒充BioSemi64。",
+      "evidence_file": "research/montage-sources.json"
+    },
+    {
+      "id": "mne_raw_visualization",
+      "name": "MNE官方：Visualizing continuous data",
+      "url": "https://mne.tools/stable/auto_tutorials/raw/40_visualize_raw.html",
+      "used_for_zh": "连续传感器数据、通道选择、共同量程和时间轴的接口／可视化方式参考。",
+      "not_used_for_zh": "不是语言效应、目标词脑电或脑区定位证据。"
+    },
+    {
+      "id": "mne_array_objects",
+      "name": "MNE官方：Creating MNE-Python data structures from scratch",
+      "url": "https://mne.tools/stable/auto_tutorials/simulation/10_array_objs.html",
+      "used_for_zh": "数组维度、EEG单位、采样率和模拟数据对象接口参考。",
+      "not_used_for_zh": "引用该教程不代表本包使用皮层SourceSimulator或个体MRI前向模型。"
+    },
+    {
+      "id": "mne_biosemi64",
+      "name": "MNE BioSemi64标准传感器模板",
+      "url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.13.2/mne/channels/data/montages/biosemi64.txt",
+      "runtime_version": "1.13.2",
+      "template_sha256": "8bd39ec923854853c1d6830c46cd4942f700d90ba9112541e21e45ea2a6fd7af",
+      "used_for_zh": "mne.channels.make_standard_montage(\"biosemi64\")的64标签、顺序及经set_montage后的head坐标；用于两条件相同的传感器空间。",
+      "not_used_for_zh": "模板位置不是个体实测位置，传感器标签不是皮层源，也没有做源定位。",
+      "evidence_file": "research/montage-sources.json"
+    },
+    {
+      "id": "local_tmspd_amplitude",
+      "name": "本地T-MSPD公开V4的30段64通道样本摘要",
+      "url": "https://doi.org/10.57760/sciencedb.24416",
+      "paper_url": "https://doi.org/10.1038/s41597-025-06213-z",
+      "original_local_source": "/workspace/reference-materials/cross-cultural-animation/delivery-51e5f781/files/deliveries/1008-full-migration/eeg-same-channel-multichannel-20261014/TMPSD_V4_S01_30_single_word_trials_raw.npz",
+      "original_source_sha256": "f3425b88d4d670a3639351fddb0b0746f394001f7e5cbf583666b6951eb6bae6",
+      "original_shape": [
+        30,
+        64,
+        1000
+      ],
+      "original_sampling_hz": 1000,
+      "original_unit": "uV",
+      "used_for_zh": "仅作粗略幅度范围的描述参考；本包中位通道标准差约6.5 µV是工程展示设定。",
+      "not_used_for_zh": "未复制实测样点、原始偏置或词类模板；原数据只有一名被试，不能视为群体标准或日语参照，亦不是本十词的EEG。",
+      "evidence_file": "research/reference-summary.json"
+    },
+    {
+      "id": "cedict",
+      "name": "CC-CEDICT / MDBG",
+      "url": "https://www.mdbg.net/chinese/dictionary?page=cedict",
+      "role_zh": "核对普通话拼音、词义、bound form与多音；实际核验用已下载快照。",
+      "evidence_file": "research/word-review.json",
+      "measured_EEG_source": false
+    },
+    {
+      "id": "jmdict",
+      "name": "JMdict / EDRDG",
+      "url": "https://www.edrdg.org/jmdict/edict_doc.html",
+      "role_zh": "核对字形、所选假名读音、reading与sense限制；实际核验用已下载JMdict_e快照。",
+      "evidence_file": "research/word-review.json",
+      "measured_EEG_source": false
+    },
+    {
+      "id": "kunyomi",
+      "name": "Kanji alive",
+      "url": "https://github.com/kanjialive/kanji-data-media/blob/201f94a400818a3fbb5cc3784415fd9caf577e09/language-data/ka_data.csv",
+      "role_zh": "独立核对10项均被明确列为kunyomi，而非仅由平假名外观推断。",
+      "evidence_file": "research/word-review.json",
+      "measured_EEG_source": false
+    },
+    {
+      "id": "chinese_imagined_speech",
+      "name": "中文Chisco想象言语资料",
+      "url": "https://doi.org/10.1038/s41597-024-04114-1",
+      "used_for_zh": "Chisco中文想象言语范式与数据；对本10组64通道模拟没有专属词级波形证据。",
+      "not_used_for_zh": "未取样或拟合本包词级条件差异；不同数据集范式不能推出本模拟的中日差异。",
+      "evidence_file": "research/word-review.json"
+    },
+    {
+      "id": "japanese_covert_speech",
+      "name": "日语EEG–EMG–audio与covert资料",
+      "url": "https://arxiv.org/abs/2606.01264v1",
+      "used_for_zh": "日语听觉提示后covert范式与EEG/EMG/audio记录；对本10组模拟没有匹配词级中日效应证据。",
+      "not_used_for_zh": "未取样或拟合本包词级条件差异；不同数据集范式不能推出本模拟的中日差异。",
+      "evidence_file": "research/word-review.json"
+    }
+  ],
+  "model_assumptions_not_empirical_findings_zh": [
+    "普通话单音节与日语拍数是读音属性；本模型怎样将它们用于包络、脉冲或持续时间，是任意设计，不是真实EEG规律。",
+    "所有通道、时间、振幅和语言条件差异均为传感器层随机模型结果，未验证这十词的真实效应。",
+    "每条件每词8次是Monte Carlo实现，不是8人、8个真实试次或统计语言实验。"
+  ],
+  "units": {
+    "npz_data_uV": "microvolt",
+    "MNE_import_conversion": "data_V = data_uV * 1e-6",
+    "EDF_physical_dimension": "uV",
+    "EDF_half_LSB_quantization_bound_uV_approx": 0.001953155
+  },
+  "local_evidence": [
+    "research/word-review.json",
+    "research/reference-summary.json",
+    "research/montage-sources.json",
+    "manifest.json"
+  ],
+  "delivery_date_label": "2026-10-16"
+}

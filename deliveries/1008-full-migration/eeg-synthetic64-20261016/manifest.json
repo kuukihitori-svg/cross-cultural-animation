@@ -1,0 +1,290 @@
+{
+  "title": "10组汉字与日语训读：64通道合成内言语 EEG 演示",
+  "synthetic": true,
+  "persistent_visual_label": "合成模拟 / SYNTHETIC — 非实测；条件差异为模型设定",
+  "real_human_subject_count": 0,
+  "seed": 2026101601,
+  "simulation_type": "sensor-level spatially correlated stochastic mixture",
+  "word_specific_empirical_language_effects": false,
+  "sampling_frequency_hz": 256,
+  "channel_count": 64,
+  "montage": "MNE BioSemi64 template",
+  "coordinate_frame": "head",
+  "unit": "uV",
+  "time_window_s_half_open": [
+    -1,
+    4
+  ],
+  "sample_count_per_trial": 1280,
+  "simulated_repeats_per_condition_and_word": 8,
+  "data_shape_word_condition_repeat_channel_time": [
+    10,
+    2,
+    8,
+    64,
+    1280
+  ],
+  "reference": "common average computed once over all 64 channels",
+  "expected_maximum_reference_rank": 63,
+  "baseline_correction_interval_s": [
+    -1,
+    0
+  ],
+  "filter": {
+    "type": "third-order Butterworth forward-backward",
+    "passband_hz": [
+      0.5,
+      45
+    ],
+    "generated_with_guard_seconds_each_side": 2
+  },
+  "plotting": {
+    "same_gain_for_every_word_and_condition": true,
+    "recommended_row_spacing_uV": 100,
+    "representative_simulated_repeat": 1,
+    "focus_channels": [
+      "F3",
+      "F4",
+      "FC5",
+      "FC6",
+      "C3",
+      "C4",
+      "CP5",
+      "CP6"
+    ]
+  },
+  "engineering_amplitude_scale_uV": {
+    "target_median_centered_channel_sd": 6.5,
+    "shared_gain": 1.49898433264714
+  },
+  "model_assumptions": [
+    "Colored background, alpha/theta/beta mixtures, smooth scalp weights and independent sensor noise.",
+    "A shared word-related latent component is an illustrative assumption, not an identified neural semantic code.",
+    "Condition-specific symbolic speech envelopes are arbitrary; mora count is not a validated EEG pulse-count rule.",
+    "Duration, onset and mixing differences are editable fictional parameters; no general Japanese-greater/slower claim.",
+    "Independent simulated repeats are Monte Carlo realizations, not real participants or recorded trials.",
+    "No personalized anatomy, MRI, cortical localization, real speech decoding or statistical language-effect claim.",
+    "The null example uses identical condition parameters with two independent random draws."
+  ],
+  "inputs": {
+    "recorded_eeg_samples_copied": false,
+    "speech_audio_copied": false
+  },
+  "words": [
+    {
+      "id": "01",
+      "slug": "sea",
+      "hanzi": "海",
+      "pinyin": "hǎi",
+      "kunyomi": "うみ",
+      "romaji": "umi",
+      "meaning_zh": "海／海洋",
+      "is_synthetic": true,
+      "figures": {
+        "all64": "figures/01-sea-all64.png",
+        "focus": "figures/01-sea-focus.png"
+      },
+      "video": "previews/words/01-sea.mp4",
+      "data": {
+        "zh_csv": "data/csv/01-sea-zh-trial01-SYNTHETIC.csv",
+        "zh_edf": "data/edf/01-sea-zh-trial01-SYNTHETIC.edf",
+        "ja_csv": "data/csv/01-sea-ja-trial01-SYNTHETIC.csv",
+        "ja_edf": "data/edf/01-sea-ja-trial01-SYNTHETIC.edf"
+      }
+    },
+    {
+      "id": "02",
+      "slug": "mountain",
+      "hanzi": "山",
+      "pinyin": "shān",
+      "kunyomi": "やま",
+      "romaji": "yama",
+      "meaning_zh": "山",
+      "is_synthetic": true,
+      "figures": {
+        "all64": "figures/02-mountain-all64.png",
+        "focus": "figures/02-mountain-focus.png"
+      },
+      "video": "previews/words/02-mountain.mp4",
+      "data": {
+        "zh_csv": "data/csv/02-mountain-zh-trial01-SYNTHETIC.csv",
+        "zh_edf": "data/edf/02-mountain-zh-trial01-SYNTHETIC.edf",
+        "ja_csv": "data/csv/02-mountain-ja-trial01-SYNTHETIC.csv",
+        "ja_edf": "data/edf/02-mountain-ja-trial01-SYNTHETIC.edf"
+      }
+    },
+    {
+      "id": "03",
+      "slug": "water",
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "kunyomi": "みず",
+      "romaji": "mizu",
+      "meaning_zh": "水",
+      "is_synthetic": true,
+      "figures": {
+        "all64": "figures/03-water-all64.png",
+        "focus": "figures/03-water-focus.png"
+      },
+      "video": "previews/words/03-water.mp4",
+      "data": {
+        "zh_csv": "data/csv/03-water-zh-trial01-SYNTHETIC.csv",
+        "zh_edf": "data/edf/03-water-zh-trial01-SYNTHETIC.edf",
+        "ja_csv": "data/csv/03-water-ja-trial01-SYNTHETIC.csv",
+        "ja_edf": "data/edf/03-water-ja-trial01-SYNTHETIC.edf"
+      }
+    },
+    {
+      "id": "04",
+      "slug": "fire",
+      "hanzi": "火",
+      "pinyin": "huǒ",
+      "kunyomi": "ひ",
+      "romaji": "hi",
+      "meaning_zh": "火",
+      "is_synthetic": true,
+      "figures": {
+        "all64": "figures/04-fire-all64.png",
+        "focus": "figures/04-fire-focus.png"
+      },
+      "video": "previews/words/04-fire.mp4",
+      "data": {
+        "zh_csv": "data/csv/04-fire-zh-trial01-SYNTHETIC.csv",
+        "zh_edf": "data/edf/04-fire-zh-trial01-SYNTHETIC.edf",
+        "ja_csv": "data/csv/04-fire-ja-trial01-SYNTHETIC.csv",
+        "ja_edf": "data/edf/04-fire-ja-trial01-SYNTHETIC.edf"
+      }
+    },
+    {
+      "id": "05",
+      "slug": "sky",
+      "hanzi": "空",
+      "pinyin": "kōng",
+      "kunyomi": "そら",
+      "romaji": "sora",
+      "meaning_zh": "天空",
+      "is_synthetic": true,
+      "figures": {
+        "all64": "figures/05-sky-all64.png",
+        "focus": "figures/05-sky-focus.png"
+      },
+      "video": "previews/words/05-sky.mp4",
+      "data": {
+        "zh_csv": "data/csv/05-sky-zh-trial01-SYNTHETIC.csv",
+        "zh_edf": "data/edf/05-sky-zh-trial01-SYNTHETIC.edf",
+        "ja_csv": "data/csv/05-sky-ja-trial01-SYNTHETIC.csv",
+        "ja_edf": "data/edf/05-sky-ja-trial01-SYNTHETIC.edf"
+      }
+    },
+    {
+      "id": "06",
+      "slug": "rain",
+      "hanzi": "雨",
+      "pinyin": "yǔ",
+      "kunyomi": "あめ",
+      "romaji": "ame",
+      "meaning_zh": "雨",
+      "is_synthetic": true,
+      "figures": {
+        "all64": "figures/06-rain-all64.png",
+        "focus": "figures/06-rain-focus.png"
+      },
+      "video": "previews/words/06-rain.mp4",
+      "data": {
+        "zh_csv": "data/csv/06-rain-zh-trial01-SYNTHETIC.csv",
+        "zh_edf": "data/edf/06-rain-zh-trial01-SYNTHETIC.edf",
+        "ja_csv": "data/csv/06-rain-ja-trial01-SYNTHETIC.csv",
+        "ja_edf": "data/edf/06-rain-ja-trial01-SYNTHETIC.edf"
+      }
+    },
+    {
+      "id": "07",
+      "slug": "flower",
+      "hanzi": "花",
+      "pinyin": "huā",
+      "kunyomi": "はな",
+      "romaji": "hana",
+      "meaning_zh": "花",
+      "is_synthetic": true,
+      "figures": {
+        "all64": "figures/07-flower-all64.png",
+        "focus": "figures/07-flower-focus.png"
+      },
+      "video": "previews/words/07-flower.mp4",
+      "data": {
+        "zh_csv": "data/csv/07-flower-zh-trial01-SYNTHETIC.csv",
+        "zh_edf": "data/edf/07-flower-zh-trial01-SYNTHETIC.edf",
+        "ja_csv": "data/csv/07-flower-ja-trial01-SYNTHETIC.csv",
+        "ja_edf": "data/edf/07-flower-ja-trial01-SYNTHETIC.edf"
+      }
+    },
+    {
+      "id": "08",
+      "slug": "moon",
+      "hanzi": "月",
+      "pinyin": "yuè",
+      "kunyomi": "つき",
+      "romaji": "tsuki",
+      "meaning_zh": "月亮",
+      "is_synthetic": true,
+      "figures": {
+        "all64": "figures/08-moon-all64.png",
+        "focus": "figures/08-moon-focus.png"
+      },
+      "video": "previews/words/08-moon.mp4",
+      "data": {
+        "zh_csv": "data/csv/08-moon-zh-trial01-SYNTHETIC.csv",
+        "zh_edf": "data/edf/08-moon-zh-trial01-SYNTHETIC.edf",
+        "ja_csv": "data/csv/08-moon-ja-trial01-SYNTHETIC.csv",
+        "ja_edf": "data/edf/08-moon-ja-trial01-SYNTHETIC.edf"
+      }
+    },
+    {
+      "id": "09",
+      "slug": "snow",
+      "hanzi": "雪",
+      "pinyin": "xuě",
+      "kunyomi": "ゆき",
+      "romaji": "yuki",
+      "meaning_zh": "雪",
+      "is_synthetic": true,
+      "figures": {
+        "all64": "figures/09-snow-all64.png",
+        "focus": "figures/09-snow-focus.png"
+      },
+      "video": "previews/words/09-snow.mp4",
+      "data": {
+        "zh_csv": "data/csv/09-snow-zh-trial01-SYNTHETIC.csv",
+        "zh_edf": "data/edf/09-snow-zh-trial01-SYNTHETIC.edf",
+        "ja_csv": "data/csv/09-snow-ja-trial01-SYNTHETIC.csv",
+        "ja_edf": "data/edf/09-snow-ja-trial01-SYNTHETIC.edf"
+      }
+    },
+    {
+      "id": "10",
+      "slug": "stone",
+      "hanzi": "石",
+      "pinyin": "shí",
+      "kunyomi": "いし",
+      "romaji": "ishi",
+      "meaning_zh": "石头",
+      "is_synthetic": true,
+      "figures": {
+        "all64": "figures/10-stone-all64.png",
+        "focus": "figures/10-stone-focus.png"
+      },
+      "video": "previews/words/10-stone.mp4",
+      "data": {
+        "zh_csv": "data/csv/10-stone-zh-trial01-SYNTHETIC.csv",
+        "zh_edf": "data/edf/10-stone-zh-trial01-SYNTHETIC.edf",
+        "ja_csv": "data/csv/10-stone-ja-trial01-SYNTHETIC.csv",
+        "ja_edf": "data/edf/10-stone-ja-trial01-SYNTHETIC.edf"
+      }
+    }
+  ],
+  "simulated_task_duration_s": 3.0,
+  "post_task_display_interval_s": [
+    3,
+    4
+  ]
+}

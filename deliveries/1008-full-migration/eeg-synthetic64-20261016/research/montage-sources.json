@@ -1,0 +1,902 @@
+{
+  "created_at_utc": "2026-10-15T22:45:48.889199+00:00",
+  "purpose": "64-channel sensor-level synthetic EEG for a private film; montage and software-method research, not evidence of a language effect",
+  "primary_source_access": {
+    "this_agent": "Official MNE GitHub source files actually downloaded through normal inherited HTTPS proxy, HTTP 200; URLs and SHA256 below.",
+    "PhysioNet_official_page": {
+      "url": "https://physionet.org/content/eegmmidb/1.0.0/",
+      "retrieved_by_this_agent": false,
+      "parent_agent_reported_independent_web_read": true,
+      "dataset_scope": "Real 64-channel EEG recorded during baseline and motor execution/imagery; not imagined speech and not Chinese-versus-Japanese reading.",
+      "use_in_this_project": "Background example of public 64-channel EEG only; no PhysioNet traces used as word EEG, no entire dataset downloaded."
+    },
+    "mne_rendered_docs": "This subagent did not read mne.tools rendered pages; collaborator normal-HTTP attempts returned proxy 403. The parent agent independently read MNE documentation via a web connector. Official GitHub source is independently read here."
+  },
+  "official_source_files": [
+    {
+      "file": "biosemi64.txt",
+      "url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/mne/channels/data/montages/biosemi64.txt",
+      "http_status": 200,
+      "resolved_url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/mne/channels/data/montages/biosemi64.txt",
+      "bytes": 710,
+      "sha256": "8bd39ec923854853c1d6830c46cd4942f700d90ba9112541e21e45ea2a6fd7af",
+      "downloaded": true
+    },
+    {
+      "file": "standard_1020.elc",
+      "url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/mne/channels/data/montages/standard_1020.elc",
+      "http_status": 200,
+      "resolved_url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/mne/channels/data/montages/standard_1020.elc",
+      "bytes": 2896,
+      "sha256": "9936aa407862cc85f060e9f0c741f01cfbbd7e9ff5c75541a0622d1cb0b4d97e",
+      "downloaded": true
+    },
+    {
+      "file": "standard_montage_utils.py",
+      "url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/mne/channels/_standard_montage_utils.py",
+      "http_status": 200,
+      "resolved_url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/mne/channels/_standard_montage_utils.py",
+      "bytes": 15277,
+      "sha256": "9e9b535bdc21d49abc0470427f7467378e050ce2ff1742e4aa5d5035a806cffe",
+      "downloaded": true
+    },
+    {
+      "file": "eegbci.py",
+      "url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/mne/datasets/eegbci/eegbci.py",
+      "http_status": 200,
+      "resolved_url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/mne/datasets/eegbci/eegbci.py",
+      "bytes": 8187,
+      "sha256": "5f2d44affcc9e826dd63a02b7f0e33d748a77cbb4c068871c6b71bd9df4278ea",
+      "downloaded": true
+    },
+    {
+      "file": "mne-montage.py",
+      "url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/mne/channels/montage.py",
+      "status": 200,
+      "bytes": 59449,
+      "sha256": "079a1d250b9ee0ce214ffb935edf5194fb8c55fa0f45ae991f85c304720f8fa3"
+    },
+    {
+      "file": "mne-eegbci-task-example.py",
+      "url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/examples/decoding/decoding_csp_eeg.py",
+      "status": 200,
+      "bytes": 4904,
+      "sha256": "e74ce5a5681fbd5cf5a11470f08a0ded256ba6976229c8a20ffa6b6b81931a1b"
+    },
+    {
+      "file": "mne-example-eegbci-doc.rst",
+      "url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.10.2/mne/datasets/eegbci/eegbci.py",
+      "status": 200,
+      "bytes": 8187,
+      "sha256": "5f2d44affcc9e826dd63a02b7f0e33d748a77cbb4c068871c6b71bd9df4278ea"
+    },
+    {
+      "file": "biosemi64-v1.13.2.txt",
+      "url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.13.2/mne/channels/data/montages/biosemi64.txt",
+      "http_status": 200,
+      "bytes": 710,
+      "sha256": "8bd39ec923854853c1d6830c46cd4942f700d90ba9112541e21e45ea2a6fd7af",
+      "downloaded": true
+    },
+    {
+      "file": "standard_montage_utils-v1.13.2.py",
+      "url": "https://raw.githubusercontent.com/mne-tools/mne-python/v1.13.2/mne/channels/_standard_montage_utils.py",
+      "http_status": 200,
+      "bytes": 17084,
+      "sha256": "3b92873db9317f8355fc21a3425ac7946ffb1a4d6bebd9dda5d89923989d371e",
+      "downloaded": true
+    }
+  ],
+  "montage": {
+    "name": "biosemi64",
+    "mne_runtime_version_verified": "1.13.2",
+    "create_call": "mne.channels.make_standard_montage('biosemi64')",
+    "head_size_m": 0.095,
+    "number_EEG_channels": 64,
+    "fiducials_not_EEG_channels": [
+      "Nz",
+      "LPA",
+      "RPA"
+    ],
+    "ordered_channel_names": [
+      "Fp1",
+      "AF7",
+      "AF3",
+      "F1",
+      "F3",
+      "F5",
+      "F7",
+      "FT7",
+      "FC5",
+      "FC3",
+      "FC1",
+      "C1",
+      "C3",
+      "C5",
+      "T7",
+      "TP7",
+      "CP5",
+      "CP3",
+      "CP1",
+      "P1",
+      "P3",
+      "P5",
+      "P7",
+      "P9",
+      "PO7",
+      "PO3",
+      "O1",
+      "Iz",
+      "Oz",
+      "POz",
+      "Pz",
+      "CPz",
+      "Fpz",
+      "Fp2",
+      "AF8",
+      "AF4",
+      "AFz",
+      "Fz",
+      "F2",
+      "F4",
+      "F6",
+      "F8",
+      "FT8",
+      "FC6",
+      "FC4",
+      "FC2",
+      "FCz",
+      "Cz",
+      "C2",
+      "C4",
+      "C6",
+      "T8",
+      "TP8",
+      "CP6",
+      "CP4",
+      "CP2",
+      "P2",
+      "P4",
+      "P6",
+      "P8",
+      "P10",
+      "PO8",
+      "PO4",
+      "O2"
+    ],
+    "channel_order_matches_official_template_file": true,
+    "coordinates_are": "Standard template positions; not an individual head digitization or anatomical localization",
+    "native_coordinate_frame": "unknown",
+    "native_ch_pos_m": {
+      "Fp1": [
+        -0.029338731209276728,
+        0.0902953300444008,
+        -0.0033154521867375907
+      ],
+      "AF7": [
+        -0.05580558299282924,
+        0.07680979549268378,
+        -0.0033154521867375907
+      ],
+      "AF3": [
+        -0.038593440966460064,
+        0.08276390123885072,
+        0.026185548802614922
+      ],
+      "F1": [
+        -0.02726170342798902,
+        0.0674750837563496,
+        0.06106482292022124
+      ],
+      "F3": [
+        -0.05177570734802805,
+        0.0639376737816708,
+        0.047500000000000014
+      ],
+      "F5": [
+        -0.06925438011407091,
+        0.06020191416884566,
+        0.02458780928473947
+      ],
+      "F7": [
+        -0.07680979549268378,
+        0.05580558299282924,
+        -0.0033154521867375907
+      ],
+      "FT7": [
+        -0.0902953300444008,
+        0.029338731209276724,
+        -0.0033154521867375907
+      ],
+      "FC5": [
+        -0.08434933607004837,
+        0.03237867649640711,
+        0.029356614465620007
+      ],
+      "FC3": [
+        -0.0642558242221116,
+        0.034165427778078836,
+        0.06106482292022124
+      ],
+      "FC1": [
+        -0.03559740299596508,
+        0.035597402995965075,
+        0.08056456913486047
+      ],
+      "C1": [
+        -0.03711945720648101,
+        -0.0,
+        0.08744796107798183
+      ],
+      "C3": [
+        -0.06833728103217185,
+        -0.0,
+        0.06599254519360474
+      ],
+      "C5": [
+        -0.08869014051723417,
+        -0.0,
+        0.034044955206803534
+      ],
+      "T7": [
+        -0.0949421285668141,
+        -0.0,
+        -0.0033154521867375907
+      ],
+      "TP7": [
+        -0.0902953300444008,
+        -0.029338731209276724,
+        -0.0033154521867375907
+      ],
+      "CP5": [
+        -0.08434933607004837,
+        -0.03237867649640711,
+        0.029356614465620007
+      ],
+      "CP3": [
+        -0.0642558242221116,
+        -0.034165427778078836,
+        0.06106482292022124
+      ],
+      "CP1": [
+        -0.03559740299596508,
+        -0.035597402995965075,
+        0.08056456913486047
+      ],
+      "P1": [
+        -0.02726170342798902,
+        -0.0674750837563496,
+        0.06106482292022124
+      ],
+      "P3": [
+        -0.05177570734802805,
+        -0.0639376737816708,
+        0.047500000000000014
+      ],
+      "P5": [
+        -0.06925438011407091,
+        -0.06020191416884566,
+        0.02458780928473947
+      ],
+      "P7": [
+        -0.07680979549268378,
+        -0.05580558299282924,
+        -0.0033154521867375907
+      ],
+      "P9": [
+        -0.06965574817546506,
+        -0.050607863369507185,
+        -0.04014873486536644
+      ],
+      "PO7": [
+        -0.05580558299282924,
+        -0.07680979549268378,
+        -0.0033154521867375907
+      ],
+      "PO3": [
+        -0.038593440966460064,
+        -0.08276390123885072,
+        0.026185548802614922
+      ],
+      "O1": [
+        -0.029338731209276728,
+        -0.0902953300444008,
+        -0.0033154521867375907
+      ],
+      "Iz": [
+        5.272057919574584e-18,
+        -0.08609923976848176,
+        -0.04014873486536644
+      ],
+      "Oz": [
+        5.813528692679268e-18,
+        -0.0949421285668141,
+        -0.0033154521867375907
+      ],
+      "POz": [
+        5.4307048350179906e-18,
+        -0.08869014051723417,
+        0.034044955206803534
+      ],
+      "Pz": [
+        4.1844516239241196e-18,
+        -0.06833728103217185,
+        0.06599254519360474
+      ],
+      "CPz": [
+        2.272911222700206e-18,
+        -0.03711945720648101,
+        0.08744796107798183
+      ],
+      "Fpz": [
+        5.813528692679268e-18,
+        0.0949421285668141,
+        -0.0033154521867375907
+      ],
+      "Fp2": [
+        0.029338731209276728,
+        0.0902953300444008,
+        -0.0033154521867375907
+      ],
+      "AF8": [
+        0.05580558299282924,
+        0.07680979549268378,
+        -0.0033154521867375907
+      ],
+      "AF4": [
+        0.038593440966460064,
+        0.08276390123885072,
+        0.026185548802614922
+      ],
+      "AFz": [
+        5.4307048350179906e-18,
+        0.08869014051723417,
+        0.034044955206803534
+      ],
+      "Fz": [
+        4.1844516239241196e-18,
+        0.06833728103217185,
+        0.06599254519360474
+      ],
+      "F2": [
+        0.02726170342798902,
+        0.0674750837563496,
+        0.06106482292022124
+      ],
+      "F4": [
+        0.05177570734802805,
+        0.0639376737816708,
+        0.047500000000000014
+      ],
+      "F6": [
+        0.06925438011407091,
+        0.06020191416884566,
+        0.02458780928473947
+      ],
+      "F8": [
+        0.07680979549268378,
+        0.05580558299282924,
+        -0.0033154521867375907
+      ],
+      "FT8": [
+        0.0902953300444008,
+        0.029338731209276724,
+        -0.0033154521867375907
+      ],
+      "FC6": [
+        0.08434933607004837,
+        0.03237867649640711,
+        0.029356614465620007
+      ],
+      "FC4": [
+        0.0642558242221116,
+        0.034165427778078836,
+        0.06106482292022124
+      ],
+      "FC2": [
+        0.03559740299596508,
+        0.035597402995965075,
+        0.08056456913486047
+      ],
+      "FCz": [
+        2.272911222700206e-18,
+        0.03711945720648101,
+        0.08744796107798183
+      ],
+      "Cz": [
+        0.0,
+        0.0,
+        0.095
+      ],
+      "C2": [
+        0.03711945720648101,
+        0.0,
+        0.08744796107798183
+      ],
+      "C4": [
+        0.06833728103217185,
+        0.0,
+        0.06599254519360474
+      ],
+      "C6": [
+        0.08869014051723417,
+        0.0,
+        0.034044955206803534
+      ],
+      "T8": [
+        0.0949421285668141,
+        0.0,
+        -0.0033154521867375907
+      ],
+      "TP8": [
+        0.0902953300444008,
+        -0.029338731209276724,
+        -0.0033154521867375907
+      ],
+      "CP6": [
+        0.08434933607004837,
+        -0.03237867649640711,
+        0.029356614465620007
+      ],
+      "CP4": [
+        0.0642558242221116,
+        -0.034165427778078836,
+        0.06106482292022124
+      ],
+      "CP2": [
+        0.03559740299596508,
+        -0.035597402995965075,
+        0.08056456913486047
+      ],
+      "P2": [
+        0.02726170342798902,
+        -0.0674750837563496,
+        0.06106482292022124
+      ],
+      "P4": [
+        0.05177570734802805,
+        -0.0639376737816708,
+        0.047500000000000014
+      ],
+      "P6": [
+        0.06925438011407091,
+        -0.06020191416884566,
+        0.02458780928473947
+      ],
+      "P8": [
+        0.07680979549268378,
+        -0.05580558299282924,
+        -0.0033154521867375907
+      ],
+      "P10": [
+        0.06965574817546506,
+        -0.050607863369507185,
+        -0.04014873486536644
+      ],
+      "PO8": [
+        0.05580558299282924,
+        -0.07680979549268378,
+        -0.0033154521867375907
+      ],
+      "PO4": [
+        0.038593440966460064,
+        -0.08276390123885072,
+        0.026185548802614922
+      ],
+      "O2": [
+        0.029338731209276728,
+        -0.0902953300444008,
+        -0.0033154521867375907
+      ]
+    },
+    "native_fiducials_m": {
+      "nasion": [
+        5.272057919574584e-18,
+        0.08609923976848176,
+        -0.04014873486536644
+      ],
+      "lpa": [
+        -0.08609923976848176,
+        -0.0,
+        -0.04014873486536644
+      ],
+      "rpa": [
+        0.08609923976848176,
+        0.0,
+        -0.04014873486536644
+      ]
+    },
+    "after_Raw_set_montage_coordinate_frame": "head",
+    "head_ch_pos_m": {
+      "Fp1": [
+        -0.029338731209276728,
+        0.0902953300444008,
+        0.03683328267862884
+      ],
+      "AF7": [
+        -0.05580558299282924,
+        0.07680979549268378,
+        0.03683328267862884
+      ],
+      "AF3": [
+        -0.038593440966460064,
+        0.08276390123885072,
+        0.06633428366798136
+      ],
+      "F1": [
+        -0.02726170342798902,
+        0.0674750837563496,
+        0.10121355778558767
+      ],
+      "F3": [
+        -0.05177570734802805,
+        0.0639376737816708,
+        0.08764873486536645
+      ],
+      "F5": [
+        -0.06925438011407091,
+        0.060201914168845655,
+        0.0647365441501059
+      ],
+      "F7": [
+        -0.07680979549268378,
+        0.055805582992829235,
+        0.03683328267862884
+      ],
+      "FT7": [
+        -0.0902953300444008,
+        0.029338731209276717,
+        0.03683328267862884
+      ],
+      "FC5": [
+        -0.08434933607004837,
+        0.032378676496407105,
+        0.06950534933098644
+      ],
+      "FC3": [
+        -0.0642558242221116,
+        0.03416542777807883,
+        0.10121355778558767
+      ],
+      "FC1": [
+        -0.03559740299596508,
+        0.035597402995965075,
+        0.12071330400022691
+      ],
+      "C1": [
+        -0.03711945720648101,
+        -2.272911222700206e-18,
+        0.12759669594334827
+      ],
+      "C3": [
+        -0.06833728103217185,
+        -4.1844516239241196e-18,
+        0.10614128005897118
+      ],
+      "C5": [
+        -0.08869014051723417,
+        -5.4307048350179906e-18,
+        0.07419369007216997
+      ],
+      "T7": [
+        -0.0949421285668141,
+        -5.813528692679268e-18,
+        0.03683328267862884
+      ],
+      "TP7": [
+        -0.0902953300444008,
+        -0.02933873120927673,
+        0.03683328267862884
+      ],
+      "CP5": [
+        -0.08434933607004837,
+        -0.03237867649640712,
+        0.06950534933098644
+      ],
+      "CP3": [
+        -0.0642558242221116,
+        -0.03416542777807884,
+        0.10121355778558767
+      ],
+      "CP1": [
+        -0.03559740299596508,
+        -0.035597402995965075,
+        0.12071330400022691
+      ],
+      "P1": [
+        -0.02726170342798902,
+        -0.0674750837563496,
+        0.10121355778558767
+      ],
+      "P3": [
+        -0.05177570734802805,
+        -0.0639376737816708,
+        0.08764873486536645
+      ],
+      "P5": [
+        -0.06925438011407091,
+        -0.06020191416884567,
+        0.0647365441501059
+      ],
+      "P7": [
+        -0.07680979549268378,
+        -0.05580558299282925,
+        0.03683328267862884
+      ],
+      "P9": [
+        -0.06965574817546506,
+        -0.05060786336950719,
+        0.0
+      ],
+      "PO7": [
+        -0.05580558299282924,
+        -0.07680979549268378,
+        0.03683328267862884
+      ],
+      "PO3": [
+        -0.038593440966460064,
+        -0.08276390123885072,
+        0.06633428366798136
+      ],
+      "O1": [
+        -0.029338731209276728,
+        -0.0902953300444008,
+        0.03683328267862884
+      ],
+      "Iz": [
+        5.272057919574584e-18,
+        -0.08609923976848176,
+        0.0
+      ],
+      "Oz": [
+        5.813528692679268e-18,
+        -0.0949421285668141,
+        0.03683328267862884
+      ],
+      "POz": [
+        5.4307048350179906e-18,
+        -0.08869014051723417,
+        0.07419369007216997
+      ],
+      "Pz": [
+        4.1844516239241196e-18,
+        -0.06833728103217185,
+        0.10614128005897118
+      ],
+      "CPz": [
+        2.272911222700206e-18,
+        -0.03711945720648101,
+        0.12759669594334827
+      ],
+      "Fpz": [
+        5.813528692679268e-18,
+        0.0949421285668141,
+        0.03683328267862884
+      ],
+      "Fp2": [
+        0.029338731209276728,
+        0.0902953300444008,
+        0.03683328267862884
+      ],
+      "AF8": [
+        0.05580558299282924,
+        0.07680979549268378,
+        0.03683328267862884
+      ],
+      "AF4": [
+        0.038593440966460064,
+        0.08276390123885072,
+        0.06633428366798136
+      ],
+      "AFz": [
+        5.4307048350179906e-18,
+        0.08869014051723417,
+        0.07419369007216997
+      ],
+      "Fz": [
+        4.1844516239241196e-18,
+        0.06833728103217185,
+        0.10614128005897118
+      ],
+      "F2": [
+        0.02726170342798902,
+        0.0674750837563496,
+        0.10121355778558767
+      ],
+      "F4": [
+        0.05177570734802805,
+        0.0639376737816708,
+        0.08764873486536645
+      ],
+      "F6": [
+        0.06925438011407091,
+        0.06020191416884567,
+        0.0647365441501059
+      ],
+      "F8": [
+        0.07680979549268378,
+        0.05580558299282925,
+        0.03683328267862884
+      ],
+      "FT8": [
+        0.0902953300444008,
+        0.02933873120927673,
+        0.03683328267862884
+      ],
+      "FC6": [
+        0.08434933607004837,
+        0.03237867649640712,
+        0.06950534933098644
+      ],
+      "FC4": [
+        0.0642558242221116,
+        0.03416542777807884,
+        0.10121355778558767
+      ],
+      "FC2": [
+        0.03559740299596508,
+        0.035597402995965075,
+        0.12071330400022691
+      ],
+      "FCz": [
+        2.272911222700206e-18,
+        0.03711945720648101,
+        0.12759669594334827
+      ],
+      "Cz": [
+        0.0,
+        0.0,
+        0.13514873486536644
+      ],
+      "C2": [
+        0.03711945720648101,
+        2.272911222700206e-18,
+        0.12759669594334827
+      ],
+      "C4": [
+        0.06833728103217185,
+        4.1844516239241196e-18,
+        0.10614128005897118
+      ],
+      "C6": [
+        0.08869014051723417,
+        5.4307048350179906e-18,
+        0.07419369007216997
+      ],
+      "T8": [
+        0.0949421285668141,
+        5.813528692679268e-18,
+        0.03683328267862884
+      ],
+      "TP8": [
+        0.0902953300444008,
+        -0.029338731209276717,
+        0.03683328267862884
+      ],
+      "CP6": [
+        0.08434933607004837,
+        -0.032378676496407105,
+        0.06950534933098644
+      ],
+      "CP4": [
+        0.0642558242221116,
+        -0.03416542777807883,
+        0.10121355778558767
+      ],
+      "CP2": [
+        0.03559740299596508,
+        -0.035597402995965075,
+        0.12071330400022691
+      ],
+      "P2": [
+        0.02726170342798902,
+        -0.0674750837563496,
+        0.10121355778558767
+      ],
+      "P4": [
+        0.05177570734802805,
+        -0.0639376737816708,
+        0.08764873486536645
+      ],
+      "P6": [
+        0.06925438011407091,
+        -0.060201914168845655,
+        0.0647365441501059
+      ],
+      "P8": [
+        0.07680979549268378,
+        -0.055805582992829235,
+        0.03683328267862884
+      ],
+      "P10": [
+        0.06965574817546506,
+        -0.05060786336950718,
+        0.0
+      ],
+      "PO8": [
+        0.05580558299282924,
+        -0.07680979549268378,
+        0.03683328267862884
+      ],
+      "PO4": [
+        0.038593440966460064,
+        -0.08276390123885072,
+        0.06633428366798136
+      ],
+      "O2": [
+        0.029338731209276728,
+        -0.0902953300444008,
+        0.03683328267862884
+      ]
+    },
+    "head_fiducials_m": {
+      "nasion": [
+        5.272057919574584e-18,
+        0.08609923976848176,
+        0.0
+      ],
+      "lpa": [
+        -0.08609923976848176,
+        -5.272057919574584e-18,
+        0.0
+      ],
+      "rpa": [
+        0.08609923976848176,
+        5.272057919574584e-18,
+        0.0
+      ]
+    },
+    "official_spherical_conversion": "x=r*sin(Theta)*cos(Phi); y=r*sin(Theta)*sin(Phi); z=r*cos(Theta), angles in radians after degrees conversion; corresponds to MNE _sph_to_cart([radius,Phi,Theta])",
+    "conversion_reproduced_max_abs_error_m": 1.3877787807814457e-17,
+    "v1_10_2_and_v1_13_2_template_bytes_identical": true,
+    "important_distinction": "MNE standard_1020 is a larger electrode template, not exactly 64 EEG channels; BioSemi64 is a selected 64-electrode layout. PhysioNet EEGBCI uses a distinct 64-electrode order/layout; do not call BioSemi64 the native PhysioNet montage."
+  },
+  "reference_plan": {
+    "method": "Common average reference over all 64 synthetic EEG channels, identical for both conditions",
+    "mne_call": "raw.set_eeg_reference(ref_channels='average', projection=False)",
+    "matrix": "R = I_64 - (1/64) 1 1^T; X_ref=R@X",
+    "reference_matrix_rank_verified": 63,
+    "data_rank_limit": "At most 63 after common average reference; a latent-variable construction can have still lower rank unless independent channel noise supplies remaining dimensions.",
+    "validation": "Per-sample average across all 64 re-referenced channels should be near numerical zero. Apply reference before taking a plotted subset; do not compute separate 8-channel means for the two views.",
+    "fiducials_reference_aux": "Nz/LPA/RPA, CMS/DRL or hypothetical mastoid references are not additional recorded EEG columns in this 64-channel export."
+  },
+  "units_and_display": {
+    "MNE_EEG_internal_unit": "V",
+    "designed_microvolts_to_RawArray": "data_V=data_uV*1e-6",
+    "display_or_csv_microvolts": "data_uV=data_V*1e6",
+    "covariance_unit_for_MNE_EEG": "V^2",
+    "film_display_design_not_normative_EEG_claim": {
+      "possible_clean_sensor_RMS_target_microvolts": [
+        5,
+        20
+      ],
+      "shared_vertical_scale_both_conditions": true,
+      "empirical_scale_anchor": "Parent agent will compute descriptive real-sample scale from locally retained T-MSPD 64-channel data; it is not a Chinese/Japanese language effect estimate.",
+      "not_to_do": "Do not transplant ECoG, unreferenced high-DC Japanese corpus magnitudes, or a source-dipole nAm amplitude into EEG sensor microvolts."
+    }
+  },
+  "simulation_method": {
+    "implemented_plan_from_parent": "Spatially smooth latent-variable mixture at sensor level, reproducible random seeds, same 64 positions/reference/sample rate and display scale for both conditions.",
+    "accurate_name": "sensor-level synthetic EEG visualization / 传感器层合成脑电示意",
+    "source_simulator_distinction": "Official MNE SourceSimulator schedules source-space waveforms; simulate_raw requires a forward operator or BEM/trans/src and projects fwd @ source. No claim is made this sensor-level mixture used an anatomical forward model, individual MRI or SourceSimulator.",
+    "official_method_evidence_file": "mne-simulation-method-evidence.json",
+    "no_exact_Broca_or_language_localization": true,
+    "mandatory_visible_caption": "合成模拟 / SYNTHETIC — 非实测；差异为模型设定",
+    "forbidden_interpretations": [
+      "Measured EEG for these ten words",
+      "Established Chinese characters versus Japanese kunyomi differences in amplitude, latency, frequency or brain region",
+      "Language-specific decoding performance or accuracy",
+      "A universal biological signature of Chinese/Japanese people"
+    ]
+  },
+  "checks_recommended": [
+    "64 unique EEG channels, exact BioSemi64 source ordering, exclude all three fiducials",
+    "Position arrays have shape 64x3 in meters; keep coordinate frame consistent and identical across conditions",
+    "Array shape 64 x n_times, finite values, and correct V/microvolt conversion",
+    "Same sample grid and event-relative times for both conditions",
+    "Common-average per-sample mean near zero; no expectation of full rank 64",
+    "Identical plotted y-scale and channel order, no per-language autoscaling",
+    "Deterministic seeds and disclosed generative settings",
+    "Actual data files and every image/video visibly or persistently carry SYNTHETIC/non-measurement label"
+  ]
+}

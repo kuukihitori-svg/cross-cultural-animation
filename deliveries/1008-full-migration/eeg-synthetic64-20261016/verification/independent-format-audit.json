@@ -1,0 +1,711 @@
+{
+  "audit_type": "independent_format_and_lexical_export_audit",
+  "audit_utc": "2026-10-15T22:53:42.555613+00:00",
+  "package_root": "/workspace/eeg-simulation-64ch-20261016/package",
+  "manifest_sha256": "ce23ad8605a3bcd6d7fd24552fd6fc0f166f6d21d86e904d1a13bb813cdb5cdd",
+  "python_executable": "/workspace/eeg-simulation-64ch-20261016/.venv/bin/python",
+  "generator_executed": false,
+  "network_used": false,
+  "source_data_modified": false,
+  "overall_passed": true,
+  "errors": [],
+  "checks": {
+    "npz_shape_dtype_finite": {
+      "passed": true,
+      "detail": {
+        "shape": [
+          10,
+          2,
+          8,
+          64,
+          1280
+        ],
+        "dtype": "float32",
+        "values_checked": 13107200
+      }
+    },
+    "time_grid_256hz_halfopen_minus1_to4": {
+      "passed": true,
+      "detail": {
+        "first_s": -1.0,
+        "last_s": 3.99609375,
+        "task_onset_sample_index": 256,
+        "sample_interval_s": 0.00390625
+      }
+    },
+    "conditions_synthetic_seed_match": {
+      "passed": true,
+      "detail": {
+        "conditions": [
+          "zh",
+          "ja"
+        ],
+        "seed": 2026101601,
+        "synthetic": true
+      }
+    },
+    "channel_tsv_order_unit_status_and_coordinates": {
+      "passed": true,
+      "detail": {
+        "unique_channels": 64,
+        "names": [
+          "Fp1",
+          "AF7",
+          "AF3",
+          "F1",
+          "F3",
+          "F5",
+          "F7",
+          "FT7",
+          "FC5",
+          "FC3",
+          "FC1",
+          "C1",
+          "C3",
+          "C5",
+          "T7",
+          "TP7",
+          "CP5",
+          "CP3",
+          "CP1",
+          "P1",
+          "P3",
+          "P5",
+          "P7",
+          "P9",
+          "PO7",
+          "PO3",
+          "O1",
+          "Iz",
+          "Oz",
+          "POz",
+          "Pz",
+          "CPz",
+          "Fpz",
+          "Fp2",
+          "AF8",
+          "AF4",
+          "AFz",
+          "Fz",
+          "F2",
+          "F4",
+          "F6",
+          "F8",
+          "FT8",
+          "FC6",
+          "FC4",
+          "FC2",
+          "FCz",
+          "Cz",
+          "C2",
+          "C4",
+          "C6",
+          "T8",
+          "TP8",
+          "CP6",
+          "CP4",
+          "CP2",
+          "P2",
+          "P4",
+          "P6",
+          "P8",
+          "P10",
+          "PO8",
+          "PO4",
+          "O2"
+        ]
+      }
+    },
+    "eight_repeats_all_different": {
+      "passed": true,
+      "detail": {
+        "all_160_trial_arrays_distinct": true,
+        "within_word_condition_unique_repeat_counts": [
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    "trial_index_unique_seed_keys_and_synthetic_flags": {
+      "passed": true,
+      "detail": {
+        "trial_index_entries": 160,
+        "unique_seed_keys": 160
+      }
+    },
+    "model_seed_and_nonempirical_labels": {
+      "passed": true
+    },
+    "csv_20_files_match_npz_repeat1_with_decimal_rounding": {
+      "passed": true,
+      "detail": {
+        "files_checked": 20,
+        "eeg_values_checked": 1638400,
+        "max_abs_error_uV": 5.000000005139782e-07,
+        "max_time_error_s": 0.0
+      }
+    },
+    "edf_20_files_same_channels_units_native_samples_with_quantization": {
+      "passed": true,
+      "detail": {
+        "files_checked": 20,
+        "eeg_values_checked": 1638400,
+        "max_abs_error_uV": 0.0019531546527105093,
+        "half_lsb_uV": 0.001953154802777142,
+        "saturated_samples": 0,
+        "task_onset_seconds_from_file_start": 1.0,
+        "task_duration_s": 3.0
+      }
+    },
+    "car_and_baseline_float32_tolerance": {
+      "passed": true,
+      "detail": {
+        "max_abs_common_average_uV": 1.5884870663285255e-07,
+        "max_abs_pre_zero_baseline_mean_uV": 5.592301022261381e-08
+      }
+    },
+    "ten_expected_lexical_labels_and_synthetic_status": {
+      "passed": true,
+      "detail": [
+        {
+          "hanzi": "海",
+          "pinyin": "hǎi",
+          "numeric_pinyin": "hai3",
+          "kunyomi": "うみ",
+          "romaji": "umi",
+          "manifest_and_saved_review_match": true
+        },
+        {
+          "hanzi": "山",
+          "pinyin": "shān",
+          "numeric_pinyin": "shan1",
+          "kunyomi": "やま",
+          "romaji": "yama",
+          "manifest_and_saved_review_match": true
+        },
+        {
+          "hanzi": "水",
+          "pinyin": "shuǐ",
+          "numeric_pinyin": "shui3",
+          "kunyomi": "みず",
+          "romaji": "mizu",
+          "manifest_and_saved_review_match": true
+        },
+        {
+          "hanzi": "火",
+          "pinyin": "huǒ",
+          "numeric_pinyin": "huo3",
+          "kunyomi": "ひ",
+          "romaji": "hi",
+          "manifest_and_saved_review_match": true
+        },
+        {
+          "hanzi": "空",
+          "pinyin": "kōng",
+          "numeric_pinyin": "kong1",
+          "kunyomi": "そら",
+          "romaji": "sora",
+          "manifest_and_saved_review_match": true
+        },
+        {
+          "hanzi": "雨",
+          "pinyin": "yǔ",
+          "numeric_pinyin": "yu3",
+          "kunyomi": "あめ",
+          "romaji": "ame",
+          "manifest_and_saved_review_match": true
+        },
+        {
+          "hanzi": "花",
+          "pinyin": "huā",
+          "numeric_pinyin": "hua1",
+          "kunyomi": "はな",
+          "romaji": "hana",
+          "manifest_and_saved_review_match": true
+        },
+        {
+          "hanzi": "月",
+          "pinyin": "yuè",
+          "numeric_pinyin": "yue4",
+          "kunyomi": "つき",
+          "romaji": "tsuki",
+          "manifest_and_saved_review_match": true
+        },
+        {
+          "hanzi": "雪",
+          "pinyin": "xuě",
+          "numeric_pinyin": "xue3",
+          "kunyomi": "ゆき",
+          "romaji": "yuki",
+          "manifest_and_saved_review_match": true
+        },
+        {
+          "hanzi": "石",
+          "pinyin": "shí",
+          "numeric_pinyin": "shi2",
+          "kunyomi": "いし",
+          "romaji": "ishi",
+          "manifest_and_saved_review_match": true
+        }
+      ]
+    },
+    "cedict_actual_archived_source_lines_rechecked": {
+      "passed": true,
+      "detail": {
+        "actual_source_lines": 10,
+        "compressed_source_sha256": "dace310e1279fb51666bb8fc743131f9f12b8e6bdb11a36f58087bdf9f1f49df"
+      }
+    },
+    "jmdict_actual_archived_entries_rechecked": {
+      "passed": true,
+      "detail": {
+        "entries": {
+          "1171900": {
+            "glyph": "雨",
+            "reading": "あめ",
+            "orthography_present": true,
+            "reading_present": true
+          },
+          "1193610": {
+            "glyph": "火",
+            "reading": "ひ",
+            "orthography_present": true,
+            "reading_present": true
+          },
+          "1194500": {
+            "glyph": "花",
+            "reading": "はな",
+            "orthography_present": true,
+            "reading_present": true
+          },
+          "1201190": {
+            "glyph": "海",
+            "reading": "うみ",
+            "orthography_present": true,
+            "reading_present": true
+          },
+          "1245290": {
+            "glyph": "空",
+            "reading": "そら",
+            "orthography_present": true,
+            "reading_present": true
+          },
+          "1255430": {
+            "glyph": "月",
+            "reading": "つき",
+            "orthography_present": true,
+            "reading_present": true
+          },
+          "1302680": {
+            "glyph": "山",
+            "reading": "やま",
+            "orthography_present": true,
+            "reading_present": true
+          },
+          "1371260": {
+            "glyph": "水",
+            "reading": "みず",
+            "orthography_present": true,
+            "reading_present": true
+          },
+          "1382440": {
+            "glyph": "石",
+            "reading": "いし",
+            "orthography_present": true,
+            "reading_present": true
+          },
+          "1386500": {
+            "glyph": "雪",
+            "reading": "ゆき",
+            "orthography_present": true,
+            "reading_present": true
+          }
+        },
+        "compressed_source_sha256": "38de0c1aa1fc6b2f1460189c06182589d03c2610511bbbbf9805b8d869ae9cec"
+      }
+    },
+    "three_second_task_post_task_display_and_100uv_spacing_metadata": {
+      "passed": true,
+      "detail": {
+        "baseline_interval_s_half_open": [
+          -1,
+          0
+        ],
+        "baseline_samples": 256,
+        "simulated_task_interval_s_half_open": [
+          0,
+          3
+        ],
+        "simulated_task_samples": 768,
+        "post_task_display_interval_s_half_open": [
+          3,
+          4
+        ],
+        "post_task_display_samples": 256,
+        "task_interval_in_edf_file_seconds": [
+          1,
+          4
+        ],
+        "post_task_interval_in_edf_file_seconds": [
+          4,
+          5
+        ],
+        "recommended_row_spacing_uV": 100,
+        "display_spacing_is_not_a_signal_gain_or_unit_change": true,
+        "interpretation": "NPZ/CSV retain all 5 seconds from -1 through 3.99609375 s; task lasts 3 seconds after t=0, followed by [3,4) for post-task display. EDF starts at task-relative -1 s and places the 3-second task annotation at file time +1 s. 100 uV row spacing is a plotting offset, not a data amplitude rescaling."
+      }
+    },
+    "manifest_unchanged_during_independent_audit": {
+      "passed": true
+    }
+  },
+  "per_word_condition_export_checks": [
+    {
+      "word_id": "01",
+      "condition": "zh",
+      "csv": "data/csv/01-sea-zh-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/01-sea-zh-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 4.999847411646385e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.00195312494679456,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "01",
+      "condition": "ja",
+      "csv": "data/csv/01-sea-ja-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/01-sea-ja-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019531542898079124,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "02",
+      "condition": "zh",
+      "csv": "data/csv/02-mountain-zh-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/02-mountain-zh-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.001953152110644396,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "02",
+      "condition": "ja",
+      "csv": "data/csv/02-mountain-ja-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/02-mountain-ja-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.00000000069889e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.001953153976941735,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "03",
+      "condition": "zh",
+      "csv": "data/csv/03-water-zh-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/03-water-zh-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 4.999999996257998e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019530349986780493,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "03",
+      "condition": "ja",
+      "csv": "data/csv/03-water-ja-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/03-water-ja-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019531546527105093,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "04",
+      "condition": "zh",
+      "csv": "data/csv/04-fire-zh-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/04-fire-zh-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.00000000069889e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.001953154564489523,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "04",
+      "condition": "ja",
+      "csv": "data/csv/04-fire-ja-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/04-fire-ja-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019531538750925392,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "05",
+      "condition": "zh",
+      "csv": "data/csv/05-sky-zh-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/05-sky-zh-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 4.999847411646385e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.001953152961931437,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "05",
+      "condition": "ja",
+      "csv": "data/csv/05-sky-ja-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/05-sky-ja-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019530970890002664,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "06",
+      "condition": "zh",
+      "csv": "data/csv/06-rain-zh-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/06-rain-zh-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.00000000069889e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019531540206116915,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "06",
+      "condition": "ja",
+      "csv": "data/csv/06-rain-ja-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/06-rain-ja-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019531534785386384,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "07",
+      "condition": "zh",
+      "csv": "data/csv/07-flower-zh-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/07-flower-zh-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019531539696657774,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "07",
+      "condition": "ja",
+      "csv": "data/csv/07-flower-ja-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/07-flower-ja-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 4.999999987376214e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019531542898079124,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "08",
+      "condition": "zh",
+      "csv": "data/csv/08-moon-zh-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/08-moon-zh-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019530963468525897,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "08",
+      "condition": "ja",
+      "csv": "data/csv/08-moon-ja-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/08-moon-ja-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019530374252383353,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "09",
+      "condition": "zh",
+      "csv": "data/csv/09-snow-zh-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/09-snow-zh-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019531545117388305,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "09",
+      "condition": "ja",
+      "csv": "data/csv/09-snow-ja-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/09-snow-ja-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.001953154278908187,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "10",
+      "condition": "zh",
+      "csv": "data/csv/10-stone-zh-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/10-stone-zh-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 4.999980926512215e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019531529546554793,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    },
+    {
+      "word_id": "10",
+      "condition": "ja",
+      "csv": "data/csv/10-stone-ja-trial01-SYNTHETIC.csv",
+      "edf": "data/edf/10-stone-ja-trial01-SYNTHETIC.edf",
+      "csv_passed": true,
+      "csv_max_abs_error_uV": 5.000000005139782e-07,
+      "csv_max_time_error_s": 0.0,
+      "edf_passed": true,
+      "edf_max_abs_quantization_error_uV": 0.0019531539624040306,
+      "edf_half_lsb_uV": 0.001953154802777142,
+      "edf_task_onset_from_file_start_s": 1.0,
+      "edf_task_duration_s": 3.0,
+      "edf_task_onset_maps_to_npz_time_s": 0.0,
+      "edf_saturated_samples": 0
+    }
+  ],
+  "limitations": [
+    "CSV contains repeat 1 only, 20 files; NPZ contains all 160 simulated repeats. CSV decimal serialization is not bit-identical to float32 NPZ but stays within 0.5e-6 uV.",
+    "EDF contains repeat 1 only, with int16 affine quantization; not bit-identical to NPZ. EEG labels/order, unit uV and sample counts match. EDF file begins at zero: its +1 s SIMULATED_TASK_ONSET annotation maps to NPZ/CSV task-relative t=0. The task lasts 3 seconds, and task-relative [3,4) is post-task display.",
+    "All 160 trial arrays and seed keys differ; this validates distinct realizations, not empirical statistical independence or regenerated seed reproducibility. Generator was not executed.",
+    "Dictionary reading/orthography claims were rechecked from archived source bytes. Kunyomi classification is corroborated by standard known readings and saved Kanji alive factual rows; the full Kanji alive source payload is not archived locally for another raw-source recheck.",
+    "Intended sense overlap is suitable for labeled simulation, not a claim of perfectly matched natural independent word use. 空 is fixed to sky/そら, 月 to moon/つき, 石 to stone/いし; lexical frequency/polysemy/imageability are not controlled.",
+    "100 uV recommended trace row spacing is a display offset; it does not change signal units, amplitudes or the common gain.",
+    "No real participants, measured inner-speech timing, word-specific empirical EEG template, or language-effect conclusion is established."
+  ]
+}

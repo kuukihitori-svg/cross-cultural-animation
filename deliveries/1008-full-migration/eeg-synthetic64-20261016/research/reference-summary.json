@@ -1,0 +1,480 @@
+{
+  "audit_type": "descriptive source reference only, not class-conditional neural templates",
+  "source_npz": "/workspace/reference-materials/cross-cultural-animation/delivery-51e5f781/files/deliveries/1008-full-migration/eeg-same-channel-multichannel-20261014/TMPSD_V4_S01_30_single_word_trials_raw.npz",
+  "source_sha256": "f3425b88d4d670a3639351fddb0b0746f394001f7e5cbf583666b6951eb6bae6",
+  "shape": [
+    30,
+    64,
+    1000
+  ],
+  "unit": "uV",
+  "sfreq_hz": 1000,
+  "channel_names": [
+    "FP1",
+    "FPZ",
+    "FP2",
+    "AF3",
+    "AF4",
+    "F7",
+    "F5",
+    "F3",
+    "F1",
+    "FZ",
+    "F2",
+    "F4",
+    "F6",
+    "F8",
+    "FT7",
+    "FC5",
+    "FC3",
+    "FC1",
+    "FCZ",
+    "FC2",
+    "FC4",
+    "FC6",
+    "FT8",
+    "T7",
+    "C5",
+    "C3",
+    "C1",
+    "CZ",
+    "C2",
+    "C4",
+    "C6",
+    "T8",
+    "M1",
+    "TP7",
+    "CP5",
+    "CP3",
+    "CP1",
+    "CPZ",
+    "CP2",
+    "CP4",
+    "CP6",
+    "TP8",
+    "M2",
+    "P7",
+    "P5",
+    "P3",
+    "P1",
+    "PZ",
+    "P2",
+    "P4",
+    "P6",
+    "P8",
+    "PO7",
+    "PO5",
+    "PO3",
+    "POZ",
+    "PO4",
+    "PO6",
+    "PO8",
+    "CB1",
+    "O1",
+    "OZ",
+    "O2",
+    "CB2"
+  ],
+  "code_derived_word_mapping": {
+    "1": "要",
+    "2": "医",
+    "3": "吃",
+    "4": "喝",
+    "5": "好",
+    "6": "不",
+    "7": "痛",
+    "8": "帮",
+    "9": "冷",
+    "10": "热"
+  },
+  "raw_sample_quantiles_uV": {
+    "0": -17463.236328125,
+    "0.01": -16690.22271484375,
+    "0.05": -13536.069970703125,
+    "0.25": -7512.3458251953125,
+    "0.5": -4460.030029296875,
+    "0.75": 2220.4273681640625,
+    "0.95": 6259.449243164063,
+    "0.99": 13957.8994921875,
+    "1": 17140.47265625
+  },
+  "trial_channel_DC_mean_quantiles_uV": {
+    "0": -17434.947216796874,
+    "0.01": -16686.045279609374,
+    "0.05": -13533.934082861328,
+    "0.25": -7511.739780273438,
+    "0.5": -4460.547143798828,
+    "0.75": 2214.7759418334963,
+    "0.95": 6259.0211716308595,
+    "0.99": 14044.700231191406,
+    "1": 16130.871309570313
+  },
+  "trial_channel_centered_sd_quantiles_uV": {
+    "0": 1.1657809827287096,
+    "0.01": 1.6204048334312462,
+    "0.05": 2.190474342373665,
+    "0.25": 4.4437735131196625,
+    "0.5": 6.530987055580088,
+    "0.75": 9.12153747182907,
+    "0.95": 29.405590529715248,
+    "0.99": 468.60670841986456,
+    "1": 1058.1946044660112
+  },
+  "trial_channel_ptp_quantiles_uV": {
+    "0": 7.13671875,
+    "0.01": 9.48109130859375,
+    "0.05": 13.2098876953125,
+    "0.25": 25.795654296875,
+    "0.5": 40.153564453125,
+    "0.75": 60.7864990234375,
+    "0.95": 177.07536621093746,
+    "0.99": 1800.8481030273424,
+    "1": 3019.2841796875
+  },
+  "spectral_method": "1-second Hann-window Welch, nperseg=1000, no overlap, per-channel constant detrend, 1-Hz bin spacing. Diagnostic only; source data untouched. Band integration is sum of PSD bins times 1 Hz; half-open frequency bins.",
+  "band_power": {
+    "1-4": {
+      "integrated_power_uV2_quantiles": {
+        "0": 0.03813676521465145,
+        "0.01": 0.24877884117257673,
+        "0.05": 0.8635640103341977,
+        "0.25": 3.6322463040918596,
+        "0.5": 9.573758878513635,
+        "0.75": 24.208751506502388,
+        "0.95": 479.01996659530215,
+        "0.99": 92578.01780034174,
+        "1": 479765.92291325476
+      },
+      "fraction_total_above1Hz_quantiles": {
+        "0": 0.002600591072163126,
+        "0.01": 0.020854901197488753,
+        "0.05": 0.05963279862560454,
+        "0.25": 0.1903271578358659,
+        "0.5": 0.35088697195061563,
+        "0.75": 0.5463449429537242,
+        "0.95": 0.8199676183325659,
+        "0.99": 0.9125439274322357,
+        "1": 0.9933497665135937
+      }
+    },
+    "4-8": {
+      "integrated_power_uV2_quantiles": {
+        "0": 0.03740269777505982,
+        "0.01": 0.14081534890229883,
+        "0.05": 0.35208673535945423,
+        "0.25": 1.4806942939115042,
+        "0.5": 3.4701405139769532,
+        "0.75": 7.8010989573041165,
+        "0.95": 74.21935692393778,
+        "0.99": 1348.7462677390974,
+        "1": 5453.873237734812
+      },
+      "fraction_total_above1Hz_quantiles": {
+        "0": 0.000538025047598474,
+        "0.01": 0.005380008336133715,
+        "0.05": 0.01915153089906824,
+        "0.25": 0.05968698493680047,
+        "0.5": 0.1055983504269247,
+        "0.75": 0.16658581399320724,
+        "0.95": 0.2773791371402079,
+        "0.99": 0.37969040258495834,
+        "1": 0.4783890437175046
+      }
+    },
+    "8-13": {
+      "integrated_power_uV2_quantiles": {
+        "0": 0.01557122267540004,
+        "0.01": 0.09986643343354704,
+        "0.05": 0.23703472604739326,
+        "0.25": 0.944187632984308,
+        "0.5": 1.9198837970818885,
+        "0.75": 4.113190968689974,
+        "0.95": 13.745860094152802,
+        "0.99": 206.1498763879128,
+        "1": 469.74868907119424
+      },
+      "fraction_total_above1Hz_quantiles": {
+        "0": 0.00013940635478195358,
+        "0.01": 0.0011833088049217697,
+        "0.05": 0.00786370838020773,
+        "0.25": 0.028073560291132043,
+        "0.5": 0.0530941471637531,
+        "0.75": 0.09734022317546037,
+        "0.95": 0.1879226597175755,
+        "0.99": 0.26294014366225743,
+        "1": 0.3449176531324152
+      }
+    },
+    "13-30": {
+      "integrated_power_uV2_quantiles": {
+        "0": 0.057884880025317074,
+        "0.01": 0.15167118604306892,
+        "0.05": 0.31135218953638266,
+        "0.25": 1.139085452682093,
+        "0.5": 2.221548410369162,
+        "0.75": 4.17419168899695,
+        "0.95": 17.577380990486766,
+        "0.99": 82.99774725737637,
+        "1": 143.30700625679148
+      },
+      "fraction_total_above1Hz_quantiles": {
+        "0": 9.574575896820938e-05,
+        "0.01": 0.0005833031009060474,
+        "0.05": 0.00525842010992086,
+        "0.25": 0.04489835255648672,
+        "0.5": 0.0691745021835975,
+        "0.75": 0.09973732819652746,
+        "0.95": 0.16445610296975485,
+        "0.99": 0.20901011585759555,
+        "1": 0.29672306830895556
+      }
+    },
+    "30-45": {
+      "integrated_power_uV2_quantiles": {
+        "0": 0.02330818001749842,
+        "0.01": 0.06321057137553233,
+        "0.05": 0.13074909297631032,
+        "0.25": 0.46013287995207086,
+        "0.5": 1.0690735036748151,
+        "0.75": 2.247540386393861,
+        "0.95": 9.445018629848523,
+        "0.99": 27.49892503337303,
+        "1": 110.34043445856399
+      },
+      "fraction_total_above1Hz_quantiles": {
+        "0": 1.5710561372780476e-05,
+        "0.01": 7.071893210888309e-05,
+        "0.05": 0.001499886172409907,
+        "0.25": 0.020788991261474737,
+        "0.5": 0.033695730921668714,
+        "0.75": 0.05281875273423139,
+        "0.95": 0.10340272722322402,
+        "0.99": 0.1443936780386452,
+        "1": 0.19093721369504718
+      }
+    },
+    "45-55": {
+      "integrated_power_uV2_quantiles": {
+        "0": 0.024512157118747865,
+        "0.01": 0.04567585684954574,
+        "0.05": 0.08894047743858692,
+        "0.25": 0.38970008143183105,
+        "0.5": 0.9413516626915435,
+        "0.75": 2.211711919682487,
+        "0.95": 13.272019640246658,
+        "0.99": 31186.1391860207,
+        "1": 32039.443342545608
+      },
+      "fraction_total_above1Hz_quantiles": {
+        "0": 0.00018835157178283846,
+        "0.01": 0.000586919560898537,
+        "0.05": 0.004696875927166382,
+        "0.25": 0.016311733251546303,
+        "0.5": 0.029092160613034705,
+        "0.75": 0.05252747478750361,
+        "0.95": 0.11661706022302659,
+        "0.99": 0.2945415052077563,
+        "1": 0.8918752654936374
+      }
+    },
+    "55-100": {
+      "integrated_power_uV2_quantiles": {
+        "0": 0.07324240335793904,
+        "0.01": 0.12677657980963006,
+        "0.05": 0.2615189390374502,
+        "0.25": 0.8491636898450994,
+        "0.5": 2.6055399547827696,
+        "0.75": 6.424434619669293,
+        "0.95": 18.582911322100692,
+        "0.99": 72.59870013602172,
+        "1": 369.3641311968562
+      },
+      "fraction_total_above1Hz_quantiles": {
+        "0": 2.499458044875875e-05,
+        "0.01": 0.00011179150474266727,
+        "0.05": 0.002285032200263321,
+        "0.25": 0.046113860803567476,
+        "0.5": 0.07787897240042826,
+        "0.75": 0.1284319149955897,
+        "0.95": 0.24978396423389687,
+        "0.99": 0.3254634980655147,
+        "1": 0.4319828980498184
+      }
+    },
+    "100-200": {
+      "integrated_power_uV2_quantiles": {
+        "0": 0.14720556934655132,
+        "0.01": 0.1990904390650946,
+        "0.05": 0.33000396114483616,
+        "0.25": 0.968377017332668,
+        "0.5": 2.9421439292907294,
+        "0.75": 8.179637005583047,
+        "0.95": 43.094635762126636,
+        "0.99": 767.7422192594033,
+        "1": 1063.1906522091024
+      },
+      "fraction_total_above1Hz_quantiles": {
+        "0": 0.000311308775470675,
+        "0.01": 0.0008431731468434429,
+        "0.05": 0.005732200936260046,
+        "0.25": 0.052207175453986704,
+        "0.5": 0.09086798039329569,
+        "0.75": 0.15133784916869597,
+        "0.95": 0.2601655053517562,
+        "0.99": 0.34508769014614493,
+        "1": 0.5258459531158602
+      }
+    },
+    "200-500": {
+      "integrated_power_uV2_quantiles": {
+        "0": 0.26893707891843016,
+        "0.01": 0.3143974130958142,
+        "0.05": 0.36644010230938623,
+        "0.25": 0.6801646083547979,
+        "0.5": 1.4104899286948593,
+        "0.75": 3.9719867683276604,
+        "0.95": 11.900014768248788,
+        "0.99": 206.38504300316185,
+        "1": 303.81641924609926
+      },
+      "fraction_total_above1Hz_quantiles": {
+        "0": 0.0001738845200432481,
+        "0.01": 0.00047848334976528345,
+        "0.05": 0.00334973526925888,
+        "0.25": 0.031818558471617346,
+        "0.5": 0.05250253235454555,
+        "0.75": 0.08565293236028075,
+        "0.95": 0.14928340495360218,
+        "0.99": 0.18968600085727136,
+        "1": 0.28839988683022066
+      }
+    }
+  },
+  "sqrt_power_1_to45Hz_quantiles_uV": {
+    "0": 0.6200779774776253,
+    "0.01": 1.1028959999448031,
+    "0.05": 1.6395046782947917,
+    "0.25": 3.2334059571048748,
+    "0.5": 4.759380491901041,
+    "0.75": 6.775609078072653,
+    "0.95": 23.309980376211076,
+    "0.99": 306.4640989198865,
+    "1": 693.6101768767613
+  },
+  "sqrt_power_1_to30Hz_quantiles_uV": {
+    "0": 0.5994481937642308,
+    "0.01": 1.0496547860960015,
+    "0.05": 1.5839652351910136,
+    "0.25": 3.1091708320834757,
+    "0.5": 4.530281103582071,
+    "0.75": 6.477357582753447,
+    "0.95": 23.295775748203102,
+    "0.99": 306.4384175230973,
+    "1": 693.6056614785991
+  },
+  "demeaned_spatial_off_diagonal_correlation_quantiles": {
+    "0": -0.8853039857137203,
+    "0.01": -0.7299146773891672,
+    "0.05": -0.6008590843474165,
+    "0.25": -0.14902080561838774,
+    "0.5": 0.16921207028796809,
+    "0.75": 0.5078624011611952,
+    "0.95": 0.8408512665592464,
+    "0.99": 0.9574636622302463,
+    "1": 0.9991763582856688
+  },
+  "diagnostic_common_average_spatial_correlation_quantiles": {
+    "0": -0.9852011085755198,
+    "0.01": -0.8332494675187564,
+    "0.05": -0.5217439115534456,
+    "0.25": 0.3867677068697726,
+    "0.5": 0.6921914004636444,
+    "0.75": 0.8623194947099468,
+    "0.95": 0.9620521869939296,
+    "0.99": 0.9876740129301297,
+    "1": 0.9992688106127189
+  },
+  "trial_first_PC_fraction_quantiles": {
+    "0": 0.5585726449104078,
+    "0.01": 0.560686931887305,
+    "0.05": 0.5688202889987549,
+    "0.25": 0.6410243867112688,
+    "0.5": 0.7862002107400021,
+    "0.75": 0.8699585353646888,
+    "0.95": 0.9424409696168267,
+    "0.99": 0.9665507013076323,
+    "1": 0.972025525380913
+  },
+  "CZ_column_centered_sd_quantiles_uV": {
+    "0": 1.1657809827287096,
+    "0.01": 1.1959093012798712,
+    "0.05": 1.2765171286370867,
+    "0.25": 1.5645222956242364,
+    "0.5": 1.697189237927118,
+    "0.75": 2.032453369114329,
+    "0.95": 2.282169313537313,
+    "0.99": 2.3351335026102586,
+    "1": 2.3501399970407237
+  },
+  "limitations": [
+    "One subject, 30 cue-locked 1-second excerpts, not a population amplitude standard.",
+    "Code-derived Chinese word labels lack original run-to-filename log; no Japanese original reference in this file.",
+    "Large raw DC offsets and broad channel correlations are source recording properties, not recommended synthetic target offsets.",
+    "One second gives 1-Hz spectral resolution and unstable low-frequency estimates; do not infer word-specific theta/alpha effects.",
+    "CAR statistics are an analysis diagnostic, not a source re-reference or recommended attempt to reconstruct original reference."
+  ],
+  "reference_interpretation": {
+    "BIDS_sidecar_declares": "Cz reference and software filter 1-120 Hz",
+    "original_Curry_reference_stage_verified": false,
+    "reason": "Original DPO only records NumRefChannels=0 without independently confirming Cz reference at the CDT stage; stored CZ is nonzero. This does not prove that the original data was unreferenced.",
+    "physical_unit_evidence": "DPO DataUnit=uV; CommonScale=1; CommonOffset=0",
+    "code_derived_event_mapping": "1要、2医、3吃、4喝、5好、6不、7痛、8帮、9冷、10热; no original run-to-filename log",
+    "source_neural_word_templates_estimated": false
+  },
+  "simulation_recommendations": {
+    "model": "X(language,word,trial,t) = R * (A_subject * [colored_background + shared_semantic_components + variable_phonological_components] + independent_sensor_noise)",
+    "projection": "Use smooth signed source topographies on an explicitly approximate label-based scalp geometry. Call it a toy source mixture unless an actual head forward model is used. Keep montage/projection and reference definition matched across languages; allow symmetric subject/trial random effects.",
+    "reference": "Define virtual common average over the exact 64 stored channel names: R=I-11^T/64. Include M1/M2/CB1/CB2 only if the reference set is explicitly declared. All-channel CAR implies timewise channel mean approximately zero and spatial rank <=63.",
+    "amplitude": "For the clean demonstration component, a provisional target median centered channel SD 4-12 uV and typical peak-to-peak 20-80 uV is compatible with the central range of this small reference. Do not fit raw millivolt DC offsets or 99th-percentile outlier amplitudes. These are design choices, not population norms.",
+    "background": "Independent trial realizations of 1/f-like colored source activity with multiple latent components, optional broad alpha/theta/beta peaks, plus small independent sensor noise. Mix sources before reference to create spatial covariance; avoid 64 identical channels or wholly independent sensor noise.",
+    "semantics": "Share word-level semantic latent parameter distributions across Chinese/Japanese, not the same noise sample or copied waveform. Treat source semantics as simulation assumptions, never as measured word-specific neural templates.",
+    "phonology": "Use language/word prompt pronunciation attributes to design variable multi-pulse timing, with substantial trial jitter and overlapping duration/amplitude distributions. Do not make every Japanese trial larger/slower, and do not encode a constant language offset. Do not equate orthographic length with an observed neural timing ground truth.",
+    "event_component": "Use weak cue/task-locked components with jitter, rather than claiming a true inner-speech-onset ERP. Synthetic cue onset and synthetic mental onset may be recorded separately.",
+    "SNR": "Keep semantic/phonological modulation modest relative to background and vary across trials; document chosen SNR. Avoid deterministic class templates that make all ten words trivially separable.",
+    "sampling_and_epochs": "Use an exact time grid arange(N)/sfreq; pick the same sampling rate and epoch duration for both languages. If post-cue phonological duration varies, generate a longer buffer then crop, rather than time-stretching the entire EEG waveform.",
+    "provenance": "Every artifact should state synthetic=true, unit=uV, seed and generator version, reference and its exact channel set, design prompt labels/readings, and that it contains no acquired Japanese/Chinese word-response evidence. Real source traces are not reused.",
+    "plots": "Match physical y-axis scales for intended amplitude comparisons and mark plots prominently as simulated. Any per-panel normalization/vertical offsets must be explicit."
+  },
+  "source_evidence": [
+    {
+      "path": "/workspace/reference-materials/cross-cultural-animation/delivery-51e5f781/files/deliveries/1008-full-migration/eeg-same-channel-multichannel-20261014/channel-order.csv",
+      "line": 1,
+      "use": "Exact channel ordering and units only"
+    },
+    {
+      "path": "/workspace/reference-materials/cross-cultural-animation/delivery-51e5f781/files/deliveries/1008-full-migration/eeg-same-channel-multichannel-20261014/manifest.json",
+      "line": 23,
+      "use": "TTL cue epoch and onset limitation"
+    },
+    {
+      "path": "/workspace/reference-materials/cross-cultural-animation/delivery-51e5f781/files/deliveries/1008-full-migration/eeg-same-channel-multichannel-20261014/manifest.json",
+      "line": 38,
+      "use": "Derived labels and absent run-to-filename log"
+    },
+    {
+      "path": "/workspace/reference-materials/cross-cultural-animation/delivery-51e5f781/files/deliveries/1008-full-migration/eeg-same-channel-multichannel-20261014/common-channel-audit/source-snapshots/chinese/S01.cdt.dpo",
+      "line": 38,
+      "use": "Original unit and scaling"
+    },
+    {
+      "path": "/workspace/reference-materials/cross-cultural-animation/delivery-51e5f781/files/deliveries/1008-full-migration/eeg-same-channel-multichannel-20261014/common-channel-audit/source-snapshots/chinese/S01.cdt.dpo",
+      "line": 42,
+      "use": "Reference-channel-count metadata"
+    },
+    {
+      "path": "/workspace/reference-materials/cross-cultural-animation/delivery-51e5f781/files/deliveries/1008-full-migration/eeg-same-channel-multichannel-20261014/common-channel-audit/source-snapshots/chinese/task-imagined_speech_eeg.json",
+      "line": 1,
+      "use": "Sidecar reference/filter declaration, not proof of original CDT preprocessing stage"
+    }
+  ]
+}

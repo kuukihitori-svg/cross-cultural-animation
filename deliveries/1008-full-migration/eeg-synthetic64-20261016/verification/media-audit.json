@@ -1,0 +1,370 @@
+{
+  "synthetic": true,
+  "render_script": "tools/render_media.py",
+  "selected_repeat_one_based": 1,
+  "all64_figures": 10,
+  "focus8_figures": 10,
+  "overview": "figures/10words-overview.png",
+  "HD_video_poster": "figures/video-preview.png",
+  "same_time_axis_all_words_and_conditions_s": [
+    -1,
+    4
+  ],
+  "common_channel_baseline_spacing_uV": 100,
+  "same_pixel_per_uV_within_each_output_kind": true,
+  "independent_amplitude_normalization": false,
+  "text_and_tick_boundaries_checked_layouts": 30,
+  "text_or_ticks_outside_canvas": [],
+  "all64_lines_per_video_language": 64,
+  "focus_channels": [
+    "F3",
+    "F4",
+    "FC5",
+    "FC6",
+    "C3",
+    "C4",
+    "CP5",
+    "CP6"
+  ],
+  "video_timing": {
+    "word_duration_s": 6,
+    "fps": 30,
+    "initial_hold_s": 0.5,
+    "signal_window_s": 5,
+    "cursor_playback_rate": 1,
+    "final_hold_s": 0.5
+  },
+  "figures": [
+    {
+      "path": "figures/01-sea-all64.png",
+      "pixels": [
+        2000,
+        2200
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/01-sea-focus.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/02-mountain-all64.png",
+      "pixels": [
+        2000,
+        2200
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/02-mountain-focus.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/03-water-all64.png",
+      "pixels": [
+        2000,
+        2200
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/03-water-focus.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/04-fire-all64.png",
+      "pixels": [
+        2000,
+        2200
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/04-fire-focus.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/05-sky-all64.png",
+      "pixels": [
+        2000,
+        2200
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/05-sky-focus.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/06-rain-all64.png",
+      "pixels": [
+        2000,
+        2200
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/06-rain-focus.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/07-flower-all64.png",
+      "pixels": [
+        2000,
+        2200
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/07-flower-focus.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/08-moon-all64.png",
+      "pixels": [
+        2000,
+        2200
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/08-moon-focus.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/09-snow-all64.png",
+      "pixels": [
+        2000,
+        2200
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/09-snow-focus.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/10-stone-all64.png",
+      "pixels": [
+        2000,
+        2200
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/10-stone-focus.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/10words-overview.png",
+      "pixels": [
+        1920,
+        2840
+      ],
+      "decode_passed": true
+    },
+    {
+      "path": "figures/video-preview.png",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "decode_passed": true
+    }
+  ],
+  "watermark": {
+    "text": "合成模拟 SYNTHETIC / 非实测；差异为模型设定",
+    "per_frame_fixed_header_in_render_code": true,
+    "header_has_no_canvas_boundary_contact": true,
+    "HD": {
+      "frames_checked": 1800,
+      "ROI_xywh": [
+        680,
+        80,
+        560,
+        48
+      ],
+      "minimum_red_ink_pixels": 4524,
+      "maximum_RGB_mean_absolute_difference_from_first_frame": 2.030902777777778,
+      "passed": true
+    },
+    "720p": {
+      "frames_checked": 1800,
+      "ROI_xywh": [
+        453,
+        53,
+        374,
+        32
+      ],
+      "minimum_red_ink_pixels": 1569,
+      "maximum_RGB_mean_absolute_difference_from_first_frame": 6.44164995543672,
+      "minimum_normalized_template_correlation": 0.9881170424339387,
+      "passed": true
+    },
+    "threshold_note": "An initial absolute-RGB difference threshold of 4 was too strict for lossy 720p rate-controlled encoding (actual max 6.44/255). All-frame structural-template correlation and red-ink coverage passed; a decoded 720p frame was also visually inspected for the complete readable text."
+  },
+  "videos": [
+    {
+      "path": "previews/synthetic-10words-64ch-1080p.mp4",
+      "bytes": 12612823,
+      "sha256": "208702cf5d5666c6842e77cf5b2a518f8b16135ad74a5e2035bd6154b7e5dc4a",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 1800,
+      "duration_s": 60
+    },
+    {
+      "path": "previews/synthetic-10words-64ch-720p.mp4",
+      "bytes": 5605684,
+      "sha256": "638de2650fd1c010c5305cc72bd62e5153954cb2b2a2dfa31732bc3a9f4d4ace",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 1800,
+      "duration_s": 60
+    },
+    {
+      "path": "previews/words/01-sea.mp4",
+      "bytes": 1257430,
+      "sha256": "9ded07a06a0fcae4d57afa99b8f03822b403fc79aa9fc9a157a9b677e2b9e9c3",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 180,
+      "duration_s": 6
+    },
+    {
+      "path": "previews/words/02-mountain.mp4",
+      "bytes": 1252287,
+      "sha256": "03d338e89b879ddb879b7b203f9909da7cb0bc6beb766dca8c84152889d3578a",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 180,
+      "duration_s": 6
+    },
+    {
+      "path": "previews/words/03-water.mp4",
+      "bytes": 1254876,
+      "sha256": "4f4cdecc268bf445846573370824ad85aa438e384a8c42e4077eb923918525e1",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 180,
+      "duration_s": 6
+    },
+    {
+      "path": "previews/words/04-fire.mp4",
+      "bytes": 1265595,
+      "sha256": "de21c189aef03d42212677ceb9fcde3ead15713d7e7226bc799baec09d9dcef1",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 180,
+      "duration_s": 6
+    },
+    {
+      "path": "previews/words/05-sky.mp4",
+      "bytes": 1263792,
+      "sha256": "e3497afb6bc095bbb3c53a443b06d5e8689fe08ac0cd55f3bf7cfa645b303988",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 180,
+      "duration_s": 6
+    },
+    {
+      "path": "previews/words/06-rain.mp4",
+      "bytes": 1271714,
+      "sha256": "468e895bb41b2ecc9f1e5f06433a6f2bde9c4ea0512d0d78917b5ca339871fb9",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 180,
+      "duration_s": 6
+    },
+    {
+      "path": "previews/words/07-flower.mp4",
+      "bytes": 1250394,
+      "sha256": "173d8bb72f7af9f932d8101ffd566043380b8c828f1b9733c40f87c5ac582e24",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 180,
+      "duration_s": 6
+    },
+    {
+      "path": "previews/words/08-moon.mp4",
+      "bytes": 1283881,
+      "sha256": "16756dc1d0254a6e102d1f4221cbb32b66ba7521592d32a3f7703d5feea0d9c7",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 180,
+      "duration_s": 6
+    },
+    {
+      "path": "previews/words/09-snow.mp4",
+      "bytes": 1256751,
+      "sha256": "55d41c2d3b5dbd9181251e6642f2db1e044f5ad1b60fa0a4c61a00c81600e9a8",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 180,
+      "duration_s": 6
+    },
+    {
+      "path": "previews/words/10-stone.mp4",
+      "bytes": 1262938,
+      "sha256": "b28026a04581e6640bbba4042ced5f0336d083381d3386b28b04241fc2c23b6b",
+      "full_decode_passed_during_render": true,
+      "h264_yuv420p_30fps": true,
+      "faststart_checked": true,
+      "frames": 180,
+      "duration_s": 6
+    }
+  ],
+  "manual_visual_review": "Sea 8-channel figure, sea HD frame at 3 seconds, and sea 720p frame at 3 seconds were actually viewed. Other media receive numeric/layout/decode validation, not a claim of complete manual video review.",
+  "source_data_modified": false
+}

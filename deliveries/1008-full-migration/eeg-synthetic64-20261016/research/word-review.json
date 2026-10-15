@@ -1,0 +1,915 @@
+{
+  "schema_version": 1,
+  "review_date_client": "2026-10-16 Australia/Perth",
+  "scope_zh": "为明确标注的64通道合成内言语演示核验10组同形汉字的指定普通话和日语训读；不代表已招募参与者、实际记录或已验证中日脑电差异。",
+  "lexical_summary": {
+    "reviewed_pairs": 10,
+    "all_requested_pinyin_and_japanese_readings_found": true,
+    "all_japanese_readings_explicitly_classified_as_kunyomi_in_independent_source": true,
+    "same_visible_hanzi_strings": true,
+    "all_are_perfectly_matched_independent_words": "not claimed; intended concept overlap checked, lexical frequency/polysemy/imageability not experimentally matched",
+    "exact_erp_latencies_or_amplitude_effects_supported_by_this_review": false,
+    "requires_fixed_sense_and_reading": [
+      "空＝天空／kōng／そら",
+      "月＝月亮／yuè／つき",
+      "石＝石头／shí／いし"
+    ],
+    "japanese_mora_counts": {
+      "海": 2,
+      "山": 2,
+      "水": 2,
+      "火": 1,
+      "空": 2,
+      "雨": 2,
+      "花": 2,
+      "月": 2,
+      "雪": 2,
+      "石": 2
+    },
+    "final_glyph_order": [
+      "海",
+      "山",
+      "水",
+      "火",
+      "空",
+      "雨",
+      "花",
+      "月",
+      "雪",
+      "石"
+    ]
+  },
+  "provenance": {
+    "cedict": {
+      "archive": "/workspace/reference-materials/cross-cultural-animation/delivery-51e5f781/files/deliveries/1008-full-migration/eeg-corpus-1000-20261014/downloads/dictionary-sources-02.zip",
+      "member": "lexicon/sources/cedict.txt.gz",
+      "compressed_source_sha256": "dace310e1279fb51666bb8fc743131f9f12b8e6bdb11a36f58087bdf9f1f49df",
+      "license": "CC BY-SA 4.0, as recorded in the archived source manifest"
+    },
+    "jmdict": {
+      "archive": "/workspace/reference-materials/cross-cultural-animation/delivery-51e5f781/files/deliveries/1008-full-migration/eeg-corpus-1000-20261014/downloads/dictionary-sources-01.zip",
+      "member": "lexicon/sources/JMdict_e.gz",
+      "compressed_source_sha256": "38de0c1aa1fc6b2f1460189c06182589d03c2610511bbbbf9805b8d869ae9cec",
+      "license": "CC BY-SA 4.0, as recorded in the archived source manifest"
+    },
+    "kunyomi_source": {
+      "name": "Kanji alive language-data/ka_data.csv",
+      "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+      "method": "Read through connected GitHub fetch, compare pinned and master copies, retain only the ten factual reading rows. All ten selected readings appear explicitly in kunyomi_ja, separate from onyomi_ja.",
+      "full_source_payload_saved": false
+    }
+  },
+  "words": [
+    {
+      "id": "01",
+      "glyph": "海",
+      "chinese_pinyin": "hǎi",
+      "chinese_numeric_pinyin": "hai3",
+      "japanese_kana": "うみ",
+      "japanese_reading_type": "kunyomi",
+      "japanese_mora_count": 2,
+      "mandarin_syllable_count": 1,
+      "shared_intended_concept_en": "sea / ocean",
+      "intended_concept_zh": "海／海洋",
+      "stroke_count_kanjialive": 9,
+      "reading_verified": true,
+      "strict_equivalent_independent_word_pair": null,
+      "cedict": {
+        "source_line_one_based": 65289,
+        "original_line": "海 海 [hai3] /ocean/sea/CL:個|个[ge4],片[pian4]/great number of people or things/(dialect) numerous/"
+      },
+      "jmdict": {
+        "entry_id": 1201190,
+        "selected_reading": "うみ",
+        "orthographies": [
+          "海"
+        ],
+        "compatible_senses": [
+          {
+            "sense_one_based": 1,
+            "english_glosses": [
+              "sea",
+              "ocean",
+              "waters"
+            ],
+            "information": []
+          }
+        ],
+        "all_readings": [
+          "うみ",
+          "み",
+          "わた",
+          "わだ"
+        ]
+      },
+      "kunyomi_classification_source": {
+        "dataset": "Kanji alive ka_data.csv",
+        "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+        "kunyomi_ja_column": "うみ",
+        "onyomi_ja_column": "カイ",
+        "selected_reading_is_listed_in_kunyomi_column": true
+      },
+      "caution_zh": "选择海洋义，不用人名／姓氏义。日语词条另有み、わた、わだ等过时读法，本片固定うみ。",
+      "word_specific_measured_eeg_claim": false
+    },
+    {
+      "id": "02",
+      "glyph": "山",
+      "chinese_pinyin": "shān",
+      "chinese_numeric_pinyin": "shan1",
+      "japanese_kana": "やま",
+      "japanese_reading_type": "kunyomi",
+      "japanese_mora_count": 2,
+      "mandarin_syllable_count": 1,
+      "shared_intended_concept_en": "mountain / hill",
+      "intended_concept_zh": "山",
+      "stroke_count_kanjialive": 3,
+      "reading_verified": true,
+      "strict_equivalent_independent_word_pair": null,
+      "cedict": {
+        "source_line_one_based": 35627,
+        "original_line": "山 山 [shan1] /mountain; hill (CL:座[zuo4])/(coll.) small bundle of straw for silkworms to spin cocoons on/"
+      },
+      "jmdict": {
+        "entry_id": 1302680,
+        "selected_reading": "やま",
+        "orthographies": [
+          "山"
+        ],
+        "compatible_senses": [
+          {
+            "sense_one_based": 1,
+            "english_glosses": [
+              "mountain",
+              "hill"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 2,
+            "english_glosses": [
+              "mine"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 3,
+            "english_glosses": [
+              "(mountain) forest"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 4,
+            "english_glosses": [
+              "heap",
+              "pile",
+              "stack",
+              "mountain"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 5,
+            "english_glosses": [
+              "protruding or high part of an object",
+              "crown (of a hat)",
+              "thread (of a screw)",
+              "tread (of a tire)"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 6,
+            "english_glosses": [
+              "climax",
+              "peak",
+              "critical point"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 7,
+            "english_glosses": [
+              "guess",
+              "speculation",
+              "gamble"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 8,
+            "english_glosses": [
+              "(criminal) case",
+              "crime"
+            ],
+            "information": [
+              "police and crime reporter jargon; usu. written as ヤマ"
+            ]
+          },
+          {
+            "sense_one_based": 9,
+            "english_glosses": [
+              "mountain climbing",
+              "mountaineering"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 10,
+            "english_glosses": [
+              "festival float (esp. one mounted with a decorative halberd)"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 11,
+            "english_glosses": [
+              "deck (from which players draw cards)",
+              "draw pile",
+              "stock"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 12,
+            "english_glosses": [
+              "wall",
+              "wall tile"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 13,
+            "english_glosses": [
+              "wild"
+            ],
+            "information": [
+              "before the name of a plant or animal"
+            ]
+          }
+        ],
+        "all_readings": [
+          "やま",
+          "ヤマ"
+        ]
+      },
+      "kunyomi_classification_source": {
+        "dataset": "Kanji alive ka_data.csv",
+        "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+        "kunyomi_ja_column": "やま",
+        "onyomi_ja_column": "サン",
+        "selected_reading_is_listed_in_kunyomi_column": true
+      },
+      "caution_zh": "选择山岳义；不用堆积、矿山、案件等扩展义，也不用日语地名后缀さん／ざん。",
+      "word_specific_measured_eeg_claim": false
+    },
+    {
+      "id": "03",
+      "glyph": "水",
+      "chinese_pinyin": "shuǐ",
+      "chinese_numeric_pinyin": "shui3",
+      "japanese_kana": "みず",
+      "japanese_reading_type": "kunyomi",
+      "japanese_mora_count": 2,
+      "mandarin_syllable_count": 1,
+      "shared_intended_concept_en": "water",
+      "intended_concept_zh": "水",
+      "stroke_count_kanjialive": 4,
+      "reading_verified": true,
+      "strict_equivalent_independent_word_pair": null,
+      "cedict": {
+        "source_line_one_based": 62264,
+        "original_line": "水 水 [shui3] /water/(after a name) ... River/to swim (used mostly in 會水|会水[hui4 shui3] and 水性[shui3 xing4])/(coll.) lacking in substance; shoddy/(bound form) additional cost; extra income/classifier for washings of a garment/"
+      },
+      "jmdict": {
+        "entry_id": 1371260,
+        "selected_reading": "みず",
+        "orthographies": [
+          "水"
+        ],
+        "compatible_senses": [
+          {
+            "sense_one_based": 1,
+            "english_glosses": [
+              "water (esp. cool or cold)"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 2,
+            "english_glosses": [
+              "fluid (esp. in an animal tissue)",
+              "liquid"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 3,
+            "english_glosses": [
+              "flood",
+              "floodwaters"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 4,
+            "english_glosses": [
+              "water offered to wrestlers just prior to a bout"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 5,
+            "english_glosses": [
+              "break granted to wrestlers engaged in a prolonged bout"
+            ],
+            "information": []
+          }
+        ],
+        "all_readings": [
+          "みず"
+        ]
+      },
+      "kunyomi_classification_source": {
+        "dataset": "Kanji alive ka_data.csv",
+        "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+        "kunyomi_ja_column": "みず",
+        "onyomi_ja_column": "スイ",
+        "selected_reading_is_listed_in_kunyomi_column": true
+      },
+      "caution_zh": "日语みず的首义尤其指冷／凉水；本片固定普通水，不用星期三すい或附加收益等中文扩展义。",
+      "word_specific_measured_eeg_claim": false
+    },
+    {
+      "id": "04",
+      "glyph": "火",
+      "chinese_pinyin": "huǒ",
+      "chinese_numeric_pinyin": "huo3",
+      "japanese_kana": "ひ",
+      "japanese_reading_type": "kunyomi",
+      "japanese_mora_count": 1,
+      "mandarin_syllable_count": 1,
+      "shared_intended_concept_en": "fire / flame",
+      "intended_concept_zh": "火",
+      "stroke_count_kanjialive": 4,
+      "reading_verified": true,
+      "strict_equivalent_independent_word_pair": null,
+      "cedict": {
+        "source_line_one_based": 68967,
+        "original_line": "火 火 [huo3] /fire/urgent/ammunition/fiery or flaming/internal heat (Chinese medicine)/hot (popular)/classifier for military units (old)/Kangxi radical 86/"
+      },
+      "jmdict": {
+        "entry_id": 1193610,
+        "selected_reading": "ひ",
+        "orthographies": [
+          "火"
+        ],
+        "compatible_senses": [
+          {
+            "sense_one_based": 1,
+            "english_glosses": [
+              "fire",
+              "flame",
+              "blaze"
+            ],
+            "information": []
+          }
+        ],
+        "all_readings": [
+          "ひ"
+        ]
+      },
+      "kunyomi_classification_source": {
+        "dataset": "Kanji alive ka_data.csv",
+        "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+        "kunyomi_ja_column": "ひ",
+        "onyomi_ja_column": "カ",
+        "selected_reading_is_listed_in_kunyomi_column": true
+      },
+      "caution_zh": "日语ひ为1拍，其余九项为2拍；不可把所有日语目标统一假设为两拍。固定火焰义，不用星期二か。",
+      "word_specific_measured_eeg_claim": false
+    },
+    {
+      "id": "05",
+      "glyph": "空",
+      "chinese_pinyin": "kōng",
+      "chinese_numeric_pinyin": "kong1",
+      "japanese_kana": "そら",
+      "japanese_reading_type": "kunyomi",
+      "japanese_mora_count": 2,
+      "mandarin_syllable_count": 1,
+      "shared_intended_concept_en": "sky / air",
+      "intended_concept_zh": "天空",
+      "stroke_count_kanjialive": 8,
+      "reading_verified": true,
+      "strict_equivalent_independent_word_pair": false,
+      "cedict": {
+        "source_line_one_based": 82080,
+        "original_line": "空 空 [kong1] /empty/air/sky/in vain/"
+      },
+      "jmdict": {
+        "entry_id": 1245290,
+        "selected_reading": "そら",
+        "orthographies": [
+          "空",
+          "虚"
+        ],
+        "compatible_senses": [
+          {
+            "sense_one_based": 1,
+            "english_glosses": [
+              "sky",
+              "the air",
+              "the heavens"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 2,
+            "english_glosses": [
+              "weather"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 3,
+            "english_glosses": [
+              "far-off place",
+              "distant place"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 4,
+            "english_glosses": [
+              "state of mind",
+              "feeling"
+            ],
+            "information": [
+              "often as 〜空もない"
+            ]
+          },
+          {
+            "sense_one_based": 5,
+            "english_glosses": [
+              "(from) memory",
+              "(by) heart"
+            ],
+            "information": [
+              "usu. as 空で"
+            ]
+          },
+          {
+            "sense_one_based": 6,
+            "english_glosses": [
+              "falsehood",
+              "lie"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 7,
+            "english_glosses": [
+              "somehow",
+              "vaguely"
+            ],
+            "information": [
+              "before an adjective"
+            ]
+          },
+          {
+            "sense_one_based": 8,
+            "english_glosses": [
+              "fake"
+            ],
+            "information": [
+              "before a noun or a verb"
+            ]
+          }
+        ],
+        "all_readings": [
+          "そら"
+        ]
+      },
+      "kunyomi_classification_source": {
+        "dataset": "Kanji alive ka_data.csv",
+        "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+        "kunyomi_ja_column": "そら、あ、から、むな、あく、あき、あける、から、むなしい、むなしさ",
+        "onyomi_ja_column": "クウ",
+        "selected_reading_is_listed_in_kunyomi_column": true
+      },
+      "caution_zh": "必须给出天空语义提示。中文空也常指empty且有kòng；日语空另有から、くう等词条。相同字形不保证受试者自动选同一词义或读音。",
+      "word_specific_measured_eeg_claim": false
+    },
+    {
+      "id": "06",
+      "glyph": "雨",
+      "chinese_pinyin": "yǔ",
+      "chinese_numeric_pinyin": "yu3",
+      "japanese_kana": "あめ",
+      "japanese_reading_type": "kunyomi",
+      "japanese_mora_count": 2,
+      "mandarin_syllable_count": 1,
+      "shared_intended_concept_en": "rain",
+      "intended_concept_zh": "雨",
+      "stroke_count_kanjialive": 8,
+      "reading_verified": true,
+      "strict_equivalent_independent_word_pair": null,
+      "cedict": {
+        "source_line_one_based": 116651,
+        "original_line": "雨 雨 [yu3] /rain/CL:陣|阵[zhen4],場|场[chang2]/"
+      },
+      "jmdict": {
+        "entry_id": 1171900,
+        "selected_reading": "あめ",
+        "orthographies": [
+          "雨"
+        ],
+        "compatible_senses": [
+          {
+            "sense_one_based": 1,
+            "english_glosses": [
+              "rain"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 2,
+            "english_glosses": [
+              "rainy day",
+              "rainy weather"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 3,
+            "english_glosses": [
+              "the November suit (in hanafuda)"
+            ],
+            "information": []
+          }
+        ],
+        "all_readings": [
+          "あめ"
+        ]
+      },
+      "kunyomi_classification_source": {
+        "dataset": "Kanji alive ka_data.csv",
+        "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+        "kunyomi_ja_column": "あめ、あま",
+        "onyomi_ja_column": "ウ",
+        "selected_reading_is_listed_in_kunyomi_column": true
+      },
+      "caution_zh": "中文名词yǔ，不用文言动词yù；日语单独目标固定あめ，不用复合词成分あま。日语同音词可能有不同音高重音，本核验未指定或测量方言音高。",
+      "word_specific_measured_eeg_claim": false
+    },
+    {
+      "id": "07",
+      "glyph": "花",
+      "chinese_pinyin": "huā",
+      "chinese_numeric_pinyin": "hua1",
+      "japanese_kana": "はな",
+      "japanese_reading_type": "kunyomi",
+      "japanese_mora_count": 2,
+      "mandarin_syllable_count": 1,
+      "shared_intended_concept_en": "flower / blossom",
+      "intended_concept_zh": "花",
+      "stroke_count_kanjialive": 7,
+      "reading_verified": true,
+      "strict_equivalent_independent_word_pair": null,
+      "cedict": {
+        "source_line_one_based": 93275,
+        "original_line": "花 花 [hua1] /flower/blossom/CL:朵[duo3],支[zhi1],束[shu4],把[ba3],盆[pen2],簇[cu4]/fancy pattern/florid/to spend (money, time)/(coll.) lecherous/lustful/"
+      },
+      "jmdict": {
+        "entry_id": 1194500,
+        "selected_reading": "はな",
+        "orthographies": [
+          "花",
+          "華"
+        ],
+        "compatible_senses": [
+          {
+            "sense_one_based": 1,
+            "english_glosses": [
+              "flower",
+              "blossom",
+              "bloom",
+              "petal"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 2,
+            "english_glosses": [
+              "cherry blossom"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 3,
+            "english_glosses": [
+              "beauty"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 4,
+            "english_glosses": [
+              "blooming (esp. of cherry blossoms)"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 5,
+            "english_glosses": [
+              "ikebana"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 6,
+            "english_glosses": [
+              "hanafuda"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 7,
+            "english_glosses": [
+              "(the) best"
+            ],
+            "information": [
+              "usu. as 〜が花"
+            ]
+          },
+          {
+            "sense_one_based": 8,
+            "english_glosses": [
+              "glorious",
+              "lovely"
+            ],
+            "information": []
+          }
+        ],
+        "all_readings": [
+          "はな"
+        ]
+      },
+      "kunyomi_classification_source": {
+        "dataset": "Kanji alive ka_data.csv",
+        "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+        "kunyomi_ja_column": "はな",
+        "onyomi_ja_column": "カ",
+        "selected_reading_is_listed_in_kunyomi_column": true
+      },
+      "caution_zh": "固定花朵义，不用中文花费／花纹义或日语其他扩展义；はな也与鼻同音，字形／语义提示需固定。",
+      "word_specific_measured_eeg_claim": false
+    },
+    {
+      "id": "08",
+      "glyph": "月",
+      "chinese_pinyin": "yuè",
+      "chinese_numeric_pinyin": "yue4",
+      "japanese_kana": "つき",
+      "japanese_reading_type": "kunyomi",
+      "japanese_mora_count": 2,
+      "mandarin_syllable_count": 1,
+      "shared_intended_concept_en": "Moon",
+      "intended_concept_zh": "月亮",
+      "stroke_count_kanjialive": 4,
+      "reading_verified": true,
+      "strict_equivalent_independent_word_pair": null,
+      "cedict": {
+        "source_line_one_based": 54792,
+        "original_line": "月 月 [yue4] /moon/month/monthly/CL:個|个[ge4],輪|轮[lun2]/"
+      },
+      "jmdict": {
+        "entry_id": 1255430,
+        "selected_reading": "つき",
+        "orthographies": [
+          "月"
+        ],
+        "compatible_senses": [
+          {
+            "sense_one_based": 1,
+            "english_glosses": [
+              "Moon"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 2,
+            "english_glosses": [
+              "month"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 3,
+            "english_glosses": [
+              "moonlight"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 4,
+            "english_glosses": [
+              "(a) moon",
+              "natural satellite"
+            ],
+            "information": []
+          }
+        ],
+        "all_readings": [
+          "つき"
+        ]
+      },
+      "kunyomi_classification_source": {
+        "dataset": "Kanji alive ka_data.csv",
+        "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+        "kunyomi_ja_column": "つき",
+        "onyomi_ja_column": "ゲツ、ガツ",
+        "selected_reading_is_listed_in_kunyomi_column": true
+      },
+      "caution_zh": "限定天体月亮义；不用月份、星期一げつ、月份后缀がつ等读法。",
+      "word_specific_measured_eeg_claim": false
+    },
+    {
+      "id": "09",
+      "glyph": "雪",
+      "chinese_pinyin": "xuě",
+      "chinese_numeric_pinyin": "xue3",
+      "japanese_kana": "ゆき",
+      "japanese_reading_type": "kunyomi",
+      "japanese_mora_count": 2,
+      "mandarin_syllable_count": 1,
+      "shared_intended_concept_en": "snow / snowfall",
+      "intended_concept_zh": "雪",
+      "stroke_count_kanjialive": 11,
+      "reading_verified": true,
+      "strict_equivalent_independent_word_pair": null,
+      "cedict": {
+        "source_line_one_based": 116705,
+        "original_line": "雪 雪 [xue3] /snow/CL:場|场[chang2]/(literary) to wipe away (a humiliation etc)/"
+      },
+      "jmdict": {
+        "entry_id": 1386500,
+        "selected_reading": "ゆき",
+        "orthographies": [
+          "雪"
+        ],
+        "compatible_senses": [
+          {
+            "sense_one_based": 1,
+            "english_glosses": [
+              "snow",
+              "snowfall"
+            ],
+            "information": []
+          }
+        ],
+        "all_readings": [
+          "ゆき"
+        ]
+      },
+      "kunyomi_classification_source": {
+        "dataset": "Kanji alive ka_data.csv",
+        "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+        "kunyomi_ja_column": "ゆき",
+        "onyomi_ja_column": "セツ",
+        "selected_reading_is_listed_in_kunyomi_column": true
+      },
+      "caution_zh": "固定雪义，不用中文洗雪／姓氏义；不使用日语音读セツ。",
+      "word_specific_measured_eeg_claim": false
+    },
+    {
+      "id": "10",
+      "glyph": "石",
+      "chinese_pinyin": "shí",
+      "chinese_numeric_pinyin": "shi2",
+      "japanese_kana": "いし",
+      "japanese_reading_type": "kunyomi",
+      "japanese_mora_count": 2,
+      "mandarin_syllable_count": 1,
+      "shared_intended_concept_en": "stone / rock",
+      "intended_concept_zh": "石头",
+      "stroke_count_kanjialive": 5,
+      "reading_verified": true,
+      "strict_equivalent_independent_word_pair": null,
+      "cedict": {
+        "source_line_one_based": 79210,
+        "original_line": "石 石 [shi2] /rock/stone/stone inscription/one of the eight categories of ancient musical instruments 八音[ba1 yin1]/"
+      },
+      "jmdict": {
+        "entry_id": 1382440,
+        "selected_reading": "いし",
+        "orthographies": [
+          "石"
+        ],
+        "compatible_senses": [
+          {
+            "sense_one_based": 1,
+            "english_glosses": [
+              "stone",
+              "rock",
+              "pebble"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 2,
+            "english_glosses": [
+              "jewel",
+              "precious stone"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 3,
+            "english_glosses": [
+              "flint (in a lighter)"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 4,
+            "english_glosses": [
+              "(round) game piece",
+              "stone (in go, etc.)",
+              "disc (in Othello)"
+            ],
+            "information": []
+          },
+          {
+            "sense_one_based": 5,
+            "english_glosses": [
+              "stone (in the bladder, kidney etc.)",
+              "calculus"
+            ],
+            "information": []
+          }
+        ],
+        "all_readings": [
+          "いし"
+        ]
+      },
+      "kunyomi_classification_source": {
+        "dataset": "Kanji alive ka_data.csv",
+        "git_commit": "201f94a400818a3fbb5cc3784415fd9caf577e09",
+        "kunyomi_ja_column": "いし",
+        "onyomi_ja_column": "セキ、シャク、コク",
+        "selected_reading_is_listed_in_kunyomi_column": true
+      },
+      "caution_zh": "限定石头义；不用中文容量单位dàn、日语容量单位こく或计数用せき，也不用姓氏义。",
+      "word_specific_measured_eeg_claim": false
+    }
+  ],
+  "simulation_guidance_zh": {
+    "supported_as_general_mechanism_inspiration": [
+      "无声言语是两侧共同任务过程；可用共同的合成背景节律、任务起始响应和试次变异表示这一共同性，参数为创作设定。",
+      "普通话目标都是一个音节且含声调；此处日语训读除ひ为1拍外均为2拍。可作为指定默念节奏和音韵序列不同的灵感，但实际心理时长并非由拍数自动决定。",
+      "相同可见汉字可帮助演示同形、概念重合与不同指定读音；应事先固定空＝天空等词义及指定读法。"
+    ],
+    "not_established_by_available_studies": [
+      "没有这十对词在相同64电极、同被试／可比被试和同任务下的中日内言语实测效应。",
+      "不能声称某语言必定更大振幅、更迟峰值、更强左／右侧或固定频段更强；具体通道、峰值、相位、噪声和差异量都是模拟。",
+      "不能把普通话归为无语音的纯表意加工，也不能把训读称为假名或纯表音视觉系统。若两边都显示同一汉字，本设计改变的是指定语言／读法，而非文字系统。",
+      "不能从一字／两拍关系直接推出日语一定比普通话耗时两倍。",
+      "既有Chisco为视觉整句阅读后想象言语，日语NEMAR为听觉提示后整段covert；二者不是这10组独立词的受控实验，不能据原曲线拟合特定中日效应。"
+    ],
+    "recommended_persistent_labels": [
+      "合成模拟 EEG｜非实测",
+      "相同64通道布局仅为演示设定",
+      "差异来自模拟参数，不是语言研究结果"
+    ]
+  },
+  "main_sources_max_five": [
+    {
+      "id": "cedict",
+      "url": "https://www.mdbg.net/chinese/dictionary?page=cedict",
+      "use": "核对普通话拼音、词义、bound form与多音；实际核验用已下载快照。"
+    },
+    {
+      "id": "jmdict",
+      "url": "https://www.edrdg.org/jmdict/edict_doc.html",
+      "use": "核对字形、所选假名读音、reading与sense限制；实际核验用已下载JMdict_e快照。"
+    },
+    {
+      "id": "kunyomi",
+      "url": "https://github.com/kanjialive/kanji-data-media/blob/201f94a400818a3fbb5cc3784415fd9caf577e09/language-data/ka_data.csv",
+      "use": "独立核对10项均被明确列为kunyomi，而非仅由平假名外观推断。"
+    },
+    {
+      "id": "chinese_imagined_speech",
+      "url": "https://doi.org/10.1038/s41597-024-04114-1",
+      "use": "Chisco中文想象言语范式与数据；对本10组64通道模拟没有专属词级波形证据。"
+    },
+    {
+      "id": "japanese_covert_speech",
+      "url": "https://arxiv.org/abs/2606.01264v1",
+      "use": "日语听觉提示后covert范式与EEG/EMG/audio记录；对本10组模拟没有匹配词级中日效应证据。"
+    }
+  ]
+}
