@@ -1,0 +1,262 @@
+{
+  "passed": true,
+  "source_hashes": {
+    "title_data": "ef16a942f68aae4609ac31b66776766aae6d398b5a97f9c8152425f652583a3d",
+    "dynamic_plan": "46d6f730cc30d226c7b51c579afa41fada2d7bfb678188c9b82d7234813b6cdf",
+    "saved_v5_mlt": "159ac5a1a21148f80a071a256c90326b904e33adf4492d38aae12ad5f002f411",
+    "observed_jianying_template": "30a3283a819c16b92f82ae663d33fcf0d3b3d4428fb8ac5620dab53251da25f6",
+    "font": "23c4c2392431725af8a8cf23b8e355c181ead687a43e79e842c9ae1647b293b2"
+  },
+  "source_title_count": 173,
+  "language_group_count": 343,
+  "language_group_counts": {
+    "ja": 171,
+    "zh": 172
+  },
+  "native_text_object_count": 345,
+  "logical_language_color_intervals": 361,
+  "editable_text_materials": 363,
+  "editable_text_segments": 363,
+  "text_tracks": 8,
+  "groups_all_frame_color_states_exact": true,
+  "group_frame_total": 20374,
+  "physical_text_object_frame_total": 21169,
+  "palette_switch_count": 18,
+  "interval_semantics": "[start_frame,end_frame_exclusive); target microseconds use rounded shared boundary, duration=end_us-start_us",
+  "decision_frame_not_used": true,
+  "font_relative_path": "materials/fonts/1008-SourceHanSansCN.ttf",
+  "font_source_exists": true,
+  "font_sha256": "23c4c2392431725af8a8cf23b8e355c181ead687a43e79e842c9ae1647b293b2",
+  "font_pixel_to_rich_size_factor": 0.08933556831960078,
+  "pixel_center_to_normalized_transform": {
+    "x": "(cx-960)/960",
+    "y": "(540-cy)/540"
+  },
+  "legacy_recognition_karaoke_timing_removed": true,
+  "parent_transform_reapplied": false,
+  "all_345_source_text_objects_preserved_character_for_character": true,
+  "new_material_keys_outside_observed_template": [],
+  "old_text_segment_ids_to_remove_count": 173,
+  "source_files_modified": false,
+  "Jianying_GUI_import_verified": false,
+  "caps": [
+    "Frame intervals, language text objects, fill colors and opposite-outline color changes are verified against v5 native data.",
+    "Jianying text center coordinates are derived from normalized canvas transform fields observed in the original template; no nested transform is reapplied.",
+    "Font-size inverse uses the original measured Jianying-to-Kdenlive sample calibration. Cross-engine font rasterization, glyph bearings, line-height and outline thickness are not verified in Jianying 11.5.",
+    "The two separately positioned Japanese caption lines remain separate editable text materials; their relative native line origins are retained. One source row includes a preserved trailing newline.",
+    "No native JiaYing GUI import/render check is claimed."
+  ],
+  "before_after_examples": [
+    {
+      "source_title_index_one_based": 1,
+      "source_segment_id": "F07FE74A-0E6D-4d1e-A9A4-5F719D26D573",
+      "source_draft_path": "root.materials.drafts[10].draft",
+      "source_material_id": "DC3B3681-3BBE-4a16-A8AB-297CC70DEC83",
+      "group_id": "F07FE74A-0E6D-4d1e-A9A4-5F719D26D573-ja",
+      "language": "ja",
+      "native_item_index": 0,
+      "kind": "title_or_figure_label",
+      "cue": null,
+      "layout_policy": "location",
+      "text": "日本・東京",
+      "global_start_frame": 243,
+      "global_end_frame_exclusive": 299,
+      "fill": "white",
+      "outline": "black",
+      "outline_px": 2.5,
+      "native_font_px": 66.0,
+      "jianying_rich_font_size": 5.896147509093652,
+      "native_position_px": {
+        "x": 1296.0,
+        "y": 932.0
+      },
+      "native_text_box_px": [
+        338.0,
+        99.0
+      ],
+      "native_group_actual_glyph_bbox_px": [
+        1306,
+        933,
+        1623,
+        998
+      ],
+      "mapped_center_px": [
+        1464.5,
+        965.5
+      ],
+      "position_mapping_method": "measured_native_glyph_center",
+      "new_segment_id": "05609831-F907-5DB9-AC4F-4D452103D96B",
+      "new_material_id": "5FAC78C9-760B-581B-A3DC-C272CFB7FA1B",
+      "new_track_id": "282B8CEE-C0A2-5A73-A21A-88F681B07D30"
+    },
+    {
+      "source_title_index_one_based": 1,
+      "source_segment_id": "F07FE74A-0E6D-4d1e-A9A4-5F719D26D573",
+      "source_draft_path": "root.materials.drafts[10].draft",
+      "source_material_id": "DC3B3681-3BBE-4a16-A8AB-297CC70DEC83",
+      "group_id": "F07FE74A-0E6D-4d1e-A9A4-5F719D26D573-zh",
+      "language": "zh",
+      "native_item_index": 1,
+      "kind": "title_or_figure_label",
+      "cue": null,
+      "layout_policy": "location",
+      "text": "日本·东京",
+      "global_start_frame": 243,
+      "global_end_frame_exclusive": 299,
+      "fill": "white",
+      "outline": "black",
+      "outline_px": 2.0,
+      "native_font_px": 42.0,
+      "jianying_rich_font_size": 3.752093869423233,
+      "native_position_px": {
+        "x": 1367.0,
+        "y": 1009.0
+      },
+      "native_text_box_px": [
+        200.0,
+        63.0
+      ],
+      "native_group_actual_glyph_bbox_px": [
+        1373,
+        1009,
+        1558,
+        1051
+      ],
+      "mapped_center_px": [
+        1465.5,
+        1030.0
+      ],
+      "position_mapping_method": "measured_native_glyph_center",
+      "new_segment_id": "4C4EE0D6-972A-553F-940D-B7278DE20A9E",
+      "new_material_id": "33D100C1-10CB-5BB1-B43D-BB32A8CC4046",
+      "new_track_id": "AF44363E-4572-524F-B24C-50DDB351F03D"
+    },
+    {
+      "source_title_index_one_based": 2,
+      "source_segment_id": "EDD91956-3F1B-4a6c-B36A-25513F1C3631",
+      "source_draft_path": "root.materials.drafts[11].draft",
+      "source_material_id": "C953CEE3-446E-4702-BED7-BFE8C3418DF5",
+      "group_id": "EDD91956-3F1B-4a6c-B36A-25513F1C3631-ja",
+      "language": "ja",
+      "native_item_index": 0,
+      "kind": "dialogue",
+      "cue": 1,
+      "layout_policy": "dialogue",
+      "text": "うん",
+      "global_start_frame": 328,
+      "global_end_frame_exclusive": 352,
+      "fill": "white",
+      "outline": "black",
+      "outline_px": 2.5,
+      "native_font_px": 66.0,
+      "jianying_rich_font_size": 5.896147509093652,
+      "native_position_px": {
+        "x": 891.0,
+        "y": 929.0
+      },
+      "native_text_box_px": [
+        140.0,
+        99.0
+      ],
+      "native_group_actual_glyph_bbox_px": [
+        900,
+        934,
+        1021,
+        993
+      ],
+      "mapped_center_px": [
+        960.5,
+        963.5
+      ],
+      "position_mapping_method": "measured_native_glyph_center",
+      "new_segment_id": "14523CA6-7425-5DE8-93EF-B1CF7A6077D5",
+      "new_material_id": "CC99A30E-8280-5787-8C0F-69F173AE647C",
+      "new_track_id": "282B8CEE-C0A2-5A73-A21A-88F681B07D30"
+    },
+    {
+      "source_title_index_one_based": 2,
+      "source_segment_id": "EDD91956-3F1B-4a6c-B36A-25513F1C3631",
+      "source_draft_path": "root.materials.drafts[11].draft",
+      "source_material_id": "C953CEE3-446E-4702-BED7-BFE8C3418DF5",
+      "group_id": "EDD91956-3F1B-4a6c-B36A-25513F1C3631-zh",
+      "language": "zh",
+      "native_item_index": 1,
+      "kind": "dialogue",
+      "cue": 1,
+      "layout_policy": "dialogue",
+      "text": "嗯",
+      "global_start_frame": 328,
+      "global_end_frame_exclusive": 352,
+      "fill": "black",
+      "outline": "white",
+      "outline_px": 2.0,
+      "native_font_px": 42.0,
+      "jianying_rich_font_size": 3.752093869423233,
+      "native_position_px": {
+        "x": 938.0,
+        "y": 1007.0
+      },
+      "native_text_box_px": [
+        50.0,
+        63.0
+      ],
+      "native_group_actual_glyph_bbox_px": [
+        940,
+        1009,
+        980,
+        1048
+      ],
+      "mapped_center_px": [
+        960.0,
+        1028.5
+      ],
+      "position_mapping_method": "measured_native_glyph_center",
+      "new_segment_id": "0C8DADA6-909A-5EED-8DDA-E829A82056E1",
+      "new_material_id": "4209D92A-3201-5C4F-92EC-12933FF182A5",
+      "new_track_id": "AF44363E-4572-524F-B24C-50DDB351F03D"
+    },
+    {
+      "source_title_index_one_based": 24,
+      "source_segment_id": "B57A7960-A7C1-438f-B871-5D6C9BE991A5",
+      "source_draft_path": "root.materials.drafts[11].draft",
+      "source_material_id": "9A9542DF-4899-4c8b-A14F-41B42CF7CA7B",
+      "group_id": "B57A7960-A7C1-438f-B871-5D6C9BE991A5-zh",
+      "language": "zh",
+      "native_item_index": 1,
+      "kind": "dialogue",
+      "cue": 23,
+      "layout_policy": "dialogue",
+      "text": "我是拉拉·蕾",
+      "global_start_frame": 2439,
+      "global_end_frame_exclusive": 2479,
+      "fill": "black",
+      "outline": "white",
+      "outline_px": 2.0,
+      "native_font_px": 42.0,
+      "jianying_rich_font_size": 3.752093869423233,
+      "native_position_px": {
+        "x": 843.0,
+        "y": 1009.0
+      },
+      "native_text_box_px": [
+        242.0,
+        63.0
+      ],
+      "native_group_actual_glyph_bbox_px": [
+        843,
+        1009,
+        1076,
+        1051
+      ],
+      "mapped_center_px": [
+        959.5,
+        1030.0
+      ],
+      "position_mapping_method": "measured_native_glyph_center",
+      "new_segment_id": "019ADCD2-0B74-5A92-92B2-AFBB6A97E116",
+      "new_material_id": "AE2E0734-8EC9-50B2-83A0-CF992C96C6B6",
+      "new_track_id": "AF44363E-4572-524F-B24C-50DDB351F03D"
+    }
+  ],
+  "converted_text_sha256": "2c0c5af163a829d1cc020b2b1a99cc70ed602b03935d9c781f76a38684afcfff"
+}

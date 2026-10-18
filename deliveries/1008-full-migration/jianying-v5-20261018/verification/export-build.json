@@ -1,0 +1,854 @@
+{
+  "project_name": "1008_双语字幕_v5_剪映转换",
+  "project_id": "46866039-2C93-5FC3-B0DF-76025D7B1DD0",
+  "timeline_id": "0BA88425-43CF-4389-9C3B-44844E167186",
+  "fps": 30,
+  "duration_us": 423433333,
+  "frame_count": 12703,
+  "text_materials": 363,
+  "text_segments": 363,
+  "root_tracks": 34,
+  "original_archive_sha256": "fb75e68dee35d6c698662a99bb47b85e7d8a6341c31164ad5a1e611e4bb1e96d",
+  "waveform_source_sha256": "4267428c02f4da958c9350cf3e338736eb4a3c489f893e608846d88e444a6f94",
+  "font_sha256": "23c4c2392431725af8a8cf23b8e355c181ead687a43e79e842c9ae1647b293b2",
+  "native_client_import_tested": false,
+  "native_client_render_tested": false,
+  "draft_storage": "new plaintext Jianying JSON derived from original readable native template; not encryption re-creation",
+  "changes": {
+    "old_text_segments_removed": 173,
+    "muted_original_segments": 140,
+    "removed_volume_keyframes": 0,
+    "nested_drafts": 13,
+    "layout_patch": {
+      "segment_id": "08DB6809-BC5A-417c-A7CB-748E7422E96C",
+      "material_id": "972581B2-09DA-4e7e-8D77-4758063B60D1",
+      "native_path": "main/materials/drafts/3/draft/tracks/1/segments/1",
+      "already_applied": false,
+      "before": {
+        "scale": {
+          "y": 0.750088602928059,
+          "x": 0.750088602928059
+        },
+        "transform": {
+          "y": -0.067857142857143,
+          "x": 0.263052208835341
+        }
+      },
+      "after": {
+        "scale": {
+          "y": 0.6900815146938143,
+          "x": 0.6900815146938143
+        },
+        "transform": {
+          "y": -0.007850054622898235,
+          "x": 0.263052208835341
+        }
+      },
+      "scale_factor": 0.92,
+      "source_dimensions": [
+        2100.0,
+        1826.0
+      ],
+      "fit_height_pixels": 1080.0,
+      "original_display_height_pixels": 810.0956911623038,
+      "new_display_height_pixels": 745.2880358693194,
+      "top_before_pixels": 171.59501156170535,
+      "top_after_pixels": 171.5950115617053,
+      "global_half_open_frames": [
+        5557,
+        5831
+      ],
+      "frame_rate": 30,
+      "other_segments_modified": 0
+    },
+    "compound_cache_invalidation": {
+      "invalidated_compound_count": 4,
+      "records": [
+        {
+          "material_id": "6684491F-D9ED-4809-BC9A-95E6A08DBC50",
+          "material_native_path": "main/materials/videos/4",
+          "cache_path_before": "Resources/combination/B0A89A5B-6F4B-4b65-AA90-653FEA269BDE_video.mp4",
+          "original_cache_path": "Resources/combination/B0A89A5B-6F4B-4b65-AA90-653FEA269BDE_video.mp4",
+          "draft_material_id": "AC23CDB7-CCE0-4ae6-82AD-0AE7282B4E8C",
+          "draft_native_path": "main/materials/drafts/2",
+          "draft_file_path_preserved": "subdraft/draft_content.json",
+          "combination_id_preserved": "B0A89A5B-6F4B-4b65-AA90-653FEA269BDE",
+          "segment_ids": [
+            "017AEB0D-0106-4cba-BC12-BE16B78D9952"
+          ],
+          "segment_native_paths": [
+            "main/tracks/1/segments/4"
+          ],
+          "precompile_combination_before": false,
+          "draft_cover_path_before": "subdraft/draft_cover.jpg",
+          "cache_path_after": "",
+          "precompile_combination_after": false,
+          "embedded_draft_and_extra_material_refs_preserved": true
+        },
+        {
+          "material_id": "AC96E426-CE49-4f06-88E6-021A83279775",
+          "material_native_path": "main/materials/audios/26",
+          "cache_path_before": "Resources/combination/2BFA7B70-D144-46ea-B37D-F78EDBA9F73F_audio.aac",
+          "original_cache_path": "Resources/combination/2BFA7B70-D144-46ea-B37D-F78EDBA9F73F_audio.aac",
+          "draft_material_id": "B064DDDF-6FD1-4f61-9285-F10F6A2007F4",
+          "draft_native_path": "main/materials/drafts/12",
+          "draft_file_path_preserved": "subdraft/draft_content.json",
+          "combination_id_preserved": "2BFA7B70-D144-46ea-B37D-F78EDBA9F73F",
+          "segment_ids": [
+            "6EC58191-797F-44f9-B6E8-97C92459F2F4"
+          ],
+          "segment_native_paths": [
+            "main/tracks/14/segments/0"
+          ],
+          "precompile_combination_before": false,
+          "draft_cover_path_before": "subdraft/draft_cover.jpg",
+          "cache_path_after": "",
+          "precompile_combination_after": false,
+          "embedded_draft_and_extra_material_refs_preserved": true
+        },
+        {
+          "material_id": "2D50BD42-2864-4b59-A850-4311AB8DA2C7",
+          "material_native_path": "main/materials/drafts/3/draft/materials/videos/7",
+          "cache_path_before": "Resources/combination/CE08BCA7-25A4-4278-928A-3E639EAB2A47_video.mp4",
+          "original_cache_path": "Resources/combination/CE08BCA7-25A4-4278-928A-3E639EAB2A47_video.mp4",
+          "draft_material_id": "94141E31-AE41-4044-A100-76A6AA2B1CF7",
+          "draft_native_path": "main/materials/drafts/1",
+          "draft_file_path_preserved": "subdraft/draft_content.json",
+          "combination_id_preserved": "CE08BCA7-25A4-4278-928A-3E639EAB2A47",
+          "segment_ids": [
+            "A86FC205-2743-45e5-8536-3078EA171E29"
+          ],
+          "segment_native_paths": [
+            "main/materials/drafts/3/draft/tracks/1/segments/7"
+          ],
+          "precompile_combination_before": false,
+          "draft_cover_path_before": "subdraft/draft_cover.jpg",
+          "cache_path_after": "",
+          "precompile_combination_after": false,
+          "embedded_draft_and_extra_material_refs_preserved": true
+        },
+        {
+          "material_id": "69C7CAB0-8C5E-48c2-B7F1-7DF053DA3D7B",
+          "material_native_path": "main/materials/drafts/3/draft/materials/videos/41",
+          "cache_path_before": "Resources/combination/91841876-50B7-46a4-9C3D-B5AB15D35E56_video.mp4",
+          "original_cache_path": "Resources/combination/91841876-50B7-46a4-9C3D-B5AB15D35E56_video.mp4",
+          "draft_material_id": "72069AB4-3DB5-4bf3-AFEF-BFBF245B4CAC",
+          "draft_native_path": "main/materials/drafts/4",
+          "draft_file_path_preserved": "subdraft/draft_content.json",
+          "combination_id_preserved": "91841876-50B7-46a4-9C3D-B5AB15D35E56",
+          "segment_ids": [
+            "1A37D3EF-C2AE-4b92-90BC-8A77BFBE90AB"
+          ],
+          "segment_native_paths": [
+            "main/materials/drafts/3/draft/tracks/2/segments/33"
+          ],
+          "precompile_combination_before": false,
+          "draft_cover_path_before": "subdraft/draft_cover.jpg",
+          "cache_path_after": "",
+          "precompile_combination_after": false,
+          "embedded_draft_and_extra_material_refs_preserved": true
+        }
+      ],
+      "ordinary_media_paths_modified": 0,
+      "cover_only_media_left_unchanged": "Resources/cover/D7955C4D-162E-450a-827A-808A12B5DC89.jpg",
+      "native_client_regeneration_verified": false
+    },
+    "media_path_relocations": [
+      {
+        "id": "8501C29E-8709-4282-9AB2-D7FA6AE32B53",
+        "before": "materials/video/earth-to-tokyo-v2.mp4",
+        "after": "ImportedMaterials/Used/earth-to-tokyo-v2_15557596453514956160.mp4"
+      },
+      {
+        "id": "B63D3774-44BE-4ca3-A8E7-72C2AB25AA51",
+        "before": "materials/video/10月8日 (1)-1_去鼠标点击声.mp4",
+        "after": "ImportedMaterials/Used/10月8日 (1)-1_去鼠标点击声_17113581248535742111.mp4"
+      },
+      {
+        "id": "E20CB8EA-3BDC-493d-AE4D-53844DEFF45A",
+        "before": "materials/video/exec-c129e94c-2581-45e1-9f30-7a207903591b.png",
+        "after": "ImportedMaterials/Used/exec-c129e94c-2581-45e1-9f30-7a207903591b_7061253681797032263.png"
+      },
+      {
+        "id": "23BE260D-2B34-4dca-A59F-63737CC86822",
+        "before": "materials/video/沙扎比_降落衔接_v1.mp4",
+        "after": "ImportedMaterials/Used/沙扎比_降落衔接_v1_11551244960442296177.mp4"
+      },
+      {
+        "id": "DE9FF2ED-3972-489c-9AA8-A4E705C4BF62",
+        "before": "materials/video/片尾字幕_横屏滚动_1080p.mp4",
+        "after": "ImportedMaterials/Used/片尾字幕_横屏滚动_1080p_11145292911478275615.mp4"
+      },
+      {
+        "id": "F561938B-07F7-425e-9F86-B3FD5F64C068",
+        "before": "materials/audio/九州そら_中日脳構造研究_旁白.wav",
+        "after": "ImportedMaterials/Used/九州そら_中日脳構造研究_旁白_7135217199409974400.wav"
+      },
+      {
+        "id": "6F662A16-294F-416b-8C9E-E6C942AF2678",
+        "before": "materials/audio/九州そら_中日脳構造研究_旁白.wav",
+        "after": "ImportedMaterials/Used/九州そら_中日脳構造研究_旁白_7135217199409974400.wav"
+      },
+      {
+        "id": "33E2756B-D918-4324-AD47-5A6F8709F864",
+        "before": "materials/audio/标准录音 11_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 11_1(1)_1591786450372964894.mp3"
+      },
+      {
+        "id": "B7885143-1485-4bc3-B069-6F2563AA5388",
+        "before": "materials/audio/九州そら_2015年周波数と識別_旁白.wav",
+        "after": "ImportedMaterials/Used/九州そら_2015年周波数と識別_旁白_10779019572837754232.wav"
+      },
+      {
+        "id": "54CB620F-29D6-4144-8D06-6AF7117AFE64",
+        "before": "materials/audio/标准录音 11_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 11_1(1)_1591786450372964894.mp3"
+      },
+      {
+        "id": "3E647C10-186A-40f5-8587-55FB1C68AC17",
+        "before": "materials/audio/九州そら_2023年共同研究_旁白.wav",
+        "after": "ImportedMaterials/Used/九州そら_2023年共同研究_旁白_6838849340713945419.wav"
+      },
+      {
+        "id": "D5725EE3-A5F2-4171-A4D1-79ABDFB0EE96",
+        "before": "materials/audio/标准录音 11_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 11_1(1)_1591786450372964894.mp3"
+      },
+      {
+        "id": "BFF390E4-CDA2-474a-ADAC-DADF859249DE",
+        "before": "materials/audio/标准录音 12_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 12_1(1)_2170027520586750893.mp3"
+      },
+      {
+        "id": "B50D290F-3792-4869-87CE-7E3992ACB613",
+        "before": "materials/audio/九州そら_まず脳の構造を見る.wav",
+        "after": "ImportedMaterials/Used/九州そら_まず脳の構造を見る_4047691350585172073.wav"
+      },
+      {
+        "id": "20DEB238-D394-432f-85B8-603618BDD538",
+        "before": "materials/audio/标准录音 53(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 53(1)_6179444374226957880.mp3"
+      },
+      {
+        "id": "C1FA5468-07B8-432b-BF35-E41C41504131",
+        "before": "materials/audio/九州そら_はい_シャアさん_清晰加速版.wav",
+        "after": "ImportedMaterials/Used/九州そら_はい_シャアさん_清晰加速版_14590118551224045995.wav"
+      },
+      {
+        "id": "6BB23BBD-452B-466e-8F86-CAB3412F00DA",
+        "before": "materials/audio/跳跃落地_轻盈脚步.wav",
+        "after": "ImportedMaterials/Used/跳跃落地_轻盈脚步_17784292758657614188.wav"
+      },
+      {
+        "id": "08121783-E33C-477f-A9BC-6BF9C63C5F54",
+        "before": "materials/audio/九州そら_二人に中日神経科学協力を紹介.wav",
+        "after": "ImportedMaterials/Used/九州そら_二人に中日神経科学協力を紹介_12044670740832150680.wav"
+      },
+      {
+        "id": "2059C6F2-A1E2-4e80-A65F-583A19D77EE4",
+        "before": "materials/audio/九州そら_脳研究の問い_旁白.wav",
+        "after": "ImportedMaterials/Used/九州そら_脳研究の問い_旁白_16259410631990072384.wav"
+      },
+      {
+        "id": "26D325EC-6A2A-4c07-B218-12FBBE707783",
+        "before": "materials/audio/九州そら_丽兹自己紹介_rara_reisan.wav",
+        "after": "ImportedMaterials/Used/九州そら_丽兹自己紹介_rara_reisan_14930634817898662093.wav"
+      },
+      {
+        "id": "7CEEABCF-3344-432b-B6C8-D190A3B50C4C",
+        "before": "materials/audio/九州そら_丽兹自己紹介_rara_reisan.wav",
+        "after": "ImportedMaterials/Used/九州そら_丽兹自己紹介_rara_reisan_14930634817898662093.wav"
+      },
+      {
+        "id": "B3064B46-07F8-4a01-9897-3DE87FCBEEFA",
+        "before": "materials/audio/九州そら_丽兹自己紹介_rara_reisan.wav",
+        "after": "ImportedMaterials/Used/九州そら_丽兹自己紹介_rara_reisan_14930634817898662093.wav"
+      },
+      {
+        "id": "508FBA7F-41D8-47c1-B5C7-5AA8A4F80D67",
+        "before": "materials/audio/标准录音 54(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 54(1)_1269008641910819648.mp3"
+      },
+      {
+        "id": "E3B71BC6-3DCC-4c88-AC46-3AF972638585",
+        "before": "materials/audio/标准录音 11_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 11_1(1)_1591786450372964894.mp3"
+      },
+      {
+        "id": "25DCE655-3412-4a77-A6D9-BAF644474F27",
+        "before": "materials/audio/标准录音 11_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 11_1(1)_1591786450372964894.mp3"
+      },
+      {
+        "id": "E5A56586-D64E-4543-BB4E-6BFA12BFED92",
+        "before": "materials/audio/标准录音 11_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 11_1(1)_1591786450372964894.mp3"
+      },
+      {
+        "id": "0BF9715C-A16E-4256-8000-CC026FD9218E",
+        "before": "materials/audio/标准录音 11_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 11_1(1)_1591786450372964894.mp3"
+      },
+      {
+        "id": "69B8F539-0BCE-44a9-9081-832377097B37",
+        "before": "materials/audio/标准录音 11_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 11_1(1)_1591786450372964894.mp3"
+      },
+      {
+        "id": "BA754A49-3E5D-4ca5-87B4-7E5BE3D20205",
+        "before": "materials/audio/三枝成彰 - M1 (M35,36,1).mp3",
+        "after": "ImportedMaterials/Used/三枝成彰 - M1 (M35,36,1)_16868320701926703252.mp3"
+      },
+      {
+        "id": "6BC84DB6-207B-4322-956A-B673CE572145",
+        "before": "materials/audio/三枝成彰 - グリーン·ノアの少年 (D-3後半,C-5B,C-3).mp3",
+        "after": "ImportedMaterials/Used/三枝成彰 - グリーン·ノアの少年 (D-3後半,C-5B,C-3)_14666850337950975655.mp3"
+      },
+      {
+        "id": "5D877C9C-1F4A-4991-97AB-18931A1A44D3",
+        "before": "materials/audio/TM NETWORK - テーマVocal BEYOND THE TIME MOVIE ENDING EDIT.mp3",
+        "after": "ImportedMaterials/Used/TM NETWORK - テーマVocal BEYOND THE TIME MOVIE ENDING EDIT_17012372763375130236.mp3"
+      },
+      {
+        "id": "C831A9C4-931D-493d-87B7-0F5A7C3DE84C",
+        "before": "materials/video/01_日中共同研究の論文.png",
+        "after": "ImportedMaterials/Used/01_日中共同研究の論文_8888795942316176588.png"
+      },
+      {
+        "id": "7163321C-FA4E-4ec4-8B46-AC1F6D567685",
+        "before": "materials/video/沙扎比_转身起飞_v2.mp4",
+        "after": "ImportedMaterials/Used/沙扎比_转身起飞_v2_6549366314685628190.mp4"
+      },
+      {
+        "id": "A4358969-05FF-478c-9DD5-8FA3879A26E7",
+        "before": "materials/video/第二幕_从小到大_透明.mov",
+        "after": "ImportedMaterials/Used/第二幕_从小到大_透明_6121998975305885917.mov"
+      },
+      {
+        "id": "972581B2-09DA-4e7e-8D77-4758063B60D1",
+        "before": "materials/video/ChatGPT 图像 2026年10月8日 18_52_22.png",
+        "after": "ImportedMaterials/Used/ChatGPT 图像 2026年10月8日 18_52_22_10481273089836310458.png"
+      },
+      {
+        "id": "724FDA5A-618D-4398-87E9-03FDAD124D34",
+        "before": "materials/video/03A_人脑分区 (1).jpg",
+        "after": "ImportedMaterials/Used/03A_人脑分区 (1)_17129122869926852460.jpg"
+      },
+      {
+        "id": "D79FF70A-206F-4b0b-BA8E-00DEAAFDE7FE",
+        "before": "materials/video/04B_狨猴脑细胞核三维成像.jpg",
+        "after": "ImportedMaterials/Used/04B_狨猴脑细胞核三维成像_18383128671958950914.jpg"
+      },
+      {
+        "id": "D37DD878-EC6C-47c1-BFB3-57995ACF353A",
+        "before": "materials/video/06A_大鼠脑与单神经元.webp",
+        "after": "ImportedMaterials/Used/06A_大鼠脑与单神经元_2607215518224949648.webp"
+      },
+      {
+        "id": "50144C1A-BB1A-486d-8B4B-A6A3B61A0DC4",
+        "before": "materials/video/VID_20261007_230422.mp4",
+        "after": "ImportedMaterials/Used/VID_20261007_230422_15810640978381026605.mp4"
+      },
+      {
+        "id": "8BE69064-34F4-4ecd-94FE-79C4D5649DE8",
+        "before": "materials/video/VID_20261007_230101.mp4",
+        "after": "ImportedMaterials/Used/VID_20261007_230101_4129715183819462197.mp4"
+      },
+      {
+        "id": "28676B17-7378-450f-BE2F-9E2C907799E7",
+        "before": "materials/video/VID_20261008_042950.mp4",
+        "after": "ImportedMaterials/Used/VID_20261008_042950_1319442589487375534.mp4"
+      },
+      {
+        "id": "F1519A6C-165E-4221-A8DA-7663B95FA5E9",
+        "before": "materials/video/tokyo-to-huainan-v2.mp4",
+        "after": "ImportedMaterials/Used/tokyo-to-huainan-v2_17276547570266931349.mp4"
+      },
+      {
+        "id": "BE70F505-AA73-4b89-8C91-CA0D8C8A32B9",
+        "before": "materials/video/199336c1e6d2156f507ac60a1f679aaa.mp4",
+        "after": "ImportedMaterials/Used/199336c1e6d2156f507ac60a1f679aaa_15912829704800954968.mp4"
+      },
+      {
+        "id": "BC79C1BD-1276-4fee-8C26-93C9C35417A1",
+        "before": "materials/video/6329b647fe20e0da79b893a667085df8.mp4",
+        "after": "ImportedMaterials/Used/6329b647fe20e0da79b893a667085df8_2494684446800861056.mp4"
+      },
+      {
+        "id": "1D8E7FDD-3FCB-42b6-A914-0647B406AE7E",
+        "before": "materials/video/235c6f6bef40a4018ba78d84e1f92295.mp4",
+        "after": "ImportedMaterials/Used/235c6f6bef40a4018ba78d84e1f92295_8856233459016223807.mp4"
+      },
+      {
+        "id": "0011CF45-8E31-4e5f-A2F2-3BB12DC468E9",
+        "before": "materials/video/199336c1e6d2156f507ac60a1f679aaa.mp4",
+        "after": "ImportedMaterials/Used/199336c1e6d2156f507ac60a1f679aaa_15912829704800954968.mp4"
+      },
+      {
+        "id": "539324C2-9248-44a7-85D7-32C1178092D2",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "1F5375BD-D498-46db-9D87-A1FEC055F504",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "264D67CC-5784-483e-BB19-BDFCE1741061",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "B7FEC88E-1784-4ba9-B6AE-A350C7028F49",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "06545274-BFB4-44b4-BCAF-ACE0C09048F6",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "FB09B303-8AD4-491c-9AA1-703D1046A652",
+        "before": "materials/video/dde3081f5108d0f24edc03156178916b.mp4",
+        "after": "ImportedMaterials/Used/dde3081f5108d0f24edc03156178916b_6731111088753506697.mp4"
+      },
+      {
+        "id": "4BFD9EE4-32E1-40fa-8FE7-E3FDEB4AB630",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "D0443705-B9C3-4ed5-BDE7-BE14BD56CCBD",
+        "before": "materials/video/LZ034_剪映透明_ProRes4444.mov",
+        "after": "ImportedMaterials/Used/LZ034_剪映透明_ProRes4444_8592685158165528226.mov"
+      },
+      {
+        "id": "1321E365-1FBC-4798-A317-593C3BFAC4BA",
+        "before": "materials/video/LZ030_收手右移_透明.mov",
+        "after": "ImportedMaterials/Used/LZ030_收手右移_透明_15069059921822482537.mov"
+      },
+      {
+        "id": "2ED5B1D9-C84E-4461-BD5C-A5C180DF089E",
+        "before": "materials/video/LZ031_托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ031_托掌讲解_透明_4732054952230338850.mov"
+      },
+      {
+        "id": "7984036E-04E7-4fde-907D-F0E09F08AF3F",
+        "before": "materials/video/LZ031_托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ031_托掌讲解_透明_4732054952230338850.mov"
+      },
+      {
+        "id": "0AD76661-67A1-436b-86C7-AF6C06A2F2C3",
+        "before": "materials/video/LZ031_托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ031_托掌讲解_透明_4732054952230338850.mov"
+      },
+      {
+        "id": "E4909939-F302-4fb4-8093-4608F485F5D1",
+        "before": "materials/video/LZ031_托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ031_托掌讲解_透明_4732054952230338850.mov"
+      },
+      {
+        "id": "472F4DA1-0706-48ff-8FFC-29AE27188F15",
+        "before": "materials/video/LZ031_托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ031_托掌讲解_透明_4732054952230338850.mov"
+      },
+      {
+        "id": "56CFCC22-7886-4fd1-9E9C-2A527498BABF",
+        "before": "materials/video/LZ031_托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ031_托掌讲解_透明_4732054952230338850.mov"
+      },
+      {
+        "id": "A65280E3-EBD8-47f3-BA11-C19EC7D7BB64",
+        "before": "materials/video/LZ031_托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ031_托掌讲解_透明_4732054952230338850.mov"
+      },
+      {
+        "id": "E33C7F12-D254-490e-A0B0-07DB135C8270",
+        "before": "materials/video/LZ031_托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ031_托掌讲解_透明_4732054952230338850.mov"
+      },
+      {
+        "id": "E3CFCD93-E226-4a7d-AB7A-87926DEFC8FF",
+        "before": "materials/video/LZ026_背手左移_透明.mov",
+        "after": "ImportedMaterials/Used/LZ026_背手左移_透明_8927684502595793751.mov"
+      },
+      {
+        "id": "58E42749-28D9-42c2-ACB4-AED8E096D235",
+        "before": "materials/video/dde3081f5108d0f24edc03156178916b.mp4",
+        "after": "ImportedMaterials/Used/dde3081f5108d0f24edc03156178916b_6731111088753506697.mp4"
+      },
+      {
+        "id": "AE1788D7-A0A2-4777-8108-23F5515C920C",
+        "before": "materials/video/LZ038_背手待机_透明.mov",
+        "after": "ImportedMaterials/Used/LZ038_背手待机_透明_700722360447706701.mov"
+      },
+      {
+        "id": "716D90D8-F0B1-4970-8D57-9DDC1FEFAA09",
+        "before": "materials/video/LZ039_抬手迎风_透明.mov",
+        "after": "ImportedMaterials/Used/LZ039_抬手迎风_透明_11558028687955968858.mov"
+      },
+      {
+        "id": "8FF9D47D-D39B-475a-8871-8B2CC220FE64",
+        "before": "materials/video/dde3081f5108d0f24edc03156178916b.mp4",
+        "after": "ImportedMaterials/Used/dde3081f5108d0f24edc03156178916b_6731111088753506697.mp4"
+      },
+      {
+        "id": "3097D2AB-6FE7-4be7-8D9D-39AAD3DFA542",
+        "before": "materials/video/LZ009_靠左托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ009_靠左托掌讲解_透明_17112476733407200600.mov"
+      },
+      {
+        "id": "CA1976C9-0E85-40ba-9515-6A3D845EFD5F",
+        "before": "materials/video/LZ006_右侧托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ006_右侧托掌讲解_透明_4038569663091534897.mov"
+      },
+      {
+        "id": "62E55F70-4228-48e5-8547-E541D0687791",
+        "before": "materials/video/LZ011_左侧抬掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ011_左侧抬掌讲解_透明_5387804858295174527.mov"
+      },
+      {
+        "id": "996CF6E0-4997-401f-A883-2A2A4AF3B841",
+        "before": "materials/video/LZ012_交替托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ012_交替托掌讲解_透明_10870083401128932388.mov"
+      },
+      {
+        "id": "1C73FE4C-1398-4a20-83C6-E09647B4A6D5",
+        "before": "materials/video/LZ012_交替托掌讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ012_交替托掌讲解_透明_10870083401128932388.mov"
+      },
+      {
+        "id": "A78D15E9-A12C-497e-A51B-C33B6F13EE9A",
+        "before": "materials/video/LZ002_双手展开讲解_透明.mov",
+        "after": "ImportedMaterials/Used/LZ002_双手展开讲解_透明_12862371343075866256.mov"
+      },
+      {
+        "id": "9C0FC883-69EB-4d43-9E8A-B610A05ACBBE",
+        "before": "materials/video/LZ007_靠左抬掌提示_透明.mov",
+        "after": "ImportedMaterials/Used/LZ007_靠左抬掌提示_透明_6993169826167127794.mov"
+      },
+      {
+        "id": "68959F00-5711-46c3-B7A9-70F875D309AC",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "46E31B68-5FA0-4786-B2C4-AAF1A653CE06",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "9B759A39-5B0F-40ca-AAB3-CE737A951CFC",
+        "before": "materials/video/LZ013_抬掌转托掌_透明.mov",
+        "after": "ImportedMaterials/Used/LZ013_抬掌转托掌_透明_12658556213571039171.mov"
+      },
+      {
+        "id": "B3C30AFC-CAF7-4abf-87EF-02027A629282",
+        "before": "materials/video/LZ014_白裙托掌_透明.mov",
+        "after": "ImportedMaterials/Used/LZ014_白裙托掌_透明_17494577894288650320.mov"
+      },
+      {
+        "id": "F1B5D5AD-E050-4c40-B613-0E8AF1BC7513",
+        "before": "materials/video/dde3081f5108d0f24edc03156178916b.mp4",
+        "after": "ImportedMaterials/Used/dde3081f5108d0f24edc03156178916b_6731111088753506697.mp4"
+      },
+      {
+        "id": "E3D2A638-4BC6-4771-BB21-91FF9A5462B3",
+        "before": "materials/video/LZ036_站定抬手_透明.mov",
+        "after": "ImportedMaterials/Used/LZ036_站定抬手_透明_17180840547562974556.mov"
+      },
+      {
+        "id": "FF4E6812-08F5-4724-B1DB-2FC991E7F4DF",
+        "before": "materials/video/LZ042_托掌收势_透明.mov",
+        "after": "ImportedMaterials/Used/LZ042_托掌收势_透明_5794919228870252859.mov"
+      },
+      {
+        "id": "7C5B1F59-7B0C-455c-B925-4B7A042E0F96",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "EBAB29C4-F867-4e0a-8D4F-BF30D6D27EE5",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "5EB78831-EBC3-4893-B240-A10BA25889BC",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      },
+      {
+        "id": "B04F7743-5FA8-4188-A4FD-EC3C1889DD40",
+        "before": "materials/video/響き合う神経科学_淡入_透明.mov",
+        "after": "ImportedMaterials/Used/響き合う神経科学_淡入_透明_10833089950974380434.mov"
+      },
+      {
+        "id": "1487C481-5773-4dc8-8F08-901E6478E2B1",
+        "before": "materials/video/LZ033_回旋探身_透明.mov",
+        "after": "ImportedMaterials/Used/LZ033_回旋探身_透明_7024671836585547936.mov"
+      },
+      {
+        "id": "E41F02E2-49FB-45ed-812A-079001CCC0D2",
+        "before": "materials/video/03B_脑区连接矩阵.jpg",
+        "after": "ImportedMaterials/Used/03B_脑区连接矩阵_7735496132773515997.jpg"
+      },
+      {
+        "id": "E2971932-1060-407c-A60F-19171343FBDC",
+        "before": "materials/video/04A_CUBIC透明化前后.jpg",
+        "after": "ImportedMaterials/Used/04A_CUBIC透明化前后_16101792809693496043.jpg"
+      },
+      {
+        "id": "A696AFA3-2451-4f9c-8554-6AB9202CA28F",
+        "before": "materials/video/06B_人脑额叶分区与连接.jpg",
+        "after": "ImportedMaterials/Used/06B_人脑额叶分区与连接_8081179147499293475.jpg"
+      },
+      {
+        "id": "7F40D931-C84C-482b-ABC8-84F6CE8BA9F2",
+        "before": "materials/video/LZ005_向右走停_透明.mov",
+        "after": "ImportedMaterials/Used/LZ005_向右走停_透明_15022609974542391594.mov"
+      },
+      {
+        "id": "77E85A66-CB92-42e2-AED0-1321BD7BF698",
+        "before": "materials/video/LZ005_向右走停_透明.mov",
+        "after": "ImportedMaterials/Used/LZ005_向右走停_透明_15022609974542391594.mov"
+      },
+      {
+        "id": "A370D8A9-DA1D-4a44-8B6E-19E552C42B03",
+        "before": "materials/video/LZ005_向右走停_透明.mov",
+        "after": "ImportedMaterials/Used/LZ005_向右走停_透明_15022609974542391594.mov"
+      },
+      {
+        "id": "65F4D3C5-0F3B-4681-B4C3-5E6C4E58EF09",
+        "before": "materials/video/02_脑电基频与谐波.png",
+        "after": "ImportedMaterials/Used/02_脑电基频与谐波_13190069906815702466.png"
+      },
+      {
+        "id": "DF3AA53C-8887-4176-9504-847734B6BAF4",
+        "before": "materials/video/02_脑电基频与谐波.png",
+        "after": "ImportedMaterials/Used/02_脑电基频与谐波_13190069906815702466.png"
+      },
+      {
+        "id": "6B0E4D24-2E11-4928-B20C-FF3F8F110E05",
+        "before": "materials/video/01_闪烁选项与频率设置.webp",
+        "after": "ImportedMaterials/Used/01_闪烁选项与频率设置_6017186918683230437.webp"
+      },
+      {
+        "id": "205A4284-F29B-459a-8260-5972C779149F",
+        "before": "materials/video/01_闪烁选项与频率设置.webp",
+        "after": "ImportedMaterials/Used/01_闪烁选项与频率设置_6017186918683230437.webp"
+      },
+      {
+        "id": "5943F9E7-14D8-4955-B61B-C092E59DEC4F",
+        "before": "materials/video/02_他者と本人のデータを組み合わせる仕組み.png",
+        "after": "ImportedMaterials/Used/02_他者と本人のデータを組み合わせる仕組み_6295098576886594075.png"
+      },
+      {
+        "id": "74B95106-E258-4198-8984-2AF6C143CE89",
+        "before": "materials/video/第一幕_A_时间波形.png",
+        "after": "ImportedMaterials/Used/第一幕_A_时间波形_15342053888686736600.png"
+      },
+      {
+        "id": "F5269D4E-8FEB-48e3-8C78-F5EF97AB59DD",
+        "before": "materials/video/第一幕_B_头皮分布.png",
+        "after": "ImportedMaterials/Used/第一幕_B_头皮分布_12897961445511877365.png"
+      },
+      {
+        "id": "CCDCADFD-9980-4fbb-AD2A-20796AF985CE",
+        "before": "materials/video/第一幕_C_频谱.png",
+        "after": "ImportedMaterials/Used/第一幕_C_频谱_10856076608225979090.png"
+      },
+      {
+        "id": "7D6C38A3-F47C-4dd3-9148-7BC9CA2AC854",
+        "before": "materials/audio/标准录音 11_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 11_1(1)_1591786450372964894.mp3"
+      },
+      {
+        "id": "E02AB33D-AC05-4a7b-93E8-19B49AB52DE8",
+        "before": "materials/audio/标准录音 11_1(1).mp3",
+        "after": "ImportedMaterials/Used/标准录音 11_1(1)_1591786450372964894.mp3"
+      }
+    ],
+    "inactive_matting_paths_cleared": [
+      {
+        "id": "C6D92E9B-B598-4a50-8622-CA8B6041DC9C",
+        "before": "C:/Users/24985/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft/10月8日 (1)/matting\\942730b21a51937e0fb50a958f489657",
+        "flag": 0
+      },
+      {
+        "id": "E2F67C7E-4D78-452c-9F66-36DBC694180D",
+        "before": "C:/Users/24985/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft/10月8日 (1)/matting\\81627857f4549f3e5f64770c9e4b0aa7",
+        "flag": 0
+      },
+      {
+        "id": "8B979402-1AF2-4970-BE0B-14F977A843F1",
+        "before": "C:/Users/24985/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft/10月8日 (1)/matting\\5bde897fa0c45d61cb3eec7d1f9abbb6",
+        "flag": 0
+      },
+      {
+        "id": "F87113E5-6520-4625-BF79-6B574FA366F7",
+        "before": "C:/Users/24985/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft/10月8日 (1)/matting\\9a0986e127c8db135558fc62c3d47e0b",
+        "flag": 0
+      },
+      {
+        "id": "3EE29D46-8BF7-4edf-85E9-528FC7C25D5B",
+        "before": "C:/Users/24985/AppData/Local/JianyingPro/User Data/Projects/com.lveditor.draft/10月8日 (1)/matting\\2630a42b9a93b799e7bc04dd63c20299",
+        "flag": 0
+      }
+    ],
+    "secondary_media_path_relocations": [
+      {
+        "location": "root/materials/drafts/3/draft/materials/videos/16/freeze/source_material_path",
+        "before": "materials/video/199336c1e6d2156f507ac60a1f679aaa.mp4",
+        "after": "ImportedMaterials/Used/199336c1e6d2156f507ac60a1f679aaa_15912829704800954968.mp4"
+      },
+      {
+        "location": "root/materials/drafts/3/draft/materials/videos/47/freeze/source_material_path",
+        "before": "materials/video/LZ007_靠左抬掌提示_透明.mov",
+        "after": "ImportedMaterials/Used/LZ007_靠左抬掌提示_透明_6993169826167127794.mov"
+      },
+      {
+        "location": "root/materials/drafts/3/draft/materials/videos/52/freeze/source_material_path",
+        "before": "materials/video/LZ014_白裙托掌_透明.mov",
+        "after": "ImportedMaterials/Used/LZ014_白裙托掌_透明_17494577894288650320.mov"
+      },
+      {
+        "location": "root/materials/drafts/3/draft/materials/videos/56/freeze/source_material_path",
+        "before": "materials/video/LZ042_托掌收势_透明.mov",
+        "after": "ImportedMaterials/Used/LZ042_托掌收势_透明_5794919228870252859.mov"
+      },
+      {
+        "location": "root/materials/drafts/3/draft/materials/videos/60/freeze/source_material_path",
+        "before": "materials/video/9cf8c3709ab26ed94becab8616e1f9ea.mp4",
+        "after": "ImportedMaterials/Used/9cf8c3709ab26ed94becab8616e1f9ea_668076553732373514.mp4"
+      }
+    ]
+  },
+  "nested_references": [
+    {
+      "draft_id": "B72305B3-30CE-46e8-82E1-C5288F871FF7",
+      "material_id": "B72305B3-30CE-46e8-82E1-C5288F871FF7_material",
+      "file": "subdraft/B72305B3-30CE-46e8-82E1-C5288F871FF7/draft_content.json"
+    },
+    {
+      "draft_id": "9B3C47AB-1D46-4411-A5EE-18EA36E2195E",
+      "material_id": "94141E31-AE41-4044-A100-76A6AA2B1CF7",
+      "file": "subdraft/9B3C47AB-1D46-4411-A5EE-18EA36E2195E/draft_content.json"
+    },
+    {
+      "draft_id": "B695C94E-4535-4310-BBE4-F36FAA6EC3C8",
+      "material_id": "AC23CDB7-CCE0-4ae6-82AD-0AE7282B4E8C",
+      "file": "subdraft/B695C94E-4535-4310-BBE4-F36FAA6EC3C8/draft_content.json"
+    },
+    {
+      "draft_id": "29B66146-1F37-4b09-BC30-C0940998F64B",
+      "material_id": "F703BE75-79CE-4ecc-92A3-59FE2ED6D11C",
+      "file": "subdraft/29B66146-1F37-4b09-BC30-C0940998F64B/draft_content.json"
+    },
+    {
+      "draft_id": "FE9B76FC-FED6-4d3f-907C-BAE5142FA37E",
+      "material_id": "72069AB4-3DB5-4bf3-AFEF-BFBF245B4CAC",
+      "file": "subdraft/FE9B76FC-FED6-4d3f-907C-BAE5142FA37E/draft_content.json"
+    },
+    {
+      "draft_id": "C0427868-B954-4af1-9ED9-D5BADBC86E2A",
+      "material_id": "927D8651-2870-45ba-A869-E556665890EC",
+      "file": "subdraft/C0427868-B954-4af1-9ED9-D5BADBC86E2A/draft_content.json"
+    },
+    {
+      "draft_id": "95AB9BF9-0824-48e0-88D8-32108F39C12C",
+      "material_id": "D2099246-A0A8-49dd-BA13-F386DE35C305",
+      "file": "subdraft/95AB9BF9-0824-48e0-88D8-32108F39C12C/draft_content.json"
+    },
+    {
+      "draft_id": "A07E4FFD-EF40-4fc5-86A4-C80E325B035C",
+      "material_id": "1823CF73-1D83-4099-81BC-44A6E994A948",
+      "file": "subdraft/A07E4FFD-EF40-4fc5-86A4-C80E325B035C/draft_content.json"
+    },
+    {
+      "draft_id": "A2008EA4-AE8F-4b89-B61E-2B5A9A81B993",
+      "material_id": "888DB17A-1B3A-4b29-8665-EECB455477B6",
+      "file": "subdraft/A2008EA4-AE8F-4b89-B61E-2B5A9A81B993/draft_content.json"
+    },
+    {
+      "draft_id": "B9B9A3B3-07CF-4ab3-8814-E93BC914ED05",
+      "material_id": "95008844-A169-4765-A30E-1768AE98F71E",
+      "file": "subdraft/B9B9A3B3-07CF-4ab3-8814-E93BC914ED05/draft_content.json"
+    },
+    {
+      "draft_id": "88CFB736-DFF8-4e4a-AE38-70F496343F9A",
+      "material_id": "5A5D4304-0800-4b24-BF28-283B52A01135",
+      "file": "subdraft/88CFB736-DFF8-4e4a-AE38-70F496343F9A/draft_content.json"
+    },
+    {
+      "draft_id": "3CA36F85-4055-45b5-B2D5-CFD94890D59B",
+      "material_id": "98D2CE63-2CD8-4b01-8827-C9670DCF8A93",
+      "file": "subdraft/3CA36F85-4055-45b5-B2D5-CFD94890D59B/draft_content.json"
+    },
+    {
+      "draft_id": "827EE523-86B7-4081-93BF-62C323DDE3CB",
+      "material_id": "B064DDDF-6FD1-4f61-9285-F10F6A2007F4",
+      "file": "subdraft/827EE523-86B7-4081-93BF-62C323DDE3CB/draft_content.json"
+    }
+  ],
+  "removed_stale_entries": [
+    "Timelines/0BA88425-43CF-4389-9C3B-44844E167186/attachment_editing.json",
+    "Timelines/0BA88425-43CF-4389-9C3B-44844E167186/attachment_pc_common.json",
+    "Timelines/0BA88425-43CF-4389-9C3B-44844E167186/common_attachment/attachment_action_scene.json",
+    "Timelines/0BA88425-43CF-4389-9C3B-44844E167186/common_attachment/attachment_ai_create.json",
+    "Timelines/0BA88425-43CF-4389-9C3B-44844E167186/common_attachment/attachment_gen_ai_info.json",
+    "Timelines/0BA88425-43CF-4389-9C3B-44844E167186/common_attachment/attachment_id_mapping.json",
+    "Timelines/0BA88425-43CF-4389-9C3B-44844E167186/common_attachment/attachment_pc_timeline.json",
+    "Timelines/0BA88425-43CF-4389-9C3B-44844E167186/common_attachment/attachment_plugin_draft.json",
+    "Timelines/0BA88425-43CF-4389-9C3B-44844E167186/common_attachment/attachment_script_video.json",
+    "agent_adoption_ledger.db",
+    "attachment_editing.json",
+    "attachment_pc_common.json",
+    "common_attachment/attachment_action_scene.json",
+    "common_attachment/attachment_ai_create.json",
+    "common_attachment/attachment_gen_ai_info.json",
+    "common_attachment/attachment_id_mapping.json",
+    "common_attachment/attachment_pc_timeline.json",
+    "common_attachment/attachment_plugin_draft.json",
+    "common_attachment/attachment_script_video.json",
+    "crypto_key_store.dat",
+    "crypto_key_store.dat.bak",
+    "deepagent/deepagent.db",
+    "deepagent/deepagent.snapshot",
+    "deepagent/deepagent.snapshot-shm",
+    "deepagent/deepagent.snapshot-wal",
+    "draft.extra",
+    "draft_virtual_store.json",
+    "key_value.json",
+    "subdraft/40C83E73-4926-4f80-BA28-4AEC23BED279/draft_content.json",
+    "subdraft/40C83E73-4926-4f80-BA28-4AEC23BED279/sub_draft_config.json",
+    "subdraft/48DFEB49-21C6-4390-92B9-E2D2088E12CC/draft_content.json",
+    "subdraft/48DFEB49-21C6-4390-92B9-E2D2088E12CC/sub_draft_config.json",
+    "subdraft/54A2022E-ED6E-4741-A655-D2B65066E5E2/draft_content.json",
+    "subdraft/54A2022E-ED6E-4741-A655-D2B65066E5E2/sub_draft_config.json",
+    "subdraft/74EB7F87-DC8D-433c-B50A-AB87A97D946C/draft_content.json",
+    "subdraft/74EB7F87-DC8D-433c-B50A-AB87A97D946C/sub_draft_config.json",
+    "subdraft/B3F11177-5CD2-41c5-BEF3-FE4D12B3F74E/draft_content.json",
+    "subdraft/B3F11177-5CD2-41c5-BEF3-FE4D12B3F74E/sub_draft_config.json",
+    "subdraft/C7F0BDEC-4BB9-428f-9D7F-8A36A0453270/draft_content.json",
+    "subdraft/C7F0BDEC-4BB9-428f-9D7F-8A36A0453270/sub_draft_config.json",
+    "subdraft/draft_content.json",
+    "subdraft/sub_draft_config.json"
+  ],
+  "jypack": {
+    "output": "/workspace/jianying-v5-export-20261018/package/1008-v5-editable.jypack",
+    "bytes": 1355615663,
+    "signature": "JY",
+    "entries": 947,
+    "untouched_compressed_payloads_copied": 894,
+    "replacement_or_addition_payloads_written": 53,
+    "removed_entries": 42,
+    "path": "/workspace/jianying-v5-export-20261018/package/1008-v5-editable.jypack",
+    "entry_count": 947,
+    "uncompressed_bytes": 1601411579,
+    "all_payload_crc32_verified": true,
+    "client_import_tested": false,
+    "filename_utf8_flags_normalized": false
+  }
+}

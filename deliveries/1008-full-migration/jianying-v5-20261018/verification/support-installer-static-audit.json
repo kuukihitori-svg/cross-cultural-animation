@@ -1,0 +1,47 @@
+{
+  "scope": "Windows installer encoding and text static review only",
+  "date": "2026-10-18",
+  "Windows_execution_tested": false,
+  "PowerShell_native_parser_available": false,
+  "runtime_availability": {
+    "powershell": null,
+    "pwsh": null,
+    "dotnet": null
+  },
+  "static_independent_review": "No blocking issue reported by independent reviewer. This is not Windows execution validation.",
+  "files": [
+    {
+      "path": "support/Install-Jianying-Draft.ps1",
+      "bytes": 18972,
+      "sha256": "18b56e7b0ca496d22d7318b86f001e6e64cb7038b2f5cedbbf845d2998f4976b"
+    },
+    {
+      "path": "support/Start-Install.cmd",
+      "bytes": 296,
+      "sha256": "f1c5df6dc61fd8c248122229fbb568c02d19c78cbe6f3420c36b4d019538b723"
+    },
+    {
+      "path": "support/使用说明.txt",
+      "bytes": 2406,
+      "sha256": "b490e4ef09365c186764261a0439aac22c7e6ec5eff1f5e27d5870f01010561e"
+    }
+  ],
+  "encoding": {
+    "PS1": "UTF-8 BOM, CRLF",
+    "CMD": "ASCII, CRLF",
+    "instructions": "UTF-8 BOM, CRLF"
+  },
+  "process_behavior": "Require JianyingPro closed; no process termination or automatic launch",
+  "installation_behavior": "New per-user destination folder, unique suffix on existing name, no overwrite",
+  "path_behavior": "Only real project-relative files; content and base_content embedded font.path processed. Only actual local absolute Jianying Apps/Resources or Cache/effect targets rebased; missing built-ins retained and counted.",
+  "metadata_behavior": "New project GUID updates draft_meta_info.draft_id and Timelines/project.json.id; timeline IDs retained. Metadata folder/root paths updated only in copied project.",
+  "registration_behavior": "Existing valid JSON all_draft_store array only, with recognized draft_id/draft_fold_path entry or empty array; exact backup, concurrent hash check, atomic replacement. Unknown schema left unchanged and client import required.",
+  "primary_delivery": ".jypack client import first; standard UTF-8 ZIP plus installer is a fallback",
+  "source_data_modified": false,
+  "limitations": [
+    "No PowerShell or .NET runtime was available in this environment.",
+    "Native Jianying 11.5 GUI and exact font/stroke rendering not tested.",
+    "Not a native client save or encrypted Jianying export.",
+    "Local built-in effects/animations remain dependent on client resources/cache."
+  ]
+}

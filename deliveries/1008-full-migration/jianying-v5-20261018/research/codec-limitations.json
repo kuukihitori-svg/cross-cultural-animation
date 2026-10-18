@@ -1,0 +1,66 @@
+{
+  "examined_at": "2026-10-18",
+  "conclusion": "No verified Linux-only offline codec found. Existing public open-source methods delegate encryption and decryption to locally installed Jianying native DLL or macOS dylib. Original user root was not decrypted and no encrypted v5 root was generated.",
+  "scope": "User-owned Jianying 11.5-era draft in original .jypack. No user files sent to third-party decryption services; originals unchanged.",
+  "validation_performed": {
+    "source_root_draft_content_json": {
+      "bytes": 1385048,
+      "sha256": "2dcbd5266ff51fa0064b3ebcb866e05870c4a02e8d7db26346d9eaa4a8788703",
+      "valid_json": false,
+      "valid_base64": true,
+      "base64_decoded_bytes": 1038785
+    },
+    "source_root_draft_meta_info_json": {
+      "bytes": 69136,
+      "sha256": "1c438a76eea46235b6bb65f24640214e8aa2f5e93aad9dc13eb3017b8fb2e28f",
+      "valid_json": false,
+      "valid_base64": true,
+      "base64_decoded_bytes": 51850
+    },
+    "environment": {
+      "wine_installed": false,
+      "mingw_installed": false,
+      "matching_jianying_runtime_installed": false
+    },
+    "exact_source_decrypt_roundtrip": false,
+    "jianying_application_open_test": false
+  },
+  "sources": [
+    {
+      "url": "https://github.com/wenshui330/jy-draftc/blob/4f705a972da3f042a79dabc8b778e95d31af0a0f/src/11.5.0.14471/draft_crypto.cpp",
+      "finding": "CryptoApi::load resolves decrypt/encrypt/enable via Module; encrypt_checked calls the native encrypt and decrypt and verifies exact byte roundtrip. No AES/key/IV algorithm in this source."
+    },
+    {
+      "url": "https://github.com/wenshui330/jy-draftc/blob/4f705a972da3f042a79dabc8b778e95d31af0a0f/src/11.5.0.14471/jy_draftc.h",
+      "finding": "Module loads local videoeditor.dll through Windows LoadLibraryExW."
+    },
+    {
+      "url": "https://github.com/wenshui330/jy-draftc/blob/4f705a972da3f042a79dabc8b778e95d31af0a0f/src/11.5.0.14471/README.md",
+      "finding": "Exact runtime binding 11.5.0.14471, native videoeditor.dll bytes 71015192, SHA256 37CADEF37DAFF82E2ECDCD65080B9CBD7F6F9436F5E56C1FFB90C52C408EB7FB. Structure version self187.0.0 compatibility137.0.0 minimum33.0.0."
+    },
+    {
+      "url": "https://github.com/aoguai/pyJianYingDraft/blob/69cee12ae3f7442416df16acdf368ae574764811/pyJianYingDraft/draft_crypto.py",
+      "finding": "ctypes wrapper explicitly rejects non-Windows and non-64bit Python, then loads installed videoeditor.dll; not a pure Python cipher implementation."
+    },
+    {
+      "url": "https://github.com/aoguai/pyJianYingDraft/blob/69cee12ae3f7442416df16acdf368ae574764811/pyJianYingDraft/draft_codec.py",
+      "finding": "Reversible persistence adapter uses draft_crypto native calls, not independent cryptography."
+    },
+    {
+      "url": "https://gist.github.com/renezander030/521e6c6e8590a2a6e917009d9313bc55",
+      "finding": "AES-256-GCM with embedded key/IV appears in an unverified reader comment. The author's text explicitly says no decryption algorithm or guarantee is derived from it. Not adequate to implement or prove a codec."
+    },
+    {
+      "url": "https://linux.do/t/topic/2197235",
+      "finding": "Original author's method reuses local videoeditor.dll. Later notes reference 11.5 runtime. Not a published standalone AES algorithm."
+    }
+  ],
+  "limitations": [
+    "Base64/high entropy is only shape detection; does not establish cipher or extract keys.",
+    "Public source names/app_version do not prove the user's .jypack runtime variant; exact native decrypt test remains required.",
+    "A byte roundtrip in an unavailable runtime was not performed.",
+    "Experimental plaintext draft generation may be possible, but its import behavior cannot be certified without Jianying; do not preserve old opaque roots while replacing only template.json.",
+    "Do not represent a ZIP rename or template-only change as a verified v5 .jypack export."
+  ],
+  "next_viable_step": "If a matching local Windows 11.5 runtime becomes available, use official runtime-backed tool, validate original root decrypt against supplied template, encrypt v5 root, decrypt again and compare exact JSON, then perform application import/open test."
+}

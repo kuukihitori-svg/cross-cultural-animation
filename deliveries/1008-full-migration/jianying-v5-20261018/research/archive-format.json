@@ -1,0 +1,145 @@
+{
+  "format_name": "Observed Jianying JY-signature classic ZIP",
+  "scope": "Container reverse-engineering from the exact supplied archive; not an official client compatibility specification.",
+  "source": {
+    "path": "/workspace/reference-materials/cross-cultural-animation/main-cf07899b/files/视频成片/1012/10月8日 (1).jypack",
+    "bytes": 1220675438,
+    "sha256": "fb75e68dee35d6c698662a99bb47b85e7d8a6341c31164ad5a1e611e4bb1e96d",
+    "entry_count": 956,
+    "uncompressed_bytes": 1438738572
+  },
+  "container": {
+    "byte_order": "little-endian",
+    "local_signature_hex": "4a590304",
+    "central_signature_hex": "4a590102",
+    "end_signature_hex": "4a590506",
+    "local_fixed_struct": "<4s5H3I2H (30 bytes)",
+    "central_fixed_struct": "<4s6H3I5H2I (46 bytes)",
+    "end_fixed_struct": "<4s4H2IH (22 bytes)",
+    "central_offset": 1220566056,
+    "central_size": 109360,
+    "end_offset": 1220675416,
+    "archive_comment_bytes": 0,
+    "compression_methods": {
+      "8": 956
+    },
+    "flags": {
+      "2": 956
+    },
+    "filename_encoding": "Observed valid UTF-8 even though original general-purpose bit 11 is not set. Preserve original raw names and flags; new names explicitly set UTF-8 flag.",
+    "zip64": false,
+    "zip_container_encryption_flag": false,
+    "data_descriptors": false,
+    "multi_disk": false,
+    "duplicate_names": false,
+    "directory_entries": false,
+    "gaps_or_overlapping_records": false,
+    "local_central_metadata_agree": true,
+    "central_order_equals_local_order": true
+  },
+  "metadata": {
+    "extracted_json_and_json_bak_files": 59,
+    "extracted_uncompressed_bytes": 16704157,
+    "payload_states": {
+      "plaintext_JSON": 40,
+      "non_JSON_payload": 19
+    },
+    "media_extracted_by_this_tool_task": false,
+    "main_plaintext_template": "source-original/Timelines/0BA88425-43CF-4389-9C3B-44844E167186/template.json",
+    "template_schema": {
+      "version": 360000,
+      "new_version": "127.0.0",
+      "platform_app_version": "11.2.0",
+      "last_modified_platform_app_version": "11.5.0",
+      "id": "0BA88425-43CF-4389-9C3B-44844E167186",
+      "duration_us": 423433333,
+      "fps": 30,
+      "canvas_config": {
+        "height": 1080,
+        "ratio": "original",
+        "width": 1920
+      },
+      "top_level_tracks": {
+        "video": 5,
+        "text": 2,
+        "audio": 20
+      },
+      "embedded_nested_drafts": 13
+    },
+    "opaque_source_payload_examples": [
+      "draft_content.json",
+      "draft_content.json.bak",
+      "draft_meta_info.json",
+      "Timelines/0BA88425-43CF-4389-9C3B-44844E167186/draft_content.json"
+    ],
+    "opaque_payload_interpretation": "Decompressed bytes are not JSON; modern Jianying project encryption is suspected, but this archive tool does not decrypt or identify the payload cipher. Empty non-JSON payloads are distinguished in the extraction index.",
+    "new_export_requirement": "Every exported draft_content.json and backup must represent the new project in plaintext same schema; modifying template.json alone while preserving old opaque draft_content would risk opening old content. Nested drafts are available as plaintext materials.drafts[].draft inside the template. This requirement is a project-conversion responsibility outside archive I/O."
+  },
+  "implementation": {
+    "path": "tools/jypack_io.py",
+    "dependencies": "Python standard library only",
+    "read_api": [
+      "Archive(path).entries",
+      "Archive(path).read(name)",
+      "Archive(path).iter_bytes(name)",
+      "Archive(path).extract(name, destination)",
+      "Archive(path).verify()"
+    ],
+    "write_api": "repack(source, output, replacements={existing_name: bytes_or_path}, additions={new_name: bytes_or_path}, removals=[...], signature=\"JY\" or \"PK\", normalize_utf8=False)",
+    "writing": "Copy unchanged compressed payloads verbatim, recompress changed payloads as raw deflate, recalculate lengths/CRC/offsets/central directory; preserve original name bytes, timestamps, flags, extras and attributes. Construct headers at known record offsets only; never global byte replacement. Atomic output after validation.",
+    "unsupported_features": [
+      "ZIP64",
+      "multi-disk",
+      "ZIP encryption",
+      "data descriptors",
+      "compression methods other than stored or deflate"
+    ],
+    "guards": [
+      "refuses to overwrite source archive",
+      "rejects missing/ambiguous replacement names",
+      "rejects unsafe traversal/absolute names",
+      "extraction rejects symlink resolution outside destination",
+      "validates all local headers against central directory",
+      "checks every output entry uncompressed size and CRC32 by default"
+    ],
+    "optional_standard_zip_filename_normalization": "normalize_utf8=True re-encodes all entry names as UTF-8 and sets bit 11 consistently in both local and central headers; compressed payload bytes stay unchanged. Default False preserves the observed source header format."
+  },
+  "verification": {
+    "original_all_956_payload_crc32_verified": true,
+    "original_all_payload_uncompressed_bytes": 1438738572,
+    "original_no_changes_full_repack_byte_identical": true,
+    "original_no_changes_full_repack_sha256": "fb75e68dee35d6c698662a99bb47b85e7d8a6341c31164ad5a1e611e4bb1e96d",
+    "temporary_1_22gb_test_copy_removed": true,
+    "fixture_report": "research/archive-io-tests.json",
+    "full_roundtrip_report": "research/original-full-roundtrip-test.json",
+    "fixture_checks": [
+      "PK to JY to PK byte-identical roundtrip",
+      "marker bytes embedded inside stored payload remain unchanged",
+      "UTF-8 filenames",
+      "replacements/additions/removals",
+      "ordinary PK ZIP passes Python zipfile.testzip",
+      "source overwrite blocked",
+      "path traversal addition blocked"
+    ],
+    "client_import_tested": false,
+    "legacy_utf8_flag_normalization_test": "research/archive-utf8-normalization-test.json: legacy unflagged UTF-8 Chinese names decode exactly using Python zipfile after normalization; testzip passes and compressed payloads remain identical."
+  },
+  "client_compatibility": {
+    "official_v11_plaintext_jypack_acceptance_evidence_found": false,
+    "environment": "Linux, no Jianying desktop client available.",
+    "conclusion": "Structural/CRC verification establishes a valid observed JY container and valid ordinary ZIP, not successful Jianying 11 import or rendering. Plaintext draft-folder and JY import are distinct routes.",
+    "community_sources": [
+      {
+        "url": "https://github.com/GuanYixuan/pyJianYingDraft/blob/main/README.md",
+        "read_by": "independent child agent via HTTP 200",
+        "relevant_evidence": "README reports draft generation working in 10.8 and documents writing draft_content.json to a local draft folder. Reading newer opaque drafts uses a fallback template loader. Does not establish v11 .jypack import acceptance."
+      },
+      {
+        "url": "https://github.com/GuanYixuan/pyJianYingDraft/issues/142",
+        "read_by": "independent child agent via HTTP 200",
+        "relevant_evidence": "User report describes editable plaintext preset draft_content.json in 9.1.0 and inserting preset into timeline; not v11 JY package import."
+      }
+    ],
+    "public_source_cache": "/tmp/jypack-format-research-20261018"
+  }
+}
